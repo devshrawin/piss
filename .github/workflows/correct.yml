@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "What to do"
+        description: "Correction type"
         required: true
         type: choice
         options:
@@ -17,17 +17,19 @@ on:
           - set_location
           - reject_report
           - assign_report
+          - set_report
+          - create
           - note
       id:
-        description: "Incident id (inc-...), or report id (r-...) for reject_report and assign_report"
+        description: "Incident ID (inc-...) or, for reject_report, assign_report, set_report and create, article ID (r-...)"
         required: true
         type: string
       value:
-        description: 'set_toll: number. merge: target incident id. set_date: YYYY-MM-DD. set_location: "District, Province". assign_report: incident id or "new".'
+        description: 'set_toll, set_report: number. create: "N" or "N, District, Province". merge: incident ID. set_date: YYYY-MM-DD. set_location: "District, Province". assign_report: incident ID or "new".'
         required: false
         type: string
       reason:
-        description: "Why (shown publicly on the site)"
+        description: "Reason (published on the site; do not include personal information)"
         required: true
         type: string
 
@@ -45,23 +47,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.ref_name }}
+          persist-credentials: false
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
           cache: pip
+          cache-dependency-path: requirements.lock
 
       - name: Install dependencies
-        run: pip install -r requirements.txt -r requirements-dev.txt
+        run: pip install --require-hashes -r requirements.lock
 
       - name: Offline tests
         run: python -m pytest -q
 
       - name: Apply correction and publish
         env:
+          TOKEN: ${{ github.token }}
           BRANCH: ${{ github.ref_name }}
           ACTION: ${{ inputs.action }}
           TARGET: ${{ inputs.id }}
@@ -69,6 +74,11 @@ jobs:
           REASON: ${{ inputs.reason }}
         run: |
           set -euo pipefail
+
+          # The token is kept out of the environment of the code above and is used only to reach the remote.
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          unset TOKEN
+          remote() { git -c "http.https://github.com/.extraheader=$auth" "$@"; }
 
           # --name=value form, so a value starting with "-" is not read as an option.
           args=("--action=$ACTION" "--id=$TARGET" "--reason=$REASON")
@@ -81,18 +91,24 @@ jobs:
             python -m pipeline.cli correct "${args[@]}"
             git add data docs
             if git diff --cached --quiet; then
-              echo "::error::The correction produced no change."
-              exit 1
-            fi
-            git commit -m "data: manual correction ($ACTION)"
-            if git push origin "HEAD:$BRANCH"; then
+              echo "::notice::Nothing to publish: this correction is already recorded and applied."
               exit 0
             fi
-            echo "::warning::Push rejected (attempt $attempt of 3); retrying from the latest $BRANCH."
-            sleep $((attempt * 10))
-            git fetch origin "$BRANCH"
-            git reset --hard FETCH_HEAD
-            git clean -fdq data docs
+            git commit -m "data: manual correction ($ACTION)"
+            if remote push origin "HEAD:$BRANCH"; then
+              exit 0
+            fi
+            if [[ $attempt -lt 3 ]]; then
+              echo "::warning::Push rejected (attempt $attempt of 3); retrying from the latest $BRANCH."
+              sleep $((attempt * 10))
+              remote fetch origin "$BRANCH"
+              git reset --hard FETCH_HEAD
+              git clean -fdq data docs
+            fi
           done
           echo "::error::The correction could not be pushed. Run this workflow again."
           exit 1
+
+      # Fails the run (and so notifies) if any earlier correction is no longer being applied.
+      - name: Check every correction still applies
+        run: python -m pipeline.cli check
