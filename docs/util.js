@@ -86,7 +86,7 @@ export function issueUrl(incident) {
     `Incident: ${str(incident.id)}`,
     `Date: ${str(incident.date)}`,
     `Location: ${place(incident)}`,
-    `Current figure: ${num(incident.toll)} (${str(incident.status)})`,
+    `Current figure: ${num(incident.toll)} (${label(STATUSES, incident.status)})`,
     '', 'What is wrong:', '', 'Source link(s):', ''].join('\n'));
   return url.href;
 }

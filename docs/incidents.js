@@ -1,8 +1,8 @@
 import {
   $, el, state, list, str, num, has, fmt, words, label, plural, plain, place, formatDate, formatTime,
   issueUrl, hashLink, dayLink, BRANCHES, STATUSES, FLAGS,
-} from './util.js?v=449f942e';
-import { article, names, firstFew, copyButton, RULES } from './article.js?v=449f942e';
+} from './util.js?v=d51c54c7';
+import { article, names, firstFew, copyButton, RULES } from './article.js?v=d51c54c7';
 
 export const PAGE = 10;
 const STEP = 20;
