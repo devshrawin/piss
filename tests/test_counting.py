@@ -42,6 +42,7 @@ def total(found):
     ("Afghan forces kill 15 Pakistani soldiers along Durand Line, Kabul says", "Tolo News"),
     ("Afghan forces kill 58 Pakistani soldiers in retaliatory attacks", "AFP"),
     ("BLF claims responsibility for killing nine soldiers in Awaran", "The Balochistan Post"),
+    ("Taliban kill 58 Pakistani soldiers in border clashes", "AFP"),
 ])
 def test_adversary_figures_are_claims(title, publisher):
     assert read(title, publisher)["kind"] == "claim"
@@ -53,6 +54,11 @@ def test_adversary_figures_are_claims(title, publisher):
     ("Pakistani Taliban attack checkpoint in Bannu, killing 6 soldiers", "Bota Sot", 6),
     ("Five soldiers martyred in Bannu; TTP claims responsibility", "Dawn", 5),
     ("Two soldiers martyred in unprovoked Indian firing along LoC: ISPR", "Dawn", 2),
+    ("Two soldiers martyred in operation against TTP, said ISPR", "Dawn", 2),
+    ("Five soldiers martyred in attack claimed by TTP", "Dawn", 5),
+    ("Pakistani Taliban kill 4 soldiers in northwest Pakistan", "AP", 4),
+    ("Taliban kill five police in northwest Pakistan", "AP", 5),
+    ("Afghan firing martyrs two soldiers in Chaman: ISPR", "Dawn", 2),
 ])
 def test_a_reported_death_is_not_mistaken_for_a_claim(title, publisher, toll):
     claim = read(title, publisher)

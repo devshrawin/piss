@@ -71,7 +71,7 @@ _ENEMY = (r"(?:militants?|terrorists?|insurgents?|fighters?|attackers?|gunm[ae]n
           r"robbers?|rebels?|Taliban|criminals?|outlaws?|commanders?)")
 _OTHER = (r"(?:civilians?|others?|persons?|people|passers?-?by|son|brothers?|father|wife|daughter|driver|wom[ae]n|"
           r"child(?:ren)?|m[ae]n|labourers?|bystanders?|locals?|residents?|" + _ENEMY[3:-1] + r")")
-_FOREIGN = re.compile(r"\b(Afghan|Indian|Taliban|Israeli|Iranian|American|US|U\.S\.|British|Russian|Ukrainian|Chinese|"
+_FOREIGN = re.compile(r"\b(Afghan|Indian|(?<!Pakistani )Taliban|Israeli|Iranian|American|US|U\.S\.|British|Russian|Ukrainian|Chinese|"
                       r"Turkish|Syrian|Iraqi|Lebanese|Yemeni|Saudi|Sudanese|Somali|Nigerian|Thai|Cambodian|Congolese|"
                       r"Myanmar|French|German|Polish|Korean|Malian|Nigerien|Kenyan|Egyptian|Colombian|Mexican|"
                       r"Philippine|Filipino|Australian|Canadian|Indonesian|Bangladeshi|Nepali|IDF|BSF|Hamas|Israel|India's|Afghanistan's)('s)?[ -]")
@@ -149,7 +149,10 @@ def _count(m):
 
 
 def _foreign(text, start, qual):
-    return bool(_FOREIGN.search(text[max(0, start - 30):start] + qual + " "))
+    window = text[max(0, start - 30):start] + qual + " "
+    m = _FOREIGN.search(window)
+    # "Taliban kill five police": the foreign word is the one killing, not a description of the dead
+    return bool(m) and not re.search(r"(?i)\b(?:kill|martyr)\w*\b", window[m.end():])
 
 
 _MEMBERS = re.compile(rf"\b({NUM}) (?:members|personnel|officers|officials|men) of (?:the )?(?:Pakistan(?:i|'s)? )?"
@@ -401,9 +404,9 @@ _ADVERSARY = rf"(?:{_ORG}|{_STATE}|militant (?:group|outfit)|militants|separatis
 _VOICE = r"(?:claims?|claimed|says?|said|announces?|announced)"
 _CLAIM = re.compile(
     # "BLA says", "Kabul official says", "Taliban spokesman claimed"; claiming responsibility alone is no figure
-    rf"\b{_ADVERSARY}(?:'s)?(?: (?:spokes\w+|official|fighters?|group))?,? {_VOICE}\b"
+    rf"\b{_ADVERSARY}(?:'s)?(?: (?:spokes\w+|official|fighters?|group))? {_VOICE}\b"
     r"(?! responsibility(?! for (?:the )?killing))|"
-    rf"\b(?:{_VOICE}|according to|claimed by) (?:the |an? )?{_ADVERSARY}(?: spokes\w+)?\s*(?:[,.;]|$)|"
+    rf"\b(?:{_VOICE}|according to|(?<!attack )(?<!blast )(?<!bombing )claimed by) (?:the |an? )?{_ADVERSARY}(?: spokes\w+)?\s*(?:[,.;]|$)|"
     rf"[,:;|-]\s*{_ADVERSARY}(?: spokes\w+)?(?: {_VOICE})?\s*$|^{_ADVERSARY}\s*:|^{_ADVERSARY}(?: \w+){{0,3}}? {_VOICE}\b"
     r"(?! responsibility(?! for (?:the )?killing))|\bclaims? (?:to have |it |of )?kill|"
     rf"\b{_ADVERSARY}\b.*\bspokes(?:man|person)\b|\bspokes(?:man|person)\b.*\b{_ADVERSARY}\b|"
@@ -423,7 +426,9 @@ def _does_the_killing(who):
                       rf"\b{who}{_ACTOR} {_AS_ATTACKS}\b[^.;]{{0,60}}?\bkilling\b", re.I)
 
 
-_BY_GROUP, _BY_STATE = _does_the_killing(_NAMED), _does_the_killing(_STATE)
+# "Taliban kill five police" is how newsrooms name the TTP; along the border it means the Afghan government
+_BY_GROUP = _does_the_killing(rf"(?:{_NAMED}|(?<!Afghan )(?<!Pakistani )Taliban)")
+_BY_STATE = _does_the_killing(_STATE.replace(r"(?:(?:Afghan |(?<!Pakistani ))Taliban", r"(?:Afghan Taliban", 1))
 # a Pakistani official source cited for the figure
 _OFFICIAL = re.compile(
     r"\b(?:ISPR|police|officials?|DPO|army|military|Pakistan|security (?:officials?|sources))\b[^.;:]{0,25}?"
@@ -437,7 +442,8 @@ _ABROAD = re.compile(r"\b(?:Pakistan(?:i|'s)? (?:air[ -]?)?(?:strikes?|air ?raid
                      r"(?:strikes?|air ?strikes?|attack|bomb\w*) (?:on|in|into|inside) Afghan|in Afghanistan's|Afghanistan's \w+ province)\b", re.I)
 _ENEMY_STATE = re.compile(r"retaliatory (?:air[ -]?)?strikes?|Afghan\w*\b.*retaliat|retaliat\w*\b.*Afghan|"
                           r"\bAfghan(?:istan)?(?: forces?| troops)? (?:attacks?|strikes?|hits?|kills?)\b|"
-                          r"\bfrom Afghanistan on Pakistan", re.I)
+                          r"\bfrom Afghanistan on Pakistan|\bTaliban\b.*\b(?:Durand|border (?:clash|fighting|battle))|"
+                          r"\b(?:Durand|border (?:clash|fighting|battle))\w*\b.*\bTaliban kill", re.I)
 
 
 def _adversary_figure(title, text, publisher):

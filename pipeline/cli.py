@@ -176,10 +176,10 @@ def degraded(articles, failed, good, backfill):
     """Why an update that did return articles still cannot be called successful, or None."""
     sources = len(config()["feeds"]) + len(config()["google_queries"])
     if len(failed) * 3 > sources:
-        return f"{len(failed)} of {sources} sources failed"
+        return f"{len(failed)} of {sources} sources failed."
     recent = [r["fetched"] for r in good[-10:] if r.get("fetched")]
     if not backfill and len(recent) >= 3 and len(articles) < median(recent) / 4:
-        return f"only {len(articles)} articles, far fewer than usual"
+        return f"Only {len(articles)} articles arrived, far fewer than usual."
     return None
 
 
@@ -204,7 +204,7 @@ def sweep(args, now=None):
     for f in failed:
         print("failed:", f, file=sys.stderr)
     if not ok:  # keep the previous data and record only that the update failed
-        runs = record_run(runs, now, len(articles), 0, failed, "too few articles or most searches failed")
+        runs = record_run(runs, now, len(articles), 0, failed, "Too few articles arrived or most searches failed.")
         rebuild(reports, runs, now)
         print("error: the update failed; previous data kept", file=sys.stderr)
         return RECORDED_FAILURE
