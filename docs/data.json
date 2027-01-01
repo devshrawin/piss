@@ -688,6 +688,10 @@
    "domain": "operativmm.az",
    "icon": "icons/operativ-mlumat-mrkzi.png"
   },
+  "Orange County Register": {
+   "domain": "ocregister.com",
+   "icon": "icons/orange-county-register.png"
+  },
   "Organiser": {
    "domain": "organiser.org",
    "icon": "icons/organiser.png"
@@ -1202,8 +1206,8 @@
   "last": "2027-01-01"
  },
  "discard_log_since": "2026-12-01",
- "generated_at": "2027-01-01T18:44:58Z",
- "last_sweep_at": "2027-01-01T18:34:48Z",
+ "generated_at": "2027-01-01T18:45:37Z",
+ "last_sweep_at": "2027-01-01T18:45:37Z",
  "tracking_start": "2026-12-01",
  "repo": "devshrawin/piss",
  "totals": {
@@ -2679,6 +2683,7 @@
       "Lismore City News",
       "NDTV",
       "New Age BD",
+      "Orange County Register",
       "Pakistan Observer",
       "Pakistan Today",
       "Pioneer Press",
@@ -3943,6 +3948,20 @@
      "title": "Militants target Pakistani troops in flashpoint southwest province and leave 18 soldiers dead",
      "publisher": "Pioneer Press",
      "url": "https://www.twincities.com/2026/12/31/pakistan-militant-violence/",
+     "via_google": false,
+     "published": "2026-12-31T16:21:27Z",
+     "toll": 18,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": true,
+     "group": 12,
+     "rule": "figure_only"
+    },
+    {
+     "id": "r-119ced90d6",
+     "title": "Militants target Pakistani troops in flashpoint southwest province and leave 18 soldiers dead",
+     "publisher": "Orange County Register",
+     "url": "https://www.ocregister.com/2026/12/31/pakistan-militant-violence/",
      "via_google": false,
      "published": "2026-12-31T16:21:27Z",
      "toll": 18,
@@ -9051,6 +9070,13 @@
    "failed_sources": [],
    "fetched": 860,
    "new_reports": 7,
+   "ok": true
+  },
+  {
+   "at": "2027-01-01T18:45:37Z",
+   "failed_sources": [],
+   "fetched": 849,
+   "new_reports": 1,
    "ok": true
   }
  ]

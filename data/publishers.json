@@ -549,6 +549,11 @@
   "domain": "operativmm.az",
   "icon": "icons/operativ-mlumat-mrkzi.png"
  },
+ "Orange County Register": {
+  "checked": "2027-01-01",
+  "domain": "ocregister.com",
+  "icon": "icons/orange-county-register.png"
+ },
  "Organiser": {
   "checked": "2027-01-01",
   "domain": "organiser.org",

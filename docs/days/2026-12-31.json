@@ -1141,6 +1141,25 @@
    "rule": "district"
   },
   {
+   "id": "r-119ced90d6",
+   "title": "Militants target Pakistani troops in flashpoint southwest province and leave 18 soldiers dead",
+   "publisher": "Orange County Register",
+   "url": "https://www.ocregister.com/2026/12/31/pakistan-militant-violence/",
+   "via_google": false,
+   "published": "2026-12-31T16:21:27Z",
+   "kind": "incident",
+   "toll": 18,
+   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261231-669c",
+     "date": "2026-12-31"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
    "id": "r-3c2952ea89",
    "title": "Militants target Pakistani troops in flashpoint southwest province and leave 18 soldiers dead",
    "publisher": "Pioneer Press",
