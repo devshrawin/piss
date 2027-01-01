@@ -1,11 +1,11 @@
-import { $, el, state, list, str, num, has, fmt, label, plural, place, ago, formatDate, formatTime, hashLink, dayLink, hideTip, STALE_HOURS, BRANCHES } from './util.js';
-import { renderCharts, renderDailyTable } from './charts.js';
-import { renderBreakdown } from './map.js';
-import { REGIONS } from './map-data.js';
-import { renderLog, openIncident, setupFilters, filterBy, headlineReport, statusTag } from './incidents.js';
-import { renderDesk } from './desk.js';
-import { article } from './article.js';
-import { openDay, closeDay, setupDayPicker } from './day.js';
+import { $, el, state, list, str, num, has, fmt, label, plural, place, ago, formatDate, formatTime, hashLink, dayLink, hideTip, STALE_HOURS, BRANCHES } from './util.js?v=449f942e';
+import { renderCharts, renderDailyTable } from './charts.js?v=449f942e';
+import { renderBreakdown } from './map.js?v=449f942e';
+import { REGIONS } from './map-data.js?v=449f942e';
+import { renderLog, openIncident, setupFilters, filterBy, headlineReport, statusTag } from './incidents.js?v=449f942e';
+import { renderDesk } from './desk.js?v=449f942e';
+import { article } from './article.js?v=449f942e';
+import { openDay, closeDay, closeUnavailableDay, setupDayPicker } from './day.js?v=449f942e';
 
 const selectDay = (day) => {
   if (location.hash === `#day-${day}`) openDay(day);
@@ -23,20 +23,22 @@ function setHealth(kind, text) {
 
 function renderStatus(data) {
   const lastOk = newestRun(list(data.runs).filter((r) => r.ok))?.at;
-  const sweep = [data.last_sweep_at, lastOk].filter((t) => !Number.isNaN(Date.parse(t))).sort((a, b) => Date.parse(b) - Date.parse(a))[0];
+  const updated = [data.last_sweep_at, lastOk].filter((t) => !Number.isNaN(Date.parse(t))).sort((a, b) => Date.parse(b) - Date.parse(a))[0];
   const latest = newestRun(data.runs);
-  const overdue = !sweep || (Date.now() - Date.parse(sweep)) / 3600000 > STALE_HOURS;
-  if (latest && !latest.ok) setHealth('failed', 'Last sweep failed');
-  else if (overdue) setHealth('overdue', 'Sweep overdue');
-  else setHealth('ok', 'Sweeps on schedule');
-  $('#updated').textContent = sweep ? `Last updated ${formatTime(sweep)} (${ago(sweep)})` : 'No news sweep has completed yet.';
-  $('#sweep-time').textContent = sweep ? formatTime(sweep) : 'none recorded';
+  const failed = Boolean(latest) && !latest.ok;
+  const overdue = !updated || (Date.now() - Date.parse(updated)) / 3600000 > STALE_HOURS;
+  if (failed) setHealth('failed', 'Last update failed');
+  else if (overdue) setHealth('overdue', 'Update overdue');
+  else setHealth('ok', 'Up to date');
+  $('#updated').textContent = updated ? `Last updated ${formatTime(updated)} (${ago(updated)})` : 'No update has completed yet.';
+  $('#sweep-time').textContent = updated ? formatTime(updated) : 'none recorded';
   $('#generated-time').textContent = formatTime(data.generated_at);
   const banner = $('#stale');
-  banner.hidden = !overdue;
-  banner.textContent = !overdue ? ''
-    : sweep ? `Warning: this data is out of date. The last successful news sweep was ${ago(sweep)}. Recent incidents are missing.`
-      : 'Warning: no completed news sweep is recorded. The figures may be empty or out of date.';
+  banner.hidden = !overdue && !failed;
+  banner.textContent = overdue
+    ? (updated ? `This data may be out of date. The last update was ${ago(updated)}. Recent incidents may be missing.`
+      : 'No update has been recorded. Figures may be missing or out of date.')
+    : failed ? `The latest update attempt did not complete. Figures are from the update of ${formatTime(updated)}; recent incidents may be missing.` : '';
 }
 
 function renderOverview(data) {
@@ -46,15 +48,15 @@ function renderOverview(data) {
   $('#incident-total').textContent = fmt(t.incidents);
   $('#low').textContent = fmt(t.low);
   $('#high').textContent = fmt(t.high);
-  $('#total-note').textContent = num(t.incidents) ? '' : 'No confirmed incidents are recorded yet.';
+  $('#total-note').textContent = num(t.incidents) ? '' : 'No corroborated incidents are recorded yet.';
   $('#periods').replaceChildren(...[['Today', t.today], ['Last 7 days', t.last_7d], ['Last 30 days', t.last_30d]]
     .map(([name, value]) => el('div', {}, el('dt', { text: name }), el('dd', { text: fmt(value) }))));
   $('#pending').textContent = num(t.pending_incidents)
-    ? `Pending, NOT included above: ${plural(t.pending_deaths, 'reported death')} in ${plural(t.pending_incidents, 'incident')} awaiting corroboration.`
+    ? `Not included in the total: ${plural(t.pending_deaths, 'reported death')} in ${plural(t.pending_incidents, 'incident')} awaiting corroboration.`
     : 'No reported deaths are pending corroboration.';
 
   const recent = list(data.incidents).filter((i) => i.status !== 'excluded')
-    .sort((a, b) => str(b.date).localeCompare(str(a.date)) || str(b.id).localeCompare(str(a.id))).slice(0, 5);
+    .sort((a, b) => str(b.date).localeCompare(str(a.date)) || str(b.id).localeCompare(str(a.id))).slice(0, 4);
   $('#recent').replaceChildren(...(recent.length ? recent.map((i) => el('li', {},
     el('span', { class: 'toll mono' }, has(i.toll) ? fmt(i.toll) : '\u2013'),
     el('div', {},
@@ -104,16 +106,20 @@ function openFromHash() {
   let id;
   try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
   if (!id) { if (state.data) closeDay(); return; }
-  if (id.startsWith('inc-')) { if (state.data) openIncident(id); return; }
+  if (id.startsWith('inc-')) { if (state.data) { closeUnavailableDay(); openIncident(id); } return; }
   if (id.startsWith('day-')) { if (state.data) openDay(id.slice(4)); return; }
   if (id === 'log') id = 'incidents';
-  document.getElementById(id)?.scrollIntoView();
+  const target = document.getElementById(id);
+  // a day panel saying "not available" belongs to the link that caused it; an unknown link closes any day
+  if (!target) closeDay(); else closeUnavailableDay();
+  target?.scrollIntoView();
 }
 
 function render(data) {
   state.data = data;
   if (/^[A-Za-z0-9-]+\/[A-Za-z0-9._-]+$/.test(str(data.repo))) state.repo = data.repo;
   setRepoLinks();
+  $('#loading').hidden = true;
   $('#content').hidden = false;
   renderStatus(data);
   renderOverview(data);
@@ -135,11 +141,15 @@ async function load() {
     if (!data || typeof data !== 'object' || !data.totals) throw new Error('unexpected format');
     render(data);
   } catch (error) {
+    console.warn('Data could not be loaded:', error);
+    $('#loading').hidden = true;
     $('#content').hidden = true;
+    // the sections these point to have no content without the data
+    for (const a of links) if (a.closest('li') && $('#content').querySelector(a.hash)) a.closest('li').hidden = true;
     setHealth('failed', 'Data unavailable');
     $('#updated').textContent = '';
     const box = $('#error');
-    box.replaceChildren(el('span', { text: `The data could not be loaded (${error.message}). No figures are shown. ` }),
+    box.replaceChildren(el('span', { text: 'The data could not be loaded. Check your connection and try again. ' }),
       el('button', { type: 'button', class: 'button', text: 'Try again', onclick: () => location.reload() }));
     box.hidden = false;
   }

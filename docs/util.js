@@ -1,10 +1,10 @@
 export const STALE_HOURS = 26;
 export const BRANCHES = { military: 'Military', paramilitary: 'Paramilitary', police: 'Police', unspecified: 'Unspecified' };
-export const STATUSES = { confirmed: 'Confirmed', pending: 'Pending', excluded: 'Excluded' };
-export const FLAGS = { disputed: 'Disputed', single_source: 'Single report', manual: 'Manually corrected' };
+export const STATUSES = { confirmed: 'Corroborated', pending: 'Pending', excluded: 'Excluded' };
+export const FLAGS = { disputed: 'Figures differ', single_source: 'Single article', manual: 'Corrected' };
 
 export const $ = (sel) => document.querySelector(sel);
-export const state = { data: null, repo: 'devshrawin/piss', day: '', range: 90, limit: 50 };
+export const state = { data: null, repo: 'devshrawin/piss', day: '', range: 90, limit: 10 };
 
 // All remote values reach the page through textContent / text nodes only.
 export function el(tag, props, ...children) {
@@ -81,7 +81,7 @@ export function pktDate(iso) {
 
 export function issueUrl(incident) {
   const url = new URL(`https://github.com/${state.repo}/issues/new`);
-  url.searchParams.set('title', `Data error: ${str(incident.id)}`);
+  url.searchParams.set('title', `Error report: ${str(incident.id)}`);
   url.searchParams.set('body', [
     `Incident: ${str(incident.id)}`,
     `Date: ${str(incident.date)}`,

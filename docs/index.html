@@ -6,34 +6,56 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="PISS, the Pakistan Institute of Security Studies, is an independent, automated project. Not a real institute, and not affiliated with any government. A record of reported deaths among Pakistan's security forces, with every source linked.">
-<title>PISS: Pakistan Security Forces Casualty Monitor (independent, automated project)</title>
+<meta name="description" content="Reported deaths among Pakistan’s security forces, compiled automatically from news reports, with links to the sources. An independent, automated research project. Not an official institute, and not affiliated with any government or institution.">
+<title>Pakistan Security Forces Casualty Monitor | PISS</title>
+<link rel="canonical" href="https://devshrawin.github.io/piss/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PISS, Pakistan Institute of Security Studies">
+<meta property="og:title" content="Pakistan Security Forces Casualty Monitor | PISS">
+<meta property="og:description" content="Reported deaths among Pakistan’s security forces, compiled automatically from news reports, with links to the sources. An independent, automated research project. Not an official institute, and not affiliated with any government or institution.">
+<meta property="og:url" content="https://devshrawin.github.io/piss/">
+<meta property="og:image" content="https://devshrawin.github.io/piss/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PISS, Pakistan Security Forces Casualty Monitor. A record of reported deaths. An independent, automated research project, not an official institute.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css">
-<script type="module" src="app.js"></script>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=449f942e">
+<noscript><link rel="stylesheet" href="noscript.css?v=449f942e"></noscript>
+<script type="module" src="app.js?v=449f942e"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"Pakistan Security Forces Casualty Monitor","description":"Reported deaths among Pakistan’s security forces, compiled automatically from news reports, with links to the sources. An independent, automated research project. Not an official institute, and not affiliated with any government or institution. Only deaths are counted.","url":"https://devshrawin.github.io/piss/","inLanguage":"en","isAccessibleForFree":true,"temporalCoverage":"2026-12-01/..","spatialCoverage":{"@type":"Place","name":"Pakistan"},"measurementTechnique":"Rule-based extraction from English-language news reports","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://devshrawin.github.io/piss/incidents.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://devshrawin.github.io/piss/data.json"}]}
+</script>
 </head>
 <body>
-<a class="skip" href="#incidents">Skip to incidents</a>
-<header class="masthead">
+<a class="skip" href="#main">Skip to the figures</a>
+<header>
+<div class="masthead">
   <div class="wrap">
     <div class="brand">
       <p class="wordmark">PISS</p>
       <div>
         <p class="expansion">Pakistan Institute of Security Studies</p>
-        <p class="independence">An independent, automated project. Not a real institute, and not affiliated with any government.</p>
+        <p class="independence">An independent, automated research project. Not an official institute, and not affiliated with any government or institution.</p>
       </div>
     </div>
     <div class="state">
-      <p id="health" class="health" role="status">Checking sweeps&hellip;</p>
+      <p id="health" class="health" role="status">Checking for updates&hellip;</p>
       <p id="updated" class="updated" aria-live="polite">Loading data&hellip;</p>
     </div>
   </div>
-</header>
-<div class="title wrap">
-  <p class="kicker">Project 001 <span aria-hidden="true">/</span> Security monitoring</p>
-  <h1>Pakistan Security Forces Casualty Monitor</h1>
-  <p class="standfirst">A record of reported deaths among Pakistan&rsquo;s security forces, compiled automatically from English-language news reporting, with every source linked.</p>
 </div>
+<div class="title wrap">
+  <p class="kicker">Open-source monitoring</p>
+  <h1>Pakistan Security Forces Casualty Monitor</h1>
+  <p class="standfirst">Deaths of Pakistani security personnel reported in English-language news, compiled automatically, with links to the source articles. Only deaths are counted; injuries are not.</p>
+</div>
+</header>
 
 <nav id="bar" class="bar" aria-label="Sections">
   <div class="wrap">
@@ -42,42 +64,47 @@
       <li><a href="#timeline">Timeline</a></li>
       <li><a href="#breakdown">Breakdown</a></li>
       <li><a href="#incidents">Incidents</a></li>
-      <li><a href="#research">Research Desk</a></li>
+      <li><a href="#research">Review &amp; updates</a></li>
       <li><a href="#methodology">Methodology</a></li>
       <li><a href="#about">About</a></li>
     </ul>
-    <p class="caveat">Reported deaths, not an official toll</p>
+    <p class="caveat">Reported deaths, not an official count</p>
   </div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap" tabindex="-1">
   <noscript><p class="banner">This page needs JavaScript to show the figures. The raw data is in <a href="data.json">data.json</a> and <a href="incidents.csv">incidents.csv</a>.</p></noscript>
   <div id="stale" class="banner" role="alert" hidden></div>
   <div id="error" class="banner error" role="alert" hidden></div>
+  <p id="loading" class="loading muted">Loading the record&hellip;</p>
 
   <div id="content" hidden>
     <section id="overview" class="overview" aria-labelledby="h-total">
       <div class="headline-figures">
-        <h2 id="h-total" class="label">Confirmed reported deaths since <span id="since"></span></h2>
+        <h2 id="h-total" class="label">Corroborated reported deaths since <span id="since"></span></h2>
         <p id="total" class="figure"></p>
-        <p class="muted small">Reported deaths, not an official toll. &ldquo;Confirmed&rdquo; means corroborated by news reports, not independently verified.</p>
+        <p class="muted small">Reported deaths, not an official count. &ldquo;Corroborated&rdquo; means carried by at least two separately worded articles or one major outlet. It does not mean independently verified.</p>
         <p id="total-note" class="muted"></p>
         <dl class="stats three">
           <div><dt>Incidents</dt><dd id="incident-total"></dd></div>
-          <div><dt>Lower published figure</dt><dd id="low"></dd></div>
-          <div><dt>Upper published figure</dt><dd id="high"></dd></div>
+          <div><dt>Lowest reported total</dt><dd id="low"></dd></div>
+          <div><dt>Highest reported total</dt><dd id="high"></dd></div>
         </dl>
         <dl id="periods" class="stats three"></dl>
         <p id="pending" class="pending-box"></p>
         <dl class="times">
-          <div><dt>Last successful sweep</dt><dd id="sweep-time" class="mono"></dd></div>
-          <div><dt>Data generated</dt><dd id="generated-time" class="mono"></dd></div>
+          <div><dt>Last news update</dt><dd id="sweep-time" class="mono"></dd></div>
+          <div><dt>Page data built</dt><dd id="generated-time" class="mono"></dd></div>
         </dl>
+        <div class="panel branch">
+          <h3>By branch of service</h3>
+          <ul id="by-branch" class="bars"></ul>
+        </div>
       </div>
       <div class="latest">
         <h2 class="label">Latest incidents</h2>
         <ol id="recent" class="recent"></ol>
-        <p class="small"><a href="#incidents">All incidents</a></p>
+        <p class="small"><a class="standalone" href="#incidents">All incidents</a></p>
       </div>
     </section>
 
@@ -90,19 +117,19 @@
           <button type="button" data-range="0">All</button>
         </div>
       </div>
-      <p class="deck">Dates are Pakistan time. Select a day to open its record: the count, the incidents and every article. With a keyboard, focus a chart and use the arrow keys, then Enter.</p>
+      <p class="deck">Dates are in Pakistan time. Select a day to see its count, incidents and articles.</p>
       <div class="day-picker">
-        <label for="day-date">Open a day</label>
+        <label for="day-date">Go to date</label>
         <input id="day-date" type="date">
-        <button type="button" id="day-open" class="button">Open day record</button>
+        <button type="button" id="day-open" class="button">View day</button>
       </div>
       <div class="panel">
         <figure>
-          <figcaption>Confirmed reported deaths per day</figcaption>
+          <figcaption>Corroborated deaths per day</figcaption>
           <div id="chart-daily" class="chart"></div>
         </figure>
         <figure>
-          <figcaption>Cumulative confirmed reported deaths</figcaption>
+          <figcaption>Cumulative corroborated deaths</figcaption>
           <div id="chart-cumulative" class="chart"></div>
         </figure>
       </div>
@@ -123,54 +150,48 @@
 
     <section id="breakdown" aria-labelledby="h-break">
       <h2 id="h-break">Breakdown</h2>
-      <p class="deck">Confirmed reported deaths by branch of service and by place. Select a province or region to list its incidents.</p>
-      <div class="split">
-        <div class="panel branch">
-          <h3>By branch</h3>
-          <ul id="by-branch" class="bars"></ul>
-        </div>
-        <div class="panel province">
-          <h3>By province or region</h3>
-          <div class="geo">
-            <figure>
-              <div id="map"></div>
-              <ul id="map-legend" class="legend" aria-label="Map scale, confirmed reported deaths"></ul>
-              <figcaption class="credit">Boundaries are approximate and imply no position on disputed territory. Geometry: Natural Earth (public domain).</figcaption>
-            </figure>
-            <ul id="by-province" class="bars"></ul>
-          </div>
+      <p class="deck">Corroborated reported deaths by province or region. Select one, on the map or in the list, to see its incidents.</p>
+      <div class="panel province">
+        <div class="geo">
+          <figure>
+            <div id="map"></div>
+            <ul id="map-legend" class="legend" aria-label="Map scale, corroborated reported deaths"></ul>
+            <figcaption class="credit">Boundaries are approximate and imply no position on disputed territory. Geometry: Natural Earth (public domain).</figcaption>
+          </figure>
+          <ul id="by-province" class="bars"></ul>
         </div>
       </div>
     </section>
 
     <section id="incidents" aria-labelledby="h-log" tabindex="-1">
       <h2 id="h-log">Incidents</h2>
-      <p class="deck">Each entry opens an evidence record: the reports behind the figure, how it changed and why each report is attached.</p>
+      <p class="deck">Select an incident to see its source articles, how the count was reached and any changes.</p>
       <div class="filters" role="search">
-        <label class="grow">Search<input id="f-q" type="search" autocomplete="off" placeholder="Place, headline, publisher, id"></label>
+        <label class="grow">Search<input id="f-q" type="search" autocomplete="off" placeholder="Place, headline, outlet or ID"></label>
         <label>Province<select id="f-province"><option value="">All</option></select></label>
         <label>Branch<select id="f-branch"><option value="">All</option></select></label>
         <label>Status<select id="f-status"><option value="">All</option></select></label>
       </div>
       <div id="day-chip" class="chip" hidden><span></span><button type="button" class="button">Show all dates</button></div>
       <p id="count" class="muted small" aria-live="polite"></p>
-      <div id="columns" class="columns" aria-hidden="true"><span>Status</span><span>ID</span><span>Place</span><span>Branch</span><span>Deaths</span></div>
+      <button type="button" id="clear" class="button" hidden>Clear filters</button>
+      <div id="columns" class="columns" aria-hidden="true"><span>Status</span><span>Place</span><span>Branch</span><span>Deaths</span><span></span></div>
       <ol id="incident-list" class="incidents"></ol>
       <button type="button" id="more" class="button wide" hidden>Show more</button>
     </section>
 
     <section id="research" aria-labelledby="h-desk">
-      <h2 id="h-desk">Research Desk</h2>
-      <p class="deck">What the automation holds back, what it did lately and what has changed. None of these items adds to the total.</p>
+      <h2 id="h-desk">Review and updates</h2>
+      <p class="deck">Articles held for review, recent updates and revised counts. Nothing held for review is included in the total.</p>
       <ul id="counts" class="counts"></ul>
       <div class="split even">
         <div>
-          <h3>Recent sweeps</h3>
+          <h3>Recent updates</h3>
           <ol id="runs" class="feed"></ol>
-          <details id="older-runs" class="disclose" hidden><summary>Earlier sweeps</summary><ol class="feed"></ol></details>
+          <details id="older-runs" class="disclose" hidden><summary>Earlier updates</summary><ol class="feed"></ol></details>
         </div>
         <div>
-          <h3>Revised figures and manual corrections</h3>
+          <h3>Revisions and corrections</h3>
           <ul id="changes" class="queue"></ul>
           <button type="button" id="changes-more" class="button wide" hidden>Show more</button>
         </div>
@@ -179,13 +200,13 @@
         <h3 id="h-queue">Review queue</h3>
         <label class="inline">Type <select id="review-type"><option value="">All</option></select></label>
       </div>
-      <p class="muted small">Reports the automation could not safely read or match, claims by militants or foreign governments, disputed figures, and corrections that could not be applied.</p>
+      <p class="muted small">Articles that could not be read or matched reliably, figures attributed only to a militant group or foreign government, differing figures, and corrections that could not be applied.</p>
       <p id="review-count" class="muted small" aria-live="polite"></p>
       <ul id="review-list" class="queue"></ul>
       <button type="button" id="review-more" class="button wide" hidden>Show more</button>
       <div class="howto">
-        <h3>How to correct something</h3>
-        <p>Anyone can <a data-repo-link="issues/new">open an issue</a>, or use &ldquo;Flag an error&rdquo; in an incident record. Maintainers with write access run the <a data-repo-link="actions/workflows/correct.yml">Correct data workflow</a> or <a data-repo-link="edit/main/data/overrides.yaml">edit overrides.yaml</a>, using the incident or report id. Every correction needs a reason, which is shown on this site.</p>
+        <h3>Report an error</h3>
+        <p>Use &ldquo;Report an error&rdquo; on any incident, or <a data-repo-link="issues/new">open an issue on GitHub</a>. Corrections are published with a reason.</p>
       </div>
     </section>
 
@@ -193,23 +214,23 @@
       <h2 id="h-data">Data</h2>
       <p class="muted small">Each day record also offers its own CSV of every article published that day.</p>
       <p class="downloads"><a class="button" href="incidents.csv" download>Incidents (CSV)</a> <a class="button" href="data.json" download>Full data (JSON)</a></p>
-      <p class="muted small">Compiled by this project from news reporting. Headlines and linked articles belong to their publishers. If you reuse the data, say that it counts reported deaths and is not an official toll.</p>
+      <p class="muted small">Compiled by this project from news reporting. Headlines and linked articles belong to their publishers. If you reuse the data, state that it counts reported deaths and is not an official count.</p>
     </section>
   </div>
 
   <section id="methodology" class="prose" aria-labelledby="h-method">
     <h2 id="h-method">Methodology</h2>
-    <p class="deck">The rules the code applies. They are reproducible: the same reports give the same result.</p>
+    <p class="deck">The rules used to compile this record. The same articles always give the same result.</p>
     <details open>
       <summary><h3>What is counted</h3></summary>
-      <p>A confirmed line-of-duty death of a member of Pakistan&rsquo;s security forces, inside Pakistan or on deployment, with an event date on or after the tracking start date.</p>
+      <p>A reported death of a member of Pakistan&rsquo;s security forces, in Pakistan or on deployment, on or after the start date. Deaths with signs of being unrelated to duty are held for review.</p>
       <ul>
         <li><strong>Military:</strong> Army, Navy and Air Force, including &ldquo;soldiers&rdquo;, &ldquo;troops&rdquo; and officers by rank.</li>
         <li><strong>Paramilitary:</strong> Frontier Corps, Frontier or Federal Constabulary, Rangers, Levies, Khasadar, Coast Guards, Anti-Narcotics Force.</li>
         <li><strong>Police:</strong> police of every kind, including CTD, Elite Force, traffic and railway police.</li>
         <li><strong>Unspecified:</strong> &ldquo;security personnel&rdquo;, &ldquo;security forces&rdquo;, or several branches together.</li>
       </ul>
-      <p>An incident takes the specific branch named by most of the reports supporting its toll; reports that only say &ldquo;security personnel&rdquo; or similar do not count against it. It is unspecified only if none names a specific branch or the top branches tie.</p>
+      <p>An incident takes the specific branch named by most of the articles supporting its count; articles that only say &ldquo;security personnel&rdquo; or similar do not count against it. It is unspecified only if none names a specific branch or the top branches tie.</p>
       <p>Never counted: civilians, militants, private guards, peace-committee and other volunteer militia, foreign forces, and injured, missing or abducted people.</p>
     </details>
     <details>
@@ -217,64 +238,67 @@
       <ul>
         <li><strong>Incident:</strong> states a number of security-force deaths in one event or operation. Counts towards totals.</li>
         <li><strong>Combined total:</strong> adds up several events. Supports existing incidents but never adds deaths.</li>
-        <li><strong>Claim:</strong> the figure comes only from a militant group or foreign government. Shown as an unverified claim, not counted.</li>
+        <li><strong>Claim:</strong> the figure comes only from a militant group or foreign government. Listed as an attributed claim, not counted.</li>
         <li><strong>Recap and opinion:</strong> periodic or historical summaries, anniversaries, editorials, explainers, fact-checks and interviews. Not counted.</li>
-        <li><strong>Ambiguous:</strong> the victims or number cannot be safely read, as in &ldquo;24 killed or wounded&rdquo;. Not counted; sent to review.</li>
+        <li><strong>Unclear:</strong> the victims or number cannot be read reliably, as in &ldquo;24 killed or wounded&rdquo;. Not counted; sent to review.</li>
       </ul>
-      <p>A force member killed together with a relative, or in a private dispute or robbery with no sign of duty, is ambiguous. So are accidents and shootings by colleagues. &ldquo;Northwest Pakistan&rdquo; is read as Khyber Pakhtunkhwa and &ldquo;southwest Pakistan&rdquo; as Balochistan. A bare &ldquo;Dera&rdquo; is not a location; the report goes to review.</p>
+      <p>A force member killed together with a relative, or in a private dispute or robbery with no sign of duty, is unclear. So are accidents and shootings by colleagues. &ldquo;Northwest Pakistan&rdquo; is read as Khyber Pakhtunkhwa and &ldquo;southwest Pakistan&rdquo; as Balochistan. &ldquo;Dera&rdquo; alone could mean several places, so the article is held for review.</p>
     </details>
     <details>
       <summary><h3>Same incident or a new one</h3></summary>
-      <p>Reports are replayed sweep by sweep. A sweep only looks at what was known by then, so later reports never remove an earlier incident id. A report cannot join an event dated after the report was published. Police deaths are not merged with army or paramilitary deaths, unless district and figure match and the dates are at most a day apart.</p>
+      <p>Articles are processed in the order they were found, so later articles never remove an existing incident ID. An article cannot join an event dated after the article was published. Police deaths are not merged with army or paramilitary deaths, unless district and figure match and the dates are at most a day apart.</p>
       <ol>
         <li>Same district, event dates within 2 days (5 if the figure is equal and at least 3): same incident, unless both dates are stated, differ by 2 days or more and the figures differ.</li>
-        <li>Location known only to province level on one side, dates within 1 day (2 days for an equal figure from a later report that names no district and no event date): same incident if the figure is equal, or it is the only candidate and the figure does not exceed it. A slightly higher figure goes to review. A figure equal to the sum of several incidents is treated as a combined total. A single death with no district named on either side goes to review.</li>
+        <li>Location known only to province level on one side, dates within 1 day (2 days for an equal figure from a later article that names no district and no event date): same incident if the figure is equal, or it is the only candidate and the figure does not exceed it. A slightly higher figure goes to review. A figure equal to the sum of several incidents is treated as a combined total. A single death with no district named on either side goes to review.</li>
         <li>No location: matched only if the figure equals exactly one incident, or the sum of incidents. Otherwise it goes to review.</li>
-        <li>Otherwise a new incident is created. If several incidents match equally well, the report goes to review.</li>
+        <li>Otherwise a new incident is created. If several incidents match equally well, the article goes to review.</li>
       </ol>
       <p>A combined total is attached to the incidents it adds up. Funeral, condolence, tribute and family-visit stories can support an incident but never create one or change its figure.</p>
     </details>
     <details>
       <summary><h3>Which figure is used when sources disagree</h3></summary>
       <ol>
-        <li>Only the latest figure from each publisher is kept.</li>
-        <li>Near-identical headlines with the same figure count as one separately worded report.</li>
-        <li>A figure is corroborated if two separately worded reports or one tier-1 publisher carry it, and it has at least 20% of the support of the best-supported figure. Corroboration means several newsrooms carried the figure, not that they verified it independently; most repeat one official statement.</li>
-        <li>The toll is the highest corroborated figure, because tolls usually rise as wounded people die. Downward corrections are made by a documented override.</li>
-        <li>All other published figures are kept and shown as the low&ndash;high range.</li>
+        <li>Only the latest figure from each outlet is kept.</li>
+        <li>Near-identical headlines with the same figure count as one separately worded article.</li>
+        <li>A figure is corroborated if two separately worded articles or one <a data-repo-link="blob/main/config.yaml">major outlet</a> carry it, and it has at least 20% of the support of the best-supported figure. Corroboration means several newsrooms carried the figure, not that they verified it independently; most repeat one official statement.</li>
+        <li>The count is the highest corroborated figure, because figures usually rise as wounded people die. Downward corrections are made by a documented override.</li>
+        <li>All other published figures are kept and shown as the lowest and highest reported totals.</li>
       </ol>
       <p>An incident with no corroborated figure is <strong>pending</strong>: listed, but not in the total.</p>
     </details>
     <details>
       <summary><h3>Corrections and audit trail</h3></summary>
-      <p>Human decisions are recorded with a reason, shown on the incident, and always win. The dataset is recomputed from stored reports plus corrections on every run, so a correction survives updates and can be undone. Every figure traces from total to incident to report to publisher link. Each incident carries its toll history and, for every report, the step that attached it. The repository history keeps every earlier published state.</p>
+      <p>Manual corrections are recorded with a reason, shown on the incident, and take precedence. The dataset is recomputed from stored articles plus corrections on every run, so a correction survives updates and can be undone. Every figure traces from total to incident to article to outlet link. Each incident carries its figure history and, for every article, the step that attached it. The repository history keeps every earlier published state.</p>
     </details>
     <details>
       <summary><h3>Known limits</h3></summary>
       <ul>
-        <li>English-language reporting only. Delays, press restrictions and under-reporting are likely; the number is a count of reported deaths, not an official toll.</li>
-        <li>Much reporting relies on statements by ISPR (the Pakistani military&rsquo;s media wing) that cannot be independently verified.</li>
-        <li>Extraction is rule-based: reproducible, but it will misread some wording. It holds back unclear cases, so an undercount is the more likely error.</li>
-        <li>Two separate attacks in one district within two days may be merged until someone splits them.</li>
-        <li>Many publishers are available only as headlines, which carry less location and date detail.</li>
+        <li>English-language reporting only. Delays, press restrictions and under-reporting are likely; the number is a count of reported deaths, not an official count.</li>
+        <li>Much reporting relies on statements by ISPR (the Pakistani military&rsquo;s media wing) that cannot be independently verified. Statements by Pakistani authorities are counted when outlets report them; figures attributed only to militant groups or foreign governments are not.</li>
+        <li>Extraction is rule-based: reproducible, but it will misread some wording. Unclear cases are held back, which may cause undercounting.</li>
+        <li>Two separate attacks in one district within two days may be merged until corrected.</li>
+        <li>Many outlets are available only as headlines, which carry less location and date detail.</li>
       </ul>
     </details>
-    <p><a data-repo-link="blob/main/METHODOLOGY.md">Full specification in the repository</a></p>
+    <p><a class="standalone" data-repo-link="blob/main/METHODOLOGY.md">Full specification in the repository</a></p>
   </section>
 
   <section id="about" class="prose" aria-labelledby="h-about">
     <h2 id="h-about">About</h2>
-    <p>PISS, the &ldquo;Pakistan Institute of Security Studies&rdquo;, is an independent, automated project. The name is a joke; the record is not. It is not a real institute, has no staff or researchers, and is not affiliated with or endorsed by any government, military or news organisation.</p>
-    <p>A scheduled program reads news reports, applies the rules in the methodology and publishes the result. No person checks each figure before it appears. It can be late, incomplete or wrong, so check the linked sources before relying on any entry.</p>
+    <p>PISS (Pakistan Institute of Security Studies) is an independent, automated research project. It is not an official institute, and is not affiliated with or endorsed by any government, institution, military or news organisation. It is run by software and has no research staff.</p>
+    <p>A scheduled program reads news articles, applies the rules in the methodology and publishes the result. No person checks each figure before it appears. It can be late, incomplete or wrong, so check the linked sources before relying on any entry.</p>
     <p>Outlet names and icons are shown only to identify sources. They belong to their owners and imply no endorsement of this project, or of them by it.</p>
-    <p>The people counted here are real. Casualty figures are presented as plainly as possible.</p>
-    <p><a data-repo-link="">Source code and data</a></p>
+    <p>Each figure represents people who died. They are presented without commentary.</p>
+    <h3 id="privacy">Privacy</h3>
+    <p>This site sets no cookies, uses no analytics or trackers, and loads nothing from other websites. Your browser requests only this site&rsquo;s own files. The site is hosted on GitHub Pages, and GitHub may log those requests, including your IP address, under its own privacy statement.</p>
+    <p>Search, filters and CSV downloads of a day are handled in your browser; what you type is not sent anywhere. Following a link to an article or to GitHub opens that site, and its own privacy rules apply; links are set not to tell it which page you came from.</p>
+    <p><a class="standalone" data-repo-link="">Source code and data</a></p>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p><strong>PISS</strong> &middot; Pakistan Institute of Security Studies. An independent, automated project. Not a real institute, and not affiliated with any government.</p>
+    <p><strong>PISS</strong> &middot; Pakistan Institute of Security Studies. An independent, automated research project. Not an official institute, and not affiliated with any government or institution.</p>
     <p>Typefaces: IBM Plex Sans and IBM Plex Mono, &copy; IBM Corp., <a href="fonts/LICENSE-IBM-Plex.txt">SIL Open Font License 1.1</a>. Map geometry: Natural Earth (public domain).</p>
     <p>Outlet names and icons identify sources, belong to their owners and imply no endorsement.</p>
   </div>

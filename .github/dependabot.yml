@@ -1,0 +1,12 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  # Proposes changes to requirements*.txt. requirements.lock is then regenerated
+  # with the command at the top of that file.
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly

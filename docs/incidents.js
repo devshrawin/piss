@@ -1,12 +1,13 @@
 import {
   $, el, state, list, str, num, has, fmt, words, label, plural, plain, place, formatDate, formatTime,
   issueUrl, hashLink, dayLink, BRANCHES, STATUSES, FLAGS,
-} from './util.js';
-import { article, names, firstFew, copyButton, RULES } from './article.js';
+} from './util.js?v=449f942e';
+import { article, names, firstFew, copyButton, RULES } from './article.js?v=449f942e';
 
-export const PAGE = 50;
+export const PAGE = 10;
+const STEP = 20;
 const FILTERS = ['#f-q', '#f-province', '#f-branch', '#f-status'];
-const KINDS = { incident: 'incident report', rollup: 'combined total', claim: 'claim', recap: 'recap', opinion: 'opinion', ambiguous: 'unclear' };
+const KINDS = { incident: 'incident article', rollup: 'combined total', claim: 'attributed claim', recap: 'recap', opinion: 'opinion', ambiguous: 'unclear' };
 const rows = new Map(); // id -> <li>, so that open records survive filtering
 
 function sortedIncidents() {
@@ -71,29 +72,29 @@ function summaryPanel(i) {
   return [
     el('p', { class: 'why' }, el('strong', { text: 'Why this figure. ' }), plain(i.basis) || 'No explanation recorded.'),
     facts([
-      ['Reports collected', fmt(reports.length)],
-      ['Separately worded reports', fmt(i.independent_sources)],
-      ['Distinct publishers', fmt(publishers.size)],
-      ['Published range', num(i.low) === num(i.high) ? fmt(i.low) : `${fmt(i.low)} to ${fmt(i.high)}`],
+      ['Articles', fmt(reports.length)],
+      ['Separately worded articles', fmt(i.independent_sources)],
+      ['Outlets', fmt(publishers.size)],
+      ['Range reported', num(i.low) === num(i.high) ? fmt(i.low) : `${fmt(i.low)} to ${fmt(i.high)}`],
       ['Incident date', [dayLink(i.date, formatDate(i.date)), el('small', { text: basis })]],
-      ['First report published', times.length ? formatTime(times[0]) : 'unknown'],
-      ['Latest report published', times.length ? formatTime(times.at(-1)) : 'unknown'],
+      ['First article published', times.length ? formatTime(times[0]) : 'unknown'],
+      ['Latest article published', times.length ? formatTime(times.at(-1)) : 'unknown'],
     ]),
     list(i.figures).length ? [el('h4', { text: 'Figures published' }), el('ul', { class: 'figures' }, list(i.figures).map((f) => {
       const outlets = list(f.publishers);
-      const text = [`${plural(f.sources, 'separately worded report')}: `, names(outlets.slice(0, 6))];
+      const text = [`${plural(f.sources, 'separately worded article')}: `, names(outlets.slice(0, 6))];
       return el('li', {}, el('b', { class: 'mono', text: fmt(f.toll) }), el('div', {}, text,
-        outlets.length > 6 ? el('details', {}, el('summary', { text: `and ${plural(outlets.length - 6, 'more publisher')}` }), el('p', {}, names(outlets.slice(6)))) : null));
+        outlets.length > 6 ? el('details', {}, el('summary', { text: `and ${plural(outlets.length - 6, 'more outlet')}` }), el('p', {}, names(outlets.slice(6)))) : null));
     }))] : null,
   ];
 }
 
 function verdict(i, r) {
-  if (r.kind === 'rollup') return 'Combined total: never adds deaths';
-  const figure = has(r.toll) ? `states ${fmt(r.toll)}` : 'no figure stated';
+  if (r.kind === 'rollup') return 'Combined total: not added to the count';
+  const figure = has(r.toll) ? `reports ${fmt(r.toll)}` : 'no figure given';
   if (i.status === 'pending') return `Pending, not counted: ${figure}`;
   if (i.status === 'excluded') return `Excluded from the count: ${figure}`;
-  return r.toll === i.toll ? `Counted: ${figure}, the figure used` : `Supports: ${figure}; the figure used is ${fmt(i.toll)}`;
+  return r.toll === i.toll ? `${figure[0].toUpperCase()}${figure.slice(1)} (figure used)` : `Supports: ${figure}; the figure used is ${fmt(i.toll)}`;
 }
 
 function sourceLine(i, r) {
@@ -119,8 +120,8 @@ function sourcesPanel(i) {
         firstFew(copies.map((r) => el('li', {}, sourceLine(i, r))), 'copies')) : null);
   });
   return [
-    groups.length ? firstFew(groups, 'report groups') : el('p', { class: 'muted', text: 'No source reports of its own.' }),
-    loose.length ? [el('h4', { text: 'Reports without a figure of their own' }), firstFew(loose.map((r) => el('li', {}, sourceLine(i, r))), 'reports without a figure')] : null,
+    groups.length ? firstFew(groups, 'article groups') : el('p', { class: 'muted', text: 'No articles cover this incident alone.' }),
+    loose.length ? [el('h4', { text: 'Articles without a figure of their own' }), firstFew(loose.map((r) => el('li', {}, sourceLine(i, r))), 'articles without a figure')] : null,
     totals.length ? [el('h4', { text: 'Combined totals that include this incident' }),
       el('p', { class: 'muted small', text: 'These add up several events. They support the incident but never add deaths to it.' }),
       firstFew(totals.map((r) => el('li', {}, sourceLine(i, r))), 'combined totals')] : null,
@@ -130,14 +131,18 @@ function sourcesPanel(i) {
 function historyPanel(i) {
   const byId = new Map(list(i.reports).map((r) => [r.id, r]));
   const history = list(i.history);
-  if (!history.length) return el('p', { class: 'muted', text: 'No toll history recorded.' });
+  if (!history.length) return el('p', { class: 'muted', text: 'No figure history recorded.' });
   return firstFew(history.map((h) => el('li', {},
     el('time', { class: 'mono', text: formatTime(h.at) }),
     el('div', {}, has(h.from) ? `Changed from ${fmt(h.from)} to ${fmt(h.to)}. ` : `First recorded as ${fmt(h.to)}. `, plain(h.why),
       byId.has(h.report_id) ? article(byId.get(h.report_id)) : null))), 'changes', 'history', 'ol');
 }
 
-export const overrideText = (o) => `${words(o.action)}${has(o.value) ? ` = ${o.value}` : ''}: ${str(o.reason)}`;
+const ACTION_NAMES = {
+  set_toll: 'Count set', exclude: 'Excluded from the count', include: 'Included in the count', merge: 'Merged',
+  set_date: 'Date set', set_location: 'Location set', reject_report: 'Article rejected', assign_report: 'Article reassigned', note: 'Note',
+};
+export const overrideText = (o) => `${label(ACTION_NAMES, o.action)}${has(o.value) ? ` (${o.value})` : ''}: ${str(o.reason)}`;
 
 function auditPanel(i) {
   const overrides = list(i.overrides);
@@ -146,12 +151,12 @@ function auditPanel(i) {
     overrides.length
       ? el('ul', { class: 'corrections' }, overrides.map((o) => el('li', { text: `${overrideText(o)}${o.at ? ` (${formatTime(o.at)})` : ''}` })))
       : el('p', { class: 'muted small', text: 'None. This record was assembled automatically.' }),
-    el('h4', { text: `Why each report is attached (${fmt(list(i.reports).length)})` }),
+    el('h4', { text: `Why each article is attached (${fmt(list(i.reports).length)})` }),
     firstFew(list(i.reports).map((r) => el('li', {}, article(r, [
       el('div', { text: has(r.rule) ? label(RULES, r.rule) : 'Attachment rule not recorded' }),
       el('code', { text: str(r.id) }),
-    ]))), 'reports'),
-    el('p', { class: 'small' }, el('a', { href: '#methodology', text: 'How reports are matched (methodology)' })),
+    ]))), 'articles'),
+    el('p', { class: 'small' }, el('a', { class: 'standalone', href: '#methodology', text: 'How articles are matched (methodology)' })),
   ];
 }
 
@@ -183,8 +188,7 @@ function record(i) {
     tabs(id, [['Summary', summaryPanel(i)], ['Sources', sourcesPanel(i)], ['History', historyPanel(i)], ['Audit', auditPanel(i)]]),
     el('div', { class: 'record-foot' },
       copyButton(id, 'incident'),
-      hashLink(id, 'Permanent link'),
-      el('a', { href: issueUrl(i), rel: 'noopener noreferrer', text: 'Flag an error' }),
+      el('a', { class: 'standalone', href: issueUrl(i), rel: 'noopener noreferrer', text: 'Report an error' }),
       el('code', { text: id })));
 }
 
@@ -196,11 +200,11 @@ function row(i) {
   const details = el('details', {},
     el('summary', {},
       el('span', { class: 'c-status' }, statusTag(i.status), list(i.flags).map((f) => el('span', { class: 'flag', text: label(FLAGS, f) }))),
-      el('span', { class: 'c-id mono', text: id }),
       el('span', { class: 'c-place', text: place(i) }),
       el('span', { class: 'c-branch', text: label(BRANCHES, i.branch) }),
       el('span', { class: 'c-toll mono' }, fmt(i.toll), el('small', { text: i.status === 'confirmed' ? 'killed' : 'not counted' })),
-      el('span', { class: 'c-head', text: headlineOf(i) })));
+      el('span', { class: 'c-head', text: headlineOf(i) }),
+      el('span', { class: 'c-cue' }, el('span', { class: 'closed', text: 'View evidence' }), el('span', { class: 'opened', text: 'Hide evidence' }))));
   const build = () => { if (!details.querySelector('.record')) details.append(record(i)); };
   details.addEventListener('toggle', () => { if (details.open) build(); });
   const li = el('li', { id }, details);
@@ -227,13 +231,15 @@ export function renderLog() {
     : !found.length ? 'No incidents match these filters.'
       : `Showing ${fmt(Math.min(found.length, state.limit))} of ${plural(found.length, 'incident')}.`;
   $('#more').hidden = found.length <= state.limit;
+  $('#clear').hidden = Boolean(found.length) || !total;
   $('#columns').hidden = !found.length;
   $('#day-chip').hidden = !state.day;
   $('#day-chip span').textContent = state.day ? `Incidents on ${formatDate(state.day)} only.` : '';
   const province = $('#f-province').value;
-  for (const node of document.querySelectorAll('[data-region]')) {
-    node.classList.toggle('selected', node.dataset.region === province);
-    node.setAttribute('aria-pressed', String(node.dataset.region === province));
+  for (const node of document.querySelectorAll('[data-region], [data-ring]')) {
+    const on = (node.dataset.region || node.dataset.ring) === province;
+    node.classList.toggle('selected', on);
+    if (node.tagName === 'BUTTON') node.setAttribute('aria-pressed', String(on));
   }
 }
 
@@ -243,7 +249,7 @@ export function openIncident(id) {
     const index = sortedIncidents().findIndex((i) => i.id === id);
     if (index < 0) { $('#count').textContent = `Incident ${id} was not found. It may have been merged or removed.`; $('#incidents').scrollIntoView(); return; }
     resetFilters();
-    state.limit = Math.ceil((index + 1) / PAGE) * PAGE;
+    state.limit = Math.max(PAGE, PAGE + Math.ceil((index + 1 - PAGE) / STEP) * STEP);
     renderLog();
     li = document.getElementById(id);
   }
@@ -265,5 +271,6 @@ export function setupFilters(regions) {
   fill('#f-status', unique([...incidents.map((i) => i.status), 'pending']), STATUSES);
   for (const id of FILTERS) $(id).addEventListener('input', () => { state.limit = PAGE; renderLog(); });
   $('#day-chip button').addEventListener('click', () => { state.day = ''; renderLog(); });
-  $('#more').addEventListener('click', () => { state.limit += PAGE; renderLog(); });
+  $('#more').addEventListener('click', () => { state.limit += STEP; renderLog(); });
+  $('#clear').addEventListener('click', () => { resetFilters(); renderLog(); $('#f-q').focus(); });
 }

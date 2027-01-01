@@ -1,26 +1,27 @@
 // The day record: everything behind one Pakistan-time date, loaded from days/YYYY-MM-DD.json on demand.
 import {
   $, el, state, list, str, num, has, fmt, label, plural, plain, place, formatDate, formatTime, pktDate, hashLink, dayLink, BRANCHES,
-} from './util.js';
-import { article, firstFew, copyButton, figureText, RULES } from './article.js';
-import { headlineReport, statusTag, filterBy } from './incidents.js';
+} from './util.js?v=449f942e';
+import { article, firstFew, copyButton, figureText, RULES } from './article.js?v=449f942e';
+import { headlineReport, statusTag, filterBy } from './incidents.js?v=449f942e';
 
 const OUTCOMES = [
-  ['counted', 'Counted', 'Attached to a confirmed incident and states the figure used.'],
-  ['elsewhere', 'Counted under another day', 'States the figure used for an incident that happened on a different date, so its deaths are in that day\u2019s count.'],
-  ['supports', 'Supporting reports', 'Attached to a confirmed incident with a different figure or none.'],
+  ['counted', 'Used for the count', 'Attached to a corroborated incident and reports the figure used.'],
+  ['elsewhere', 'Used for another day\u2019s count', 'Reports the figure used for an incident that happened on a different date, so its deaths are in that day\u2019s count.'],
+  ['supports', 'Supporting articles', 'Attached to a corroborated incident with a different figure or none.'],
   ['pending', 'Pending', 'Attached to an incident that still awaits corroboration. Not in the total.'],
   ['superseded', 'Superseded', 'Replaced by a later figure.'],
   ['combined', 'Combined totals', 'Add up several events. They never add deaths.'],
   ['excluded', 'Excluded', 'Attached to an incident removed from the count.'],
-  ['claim', 'Unverified claims', 'Figures only from militants or foreign governments.'],
-  ['held', 'Held for review', 'Could not be safely read or matched.'],
-  ['ignored', 'Ignored', 'Recaps, anniversaries, opinion and similar.'],
+  ['claim', 'Attributed claims, not counted', 'Figures only from militants or foreign governments.'],
+  ['held', 'Held for review', 'Could not be read or matched reliably.'],
+  ['ignored', 'Not relevant to the count', 'Recaps, anniversaries, opinion and similar.'],
   ['rejected', 'Rejected', 'Removed by a manual correction.'],
 ];
 const cache = new Map();
 let ticket = 0;
 let pending;
+let unavailable = false;
 
 const incidentsById = () => new Map(list(state.data.incidents).map((i) => [i.id, i]));
 
@@ -46,7 +47,7 @@ const belong = (n) => (n === 1 ? 'belongs' : 'belong');
 
 function sentence(date, articles) {
   const n = articles.length;
-  if (!n) return 'No stored articles were published this day.';
+  if (!n) return 'No articles were published this day.';
   const byId = incidentsById();
   let here = 0;
   let elsewhere = 0;
@@ -67,17 +68,17 @@ function sentence(date, articles) {
     parts.push(`${fmt(elsewhere)} ${belong(elsewhere)} to ${where}`);
   }
   if (none) parts.push(`${fmt(none)} ${were(none)} not counted`);
-  return `${plural(n, 'stored article')} ${were(n)} published this day: ${parts.join(', ')}.`;
+  return `${plural(n, 'article')} ${were(n)} published this day: ${parts.join(', ')}.`;
 }
 
 function whyZero(incidents) {
-  if (!incidents.length) return 'No incident in this record is dated this day, so the count is zero. This is not proof that nothing happened: reporting can be late or missing.';
+  if (!incidents.length) return 'No incidents are recorded for this day. Reporting may be delayed or incomplete.';
   const waiting = incidents.filter((i) => i.status === 'pending');
   if (waiting.length) {
     const deaths = waiting.reduce((sum, i) => sum + num(i.toll), 0);
-    return `The count is zero because no incident dated this day is confirmed: ${plural(deaths, 'reported death')} in ${plural(waiting.length, 'pending incident')} ${were(waiting.length)} not yet corroborated.`;
+    return `The count is zero because no incident dated this day is corroborated: ${plural(deaths, 'reported death')} in ${plural(waiting.length, 'pending incident')} ${were(waiting.length)} not yet corroborated.`;
   }
-  return 'The count is zero because no incident dated this day is confirmed.';
+  return 'The count is zero because no incident dated this day is corroborated.';
 }
 
 function incidentItem(i) {
@@ -128,14 +129,14 @@ function changeItem(c) {
     el('span', { class: 'kind', text: c.type === 'manual' ? 'Manual' : 'Revised' }),
     el('div', {}, el('div', { text: plain(c.text) }),
       el('div', { class: 'byline' }, c.at ? `${formatTime(c.at)} \u00b7 ` : '',
-        known ? [`${place(known)}, ${formatDate(known.date)} \u00b7 `, hashLink(id, id)] : id)));
+        known ? [`${place(known)}, ${formatDate(known.date)} \u00b7 `, hashLink(id, 'View incident', 'standalone')] : id)));
 }
 
 function discarded(date, items) {
   const since = str(state.data.discard_log_since);
   const note = !since ? 'Articles that were fetched and not stored are not logged yet.'
     : date < since ? `Articles that were fetched and not stored are logged only since ${formatDate(since)}, so this list cannot be complete for this day.`
-      : 'Fetched and not stored, although the headline has both a death word and a security-force word.';
+      : 'Headlines that mention a death and a security force but did not meet the criteria.';
   return el('details', { class: 'disclose discarded' },
     el('summary', { text: items.length ? `Discarded articles (${fmt(items.length)})`
       : !since ? 'Discarded articles (not logged yet)' : date < since ? `Discarded articles (logged only since ${formatDate(since)})` : 'Discarded articles (none logged)' }),
@@ -195,13 +196,13 @@ function body(date, result) {
       el('p', { class: 'day-sentence' }, el('strong', { text: `${plural(counted, 'death')} counted. ` }), day ? sentence(date, articles) : '')),
     counted ? null : el('p', { class: 'why-zero', text: whyZero(incidents) }),
     el('p', { class: 'muted small', text: 'Incidents are dated by when they happened, articles by when they were published (Pakistan time), so an article from this day can belong to an earlier incident.' }),
-    sweptTo && date >= sweptTo ? el('p', { class: 'muted small', text: 'This day may still be incomplete: the latest sweep ran during or before it.' }) : null,
+    sweptTo && date >= sweptTo ? el('p', { class: 'muted small', text: 'This day may still be incomplete: the latest update ran during or before it.' }) : null,
   ];
   if (result.problem === 'missing') {
-    out.push(el('p', { class: 'banner', text: 'No article-by-article record has been published for this day yet. The figures and incidents here come from the main data file.' }));
+    out.push(el('p', { class: 'banner', text: 'The article list for this day is not available yet. Counts and incidents are shown below.' }));
   } else if (result.problem) {
     out.push(el('div', { class: 'banner error' },
-      el('span', { text: `The article list for this day could not be loaded (${result.problem}). ` }),
+      el('span', { text: 'The article list for this day could not be loaded. Check your connection and try again. ' }),
       el('button', { type: 'button', class: 'button', text: 'Try again', onclick: () => openDay(date) })));
   }
   out.push(
@@ -216,7 +217,7 @@ function body(date, result) {
     const changes = list(day.changes);
     out.push(
       el('h3', { text: 'Articles published this day' }),
-      articles.length ? articleGroups(articles, date) : el('p', { class: 'muted', text: 'No stored articles were published this day.' }),
+      articles.length ? articleGroups(articles, date) : el('p', { class: 'muted', text: 'No articles were published this day.' }),
       el('h3', { text: 'Changes and corrections' }),
       changes.length ? firstFew(changes.map(changeItem), 'changes', 'queue')
         : el('p', { class: 'muted', text: 'No figure was revised and no manual correction made for this day.' }),
@@ -251,10 +252,13 @@ function show(title) {
 
 export function closeDay() {
   ticket += 1;
+  unavailable = false;
   pending?.abort();
   $('#day').hidden = true;
   $('#day-body').replaceChildren();
 }
+
+export const closeUnavailableDay = () => { if (unavailable) closeDay(); };
 
 /** Open the record for a date taken from the address bar, so nothing about it is trusted. */
 export async function openDay(date) {
@@ -264,15 +268,17 @@ export async function openDay(date) {
   const box = $('#day-body');
   const said = $('#day-status');
   const { first, last } = dayRange();
-  const problem = !validDate(date) ? 'The address does not contain a valid date. A day link looks like #day-2026-12-09.'
+  const problem = !validDate(date) ? 'This link does not contain a valid date. A day link looks like #day-2026-12-09.'
     : date < first || date > last ? `${formatDate(date)} is outside the period on record, ${formatDate(first)} to ${formatDate(last)}.` : '';
   if (problem) {
     box.replaceChildren(el('p', { class: 'banner', text: problem }),
-      validDate(first) && validDate(last) ? el('p', {}, dayLink(first, `First day on record, ${formatDate(first)}`), ' \u00b7 ', dayLink(last, `Latest day, ${formatDate(last)}`)) : null);
+      validDate(first) && validDate(last) ? el('p', {}, dayLink(first, `First day on record, ${formatDate(first)}`, 'standalone'), ' \u00b7 ', dayLink(last, `Latest day, ${formatDate(last)}`, 'standalone')) : null);
     said.textContent = problem;
+    unavailable = true;
     show('Day record not available');
     return;
   }
+  unavailable = false;
   $('#day-date').value = date;
   box.setAttribute('aria-busy', 'true');
   box.replaceChildren(el('p', { class: 'muted loading', text: 'Loading the day record\u2026' }), stepper(date));

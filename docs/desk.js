@@ -1,10 +1,11 @@
-import { $, el, state, list, str, num, has, fmt, label, words, plural, plain, formatTime, formatDate, hashLink, dayLink, place } from './util.js';
-import { filterBy, overrideText } from './incidents.js';
-import { article } from './article.js';
+import { $, el, state, list, str, num, has, fmt, label, words, plural, plain, formatTime, formatDate, hashLink, dayLink, place } from './util.js?v=449f942e';
+import { filterBy, overrideText } from './incidents.js?v=449f942e';
+import { article } from './article.js?v=449f942e';
 
-const PAGE = 20;
-const FEED = 6;
-const TYPES = { claim: 'Unverified claim', ambiguous: 'Unclear', unmatched: 'Unmatched', disputed: 'Disputed figure', override_problem: 'Correction not applied' };
+const PAGE = 5;
+const STEP = 20;
+const FEED = 4;
+const TYPES = { claim: 'Attributed claim', ambiguous: 'Unclear', unmatched: 'Unmatched', disputed: 'Figures differ', override_problem: 'Correction not applied' };
 const view = { review: PAGE, changes: PAGE };
 
 function showReview(types) {
@@ -21,13 +22,25 @@ function renderCounts(data) {
   const ignored = data.ignored || {};
   const counts = [
     ['Pending incidents', num(data.totals.pending_incidents), 'Awaiting corroboration; not in the total', () => filterBy({ status: 'pending' })],
-    ['Unverified claims', of('claim'), 'Figures only from militants or foreign governments', () => showReview('claim')],
-    ['Unclear or unmatched reports', of('ambiguous', 'unmatched'), 'Could not be safely read or matched', () => showReview('unclear')],
+    ['Attributed claims, not counted', of('claim'), 'Figures only from militants or foreign governments', () => showReview('claim')],
+    ['Unclear or unmatched articles', of('ambiguous', 'unmatched'), 'Could not be read or matched reliably', () => showReview('unclear')],
     ['Ignored as recap or opinion', num(ignored.recap) + num(ignored.opinion), 'Summaries, anniversaries, editorials', null],
   ];
   $('#counts').replaceChildren(...counts.map(([name, value, note, action]) => el('li', {},
     el('span', { class: 'n mono', text: fmt(value) }), el('span', { class: 'name', text: name }), el('span', { class: 'note', text: note }),
     action ? el('button', { type: 'button', class: 'linklike', text: 'View', 'aria-label': `View ${name.toLowerCase()}`, onclick: action }) : null)));
+}
+
+/** Outlet names only; the pipeline records each failure as "Name: address (error)". */
+function sourceNames(failed) {
+  return [...new Set(failed.map((f) => str(f).split(': http')[0]))].join(', ');
+}
+
+function runText(r) {
+  const counts = has(r.fetched) ? `${plural(r.fetched, 'article')} checked, ${fmt(r.new_reports)} added.` : '';
+  if (r.ok) return `Update completed: ${counts || 'done.'}`;
+  const reason = str(r.reason).trim().replace(/[.\s]+$/, '');
+  return `Update did not complete${reason ? `: ${reason}` : ''}.${counts ? ` ${counts}` : ''}`;
 }
 
 function renderRuns(data) {
@@ -36,12 +49,10 @@ function renderRuns(data) {
     const failed = list(r.failed_sources);
     return el('li', { class: r.ok ? '' : 'failed' },
       el('time', { class: 'mono', text: formatTime(r.at) }),
-      el('span', { text: r.ok
-        ? `Sweep completed: ${plural(r.fetched, 'article')} fetched, ${plural(r.new_reports, 'new report')}.`
-        : `Sweep failed: ${plural(r.fetched, 'article')} fetched, ${plural(r.new_reports, 'new report')}.` }),
-      el('span', { class: 'note', text: failed.length ? `Failed sources: ${failed.join(', ')}` : 'No source failures.' }));
+      el('span', { text: runText(r) }),
+      el('span', { class: 'note', text: failed.length ? `${plural(failed.length, 'source request')} unavailable: ${sourceNames(failed)}` : r.ok ? 'All sources responded.' : '' }));
   };
-  $('#runs').replaceChildren(...(runs.length ? runs.slice(0, FEED).map(item) : [el('li', { class: 'muted', text: 'No sweeps recorded.' })]));
+  $('#runs').replaceChildren(...(runs.length ? runs.slice(0, FEED).map(item) : [el('li', { class: 'muted', text: 'No updates recorded.' })]));
   $('#older-runs').hidden = runs.length <= FEED;
   $('#older-runs ol').replaceChildren(...runs.slice(FEED).map(item));
 }
@@ -57,9 +68,9 @@ function renderQueue() {
     article(r, [
       el('div', { class: 'why-line', text: plain(r.why) }),
       r.report_id || r.incident_id ? el('div', { class: 'byline' },
-        r.report_id ? ['report ', el('code', { text: str(r.report_id) })] : null,
+        r.report_id ? ['Article ID ', el('code', { text: str(r.report_id) })] : null,
         r.report_id && r.incident_id ? ' \u00b7 ' : '',
-        r.incident_id ? ['incident ', hashLink(r.incident_id, str(r.incident_id))] : null) : null,
+        r.incident_id ? hashLink(r.incident_id, 'View incident', 'standalone') : null) : null,
     ])))
     : [el('li', { class: 'empty', text: all.length ? 'Nothing of this type is waiting.' : 'Nothing is waiting for review.' })]));
   $('#review-more').hidden = items.length <= view.review;
@@ -70,7 +81,7 @@ function changes(data) {
   const seen = new Set();
   for (const i of list(data.incidents)) {
     for (const h of list(i.history)) {
-      if (has(h.from)) found.push({ at: h.at, i, text: `Toll changed from ${fmt(h.from)} to ${fmt(h.to)}. ${plain(h.why)}`, kind: 'Revised' });
+      if (has(h.from)) found.push({ at: h.at, i, text: `Count revised from ${fmt(h.from)} to ${fmt(h.to)}. ${plain(h.why)}`, kind: 'Revised' });
     }
     for (const o of list(i.overrides)) {
       const key = JSON.stringify([o.action, o.id, o.value, o.reason, o.at]);
@@ -85,8 +96,8 @@ function renderChanges() {
   $('#changes').replaceChildren(...(items.length ? items.slice(0, view.changes).map((c) => el('li', {},
     el('span', { class: 'kind', text: c.kind }),
     el('div', {}, el('div', { text: c.text }),
-      el('div', { class: 'byline' }, c.at ? `${formatTime(c.at)} \u00b7 ` : '', `${place(c.i)}, `, dayLink(c.i.date, formatDate(c.i.date)), ' \u00b7 ', hashLink(c.i.id, str(c.i.id))))))
-    : [el('li', { class: 'empty', text: 'No corrected figures yet: no toll has changed since it was first recorded, and no manual correction has been made.' })]));
+      el('div', { class: 'byline' }, c.at ? `${formatTime(c.at)} \u00b7 ` : '', `${place(c.i)}, `, dayLink(c.i.date, formatDate(c.i.date), 'standalone'), ' \u00b7 ', hashLink(c.i.id, 'View incident', 'standalone')))))
+    : [el('li', { class: 'empty', text: 'No counts have been revised or corrected.' })]));
   $('#changes-more').hidden = items.length <= view.changes;
 }
 
@@ -98,8 +109,8 @@ export function renderDesk(data) {
     el('option', { value: 'unclear', text: 'Unclear or unmatched' }),
     ...present.map((t) => el('option', { value: t, text: label(TYPES, t) || words(t) })));
   $('#review-type').addEventListener('change', () => { view.review = PAGE; renderQueue(); });
-  $('#review-more').addEventListener('click', () => { view.review += PAGE; renderQueue(); });
-  $('#changes-more').addEventListener('click', () => { view.changes += PAGE; renderChanges(); });
+  $('#review-more').addEventListener('click', () => { view.review += STEP; renderQueue(); });
+  $('#changes-more').addEventListener('click', () => { view.changes += STEP; renderChanges(); });
   renderQueue();
   renderChanges();
 }

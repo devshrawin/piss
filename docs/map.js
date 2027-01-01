@@ -1,9 +1,9 @@
-import { $, el, svg, num, fmt, plural, label, BRANCHES, showTip, hideTip } from './util.js';
-import { VIEWBOX, REGIONS } from './map-data.js';
+import { $, el, svg, num, fmt, plural, label, BRANCHES, showTip, hideTip } from './util.js?v=449f942e';
+import { VIEWBOX, REGIONS } from './map-data.js?v=449f942e';
 
 // short names drawn on the larger regions; the others are named in the table beside the map
-const ON_MAP = { 'Balochistan': 'Balochistan', 'Punjab': 'Punjab', 'Sindh': 'Sindh', 'Khyber Pakhtunkhwa': 'Khyber P.', 'Gilgit-Baltistan': 'Gilgit-Baltistan' };
-const SHORT = { 'Khyber Pakhtunkhwa': 'KP', 'Gilgit-Baltistan': 'G-B' }; // used on narrow screens
+const ON_MAP = { 'Balochistan': 'Balochistan', 'Punjab': 'Punjab', 'Sindh': 'Sindh', 'Khyber Pakhtunkhwa': 'KP', 'Gilgit-Baltistan': 'Gilgit-Baltistan' };
+const SHORT = { 'Gilgit-Baltistan': 'G-B' }; // used on narrow screens
 const NO_PROVINCE = 'Unknown';
 
 function scale(max) {
@@ -28,9 +28,11 @@ export function renderBreakdown(data, selectProvince) {
     .sort((a, b) => (values.get(b) || 0) - (values.get(a) || 0) || a.localeCompare(b));
   const max = Math.max(1, ...values.values());
   const steps = scale(max);
-  const describe = (name) => (known ? plural(values.get(name) || 0, 'confirmed reported death') : 'no data');
+  const describe = (name) => (known ? plural(values.get(name) || 0, 'death') : 'no data');
 
-  const map = svg('svg', { viewBox: VIEWBOX, class: 'map', role: 'group', 'aria-label': 'Map of confirmed reported deaths by province or region. Each region is a button that filters the incident list.' });
+  // the list beside the map is the keyboard and screen reader route to the same figures and filters
+  const summary = [...REGIONS].map((r) => `${r.name} ${describe(r.name)}`).join('; ');
+  const map = svg('svg', { viewBox: VIEWBOX, class: 'map', role: 'img', 'aria-label': `Map of corroborated reported deaths: ${summary}.` });
   const pattern = svg('pattern', { id: 'nodata', width: 8, height: 8, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' });
   pattern.append(svg('line', { class: 'hatch', x1: 0, y1: 0, x2: 0, y2: 8 }));
   const defs = svg('defs');
@@ -42,20 +44,18 @@ export function renderBreakdown(data, selectProvince) {
   for (const region of REGIONS) {
     const level = known ? steps.of(values.get(region.name) || 0) : 'x';
     const path = svg('path', {
-      d: region.d, class: `region level-${level}`, role: 'button', tabindex: '0', 'data-region': region.name,
-      'aria-label': `${region.name}: ${describe(region.name)}. Show incidents.`,
+      d: region.d, class: `region level-${level}`, 'data-region': region.name,
     });
-    const tipAt = (x, y) => { highlight(region.name, true); showTip(x, y, known ? fmt(values.get(region.name) || 0) : '\u2013', `${region.name}: ${known ? 'confirmed reported deaths' : 'no data'}`); };
+    const tipAt = (x, y) => { highlight(region.name, true); showTip(x, y, known ? fmt(values.get(region.name) || 0) : '\u2013', `${region.name}: ${known ? 'corroborated deaths' : 'no data'}`); };
     const leave = () => { highlight(region.name, false); hideTip(); };
     path.addEventListener('pointermove', (e) => tipAt(e.clientX, e.clientY));
     path.addEventListener('pointerleave', leave);
-    path.addEventListener('focus', () => { const b = path.getBoundingClientRect(); tipAt(b.left + b.width / 2, b.top + b.height / 2); });
-    path.addEventListener('blur', leave);
     path.addEventListener('click', () => { leave(); selectProvince(region.name); });
-    path.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); leave(); selectProvince(region.name); }
-    });
     map.append(path);
+  }
+  // selection outline in two tones, so that it stands out against both light and dark fills
+  for (const region of REGIONS) {
+    for (const tone of ['ring-outer', 'ring-inner']) map.append(svg('path', { d: region.d, class: `ring ${tone}`, 'data-ring': region.name }));
   }
   for (const region of REGIONS) {
     if (!Object.hasOwn(ON_MAP, region.name)) continue;
@@ -71,7 +71,7 @@ export function renderBreakdown(data, selectProvince) {
 
   const swatch = (level) => el('span', { class: `swatch level-${level}`, 'aria-hidden': 'true' });
   $('#map-legend').replaceChildren(...(known
-    ? [el('li', {}, swatch(0), 'None recorded'), ...steps.legend.map((s) => el('li', {}, swatch(s.level), s.text))]
+    ? [el('li', {}, swatch(0), 'None recorded'), ...(values.size && [...values.values()].some(Boolean) ? steps.legend : []).map((s) => el('li', {}, swatch(s.level), s.text))]
     : [el('li', {}, swatch('x'), 'No data')]));
 
   const row = (key, name, value, note) => {

@@ -1,4 +1,4 @@
-import { $, el, svg, state, list, num, fmt, plural, formatDate, table, dayLink, showTip, hideTip } from './util.js';
+import { $, el, svg, state, list, num, fmt, plural, formatDate, table, dayLink, showTip, hideTip } from './util.js?v=449f942e';
 
 function niceStep(max) {
   const raw = Math.max(1, max / 4);
@@ -13,8 +13,8 @@ function drawChart(host, days, kind, selectDay) {
   }
   const value = (d) => num(kind === 'bar' ? d.deaths : d.cumulative);
   const width = Math.max(240, host.clientWidth);
-  const height = kind === 'bar' ? 220 : 170;
-  const pad = { left: 30, right: kind === 'bar' ? 4 : 34, top: 20, bottom: 24 };
+  const height = kind === 'bar' ? 210 : 160;
+  const pad = { left: 30, right: kind === 'bar' ? 22 : 34, top: 20, bottom: 24 };
   const plotW = width - pad.left - pad.right;
   const plotH = height - pad.top - pad.bottom;
   const step = niceStep(Math.max(...days.map(value), 1));
@@ -25,20 +25,19 @@ function drawChart(host, days, kind, selectDay) {
   const base = cy(0);
   const peak = days.reduce((a, d) => (value(d) > value(a) ? d : a), days[0]);
   const summary = kind === 'bar'
-    ? `Bar chart of confirmed reported deaths per day, ${formatDate(days[0].date)} to ${formatDate(days.at(-1).date)}. Highest: ${fmt(value(peak))} on ${formatDate(peak.date)}.`
-    : `Line chart of cumulative confirmed reported deaths, reaching ${fmt(value(days.at(-1)))} on ${formatDate(days.at(-1).date)}.`;
-  const chart = svg('svg', { viewBox: `0 0 ${width} ${height}`, height, role: 'application', tabindex: '0', 'aria-label': `${summary} Use left and right arrows to read days, Enter to open that day's record.` });
+    ? `Bar chart of corroborated deaths per day, ${formatDate(days[0].date)} to ${formatDate(days.at(-1).date)}. Highest: ${fmt(value(peak))} on ${formatDate(peak.date)}.`
+    : `Line chart of cumulative corroborated deaths, reaching ${fmt(value(days.at(-1)))} on ${formatDate(days.at(-1).date)}.`;
+  const chart = svg('svg', { viewBox: `0 0 ${width} ${height}`, height, role: 'application', tabindex: '0', 'aria-label': `${summary} Use left and right arrows to read days, Enter to open that day.` });
 
   for (let v = 0; v <= top; v += step) {
     chart.append(svg('line', { class: v ? 'grid' : 'axis', x1: pad.left, x2: width - pad.right, y1: cy(v), y2: cy(v) }));
     chart.append(svg('text', { x: pad.left - 8, y: cy(v) + 4, 'text-anchor': 'end' }, fmt(v)));
   }
-  const ticks = Math.min(days.length, Math.max(2, Math.floor(plotW / 90)));
-  const marks = new Set(Array.from({ length: ticks }, (_, i) => Math.round((i * (days.length - 1)) / Math.max(1, ticks - 1))));
-  for (const i of marks) {
-    const anchor = days.length > 1 && i === 0 ? 'start' : days.length > 1 && i === days.length - 1 ? 'end' : 'middle';
-    const x = anchor === 'start' ? pad.left : anchor === 'end' ? width - pad.right : cx(i);
-    chart.append(svg('text', { x, y: height - 6, 'text-anchor': anchor }, formatDate(days[i].date, true)));
+  // a constant number of days between labels, counted back from the latest day
+  const room = Math.max(2, Math.floor(plotW / 90));
+  const every = Math.max(1, Math.ceil((days.length - 1) / (room - 1)));
+  for (let i = days.length - 1; i >= 0; i -= every) {
+    chart.append(svg('text', { x: cx(i), y: height - 6, 'text-anchor': 'middle' }, formatDate(days[i].date, true)));
   }
 
   if (kind === 'bar') {
@@ -72,7 +71,7 @@ function drawChart(host, days, kind, selectDay) {
     const box = chart.getBoundingClientRect();
     const scale = box.width / width;
     showTip(x ?? box.left + cx(current) * scale, y ?? box.top + cy(value(d)),
-      kind === 'bar' ? `${fmt(d.deaths)} reported killed` : `${fmt(d.cumulative)} in total`,
+      kind === 'bar' ? plural(d.deaths, 'death') : `${fmt(d.cumulative)} in total`,
       `${formatDate(d.date)}, ${plural(d.incidents, 'incident')}`);
   };
   const indexAt = (event) => {
@@ -111,7 +110,7 @@ export function renderCharts(selectDay) {
 export function renderDailyTable(data) {
   const days = [...list(data.daily)].reverse();
   $('#daily-table').replaceChildren(days.length
-    ? table(['Date', 'Reported killed', 'Cumulative', 'Incidents'], days.map((d) => [
+    ? table(['Date', 'Deaths', 'Cumulative', 'Incidents'], days.map((d) => [
       dayLink(d.date, formatDate(d.date)),
       fmt(d.deaths), fmt(d.cumulative), fmt(d.incidents)]))
     : el('p', { class: 'muted', text: 'No daily data yet.' }));
