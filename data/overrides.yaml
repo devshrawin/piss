@@ -1,0 +1,3 @@
+# Human corrections. Each entry: {action, id, value, reason, at}. See METHODOLOGY.md.
+# Prefer: python -m pipeline.cli correct --action ... --id ... --reason "..."
+[]

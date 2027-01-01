@@ -1,0 +1,98 @@
+name: Correct data
+
+# Records one human correction in data/overrides.yaml, rebuilds and publishes.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "What to do"
+        required: true
+        type: choice
+        options:
+          - set_toll
+          - exclude
+          - include
+          - merge
+          - set_date
+          - set_location
+          - reject_report
+          - assign_report
+          - note
+      id:
+        description: "Incident id (inc-...), or report id (r-...) for reject_report and assign_report"
+        required: true
+        type: string
+      value:
+        description: 'set_toll: number. merge: target incident id. set_date: YYYY-MM-DD. set_location: "District, Province". assign_report: incident id or "new".'
+        required: false
+        type: string
+      reason:
+        description: "Why (shown publicly on the site)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+# Shared with sweep.yml; see the note there.
+concurrency:
+  group: tracker-data
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  correct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Offline tests
+        run: python -m pytest -q
+
+      - name: Apply correction and publish
+        env:
+          BRANCH: ${{ github.ref_name }}
+          ACTION: ${{ inputs.action }}
+          TARGET: ${{ inputs.id }}
+          VALUE: ${{ inputs.value }}
+          REASON: ${{ inputs.reason }}
+        run: |
+          set -euo pipefail
+
+          # --name=value form, so a value starting with "-" is not read as an option.
+          args=("--action=$ACTION" "--id=$TARGET" "--reason=$REASON")
+          if [[ -n "$VALUE" ]]; then args+=("--value=$VALUE"); fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for attempt in 1 2 3; do
+            python -m pipeline.cli correct "${args[@]}"
+            git add data docs
+            if git diff --cached --quiet; then
+              echo "::error::The correction produced no change."
+              exit 1
+            fi
+            git commit -m "data: manual correction ($ACTION)"
+            if git push origin "HEAD:$BRANCH"; then
+              exit 0
+            fi
+            echo "::warning::Push rejected (attempt $attempt of 3); retrying from the latest $BRANCH."
+            sleep $((attempt * 10))
+            git fetch origin "$BRANCH"
+            git reset --hard FETCH_HEAD
+            git clean -fdq data docs
+          done
+          echo "::error::The correction could not be pushed. Run this workflow again."
+          exit 1

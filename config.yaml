@@ -1,0 +1,89 @@
+tracking_start: 2026-12-01
+lookback_days: 4
+repo: devshrawin/piss
+article_budget: 40          # full-article downloads per sweep (direct feeds only)
+
+feeds:
+  - {publisher: Dawn, url: "https://www.dawn.com/feeds/home"}
+  - {publisher: Dawn, url: "https://www.dawn.com/feeds/pakistan"}
+  - {publisher: The Express Tribune, url: "https://tribune.com.pk/feed/pakistan"}
+  - {publisher: The News International, url: "https://www.thenews.com.pk/rss/1/1"}
+  - {publisher: Geo News, url: "https://www.geo.tv/rss/1/1"}
+  - {publisher: ARY News, url: "https://arynews.tv/feed/"}
+  - {publisher: Al Jazeera, url: "https://www.aljazeera.com/xml/rss/all.xml"}
+  - {publisher: The Nation, url: "https://www.nation.com.pk/rss/national"}
+  - {publisher: Khaama Press, url: "https://www.khaama.com/feed/"}
+  - {publisher: Associated Press of Pakistan, url: "https://www.app.com.pk/feed/"}
+
+google_queries:
+  - 'Pakistan soldiers martyred'
+  - 'Pakistan soldiers killed militants'
+  - 'Pakistan troops killed attack'
+  - '"security personnel" martyred Pakistan'
+  - 'Pakistan policeman martyred'
+  - 'Pakistan cop shot dead'
+  - 'constable martyred attack'
+  - 'police martyred Khyber Pakhtunkhwa'
+  - 'FC OR Levies OR Rangers personnel killed Pakistan'
+  - 'Balochistan soldiers OR police killed'
+  - 'Khyber Pakhtunkhwa soldiers killed'
+  - 'Waziristan OR Bannu soldiers martyred'
+  - 'ISPR soldiers martyred operation'
+  - 'Pakistan soldiers death toll rises'
+  - 'major OR captain martyred Pakistan'
+  - 'police officer killed northwest Pakistan'
+  - 'Pakistan militants kill police constable'
+  - 'policeman guarding polio team Pakistan'
+  - 'suicide attack soldiers killed Pakistan'
+
+tier1:
+  [Reuters, AP, AFP, BBC, Al Jazeera, Dawn, The Express Tribune, Geo News, The News International,
+   Arab News, Anadolu, DW, The New York Times, Washington Post, Business Recorder, The Nation, Radio Free Europe]
+
+# Publisher names as they appear in Google News -> canonical name
+publisher_aliases:
+  dawn.com: Dawn
+  dawn: Dawn
+  the express tribune: The Express Tribune
+  express tribune: The Express Tribune
+  tribune.com.pk: The Express Tribune
+  geo.tv: Geo News
+  geo news: Geo News
+  the news international: The News International
+  the news: The News International
+  thenews.com.pk: The News International
+  ary news: ARY News
+  arynews.tv: ARY News
+  arab news pk: Arab News
+  arab news: Arab News
+  reuters.com: Reuters
+  ap news: AP
+  the associated press: AP
+  associated press: AP
+  agence france-presse: AFP
+  aa.com.tr: Anadolu
+  anadolu ajansı: Anadolu
+  anadolu agency: Anadolu
+  anadolu: Anadolu
+  bbc.com: BBC
+  bbc news: BBC
+  al jazeera english: Al Jazeera
+  aljazeera: Al Jazeera
+  dw.com: DW
+  dw news: DW
+  the washington post: Washington Post
+  nytimes.com: The New York Times
+  rfe/rl: Radio Free Europe
+  radio free europe/radio liberty: Radio Free Europe
+  radio free europe / radio liberty: Radio Free Europe
+  nation.com.pk: The Nation
+  the nation (pakistan ): The Nation
+  app.com.pk: Associated Press of Pakistan
+  associated press of pakistan: Associated Press of Pakistan
+
+# Outlets whose stories are about Pakistan unless they say otherwise
+domestic_publishers:
+  [Dawn, The Express Tribune, Geo News, The News International, ARY News, The Nation,
+   Associated Press of Pakistan, Business Recorder, Pakistan Today, Daily Times, Pakistan Observer,
+   SAMAA TV, Dunya News, The Balochistan Post, Balochistan Pulse, The Friday Times, MM News,
+   BOL News, Express News, Aaj English TV, Aaj News, 24 News HD, Daily Pakistan, The Pakistan Daily]

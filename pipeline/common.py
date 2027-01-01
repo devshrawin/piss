@@ -1,0 +1,65 @@
+"""Paths, config, time, and atomic file helpers."""
+import hashlib
+import json
+import os
+import re
+import tempfile
+from datetime import datetime, timedelta, timezone
+from functools import lru_cache
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+PKT = timezone(timedelta(hours=5))  # Asia/Karachi has no daylight saving time
+
+
+@lru_cache
+def config():
+    return yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
+
+
+def iso(dt):
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def parse_iso(s):
+    return datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+def pkt_date(s):
+    return parse_iso(s).astimezone(PKT).date()
+
+
+def digest(text, n):
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:n]
+
+
+def norm_title(title):
+    return " ".join(re.findall(r"[a-z0-9]+", title.lower()))
+
+
+def canonical_publisher(name):
+    name = " ".join((name or "").split()).strip("|-: ")
+    return config()["publisher_aliases"].get(name.lower(), name)
+
+
+def write_atomic(path, text):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=path.parent, suffix=".tmp")
+    with os.fdopen(fd, "w", encoding="utf-8", newline="") as f:
+        f.write(text)
+    os.chmod(tmp, 0o644)
+    os.replace(tmp, path)
+
+
+def read_jsonl(path):
+    path = Path(path)
+    if not path.exists():
+        return []
+    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+
+def write_jsonl(path, rows):
+    write_atomic(path, "".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for r in rows))

@@ -1,0 +1,108 @@
+name: Sweep
+
+# GitHub's scheduler is best-effort and drops ticks. So this wakes every three
+# hours and `--if-stale 11` does nothing unless the data is at least 11 hours old:
+# in effect one sweep every 12 hours that survives dropped ticks.
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Optional start date (YYYY-MM-DD); give both dates or neither"
+        required: false
+        type: string
+      until:
+        description: "Optional end date (YYYY-MM-DD)"
+        required: false
+        type: string
+  push:
+    branches: [main]
+    paths:
+      - data/overrides.yaml
+      - config.yaml
+      - gazetteer.yaml
+      - "pipeline/**"
+
+permissions:
+  contents: write
+
+# Shared with correct.yml so only one job writes data at a time. `queue: max`
+# keeps waiting runs instead of replacing them, so no correction is dropped.
+concurrency:
+  group: tracker-data
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # The branch tip, not the commit that triggered a run that may have queued.
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Offline tests
+        run: python -m pytest -q
+
+      - name: Update data and publish
+        env:
+          EVENT: ${{ github.event_name }}
+          BRANCH: ${{ github.ref_name }}
+          SINCE: ${{ inputs.since }}
+          UNTIL: ${{ inputs.until }}
+        run: |
+          set -euo pipefail
+
+          args=()
+          case "$EVENT" in
+            schedule) args=(sweep --if-stale 11) ;;
+            push) args=(reclassify) ;;
+            *)
+              args=(sweep)
+              if [[ -n "$SINCE$UNTIL" ]]; then
+                for d in "$SINCE" "$UNTIL"; do
+                  if [[ ! "$d" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+                    echo "::error::Give both dates as YYYY-MM-DD, or neither"
+                    exit 1
+                  fi
+                done
+                args+=(--since "$SINCE" --until "$UNTIL")
+              fi
+              ;;
+          esac
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # On a rejected push, start again from the new tip and re-run the
+          # command. The output is generated, so there is nothing to merge.
+          for attempt in 1 2 3; do
+            python -m pipeline.cli "${args[@]}"
+            git add data docs
+            if git diff --cached --quiet; then
+              echo "No changes to publish."
+              exit 0
+            fi
+            git commit -m "data: ${args[0]} $(date -u '+%Y-%m-%d %H:%M') UTC"
+            if git push origin "HEAD:$BRANCH"; then
+              exit 0
+            fi
+            echo "::warning::Push rejected (attempt $attempt of 3); retrying from the latest $BRANCH."
+            sleep $((attempt * 10))
+            git fetch origin "$BRANCH"
+            git reset --hard FETCH_HEAD
+            git clean -fdq data docs
+          done
+          echo "::error::The update could not be pushed; the site was not refreshed."
+          exit 1

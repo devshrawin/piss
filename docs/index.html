@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Reported line-of-duty deaths of Pakistani security forces, compiled automatically from news reporting, with every source linked.">
+<title>Pakistan Security Forces Fatality Tracker</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#log">Skip to incident log</a>
+<header class="wrap">
+  <h1>Pakistan Security Forces Fatality Tracker</h1>
+  <p class="sub">Security-force personnel reported killed, compiled automatically from English-language news reporting.</p>
+  <p id="updated" class="updated" aria-live="polite">Loading data&hellip;</p>
+  <div id="stale" class="banner" role="alert" hidden></div>
+  <p class="disclaimer"><strong>Reported deaths, not an official toll.</strong> Reports can be delayed, incomplete or wrong, and much reporting relies on ISPR (the Pakistani military&rsquo;s media wing), which cannot be independently verified. <a href="#methodology">Methodology</a></p>
+  <noscript><p class="banner">This page needs JavaScript to show the figures. The raw data is in <a href="data.json">data.json</a> and <a href="incidents.csv">incidents.csv</a>.</p></noscript>
+</header>
+
+<main class="wrap">
+  <div id="error" class="banner" role="alert" hidden></div>
+
+  <div id="content" hidden>
+    <section class="card hero" aria-labelledby="h-total">
+      <h2 id="h-total">Confirmed killed since <span id="since"></span></h2>
+      <p id="total" class="figure"></p>
+      <p id="total-note" class="muted"></p>
+      <dl id="periods" class="tiles"></dl>
+      <p id="pending" class="pending"></p>
+    </section>
+
+    <section aria-labelledby="h-timeline">
+      <div class="head">
+        <h2 id="h-timeline">Timeline</h2>
+        <div class="segmented" role="group" aria-label="Chart date range">
+          <button type="button" data-range="30">30 days</button>
+          <button type="button" data-range="90">90 days</button>
+          <button type="button" data-range="0">All</button>
+        </div>
+      </div>
+      <p class="muted small">Dates are Pakistan time. Select a day to show its incidents. With a keyboard, focus a chart and use the arrow keys, then Enter.</p>
+      <figure class="card">
+        <figcaption>Confirmed deaths per day</figcaption>
+        <div id="chart-daily" class="chart"></div>
+      </figure>
+      <figure class="card">
+        <figcaption>Cumulative confirmed deaths</figcaption>
+        <div id="chart-cumulative" class="chart"></div>
+      </figure>
+      <details class="card">
+        <summary>Daily figures as a table</summary>
+        <div id="daily-table" class="scroll" tabindex="0" role="region" aria-label="Daily figures"></div>
+      </details>
+    </section>
+
+    <section aria-labelledby="h-break">
+      <h2 id="h-break">Breakdown of confirmed deaths</h2>
+      <div class="two">
+        <div class="card"><h3>By branch</h3><ul id="by-branch" class="bars"></ul></div>
+        <div class="card"><h3>By province or region</h3><ul id="by-province" class="bars"></ul></div>
+      </div>
+    </section>
+
+    <section id="log" aria-labelledby="h-log" tabindex="-1">
+      <h2 id="h-log">Incident log</h2>
+      <div class="filters" role="search">
+        <label class="grow">Search<input id="f-q" type="search" autocomplete="off" placeholder="Place, headline, publisher, id"></label>
+        <label>Province<select id="f-province"><option value="">All</option></select></label>
+        <label>Branch<select id="f-branch"><option value="">All</option></select></label>
+        <label>Status<select id="f-status"><option value="">All</option></select></label>
+      </div>
+      <div id="day-chip" class="chip" hidden><span></span><button type="button">Show all dates</button></div>
+      <p id="count" class="muted small" aria-live="polite"></p>
+      <ol id="incidents" class="incidents"></ol>
+      <button type="button" id="more" class="button" hidden>Show more</button>
+    </section>
+
+    <section aria-labelledby="h-review">
+      <h2 id="h-review">Review queue and data health</h2>
+      <details class="card" id="review">
+        <summary>Items needing review (<span id="review-count">0</span>)</summary>
+        <p>These are reports the automation could not safely read or match, militant or foreign-government claims, disputed figures, and corrections that could not be applied. Claims and unclear reports add nothing to the total.</p>
+        <p>To correct something, run the <a data-repo-link="actions/workflows/correct.yml">Correct data workflow</a> or <a data-repo-link="edit/main/data/overrides.yaml">edit overrides.yaml</a>, using the incident or report id. Both need write access to the repository. Anyone can <a data-repo-link="issues/new">open an issue</a>.</p>
+        <ul id="review-list" class="plain"></ul>
+      </details>
+      <details class="card">
+        <summary>Ignored reports and recent sweeps</summary>
+        <h3>Reports ignored, by reason</h3>
+        <ul id="ignored" class="plain"></ul>
+        <h3>Last sweeps</h3>
+        <div id="runs" class="scroll" tabindex="0" role="region" aria-label="Recent sweeps"></div>
+      </details>
+      <p class="downloads">Download: <a href="incidents.csv" download>Incidents (CSV)</a> <a href="data.json" download>Full data (JSON)</a></p>
+    </section>
+  </div>
+
+  <section id="methodology" class="card prose" aria-labelledby="h-method">
+    <h2 id="h-method">Methodology</h2>
+    <h3>What is counted</h3>
+    <p>A confirmed line-of-duty death of a member of Pakistan&rsquo;s security forces, inside Pakistan or on deployment, on or after the tracking start date.</p>
+    <ul>
+      <li><strong>Military:</strong> Army, Navy and Air Force, including &ldquo;soldiers&rdquo;, &ldquo;troops&rdquo; and officers by rank.</li>
+      <li><strong>Paramilitary:</strong> Frontier Corps, Frontier Constabulary, Rangers, Levies, Khasadar, Coast Guards, Anti-Narcotics Force.</li>
+      <li><strong>Police:</strong> police of every kind, including CTD, Elite Force, traffic and railway police.</li>
+      <li><strong>Unspecified:</strong> &ldquo;security personnel&rdquo;, &ldquo;security forces&rdquo;, or several branches together. An incident takes the specific branch named by most reports supporting its toll; it is unspecified only if none names one or the top branches tie.</li>
+    </ul>
+    <p>Never counted: civilians, militants, private guards, peace-committee and other volunteer militia, foreign forces, and injured, missing or abducted people.</p>
+    <h3>How articles are treated</h3>
+    <ul>
+      <li><strong>Incident:</strong> states a number of security-force deaths in one event or operation. Counts towards totals.</li>
+      <li><strong>Roll-up:</strong> adds up several events. Supports existing incidents but never adds deaths.</li>
+      <li><strong>Claim:</strong> the figure comes only from a militant group or foreign government. Shown as a disputed claim, not counted.</li>
+      <li><strong>Recap and opinion:</strong> periodic or historical summaries, anniversaries, editorials, explainers, fact-checks and interviews. Not counted.</li>
+      <li><strong>Ambiguous:</strong> the victims or number cannot be safely read. Not counted; sent to review.</li>
+    </ul>
+    <h3>Same incident or a new one</h3>
+    <ol>
+      <li>Same district, dates within 2 days (5 if the figure is equal and at least 3): same incident, unless both dates are stated, differ by 2 days or more and the figures differ.</li>
+      <li>Police deaths are kept apart from army or paramilitary deaths, unless district and figure match within a day. A report never joins an event dated after it was published.</li>
+      <li>Location known only to province level on one side, dates within 1 day (2 days after it for an equal figure from a report that gives no district or event date): same incident if the figure is equal, or it is the only candidate and the figure does not exceed it. A slightly higher figure goes to review. A figure equal to the sum of several incidents is treated as a roll-up.</li>
+      <li>No location: matched only if the figure equals exactly one incident, or the sum of incidents. Otherwise it goes to review.</li>
+      <li>Otherwise a new incident is created. If several incidents match equally well, it goes to review.</li>
+    </ol>
+    <h3>When sources disagree</h3>
+    <ol>
+      <li>Only the latest figure from each publisher is kept.</li>
+      <li>Near-identical headlines with the same figure count as one separately worded report.</li>
+      <li>A figure is corroborated if two separately worded reports or one tier-1 publisher carry it, and it has at least 20% of the support of the best-supported figure. Corroboration means several newsrooms carried the figure, not that they verified it independently; most repeat one official statement.</li>
+      <li>The toll is the highest corroborated figure, because tolls usually rise as wounded people die. Downward corrections are made by a documented override.</li>
+      <li>All other published figures are kept and shown as the low&ndash;high range.</li>
+    </ol>
+    <p>An incident with no corroborated figure is <strong>pending</strong>: listed, but not in the total.</p>
+    <h3>Corrections and audit trail</h3>
+    <p>Human decisions are recorded with a reason, shown on the incident, and always win. The dataset is recomputed from stored reports plus corrections on every run, so a correction survives updates and can be undone. Every figure traces from total to incident to report to publisher link, and the repository history keeps every earlier published state.</p>
+    <h3>Known limits</h3>
+    <ul>
+      <li>English-language reporting only. Delays, press restrictions and under-reporting are likely.</li>
+      <li>Extraction is rule-based: reproducible, but it will misread some wording. It holds back unclear cases, so an undercount is the more likely error.</li>
+      <li>Two separate attacks in one district within two days may be merged until someone splits them.</li>
+      <li>Many publishers are available only as headlines, which carry less location and date detail.</li>
+    </ul>
+    <p><a data-repo-link="blob/main/METHODOLOGY.md">Full specification in the repository</a></p>
+  </section>
+</main>
+
+<footer class="wrap muted small">
+  <p>Independent project, not affiliated with any government, military or news organisation. Headlines and links belong to their publishers. <a data-repo-link="">Source code and data</a></p>
+</footer>
+<div id="tip" class="tip" role="status" hidden></div>
+</body>
+</html>
