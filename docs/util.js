@@ -1,7 +1,7 @@
 export const STALE_HOURS = 26;
 export const BRANCHES = { military: 'Military', paramilitary: 'Paramilitary', police: 'Police', unspecified: 'Unspecified' };
 export const STATUSES = { confirmed: 'Corroborated', pending: 'Pending', excluded: 'Excluded' };
-export const FLAGS = { disputed: 'Figures differ', single_source: 'Single article', manual: 'Corrected' };
+export const FLAGS = { disputed: 'Figures differ', single_source: 'Single article', manual: 'Corrected', possible_duplicate: 'Possible duplicate' };
 
 export const $ = (sel) => document.querySelector(sel);
 export const state = { data: null, repo: 'devshrawin/piss', day: '', range: 90, limit: 10 };

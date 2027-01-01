@@ -178,6 +178,11 @@ jobs:
           echo "::error::The update could not be pushed; the site was not refreshed."
           exit 1
 
+      # These are also listed on the site, so an orphaned correction warns without failing the update.
+      - name: Check corrections still apply
+        if: steps.due.outputs.run == 'true'
+        run: python -m pipeline.cli check || echo "::warning::A correction no longer applies; see the review queue on the site."
+
   # One issue while scheduled updates are failing; closed by the next good update.
   report:
     needs: update

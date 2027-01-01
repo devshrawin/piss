@@ -48,11 +48,15 @@ Maintainers: nothing is edited in place. The dataset is recomputed from the stor
 | `exclude` | none; removes the incident from the count |
 | `include` | none; counts a pending incident |
 | `merge` | ID of the incident to merge into |
-| `set_date` | `YYYY-MM-DD` |
+| `set_date` | `YYYY-MM-DD`, not in the future; a date before tracking began takes the incident out of the count |
 | `set_location` | `District, Province` |
 | `reject_report` | none; the ID is an article ID |
 | `assign_report` | an incident ID, or `new` to split it off; the ID is an article ID |
+| `set_report` | the figure the article gives; the ID is an article ID |
+| `create` | `N` or `N, District, Province`; the ID is an article ID. Adds an incident from that article, and can be repeated for an article naming several deaths |
 | `note` | none |
+
+A correction is checked before it is written. `python -m pipeline.cli check` reports any correction that no longer applies.
 
 **Editing the file:** open `data/overrides.yaml` on GitHub and add or delete entries (`action`, `id`, `value`, `reason`, `at`; quote dates). Committing to `main` rebuilds the site. Deleting an entry undoes it.
 

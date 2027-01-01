@@ -1,8 +1,8 @@
 import {
   $, el, state, list, str, num, has, fmt, words, label, plural, plain, place, formatDate, formatTime,
   issueUrl, hashLink, dayLink, BRANCHES, STATUSES, FLAGS,
-} from './util.js?v=d51c54c7';
-import { article, names, firstFew, copyButton, RULES } from './article.js?v=d51c54c7';
+} from './util.js?v=7ba28381';
+import { article, names, firstFew, copyButton, RULES } from './article.js?v=7ba28381';
 
 export const PAGE = 10;
 const STEP = 20;
@@ -140,7 +140,7 @@ function historyPanel(i) {
 
 const ACTION_NAMES = {
   set_toll: 'Count set', exclude: 'Excluded from the count', include: 'Included in the count', merge: 'Merged',
-  set_date: 'Date set', set_location: 'Location set', reject_report: 'Article rejected', assign_report: 'Article reassigned', note: 'Note',
+  set_date: 'Date set', set_location: 'Location set', reject_report: 'Article rejected', assign_report: 'Article reassigned', note: 'Note', set_report: 'Article figure set', create: 'Incident added',
 };
 export const overrideText = (o) => `${label(ACTION_NAMES, o.action)}${has(o.value) ? ` (${o.value})` : ''}: ${str(o.reason)}`;
 
@@ -199,7 +199,7 @@ function row(i) {
   if (rows.has(id)) return rows.get(id);
   const details = el('details', {},
     el('summary', {},
-      el('span', { class: 'c-status' }, statusTag(i.status), list(i.flags).map((f) => el('span', { class: 'flag', text: label(FLAGS, f) }))),
+      el('span', { class: 'c-status' }, statusTag(i.status), list(i.flags).map((f) => el('span', { class: 'flag', text: f === 'single_source' && i.status === 'confirmed' ? 'One major outlet' : label(FLAGS, f) }))),
       el('span', { class: 'c-place', text: place(i) }),
       el('span', { class: 'c-branch', text: label(BRANCHES, i.branch) }),
       el('span', { class: 'c-toll mono' }, fmt(i.toll), el('small', { text: i.status === 'confirmed' ? 'killed' : 'not counted' })),
