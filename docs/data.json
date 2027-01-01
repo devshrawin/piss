@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:17:45Z",
+ "generated_at": "2027-01-01T16:37:18Z",
  "last_sweep_at": "2027-01-01T14:18:43Z",
  "tracking_start": "2026-12-01",
  "repo": "devshrawin/piss",
@@ -264,7 +264,9 @@
      "published": "2027-01-01T08:43:29Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "seed"
     }
    ]
   },
@@ -332,7 +334,9 @@
      "published": "2027-01-01T11:14:13Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-67f8703064",
@@ -342,7 +346,9 @@
      "published": "2027-01-01T11:09:53Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-b754383dd5",
@@ -352,7 +358,9 @@
      "published": "2027-01-01T09:42:17Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-ce30e263d7",
@@ -362,7 +370,9 @@
      "published": "2027-01-01T08:16:58Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-5d62a9d4a4",
@@ -372,7 +382,9 @@
      "published": "2027-01-01T07:14:25Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-c77bd5e37f",
@@ -382,7 +394,9 @@
      "published": "2027-01-01T06:38:14Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-45c7f82c90",
@@ -392,7 +406,9 @@
      "published": "2027-01-01T06:23:27Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-5ecae485b4",
@@ -402,7 +418,9 @@
      "published": "2027-01-01T05:52:44Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-12ec6f2c8b",
@@ -412,7 +430,9 @@
      "published": "2027-01-01T04:40:36Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-090f881b39",
@@ -422,7 +442,9 @@
      "published": "2027-01-01T04:37:55Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-d4d029aa17",
@@ -432,7 +454,9 @@
      "published": "2027-01-01T04:27:49Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-8e2eda9c6a",
@@ -442,7 +466,9 @@
      "published": "2027-01-01T04:09:32Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-2821c7d6fb",
@@ -452,7 +478,9 @@
      "published": "2027-01-01T03:26:04Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-34a140b4b9",
@@ -462,7 +490,9 @@
      "published": "2027-01-01T02:30:41Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-01317a15c7",
@@ -472,7 +502,9 @@
      "published": "2027-01-01T02:30:41Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-4627a4e755",
@@ -482,7 +514,9 @@
      "published": "2027-01-01T02:29:40Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-af634030a3",
@@ -492,7 +526,9 @@
      "published": "2027-01-01T02:26:14Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-409e1ae710",
@@ -502,7 +538,9 @@
      "published": "2027-01-01T02:23:09Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-0b04f8be05",
@@ -512,7 +550,9 @@
      "published": "2027-01-01T02:21:28Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-591afd3e5d",
@@ -522,7 +562,9 @@
      "published": "2027-01-01T02:11:29Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-82c77a24b2",
@@ -532,7 +574,9 @@
      "published": "2027-01-01T02:05:08Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-5cc1ddefec",
@@ -542,7 +586,9 @@
      "published": "2027-01-01T01:53:02Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-63e06ad3b5",
@@ -552,7 +598,9 @@
      "published": "2027-01-01T01:25:11Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-b5b49cad20",
@@ -562,7 +610,9 @@
      "published": "2027-01-01T01:02:11Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-6cd37f882e",
@@ -572,7 +622,9 @@
      "published": "2026-12-31T23:03:06Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "province"
     },
     {
      "id": "r-2b401f5ed3",
@@ -582,7 +634,9 @@
      "published": "2026-12-31T20:59:39Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 1,
+     "rule": "province"
     },
     {
      "id": "r-58e2972a4c",
@@ -592,7 +646,9 @@
      "published": "2026-12-31T20:46:16Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-4457a061ff",
@@ -602,7 +658,9 @@
      "published": "2026-12-31T20:46:16Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-82bd517028",
@@ -612,7 +670,9 @@
      "published": "2026-12-31T19:47:20Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-017330ebff",
@@ -622,7 +682,9 @@
      "published": "2026-12-31T19:46:31Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-3be6768a62",
@@ -632,7 +694,9 @@
      "published": "2026-12-31T19:00:00Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-4dc4b4c124",
@@ -642,7 +706,9 @@
      "published": "2026-12-31T18:49:15Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-83d70fec8d",
@@ -652,7 +718,9 @@
      "published": "2026-12-31T18:19:37Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-967dbb9538",
@@ -662,7 +730,9 @@
      "published": "2026-12-31T18:15:10Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-dda56caf4b",
@@ -672,7 +742,9 @@
      "published": "2026-12-31T17:43:41Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-4373e341f9",
@@ -682,7 +754,9 @@
      "published": "2026-12-31T17:42:17Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-1926e2ab00",
@@ -692,7 +766,9 @@
      "published": "2026-12-31T17:18:52Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-821db41c37",
@@ -702,7 +778,9 @@
      "published": "2026-12-31T17:11:00Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-ddc40d109c",
@@ -712,7 +790,9 @@
      "published": "2026-12-31T17:04:49Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "province"
     },
     {
      "id": "r-d3b689b366",
@@ -722,7 +802,9 @@
      "published": "2026-12-31T16:47:45Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-6ffc1f867a",
@@ -732,7 +814,9 @@
      "published": "2026-12-31T16:43:24Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 3,
+     "rule": "district"
     },
     {
      "id": "r-3b4021db49",
@@ -742,7 +826,9 @@
      "published": "2026-12-31T16:33:00Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-5ff2ff8222",
@@ -752,7 +838,9 @@
      "published": "2026-12-31T16:31:59Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-4b2ad49c24",
@@ -762,7 +850,9 @@
      "published": "2026-12-31T16:31:47Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-ed63354e08",
@@ -772,7 +862,9 @@
      "published": "2026-12-31T16:30:03Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-41ced45edc",
@@ -782,7 +874,9 @@
      "published": "2026-12-31T15:44:29Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 4,
+     "rule": "district"
     },
     {
      "id": "r-19cd6cb4bc",
@@ -792,7 +886,9 @@
      "published": "2026-12-31T11:58:59Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 5,
+     "rule": "province"
     },
     {
      "id": "r-812276fcaa",
@@ -802,7 +898,9 @@
      "published": "2026-12-31T11:21:45Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 6,
+     "rule": "province"
     },
     {
      "id": "r-7b91c87270",
@@ -812,7 +910,9 @@
      "published": "2026-12-31T11:20:22Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 7,
+     "rule": "province"
     },
     {
      "id": "r-20e9f1cd87",
@@ -822,7 +922,9 @@
      "published": "2026-12-31T11:11:43Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 17,
+     "rule": "district"
     },
     {
      "id": "r-949c14646d",
@@ -832,7 +934,9 @@
      "published": "2026-12-31T10:57:40Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 8,
+     "rule": "province"
     },
     {
      "id": "r-9b05d32e39",
@@ -842,7 +946,9 @@
      "published": "2026-12-31T10:34:24Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 9,
+     "rule": "province"
     },
     {
      "id": "r-cc88cf256c",
@@ -852,7 +958,9 @@
      "published": "2026-12-31T10:24:15Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 10,
+     "rule": "province"
     },
     {
      "id": "r-58044d83b5",
@@ -862,7 +970,9 @@
      "published": "2026-12-31T10:23:53Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 11,
+     "rule": "province"
     },
     {
      "id": "r-02c1f39f5c",
@@ -872,7 +982,9 @@
      "published": "2026-12-31T10:11:24Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 18,
+     "rule": "district"
     },
     {
      "id": "r-e9fd086a0e",
@@ -882,7 +994,9 @@
      "published": "2026-12-31T09:44:44Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 6,
+     "rule": "province"
     },
     {
      "id": "r-ecd150680f",
@@ -892,7 +1006,9 @@
      "published": "2026-12-31T09:40:21Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 6,
+     "rule": "province"
     },
     {
      "id": "r-318ca320cd",
@@ -902,7 +1018,9 @@
      "published": "2026-12-31T09:23:37Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 12,
+     "rule": "seed"
     },
     {
      "id": "r-be1b59e88f",
@@ -912,7 +1030,9 @@
      "published": "2026-12-31T09:18:52Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 6,
+     "rule": "province"
     },
     {
      "id": "r-8ba2f56ff9",
@@ -922,7 +1042,9 @@
      "published": "2026-12-31T09:14:13Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 13,
+     "rule": "province"
     },
     {
      "id": "r-c0f9ddd1c4",
@@ -932,7 +1054,9 @@
      "published": "2026-12-31T09:14:00Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 14,
+     "rule": "province"
     },
     {
      "id": "r-32547eac75",
@@ -942,7 +1066,9 @@
      "published": "2026-12-31T09:13:00Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-f55edb1441",
@@ -952,7 +1078,9 @@
      "published": "2026-12-31T09:08:01Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 19,
+     "rule": "province"
     },
     {
      "id": "r-ffac017e75",
@@ -962,7 +1090,9 @@
      "published": "2026-12-31T09:07:11Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 15,
+     "rule": "province"
     },
     {
      "id": "r-407cac640e",
@@ -972,7 +1102,9 @@
      "published": "2026-12-31T09:05:09Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 6,
+     "rule": "province"
     },
     {
      "id": "r-3a29b6ff7c",
@@ -982,7 +1114,9 @@
      "published": "2026-12-31T08:56:31Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 1,
+     "rule": "province"
     },
     {
      "id": "r-b402de1799",
@@ -992,7 +1126,9 @@
      "published": "2026-12-31T08:46:00Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "province"
     },
     {
      "id": "r-539d62f204",
@@ -1002,7 +1138,9 @@
      "published": "2026-12-31T07:02:42Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-606e7261c8",
@@ -1012,7 +1150,9 @@
      "published": "2026-12-30T20:36:00Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 16,
+     "rule": "province"
     }
    ]
   },
@@ -1098,7 +1238,9 @@
      "published": "2027-01-01T13:07:50Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 28,
+     "rule": "district"
     },
     {
      "id": "r-47b9850a86",
@@ -1108,7 +1250,9 @@
      "published": "2027-01-01T11:43:11Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "figure_only"
     },
     {
      "id": "r-052d077e22",
@@ -1118,7 +1262,9 @@
      "published": "2027-01-01T11:14:13Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-67f8703064",
@@ -1128,7 +1274,9 @@
      "published": "2027-01-01T11:09:53Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-b754383dd5",
@@ -1138,7 +1286,9 @@
      "published": "2027-01-01T09:42:17Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-ce30e263d7",
@@ -1148,7 +1298,9 @@
      "published": "2027-01-01T08:16:58Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-91b6f8a8bb",
@@ -1158,7 +1310,9 @@
      "published": "2027-01-01T07:25:00Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "province"
     },
     {
      "id": "r-44f6e5d38f",
@@ -1168,7 +1322,9 @@
      "published": "2027-01-01T07:21:34Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "figure_only"
     },
     {
      "id": "r-5d62a9d4a4",
@@ -1178,7 +1334,9 @@
      "published": "2027-01-01T07:14:25Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-6453824000",
@@ -1188,7 +1346,9 @@
      "published": "2027-01-01T06:56:00Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 3,
+     "rule": "province"
     },
     {
      "id": "r-c77bd5e37f",
@@ -1198,7 +1358,9 @@
      "published": "2027-01-01T06:38:14Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-45c7f82c90",
@@ -1208,7 +1370,9 @@
      "published": "2027-01-01T06:23:27Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-12f748271f",
@@ -1218,7 +1382,9 @@
      "published": "2027-01-01T06:02:19Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 4,
+     "rule": "province"
     },
     {
      "id": "r-5ecae485b4",
@@ -1228,7 +1394,9 @@
      "published": "2027-01-01T05:52:44Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-12ec6f2c8b",
@@ -1238,7 +1406,9 @@
      "published": "2027-01-01T04:40:36Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-7e68105d5f",
@@ -1248,7 +1418,9 @@
      "published": "2027-01-01T04:39:52Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 5,
+     "rule": "district"
     },
     {
      "id": "r-090f881b39",
@@ -1258,7 +1430,9 @@
      "published": "2027-01-01T04:37:55Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-d4d029aa17",
@@ -1268,7 +1442,9 @@
      "published": "2027-01-01T04:27:49Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-3b19b6bd09",
@@ -1278,7 +1454,9 @@
      "published": "2027-01-01T04:20:02Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 6,
+     "rule": "province"
     },
     {
      "id": "r-7e3f424c34",
@@ -1288,7 +1466,9 @@
      "published": "2027-01-01T04:10:44Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 7,
+     "rule": "figure_only"
     },
     {
      "id": "r-8e2eda9c6a",
@@ -1298,7 +1478,9 @@
      "published": "2027-01-01T04:09:32Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-771f388b0e",
@@ -1308,7 +1490,9 @@
      "published": "2027-01-01T03:40:13Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 8,
+     "rule": "province"
     },
     {
      "id": "r-2821c7d6fb",
@@ -1318,7 +1502,9 @@
      "published": "2027-01-01T03:26:04Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-34a140b4b9",
@@ -1328,7 +1514,9 @@
      "published": "2027-01-01T02:30:41Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-01317a15c7",
@@ -1338,7 +1526,9 @@
      "published": "2027-01-01T02:30:41Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-4627a4e755",
@@ -1348,7 +1538,9 @@
      "published": "2027-01-01T02:29:40Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-af634030a3",
@@ -1358,7 +1550,9 @@
      "published": "2027-01-01T02:26:14Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-409e1ae710",
@@ -1368,7 +1562,9 @@
      "published": "2027-01-01T02:23:09Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-0b04f8be05",
@@ -1378,7 +1574,9 @@
      "published": "2027-01-01T02:21:28Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-591afd3e5d",
@@ -1388,7 +1586,9 @@
      "published": "2027-01-01T02:11:29Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-82c77a24b2",
@@ -1398,7 +1598,9 @@
      "published": "2027-01-01T02:05:08Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-5cc1ddefec",
@@ -1408,7 +1610,9 @@
      "published": "2027-01-01T01:53:02Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-37368e19da",
@@ -1418,7 +1622,9 @@
      "published": "2027-01-01T01:45:14Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 9,
+     "rule": "figure_only"
     },
     {
      "id": "r-63e06ad3b5",
@@ -1428,7 +1634,9 @@
      "published": "2027-01-01T01:25:11Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-b5b49cad20",
@@ -1438,7 +1646,9 @@
      "published": "2027-01-01T01:02:11Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-bbc8b65f46",
@@ -1448,7 +1658,9 @@
      "published": "2027-01-01T00:28:10Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 10,
+     "rule": "province"
     },
     {
      "id": "r-96141b38c4",
@@ -1458,7 +1670,9 @@
      "published": "2026-12-31T23:40:47Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 11,
+     "rule": "province"
     },
     {
      "id": "r-bdca094496",
@@ -1468,7 +1682,9 @@
      "published": "2026-12-31T23:35:38Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 12,
+     "rule": "figure_only"
     },
     {
      "id": "r-db25069691",
@@ -1478,7 +1694,9 @@
      "published": "2026-12-31T23:22:32Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 9,
+     "rule": "figure_only"
     },
     {
      "id": "r-114e3941b0",
@@ -1488,7 +1706,9 @@
      "published": "2026-12-31T23:09:20Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 12,
+     "rule": "figure_only"
     },
     {
      "id": "r-6e80ad05f0",
@@ -1498,7 +1718,9 @@
      "published": "2026-12-31T22:41:41Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 13,
+     "rule": "province"
     },
     {
      "id": "r-4d87553753",
@@ -1508,7 +1730,9 @@
      "published": "2026-12-31T22:30:33Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 12,
+     "rule": "figure_only"
     },
     {
      "id": "r-6af90e2035",
@@ -1518,7 +1742,9 @@
      "published": "2026-12-31T22:09:20Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 14,
+     "rule": "district"
     },
     {
      "id": "r-1d1839fafa",
@@ -1528,7 +1754,9 @@
      "published": "2026-12-31T21:21:41Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 12,
+     "rule": "figure_only"
     },
     {
      "id": "r-8ffeb7943d",
@@ -1538,7 +1766,9 @@
      "published": "2026-12-31T21:17:18Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 12,
+     "rule": "figure_only"
     },
     {
      "id": "r-31845b7dea",
@@ -1548,7 +1778,9 @@
      "published": "2026-12-31T21:09:37Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 12,
+     "rule": "figure_only"
     },
     {
      "id": "r-58e2972a4c",
@@ -1558,7 +1790,9 @@
      "published": "2026-12-31T20:46:16Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-4457a061ff",
@@ -1568,7 +1802,9 @@
      "published": "2026-12-31T20:46:16Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-ee0190d05c",
@@ -1578,7 +1814,9 @@
      "published": "2026-12-31T20:31:36Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 15,
+     "rule": "figure_only"
     },
     {
      "id": "r-33264da831",
@@ -1588,7 +1826,9 @@
      "published": "2026-12-31T20:25:11Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 29,
+     "rule": "district"
     },
     {
      "id": "r-b59de8cef5",
@@ -1598,7 +1838,9 @@
      "published": "2026-12-31T20:13:00Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 12,
+     "rule": "figure_only"
     },
     {
      "id": "r-b381fa48be",
@@ -1608,7 +1850,9 @@
      "published": "2026-12-31T19:50:12Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 30,
+     "rule": "district"
     },
     {
      "id": "r-82bd517028",
@@ -1618,7 +1862,9 @@
      "published": "2026-12-31T19:47:20Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-017330ebff",
@@ -1628,7 +1874,9 @@
      "published": "2026-12-31T19:46:31Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-3be6768a62",
@@ -1638,7 +1886,9 @@
      "published": "2026-12-31T19:00:00Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-80890f1c20",
@@ -1648,7 +1898,9 @@
      "published": "2026-12-31T18:56:06Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 16,
+     "rule": "figure_only"
     },
     {
      "id": "r-4dc4b4c124",
@@ -1658,7 +1910,9 @@
      "published": "2026-12-31T18:49:15Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-1c5e51fffa",
@@ -1668,7 +1922,9 @@
      "published": "2026-12-31T18:40:31Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 9,
+     "rule": "figure_only"
     },
     {
      "id": "r-971afe7a54",
@@ -1678,7 +1934,9 @@
      "published": "2026-12-31T18:19:56Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 17,
+     "rule": "province"
     },
     {
      "id": "r-83d70fec8d",
@@ -1688,7 +1946,9 @@
      "published": "2026-12-31T18:19:37Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-967dbb9538",
@@ -1698,7 +1958,9 @@
      "published": "2026-12-31T18:15:10Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-dda56caf4b",
@@ -1708,7 +1970,9 @@
      "published": "2026-12-31T17:43:41Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-4373e341f9",
@@ -1718,7 +1982,9 @@
      "published": "2026-12-31T17:42:17Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-1dd7198d3c",
@@ -1728,7 +1994,9 @@
      "published": "2026-12-31T17:41:00Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 18,
+     "rule": "province"
     },
     {
      "id": "r-1926e2ab00",
@@ -1738,7 +2006,9 @@
      "published": "2026-12-31T17:18:52Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-821db41c37",
@@ -1748,7 +2018,9 @@
      "published": "2026-12-31T17:11:00Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-dca659df72",
@@ -1758,7 +2030,9 @@
      "published": "2026-12-31T16:55:11Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 24,
+     "rule": "district"
     },
     {
      "id": "r-fe30d69ace",
@@ -1768,7 +2042,9 @@
      "published": "2026-12-31T16:48:42Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 19,
+     "rule": "district"
     },
     {
      "id": "r-d3b689b366",
@@ -1778,7 +2054,9 @@
      "published": "2026-12-31T16:47:45Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-3b4021db49",
@@ -1788,7 +2066,9 @@
      "published": "2026-12-31T16:33:00Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-5ff2ff8222",
@@ -1798,7 +2078,9 @@
      "published": "2026-12-31T16:31:59Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-4b2ad49c24",
@@ -1808,7 +2090,9 @@
      "published": "2026-12-31T16:31:47Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-ed63354e08",
@@ -1818,7 +2102,9 @@
      "published": "2026-12-31T16:30:03Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-47441ff366",
@@ -1828,7 +2114,9 @@
      "published": "2026-12-31T16:22:05Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 20,
+     "rule": "district"
     },
     {
      "id": "r-3c2952ea89",
@@ -1838,7 +2126,9 @@
      "published": "2026-12-31T16:21:27Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 9,
+     "rule": "figure_only"
     },
     {
      "id": "r-fe6fbba2e4",
@@ -1848,7 +2138,9 @@
      "published": "2026-12-31T16:19:22Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 21,
+     "rule": "district"
     },
     {
      "id": "r-6b7104a711",
@@ -1858,7 +2150,9 @@
      "published": "2026-12-31T16:04:13Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 22,
+     "rule": "district"
     },
     {
      "id": "r-33a905cc13",
@@ -1868,7 +2162,9 @@
      "published": "2026-12-31T16:04:00Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-3811e21900",
@@ -1878,7 +2174,9 @@
      "published": "2026-12-31T15:58:06Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 23,
+     "rule": "district"
     },
     {
      "id": "r-429e0674cf",
@@ -1888,7 +2186,9 @@
      "published": "2026-12-31T15:51:16Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 24,
+     "rule": "district"
     },
     {
      "id": "r-50c9718b91",
@@ -1898,7 +2198,9 @@
      "published": "2026-12-31T15:44:29Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 25,
+     "rule": "district"
     },
     {
      "id": "r-dc8f5ef3a8",
@@ -1908,7 +2210,9 @@
      "published": "2026-12-31T15:40:58Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 27,
+     "rule": "district"
     },
     {
      "id": "r-f71079a5df",
@@ -1918,7 +2222,9 @@
      "published": "2026-12-31T15:40:54Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 26,
+     "rule": "district"
     },
     {
      "id": "r-d3c50cda05",
@@ -1928,7 +2234,9 @@
      "published": "2026-12-31T15:33:56Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 27,
+     "rule": "district"
     },
     {
      "id": "r-60823d4b23",
@@ -1938,7 +2246,9 @@
      "published": "2026-12-31T15:31:31Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 24,
+     "rule": "district"
     },
     {
      "id": "r-7906d046b2",
@@ -1948,7 +2258,9 @@
      "published": "2026-12-31T15:08:58Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 24,
+     "rule": "seed"
     },
     {
      "id": "r-867605b96c",
@@ -1958,7 +2270,9 @@
      "published": "2026-12-31T13:09:06Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 9,
+     "rule": "figure_only"
     },
     {
      "id": "r-32547eac75",
@@ -1968,7 +2282,9 @@
      "published": "2026-12-31T09:13:00Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-539d62f204",
@@ -1978,7 +2294,9 @@
      "published": "2026-12-31T07:02:42Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-f31d0ebd3a",
@@ -1988,7 +2306,9 @@
      "published": "2026-12-31T06:24:26Z",
      "toll": 18,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-15c53035bc",
@@ -1998,7 +2318,9 @@
      "published": "2026-12-31T02:50:03Z",
      "toll": 18,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 9,
+     "rule": "figure_only"
     }
    ]
   },
@@ -2085,7 +2407,9 @@
      "published": "2026-12-31T17:49:30Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "district"
     },
     {
      "id": "r-ead5812e02",
@@ -2095,7 +2419,9 @@
      "published": "2026-12-31T17:13:38Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "figure_only"
     },
     {
      "id": "r-33a905cc13",
@@ -2105,7 +2431,9 @@
      "published": "2026-12-31T16:04:00Z",
      "toll": 23,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-27833a2cb6",
@@ -2115,7 +2443,9 @@
      "published": "2026-12-31T08:50:28Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 28,
+     "rule": "district"
     },
     {
      "id": "r-3eb18dbd45",
@@ -2125,7 +2455,9 @@
      "published": "2026-12-31T08:50:04Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "district"
     },
     {
      "id": "r-597871be91",
@@ -2135,7 +2467,9 @@
      "published": "2026-12-31T08:45:10Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 29,
+     "rule": "district"
     },
     {
      "id": "r-670973ce41",
@@ -2145,7 +2479,9 @@
      "published": "2026-12-31T05:15:00Z",
      "toll": 6,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 3,
+     "rule": "district"
     },
     {
      "id": "r-43ad62e4b0",
@@ -2155,7 +2491,9 @@
      "published": "2026-12-30T23:54:56Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 4,
+     "rule": "district"
     },
     {
      "id": "r-7ff02efda8",
@@ -2165,7 +2503,9 @@
      "published": "2026-12-30T23:35:12Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 5,
+     "rule": "district"
     },
     {
      "id": "r-0b6cf9d50c",
@@ -2175,7 +2515,9 @@
      "published": "2026-12-30T23:10:51Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 6,
+     "rule": "district"
     },
     {
      "id": "r-42bb2bd3d6",
@@ -2185,7 +2527,9 @@
      "published": "2026-12-30T21:55:09Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 7,
+     "rule": "province"
     },
     {
      "id": "r-1b76d6a5ae",
@@ -2195,7 +2539,9 @@
      "published": "2026-12-30T18:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 8,
+     "rule": "figure_only"
     },
     {
      "id": "r-df88e13de3",
@@ -2205,7 +2551,9 @@
      "published": "2026-12-30T16:34:06Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 30,
+     "rule": "district"
     },
     {
      "id": "r-ed03e58ff3",
@@ -2215,7 +2563,9 @@
      "published": "2026-12-30T16:26:52Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 9,
+     "rule": "province"
     },
     {
      "id": "r-8751cb8015",
@@ -2225,7 +2575,9 @@
      "published": "2026-12-30T15:55:17Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 10,
+     "rule": "district"
     },
     {
      "id": "r-055add9e99",
@@ -2235,7 +2587,9 @@
      "published": "2026-12-30T15:39:57Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 11,
+     "rule": "figure_only"
     },
     {
      "id": "r-b70748b46d",
@@ -2245,7 +2599,9 @@
      "published": "2026-12-30T14:33:03Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 12,
+     "rule": "district"
     },
     {
      "id": "r-b08875454c",
@@ -2255,7 +2611,9 @@
      "published": "2026-12-30T13:48:58Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 31,
+     "rule": "district"
     },
     {
      "id": "r-9fa4533b7e",
@@ -2265,7 +2623,9 @@
      "published": "2026-12-30T13:43:27Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 13,
+     "rule": "district"
     },
     {
      "id": "r-2983e12da4",
@@ -2275,7 +2635,9 @@
      "published": "2026-12-30T13:37:53Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 14,
+     "rule": "province"
     },
     {
      "id": "r-eee0a750e7",
@@ -2285,7 +2647,9 @@
      "published": "2026-12-30T13:34:10Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 32,
+     "rule": "district"
     },
     {
      "id": "r-67c0692fc2",
@@ -2295,7 +2659,9 @@
      "published": "2026-12-30T13:17:58Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 15,
+     "rule": "district"
     },
     {
      "id": "r-dbe2c20e59",
@@ -2305,7 +2671,9 @@
      "published": "2026-12-30T13:14:47Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 16,
+     "rule": "province"
     },
     {
      "id": "r-92fa1edb7c",
@@ -2315,7 +2683,9 @@
      "published": "2026-12-30T13:13:43Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 17,
+     "rule": "district"
     },
     {
      "id": "r-79b8b0e8d0",
@@ -2325,7 +2695,9 @@
      "published": "2026-12-30T12:56:41Z",
      "toll": 5,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-2623b5148f",
@@ -2335,7 +2707,9 @@
      "published": "2026-12-30T12:56:32Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 18,
+     "rule": "district"
     },
     {
      "id": "r-3721a150f0",
@@ -2345,7 +2719,9 @@
      "published": "2026-12-30T12:54:32Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 33,
+     "rule": "district"
     },
     {
      "id": "r-b3160ea6b3",
@@ -2355,7 +2731,9 @@
      "published": "2026-12-30T12:42:05Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 19,
+     "rule": "district"
     },
     {
      "id": "r-953191f174",
@@ -2365,7 +2743,9 @@
      "published": "2026-12-30T12:34:08Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 20,
+     "rule": "province"
     },
     {
      "id": "r-182fd48c65",
@@ -2375,7 +2755,9 @@
      "published": "2026-12-30T12:33:43Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 21,
+     "rule": "district"
     },
     {
      "id": "r-8850d1a4b4",
@@ -2385,7 +2767,9 @@
      "published": "2026-12-30T12:22:28Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 22,
+     "rule": "district"
     },
     {
      "id": "r-9fa90ff856",
@@ -2395,7 +2779,9 @@
      "published": "2026-12-30T12:15:11Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 23,
+     "rule": "province"
     },
     {
      "id": "r-b48694af16",
@@ -2405,7 +2791,9 @@
      "published": "2026-12-30T12:06:33Z",
      "toll": 5,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-74aef55a0a",
@@ -2415,7 +2803,9 @@
      "published": "2026-12-30T12:05:38Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 34,
+     "rule": "district"
     },
     {
      "id": "r-9125efa42f",
@@ -2425,7 +2815,9 @@
      "published": "2026-12-30T12:02:51Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 24,
+     "rule": "district"
     },
     {
      "id": "r-80c851cc8c",
@@ -2435,7 +2827,9 @@
      "published": "2026-12-30T12:02:51Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 35,
+     "rule": "district"
     },
     {
      "id": "r-c6d27daf5b",
@@ -2445,7 +2839,9 @@
      "published": "2026-12-30T12:02:23Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 25,
+     "rule": "district"
     },
     {
      "id": "r-87023318d6",
@@ -2455,7 +2851,9 @@
      "published": "2026-12-30T11:52:52Z",
      "toll": 5,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-5989558e9b",
@@ -2465,7 +2863,9 @@
      "published": "2026-12-30T11:51:23Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 26,
+     "rule": "district"
     },
     {
      "id": "r-5db6d1b2ff",
@@ -2475,7 +2875,9 @@
      "published": "2026-12-30T11:42:02Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 36,
+     "rule": "district"
     },
     {
      "id": "r-dad195881d",
@@ -2485,7 +2887,9 @@
      "published": "2026-12-30T11:39:00Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 27,
+     "rule": "seed"
     },
     {
      "id": "r-d5afbcbcb5",
@@ -2495,7 +2899,9 @@
      "published": "2026-12-29T21:16:42Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 37,
+     "rule": "province"
     }
    ]
   },
@@ -2542,7 +2948,9 @@
      "published": "2026-12-30T12:17:12Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "province"
     },
     {
      "id": "r-88a43136c2",
@@ -2552,7 +2960,9 @@
      "published": "2026-12-30T10:06:06Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "seed"
     }
    ]
   },
@@ -2600,7 +3010,9 @@
      "published": "2026-12-29T17:05:45Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "province"
     },
     {
      "id": "r-22fd7edf6f",
@@ -2610,7 +3022,9 @@
      "published": "2026-12-29T14:52:48Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 1,
+     "rule": "province"
     },
     {
      "id": "r-9676fd5f8e",
@@ -2620,7 +3034,9 @@
      "published": "2026-12-29T13:41:51Z",
      "toll": 5,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "seed"
     }
    ]
   },
@@ -2668,7 +3084,9 @@
      "published": "2026-12-29T04:06:41Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "district"
     },
     {
      "id": "r-9e3f8fd0a6",
@@ -2678,7 +3096,9 @@
      "published": "2026-12-29T00:12:12Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "district"
     },
     {
      "id": "r-b2775ae49e",
@@ -2688,7 +3108,9 @@
      "published": "2026-12-28T13:05:42Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "district"
     },
     {
      "id": "r-17e625936b",
@@ -2698,7 +3120,9 @@
      "published": "2026-12-28T08:48:26Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 3,
+     "rule": "seed"
     }
    ]
   },
@@ -2746,7 +3170,9 @@
      "published": "2026-12-27T23:41:58Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "seed"
     }
    ]
   },
@@ -2793,7 +3219,9 @@
      "published": "2026-12-26T18:19:18Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "seed"
     },
     {
      "id": "r-70efb0f0a4",
@@ -2803,7 +3231,9 @@
      "published": "2026-12-26T08:49:41Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "province"
     }
    ]
   },
@@ -2851,7 +3281,9 @@
      "published": "2026-12-23T03:11:37Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "seed"
     }
    ]
   },
@@ -2899,7 +3331,9 @@
      "published": "2026-12-19T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "province"
     },
     {
      "id": "r-f237499a7b",
@@ -2909,7 +3343,9 @@
      "published": "2026-12-18T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "seed"
     },
     {
      "id": "r-d91171f901",
@@ -2919,7 +3355,9 @@
      "published": "2026-12-17T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "province"
     }
    ]
   },
@@ -3018,7 +3456,9 @@
      "published": "2026-12-17T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "district"
     },
     {
      "id": "r-9bfdb8a407",
@@ -3028,7 +3468,9 @@
      "published": "2026-12-17T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "district"
     },
     {
      "id": "r-4a4e3246d9",
@@ -3038,7 +3480,9 @@
      "published": "2026-12-17T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 2,
+     "rule": "figure_only"
     },
     {
      "id": "r-ed77076d5c",
@@ -3048,7 +3492,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 3,
+     "rule": "province"
     },
     {
      "id": "r-eaaca12eb2",
@@ -3058,7 +3504,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 4,
+     "rule": "figure_only"
     },
     {
      "id": "r-ea5f15f7ba",
@@ -3068,7 +3516,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 4,
+     "rule": "figure_only"
     },
     {
      "id": "r-ea03f9845a",
@@ -3078,7 +3528,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 5,
+     "rule": "figure_only"
     },
     {
      "id": "r-e3c8281ad1",
@@ -3088,7 +3540,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 6,
+     "rule": "district"
     },
     {
      "id": "r-d69b3d6861",
@@ -3098,7 +3552,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 7,
+     "rule": "district"
     },
     {
      "id": "r-d0b86d844b",
@@ -3108,7 +3564,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 8,
+     "rule": "province"
     },
     {
      "id": "r-bb305bb572",
@@ -3118,7 +3576,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 4,
+     "rule": "figure_only"
     },
     {
      "id": "r-af1085f6cc",
@@ -3128,7 +3588,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 9,
+     "rule": "province"
     },
     {
      "id": "r-8d5c16c745",
@@ -3138,7 +3600,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 25,
+     "rule": "district"
     },
     {
      "id": "r-83955842e0",
@@ -3148,7 +3612,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 10,
+     "rule": "figure_only"
     },
     {
      "id": "r-75bb9f260c",
@@ -3158,7 +3624,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 20,
+     "rule": "district"
     },
     {
      "id": "r-6d775003bf",
@@ -3168,7 +3636,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 7,
+     "rule": "district"
     },
     {
      "id": "r-42573afdd0",
@@ -3178,7 +3648,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 11,
+     "rule": "province"
     },
     {
      "id": "r-371f450360",
@@ -3188,7 +3660,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 12,
+     "rule": "figure_only"
     },
     {
      "id": "r-234127b542",
@@ -3198,7 +3672,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 13,
+     "rule": "district"
     },
     {
      "id": "r-22bf04ee50",
@@ -3208,7 +3684,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 14,
+     "rule": "province"
     },
     {
      "id": "r-00da400285",
@@ -3218,7 +3696,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 15,
+     "rule": "province"
     },
     {
      "id": "r-986fe2838b",
@@ -3228,7 +3708,9 @@
      "published": "2026-12-16T07:16:35Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 16,
+     "rule": "province"
     },
     {
      "id": "r-5ce3bde62e",
@@ -3238,7 +3720,9 @@
      "published": "2026-12-16T06:27:48Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 4,
+     "rule": "figure_only"
     },
     {
      "id": "r-223fd83205",
@@ -3248,7 +3732,9 @@
      "published": "2026-12-16T06:12:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 17,
+     "rule": "district"
     },
     {
      "id": "r-92e56eeca3",
@@ -3258,7 +3744,9 @@
      "published": "2026-12-16T06:06:44Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 18,
+     "rule": "district"
     },
     {
      "id": "r-0cfe6e2abd",
@@ -3268,7 +3756,9 @@
      "published": "2026-12-16T02:51:06Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 19,
+     "rule": "province"
     },
     {
      "id": "r-62e86e09fb",
@@ -3278,7 +3768,9 @@
      "published": "2026-12-15T18:31:35Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 20,
+     "rule": "district"
     },
     {
      "id": "r-ebd438a566",
@@ -3288,7 +3780,9 @@
      "published": "2026-12-15T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 4,
+     "rule": "figure_only"
     },
     {
      "id": "r-c48468cbaa",
@@ -3298,7 +3792,9 @@
      "published": "2026-12-15T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "figure_only"
     },
     {
      "id": "r-b50e6cf306",
@@ -3308,7 +3804,9 @@
      "published": "2026-12-15T08:00:00Z",
      "toll": 6,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 21,
+     "rule": "district"
     },
     {
      "id": "r-af29a29738",
@@ -3318,7 +3816,9 @@
      "published": "2026-12-15T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 26,
+     "rule": "district"
     },
     {
      "id": "r-ad7e5abc2f",
@@ -3328,7 +3828,9 @@
      "published": "2026-12-15T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 4,
+     "rule": "figure_only"
     },
     {
      "id": "r-a5929f27cd",
@@ -3338,7 +3840,9 @@
      "published": "2026-12-15T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 22,
+     "rule": "district"
     },
     {
      "id": "r-a1216a0ee1",
@@ -3348,7 +3852,9 @@
      "published": "2026-12-15T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 23,
+     "rule": "district"
     },
     {
      "id": "r-955e315d07",
@@ -3358,7 +3864,9 @@
      "published": "2026-12-15T08:00:00Z",
      "toll": 6,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 24,
+     "rule": "seed"
     },
     {
      "id": "r-890d09f968",
@@ -3368,7 +3876,9 @@
      "published": "2026-12-15T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 2,
+     "rule": "figure_only"
     },
     {
      "id": "r-1c7219cdab",
@@ -3378,7 +3888,9 @@
      "published": "2026-12-15T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 12,
+     "rule": "figure_only"
     }
    ]
   },
@@ -3426,7 +3938,9 @@
      "published": "2026-12-14T23:47:40Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "seed"
     }
    ]
   },
@@ -3473,7 +3987,9 @@
      "published": "2026-12-16T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "district"
     },
     {
      "id": "r-2fc638d302",
@@ -3483,7 +3999,9 @@
      "published": "2026-12-15T13:33:16Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "seed"
     }
    ]
   },
@@ -3537,7 +4055,9 @@
      "published": "2026-12-14T08:00:00Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "province"
     },
     {
      "id": "r-29912dcf6f",
@@ -3547,7 +4067,9 @@
      "published": "2026-12-14T08:00:00Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "district"
     },
     {
      "id": "r-ba43638b1e",
@@ -3557,7 +4079,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "figure_only"
     },
     {
      "id": "r-8221d56adc",
@@ -3567,7 +4091,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 3,
+     "rule": "district"
     },
     {
      "id": "r-82074d5e5f",
@@ -3577,7 +4103,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 4,
+     "rule": "figure_only"
     },
     {
      "id": "r-7b9dfb9bd4",
@@ -3587,7 +4115,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 5,
+     "rule": "district"
     },
     {
      "id": "r-4e45504e43",
@@ -3597,7 +4127,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 6,
+     "rule": "district"
     },
     {
      "id": "r-4c7a13a84a",
@@ -3607,7 +4139,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 7,
+     "rule": "seed"
     },
     {
      "id": "r-2d5e13f516",
@@ -3617,7 +4151,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 8,
+     "rule": "province"
     }
    ]
   },
@@ -3671,7 +4207,9 @@
      "published": "2026-12-14T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "district"
     },
     {
      "id": "r-8c3d11bd00",
@@ -3681,7 +4219,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "district"
     },
     {
      "id": "r-85d50d6879",
@@ -3691,7 +4231,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "district"
     },
     {
      "id": "r-7b7245f573",
@@ -3701,7 +4243,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 3,
+     "rule": "district"
     },
     {
      "id": "r-06e0b178f4",
@@ -3711,7 +4255,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 4,
+     "rule": "province"
     },
     {
      "id": "r-6bf3aa8ade",
@@ -3721,7 +4267,9 @@
      "published": "2026-12-12T09:58:16Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 5,
+     "rule": "district"
     },
     {
      "id": "r-a321757e7b",
@@ -3731,7 +4279,9 @@
      "published": "2026-12-12T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 6,
+     "rule": "district"
     },
     {
      "id": "r-886ba82719",
@@ -3741,7 +4291,9 @@
      "published": "2026-12-12T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 9,
+     "rule": "district"
     },
     {
      "id": "r-65a43d6025",
@@ -3751,7 +4303,9 @@
      "published": "2026-12-12T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 7,
+     "rule": "district"
     },
     {
      "id": "r-4ddf745e6b",
@@ -3761,7 +4315,9 @@
      "published": "2026-12-12T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 10,
+     "rule": "district"
     },
     {
      "id": "r-0284fa616d",
@@ -3771,7 +4327,9 @@
      "published": "2026-12-12T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 8,
+     "rule": "seed"
     }
    ]
   },
@@ -3823,7 +4381,9 @@
      "published": "2026-12-14T08:00:00Z",
      "toll": 8,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "province"
     },
     {
      "id": "r-ffa10cc37f",
@@ -3833,7 +4393,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 8,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "figure_only"
     },
     {
      "id": "r-fd73808ce2",
@@ -3843,7 +4405,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 8,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "province"
     },
     {
      "id": "r-da95e4ed54",
@@ -3853,7 +4417,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 8,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 3,
+     "rule": "province"
     },
     {
      "id": "r-c61f3d2325",
@@ -3863,7 +4429,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 8,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 4,
+     "rule": "province"
     },
     {
      "id": "r-31c7748613",
@@ -3873,7 +4441,9 @@
      "published": "2026-12-13T08:00:00Z",
      "toll": 8,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 5,
+     "rule": "province"
     },
     {
      "id": "r-e40fb90b0f",
@@ -3883,7 +4453,9 @@
      "published": "2026-12-12T08:00:00Z",
      "toll": 8,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 6,
+     "rule": "seed"
     }
    ]
   },
@@ -3931,7 +4503,9 @@
      "published": "2026-12-12T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "seed"
     }
    ]
   },
@@ -3979,7 +4553,9 @@
      "published": "2026-12-11T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "seed"
     }
    ]
   },
@@ -4030,7 +4606,9 @@
      "published": "2026-12-10T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "district"
     },
     {
      "id": "r-ad5aed849f",
@@ -4040,7 +4618,9 @@
      "published": "2026-12-10T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "province"
     },
     {
      "id": "r-acb97e7130",
@@ -4050,7 +4630,9 @@
      "published": "2026-12-10T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "district"
     },
     {
      "id": "r-9ac98a4a23",
@@ -4060,7 +4642,9 @@
      "published": "2026-12-10T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 3,
+     "rule": "district"
     },
     {
      "id": "r-49117ceba4",
@@ -4070,7 +4654,9 @@
      "published": "2026-12-10T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 4,
+     "rule": "district"
     },
     {
      "id": "r-12d7fd2064",
@@ -4080,7 +4666,9 @@
      "published": "2026-12-10T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 5,
+     "rule": "seed"
     }
    ]
   },
@@ -4156,7 +4744,9 @@
      "published": "2026-12-09T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 0,
+     "rule": "province"
     },
     {
      "id": "r-ae8f9ee3e0",
@@ -4166,7 +4756,9 @@
      "published": "2026-12-09T07:34:42Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "district"
     },
     {
      "id": "r-72c84689dd",
@@ -4176,7 +4768,9 @@
      "published": "2026-12-08T21:13:43Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 2,
+     "rule": "district"
     },
     {
      "id": "r-32fcc4d4ae",
@@ -4186,7 +4780,9 @@
      "published": "2026-12-08T12:39:32Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 0,
+     "rule": "district"
     },
     {
      "id": "r-ebe6444823",
@@ -4196,7 +4792,9 @@
      "published": "2026-12-08T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 3,
+     "rule": "district"
     },
     {
      "id": "r-e32d5560b3",
@@ -4206,7 +4804,9 @@
      "published": "2026-12-08T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 4,
+     "rule": "figure_only"
     },
     {
      "id": "r-d9c0d870e8",
@@ -4216,7 +4816,9 @@
      "published": "2026-12-08T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 0,
+     "rule": "district"
     },
     {
      "id": "r-6f7987f082",
@@ -4226,7 +4828,9 @@
      "published": "2026-12-08T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 0,
+     "rule": "district"
     },
     {
      "id": "r-6570a5c069",
@@ -4236,7 +4840,9 @@
      "published": "2026-12-08T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 5,
+     "rule": "district"
     },
     {
      "id": "r-513c0b17cd",
@@ -4246,7 +4852,9 @@
      "published": "2026-12-08T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 6,
+     "rule": "figure_only"
     },
     {
      "id": "r-50b19623a5",
@@ -4256,7 +4864,9 @@
      "published": "2026-12-08T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 0,
+     "rule": "district"
     },
     {
      "id": "r-4f74354bd3",
@@ -4266,7 +4876,9 @@
      "published": "2026-12-08T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 7,
+     "rule": "district"
     },
     {
      "id": "r-1e0e067ac4",
@@ -4276,7 +4888,9 @@
      "published": "2026-12-08T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "district"
     },
     {
      "id": "r-12074ea7a7",
@@ -4286,7 +4900,9 @@
      "published": "2026-12-08T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": true
+     "syndicated": true,
+     "group": 0,
+     "rule": "district"
     },
     {
      "id": "r-07cb91de21",
@@ -4296,7 +4912,9 @@
      "published": "2026-12-08T08:00:00Z",
      "toll": 4,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "district"
     },
     {
      "id": "r-cdae7c75e5",
@@ -4306,7 +4924,9 @@
      "published": "2026-12-07T08:00:00Z",
      "toll": 3,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 8,
+     "rule": "seed"
     }
    ]
   },
@@ -4354,7 +4974,9 @@
      "published": "2026-12-06T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "figure_only"
     },
     {
      "id": "r-33d69df6a8",
@@ -4364,7 +4986,9 @@
      "published": "2026-12-05T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "district"
     },
     {
      "id": "r-019e5f5e32",
@@ -4374,7 +4998,9 @@
      "published": "2026-12-05T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "seed"
     }
    ]
   },
@@ -4424,7 +5050,9 @@
      "published": "2026-12-03T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "province"
     },
     {
      "id": "r-13c9db6e20",
@@ -4434,7 +5062,9 @@
      "published": "2026-12-03T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "district"
     },
     {
      "id": "r-6b6254cafe",
@@ -4444,7 +5074,9 @@
      "published": "2026-12-02T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "district"
     },
     {
      "id": "r-401170422f",
@@ -4454,7 +5086,9 @@
      "published": "2026-12-02T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 3,
+     "rule": "district"
     },
     {
      "id": "r-2abd6b57d5",
@@ -4464,7 +5098,9 @@
      "published": "2026-12-02T08:00:00Z",
      "toll": 1,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 4,
+     "rule": "seed"
     }
    ]
   },
@@ -4518,7 +5154,9 @@
      "published": "2026-12-03T09:57:29Z",
      "toll": 6,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "figure_only"
     },
     {
      "id": "r-281bff4962",
@@ -4528,7 +5166,9 @@
      "published": "2026-12-02T09:35:03Z",
      "toll": 6,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "district"
     },
     {
      "id": "r-d2fe5444a0",
@@ -4538,7 +5178,9 @@
      "published": "2026-12-02T08:00:00Z",
      "toll": 8,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-c42567aa6a",
@@ -4548,7 +5190,9 @@
      "published": "2026-12-02T08:00:00Z",
      "toll": 6,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 2,
+     "rule": "province"
     },
     {
      "id": "r-a9e783d5b5",
@@ -4558,7 +5202,9 @@
      "published": "2026-12-02T08:00:00Z",
      "toll": 6,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 3,
+     "rule": "province"
     },
     {
      "id": "r-8c5c04770d",
@@ -4568,7 +5214,9 @@
      "published": "2026-12-02T08:00:00Z",
      "toll": 6,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 4,
+     "rule": "province"
     },
     {
      "id": "r-7d785b661e",
@@ -4578,7 +5226,9 @@
      "published": "2026-12-02T08:00:00Z",
      "toll": 6,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 5,
+     "rule": "province"
     },
     {
      "id": "r-52b74518d8",
@@ -4588,7 +5238,9 @@
      "published": "2026-12-02T08:00:00Z",
      "toll": 6,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 6,
+     "rule": "province"
     },
     {
      "id": "r-0fd034adca",
@@ -4598,7 +5250,9 @@
      "published": "2026-12-02T08:00:00Z",
      "toll": 6,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 7,
+     "rule": "seed"
     },
     {
      "id": "r-30e458d126",
@@ -4608,7 +5262,9 @@
      "published": "2026-12-01T08:00:00Z",
      "toll": 6,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 8,
+     "rule": "province"
     }
    ]
   },
@@ -4655,7 +5311,9 @@
      "published": "2026-12-02T08:00:00Z",
      "toll": 8,
      "kind": "rollup",
-     "syndicated": false
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-c0b05e32aa",
@@ -4665,7 +5323,9 @@
      "published": "2026-12-01T08:00:00Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 0,
+     "rule": "seed"
     },
     {
      "id": "r-80c2bdac46",
@@ -4675,7 +5335,9 @@
      "published": "2026-12-01T08:00:00Z",
      "toll": 2,
      "kind": "incident",
-     "syndicated": false
+     "syndicated": false,
+     "group": 1,
+     "rule": "figure_only"
     }
    ]
   }

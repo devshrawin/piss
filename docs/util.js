@@ -1,0 +1,99 @@
+export const STALE_HOURS = 26;
+export const BRANCHES = { military: 'Military', paramilitary: 'Paramilitary', police: 'Police', unspecified: 'Unspecified' };
+export const STATUSES = { confirmed: 'Confirmed', pending: 'Pending', excluded: 'Excluded' };
+export const FLAGS = { disputed: 'Disputed', single_source: 'Single report', manual: 'Manually corrected' };
+
+export const $ = (sel) => document.querySelector(sel);
+export const state = { data: null, repo: 'devshrawin/piss', day: '', range: 90, limit: 50 };
+
+// All remote values reach the page through textContent / text nodes only.
+export function el(tag, props, ...children) {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(props || {})) {
+    if (value === null || value === undefined || value === false) continue;
+    if (key === 'text') node.textContent = value;
+    else if (key === 'class') node.className = value;
+    else if (key.startsWith('on')) node.addEventListener(key.slice(2), value);
+    else node.setAttribute(key, value === true ? '' : value);
+  }
+  node.append(...children.flat(Infinity).filter((c) => c !== null && c !== undefined && c !== false));
+  return node;
+}
+export function svg(tag, attrs, text) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [key, value] of Object.entries(attrs || {})) node.setAttribute(key, value);
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+export const list = (v) => (Array.isArray(v) ? v : []);
+export const str = (v) => (v === null || v === undefined ? '' : String(v));
+export const num = (v) => (Number.isFinite(Number(v)) ? Number(v) : 0);
+export const has = (v) => v !== null && v !== undefined && v !== '';
+export const fmt = (v) => num(v).toLocaleString('en-GB');
+export const words = (v) => str(v).replace(/_/g, ' ');
+export const label = (map, key) => (Object.hasOwn(map, key) ? map[key] : words(key));
+export const plural = (n, word, many) => `${fmt(n)} ${num(n) === 1 ? word : many || word + 's'}`;
+export const plain = (text) => str(text).replace(/\broll[- ]?up(s?)\b/gi, 'combined total$1');
+export const place = (i) => [i.district, i.province].filter(Boolean).join(', ') || 'Location not stated';
+
+export function safeUrl(value) {
+  try {
+    const url = new URL(str(value));
+    return url.protocol === 'http:' || url.protocol === 'https:' ? url.href : null;
+  } catch { return null; }
+}
+export function extLink(url, text) {
+  const href = safeUrl(url);
+  return href ? el('a', { href, rel: 'noopener noreferrer', text }) : el('span', { text: `${text} (no valid link)` });
+}
+export const hashLink = (id, text, cls) => el('a', {
+  href: `#${encodeURIComponent(str(id))}`, class: cls, text,
+  // a repeated click on the current hash fires no hashchange
+  onclick: () => { if (location.hash === `#${encodeURIComponent(str(id))}`) setTimeout(() => window.dispatchEvent(new HashChangeEvent('hashchange'))); },
+});
+
+const dateFormat = (options) => new Intl.DateTimeFormat('en-GB', options);
+export function formatDate(iso, short) {
+  const date = new Date(`${str(iso).slice(0, 10)}T00:00:00Z`);
+  if (Number.isNaN(date.getTime())) return str(iso) || 'unknown date';
+  return dateFormat({ day: 'numeric', month: 'short', year: short ? undefined : 'numeric', timeZone: 'UTC' }).format(date);
+}
+export function formatTime(iso) {
+  const date = new Date(str(iso));
+  if (!iso || Number.isNaN(date.getTime())) return 'unknown';
+  return dateFormat({ day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Karachi' }).format(date) + ' PKT';
+}
+export function ago(iso) {
+  const hours = (Date.now() - Date.parse(iso)) / 3600000;
+  if (Number.isNaN(hours)) return '';
+  if (hours < 1) return 'less than an hour ago';
+  return hours < 48 ? `${plural(Math.floor(hours), 'hour')} ago` : `${plural(Math.floor(hours / 24), 'day')} ago`;
+}
+
+export function table(headings, rows) {
+  return el('table', {},
+    el('thead', {}, el('tr', {}, headings.map((h) => el('th', { scope: 'col', text: h })))),
+    el('tbody', {}, rows.map((cells) => el('tr', {}, cells.map((c) => el('td', {}, c))))));
+}
+
+export function issueUrl(incident) {
+  const url = new URL(`https://github.com/${state.repo}/issues/new`);
+  url.searchParams.set('title', `Data error: ${str(incident.id)}`);
+  url.searchParams.set('body', [
+    `Incident: ${str(incident.id)}`,
+    `Date: ${str(incident.date)}`,
+    `Location: ${place(incident)}`,
+    `Current figure: ${num(incident.toll)} (${str(incident.status)})`,
+    '', 'What is wrong:', '', 'Source link(s):', ''].join('\n'));
+  return url.href;
+}
+
+export function showTip(x, y, value, caption) {
+  const tip = $('#tip');
+  tip.replaceChildren(el('strong', { text: value }), el('span', { text: caption }));
+  tip.hidden = false;
+  const width = tip.offsetWidth;
+  tip.style.left = `${Math.max(4, Math.min(x + 12, document.documentElement.clientWidth - width - 4))}px`;
+  tip.style.top = `${Math.max(4, y - tip.offsetHeight - 12)}px`;
+}
+export const hideTip = () => { $('#tip').hidden = true; };

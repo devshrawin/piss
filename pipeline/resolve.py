@@ -74,8 +74,29 @@ def decide(reports):
                         for n, f in sorted(figures.items(), reverse=True)]}
 
 
+def _groups(reports, shown):
+    """Report id -> cluster number, numbered in display order; combined totals and figure-less reports have none.
+
+    The first `independent_sources` numbers are the clusters of _sources(). Reports outside them (a publisher's
+    superseded figures, funeral stories) join a cluster with the same figure and a near-identical headline, or
+    else get a later number of their own."""
+    place = {r["id"]: n for n, r in enumerate(shown)}
+    clusters = sorted(_sources(reports), key=lambda c: min(place[r["id"]] for r in c))
+    groups = {r["id"]: n for n, c in enumerate(clusters) for r in c}
+    heads = [c[0] for c in clusters]
+    for r in shown:
+        if r["id"] in groups or not r.get("toll") or r["kind"] == "rollup":
+            continue
+        n = next((n for n, h in enumerate(heads)
+                  if h["toll"] == r["toll"] and _similar(h["title"], r["title"])), len(heads))
+        if n == len(heads):
+            heads.append(r)
+        groups[r["id"]] = n
+    return groups
+
+
 class Incident:
-    def __init__(self, seed, ids):
+    def __init__(self, seed, ids, rule="seed"):
         stamp = seed["date"].replace("-", "")
         h = digest(seed["id"], 40)
         n = 4
@@ -83,10 +104,11 @@ class Incident:
             n += 1
         self.id = f"inc-{stamp}-{h[:n]}"
         self.reports = []
-        self.add(seed)
+        self.add(seed, rule)
 
-    def add(self, r):
-        self.reports.append(r)
+    def add(self, r, rule):
+        """`rule` records the branch that attached the report to this incident."""
+        self.reports.append({**r, "rule": rule})
         core = [x for x in self.reports if x["kind"] != "rollup" and not x.get("funeral")] or self.reports
         stated = Counter(x["date"] for x in core if x["date_basis"] == "stated")
         if stated:
@@ -162,7 +184,7 @@ def _near_enough(r, inc):
 
 
 def match(r, incidents):
-    """('add', incident) | ('new', None) | ('review', why) | ('rollup', [incidents])."""
+    """('add', incident, rule) | ('new', None) | ('review', why) | ('rollup', [incidents])."""
     incidents = [i for i in incidents if _compatible(r, i) and _in_time(r, i)]
     toll = r["toll"]
     if r.get("district"):
@@ -178,7 +200,7 @@ def match(r, incidents):
             same.append(i)
         if same:
             best = _closest(r, same)
-            return ("add", best) if best else ("review", "matches more than one incident in this district")
+            return ("add", best, "district") if best else ("review", "matches more than one incident in this district")
     if r.get("province"):
         # the province is known on both sides but the district is missing on at least one
         placed = [i for i in incidents if i.province == r["province"] and not (r.get("district") and i.district)]
@@ -186,11 +208,12 @@ def match(r, incidents):
         equal = [i for i in placed if toll in i.figures and _near_enough(r, i)]
         if equal:
             best = _closest(r, equal)
-            return ("add", best) if best else ("review", "matches more than one incident in this province")
+            return (("add", best, "province") if best
+                    else ("review", "matches more than one incident in this province"))
         if not r.get("district") and _sum_matches(toll, near):
             return ("rollup", near)
         if len(near) == 1 and toll <= max(near[0].figures, default=0):
-            return ("add", near[0])
+            return ("add", near[0], "province")
         if not r.get("district") and any(
                 not i.district and 0 < toll - max(i.figures, default=0) <= max(1, max(i.figures, default=0) // 4)
                 for i in near):
@@ -203,7 +226,7 @@ def match(r, incidents):
     near = [i for i in incidents if _days(r["date"], i.date) <= 1]
     equal = [i for i in incidents if toll in i.figures and _near_enough(r, i)]
     if len(equal) == 1:
-        return ("add", equal[0])
+        return ("add", equal[0], "figure_only")
     if not equal and _sum_matches(toll, near):
         return ("rollup", near)
     return ("review", "no location, and the figure does not single out one incident")
@@ -223,8 +246,8 @@ def resolve(reports, overrides=()):
         review.append({"type": kind, "report_id": r["id"], "incident_id": incident_id, "title": r["title"],
                        "publisher": r["publisher"], "url": r["url"], "published": r["published"], "why": why})
 
-    def seed(r):
-        inc = Incident(r, incidents)
+    def seed(r, rule="seed"):
+        inc = Incident(r, incidents, rule)
         incidents[inc.id] = inc
 
     live = [r for r in reports if r["id"] not in rejected and r.get("kind") not in (None, "none")
@@ -233,11 +256,11 @@ def resolve(reports, overrides=()):
     live.sort(key=lambda r: (r["first_seen"], bool(r.get("funeral")), _tier(r), r["published"], r["id"]))
     rollups, waiting, forced = [], [], []
 
-    def place(r):
+    def place(r, held=False):
         """Attach a report to an incident or start one. False if it has to wait for more information."""
-        action, arg = match(r, list(incidents.values()))
+        action, arg, *rule = match(r, list(incidents.values()))
         if action == "add":
-            arg.add(r)
+            arg.add(r, "late_match" if held else rule[0])
         elif action == "rollup":
             rollups.append(r)
         elif action == "new" and not r.get("funeral"):
@@ -257,7 +280,7 @@ def resolve(reports, overrides=()):
         for r in batch:
             if r["id"] in assigned:
                 if assigned[r["id"]]["value"] == "new" and r.get("toll"):
-                    seed(r)
+                    seed(r, "manual")
                 else:
                     forced.append(r)
             elif r["kind"] in ("claim", "ambiguous"):
@@ -268,17 +291,17 @@ def resolve(reports, overrides=()):
             elif r["kind"] == "incident" and not place(r):
                 waiting.append(r)
         # reports that could not be placed when first seen may fit now
-        waiting = [r for r in waiting if not place(r)]
+        waiting = [r for r in waiting if not place(r, held=True)]
 
     for r in forced:
         target = incidents.get(assigned[r["id"]]["value"])
         if target:
-            target.add(r)
+            target.add(r, "manual")
         else:
             problems.append((assigned[r["id"]], "unknown target incident"))
             flag(r, "unmatched", "assigned to an incident that does not exist")
     for r in waiting:
-        action, arg = match(r, list(incidents.values()))
+        action, arg, *_ = match(r, list(incidents.values()))
         flag(r, "unmatched", "funeral coverage with no matching incident" if r.get("funeral")
              else arg if action == "review" else "no matching incident")
     for r in rollups:
@@ -294,7 +317,7 @@ def resolve(reports, overrides=()):
         parts = parts or [i for i in near if i.district and i.district == r.get("district") and i.toll == r["toll"]]
         if parts:
             for i in parts:
-                i.add({**r, "kind": "rollup"})
+                i.add({**r, "kind": "rollup"}, "combined_total")
         else:
             flag(r, "unmatched", "combined figure that does not add up to the listed incidents")
 
@@ -305,7 +328,7 @@ def resolve(reports, overrides=()):
                 problems.append((o, "unknown incident id"))
                 continue
             for r in source.reports:
-                target.add(r)
+                target.add(r, "manual")
             del incidents[source.id]
 
     result = {i.id: _finish(i) for i in incidents.values()}
@@ -381,11 +404,13 @@ def _finish(inc):
     first = {c[0]["id"] for c in clusters}
     copies = {r["id"] for r in inc.reports
               if r["id"] not in first and any(_similar(r["title"], c[0]["title"]) for c in clusters)}
+    shown = sorted(inc.reports, key=lambda r: (r["published"], r["id"]), reverse=True)
+    groups = _groups(inc.reports, shown)
     return {"id": inc.id, "date": inc.date, "date_basis": inc.date_basis, "district": inc.district,
             "province": inc.province,
             "branch": _label(r["branch"] for r in counted or inc.reports if r["kind"] != "rollup"),
             **d, "flags": flags, "history": history, "overrides": [],
             "reports": [{"id": r["id"], "title": r["title"], "publisher": r["publisher"], "url": r["url"],
                          "published": r["published"], "toll": r.get("toll"), "kind": r["kind"],
-                         "syndicated": r["id"] in copies}
-                        for r in sorted(inc.reports, key=lambda r: (r["published"], r["id"]), reverse=True)]}
+                         "syndicated": r["id"] in copies, "group": groups.get(r["id"]), "rule": r["rule"]}
+                        for r in shown]}

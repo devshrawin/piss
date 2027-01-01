@@ -254,3 +254,42 @@ def test_runs_have_the_same_key_order_after_sweep_and_rebuild():
     now = datetime(2026, 12, 20, tzinfo=timezone.utc)
     swept, rebuilt = (build.build([], [], [r], now) for r in (run, stored))
     assert json.dumps(swept) == json.dumps(rebuilt)
+
+
+def rules(found):
+    return {r["id"]: r["rule"] for i in found for r in i["reports"]}
+
+
+def test_each_report_records_the_branch_that_attached_it():
+    reports = [report(1, 3), report(2, 3, publisher="BBC"),
+               report(3, 3, publisher="AFP", district=None), report(4, 3, publisher="AP", district=None, province=None),
+               report(5, 4, district="Nushki", province="Balochistan"),
+               report(6, 7, publisher="Reuters", district=None, province=None, kind="rollup"),
+               report(7, 9, publisher="Geo", day=20, district=None, province=None),
+               report(8, 9, publisher="ARY", day=20, district="Kech", province="Balochistan",
+                      first_seen="2026-12-20T12:00:00Z")]
+    assert rules(incidents(reports)) == {
+        "r-001": "seed", "r-002": "district", "r-003": "province", "r-004": "figure_only", "r-005": "seed",
+        "r-006": "combined_total", "r-007": "late_match", "r-008": "seed"}
+
+
+def test_overridden_placements_are_manual():
+    reports = [report(1, 5), report(2, 2, district="Nushki", province="Balochistan"), report(3, 5, publisher="BBC")]
+    ids = {i["district"]: i["id"] for i in incidents(reports)}
+    assigned = incidents(reports, [override("assign_report", "r-003", ids["Nushki"])])
+    assert rules(assigned)["r-003"] == "manual"
+    assert rules(incidents(reports, [override("assign_report", "r-003", "new")]))["r-003"] == "manual"
+    merged = incidents(reports, [override("merge", ids["Nushki"], ids["Bannu"])])
+    assert rules(merged) == {"r-001": "seed", "r-002": "manual", "r-003": "district"}
+
+
+def test_groups_follow_the_independent_source_clusters():
+    same = "Four soldiers killed in Bannu attack"
+    reports = [report(1, 3), report(2, 4, title=same), report(3, 4, publisher="BBC", title=same),
+               report(4, 4, publisher="AFP"), report(5, 4, publisher="AP", title=same, funeral=True),
+               report(6, 4, publisher="Geo", kind="rollup"), report(7, None, publisher="ARY", funeral=True)]
+    (only,) = incidents(reports)
+    group = {r["id"]: r["group"] for r in only["reports"]}
+    latest = ["r-002", "r-003", "r-004"]
+    assert only["independent_sources"] == len({group[i] for i in latest}) == 2
+    assert group == {"r-001": 2, "r-002": 1, "r-003": 1, "r-004": 0, "r-005": 1, "r-006": None, "r-007": None}

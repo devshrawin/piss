@@ -72,7 +72,7 @@ An incident with no corroborated figure is **pending**: it is listed, but not in
 
 ## Audit trail
 
-total -> incident -> claim -> report -> publisher link. Every incident also carries a history of each toll change and the report that caused it. Git history of `data/` keeps every earlier published state.
+total -> incident -> claim -> report -> publisher link. Every incident also carries a history of each toll change and the report that caused it. Git history of `data/` keeps every earlier published state. Each report under an incident also records `rule`, the step that attached it (`seed` started the incident, `district`, `province`, `figure_only`, `combined_total`, `late_match` after first being held, `manual` by override), and `group`, its cluster of near-identical same-figure headlines (groups below `independent_sources` are the counted sources; combined totals and reports without a figure have none).
 
 ## Known limits
 

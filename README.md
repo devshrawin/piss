@@ -1,6 +1,8 @@
-# Pakistan Security Forces Fatality Tracker
+# PISS: Pakistan Security Forces Casualty Monitor
 
-A public web page counting line-of-duty deaths of Pakistani security forces (military, paramilitary, police) **as reported in English-language news**. It shows a running total, a daily timeline and a log of incidents, each linked to its source reports.
+PISS, the "Pakistan Institute of Security Studies", is an independent, automated project. The name is a joke. It is not a real institute and is not affiliated with any government.
+
+The Casualty Monitor is a public web page counting line-of-duty deaths of Pakistani security forces (military, paramilitary, police) **as reported in English-language news**. It shows a running total, a daily timeline, a breakdown by branch and province, an evidence record for each incident linked to its source reports, and a Research Desk listing what was held back or revised. Here "casualty" means deaths only.
 
 It is a count of reported deaths, **not an official toll**. Civilians, militants and injured people are not counted. The full rules are in [METHODOLOGY.md](METHODOLOGY.md).
 
@@ -55,7 +57,7 @@ Nothing is edited in place. The dataset is recomputed from the stored reports pl
 
 **Reports from readers:** every incident has a **Flag an error** link that opens a prefilled GitHub issue. Issues change nothing by themselves.
 
-Check the **review queue** at the bottom of the site now and then: unclear reports, militant claims and disputed figures wait there.
+Check the **review queue** on the site's Research Desk now and then: unclear reports, militant claims and disputed figures wait there.
 
 ## Costs
 
@@ -76,7 +78,12 @@ python -m http.server -d docs 8000    # then open http://localhost:8000
 
 To backfill a period: `python -m pipeline.cli sweep --since 2026-12-01 --until 2026-12-31`, or give the same dates to the Sweep workflow (always both dates). How far back this reaches depends on what the sources still return.
 
-The site is plain HTML, CSS and JavaScript with no build step, no third-party scripts and no trackers.
+The site is plain HTML, CSS and JavaScript (ES modules) with no build step, no CDN, no third-party scripts and no trackers. It needs to be served over HTTP; opening `index.html` from disk does not work.
+
+## Third-party material
+
+- **IBM Plex Sans and IBM Plex Mono** (latin subsets, via [Fontsource](https://fontsource.org)), copyright IBM Corp., under the SIL Open Font License 1.1: [docs/fonts/LICENSE-IBM-Plex.txt](docs/fonts/LICENSE-IBM-Plex.txt).
+- **Map outlines** in `docs/map-data.js` are simplified from [Natural Earth](https://www.naturalearthdata.com) 1:10m admin-1 boundaries (public domain), with the former F.A.T.A. merged into Khyber Pakhtunkhwa. Boundaries are approximate and imply no position on disputed territory.
 
 ## Key decisions
 
