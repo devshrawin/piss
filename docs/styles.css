@@ -49,7 +49,23 @@ code { font-size: .86em; user-select: all; }
 .masthead .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 2rem; padding-block: .9rem; }
 .masthead p { margin: 0; }
 .brand { display: flex; align-items: center; gap: 1rem; flex: 1 1 24rem; min-width: 0; }
-.wordmark { flex: none; white-space: nowrap; font-size: 2rem; font-weight: 600; letter-spacing: .06em; line-height: 1; color: var(--accent); padding-right: 1rem; border-right: 1px solid var(--rule); }
+.wordmark { flex: none; margin: 0; padding: .6rem 1rem .6rem 0; background: none; border: 0; border-right: 1px solid var(--rule); border-radius: 0; cursor: pointer; }
+.wordmark:hover { background: none; }
+p.wordmark { cursor: default; }
+.brandmark { display: block; height: 1.55rem; width: 5.63rem; fill: var(--accent); overflow: visible; }
+.footlogo .brandmark { height: 1.1rem; width: 3.99rem; }
+/* The name in five slices: they lock together on load, hold, and part briefly every 12 seconds. */
+.slice { animation: lock 12s cubic-bezier(.65, 0, .25, 1) infinite; }
+.brandmark g:nth-of-type(1) .slice { --d: -15px; }
+.brandmark g:nth-of-type(2) .slice { --d: 11px; }
+.brandmark g:nth-of-type(3) .slice { --d: -8px; }
+.brandmark g:nth-of-type(4) .slice { --d: 14px; }
+.brandmark g:nth-of-type(5) .slice { --d: -11px; }
+.once .slice { animation-iteration-count: 1; animation-duration: 1.4s; animation-name: lock-once; }
+[aria-pressed="true"] .slice { animation: none; }
+@keyframes lock { 0%, 100% { transform: translateX(var(--d)); } 11%, 89% { transform: none; } }
+@keyframes lock-once { from { transform: translateX(var(--d)); } }
+@media (prefers-reduced-motion: reduce) { .slice, .once .slice { animation: none; } }
 .expansion { font-weight: 500; line-height: 1.3; }
 .independence { font-size: .78rem; line-height: 1.4; color: var(--muted); max-width: 34rem; }
 .state { text-align: right; flex: 0 1 25rem; min-height: 2.9rem; }
@@ -351,7 +367,8 @@ footer strong { color: var(--text); }
 }
 @media (max-width: 47.99rem) {
   section { padding-block: 2.25rem; }
-  .wordmark { font-size: 1.7rem; padding-right: .8rem; }
+  .wordmark { padding-right: .8rem; }
+  .masthead .brandmark { height: 1.3rem; width: 4.72rem; }
   .brand { gap: .8rem; }
   .panel { padding: 1rem .85rem; }
   .maplabel { font-size: 24px; }
@@ -393,6 +410,7 @@ footer strong { color: var(--text); }
     --l0: #ffffff; --l1: #cfdeec; --l2: #9dbbd8; --l3: #47729c; --l4: #254e78;
     --on0: #20242b; --on1: #14202c; --on2: #10202f; --on3: #ffffff; --on4: #ffffff;
   }
+  .slice { animation: none; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   nav.bar, .filters, .segmented, .skip, .button, .day-picker, .c-cue, .loading, .tip { display: none !important; }
   .chart svg { height: auto; }

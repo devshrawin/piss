@@ -1,11 +1,11 @@
-import { $, el, state, list, str, num, has, fmt, label, plural, place, ago, formatDate, formatTime, hashLink, dayLink, hideTip, STALE_HOURS, BRANCHES } from './util.js?v=da0d7598';
-import { renderCharts, renderDailyTable } from './charts.js?v=da0d7598';
-import { renderBreakdown } from './map.js?v=da0d7598';
-import { REGIONS } from './map-data.js?v=da0d7598';
-import { renderLog, openIncident, setupFilters, filterBy, headlineReport, statusTag } from './incidents.js?v=da0d7598';
-import { renderDesk } from './desk.js?v=da0d7598';
-import { article } from './article.js?v=da0d7598';
-import { openDay, closeDay, closeUnavailableDay, setupDayPicker } from './day.js?v=da0d7598';
+import { $, el, state, list, str, num, has, fmt, label, plural, place, ago, formatDate, formatTime, hashLink, dayLink, hideTip, STALE_HOURS, BRANCHES } from './util.js?v=f6ee5a92';
+import { renderCharts, renderDailyTable } from './charts.js?v=f6ee5a92';
+import { renderBreakdown } from './map.js?v=f6ee5a92';
+import { REGIONS } from './map-data.js?v=f6ee5a92';
+import { renderLog, openIncident, setupFilters, filterBy, headlineReport, statusTag } from './incidents.js?v=f6ee5a92';
+import { renderDesk } from './desk.js?v=f6ee5a92';
+import { article } from './article.js?v=f6ee5a92';
+import { openDay, closeDay, closeUnavailableDay, setupDayPicker } from './day.js?v=f6ee5a92';
 
 const selectDay = (day) => {
   if (location.hash === `#day-${day}`) openDay(day);
@@ -168,6 +168,7 @@ window.addEventListener('resize', () => {
   queueSpy();
 });
 window.addEventListener('scroll', () => { hideTip(); queueSpy(); }, { passive: true });
+$('#logo').addEventListener('click', (e) => e.currentTarget.setAttribute('aria-pressed', String(e.currentTarget.getAttribute('aria-pressed') !== 'true')));
 window.addEventListener('hashchange', openFromHash);
 new ResizeObserver(measureBar).observe(bar);
 load();

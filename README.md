@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg"><img src="docs/logo.svg" alt="PISS" height="56"></picture>
+
 # PISS: Pakistan Security Forces Casualty Monitor
 
 PISS (Pakistan Institute of Security Studies) is an independent, automated research project. Not an official institute, and not affiliated with any government or institution.

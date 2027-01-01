@@ -1,9 +1,9 @@
 // The day record: everything behind one Pakistan-time date, loaded from days/YYYY-MM-DD.json on demand.
 import {
   $, el, state, list, str, num, has, fmt, label, plural, plain, place, formatDate, formatTime, pktDate, hashLink, dayLink, BRANCHES,
-} from './util.js?v=da0d7598';
-import { article, firstFew, copyButton, figureText, RULES } from './article.js?v=da0d7598';
-import { headlineReport, statusTag, filterBy } from './incidents.js?v=da0d7598';
+} from './util.js?v=f6ee5a92';
+import { article, firstFew, copyButton, figureText, RULES } from './article.js?v=f6ee5a92';
+import { headlineReport, statusTag, filterBy } from './incidents.js?v=f6ee5a92';
 
 const OUTCOMES = [
   ['counted', 'Used for the count', 'Attached to a corroborated incident and reports the figure used.'],

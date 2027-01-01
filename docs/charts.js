@@ -1,4 +1,4 @@
-import { $, el, svg, state, list, num, fmt, plural, formatDate, table, dayLink, showTip, hideTip } from './util.js?v=da0d7598';
+import { $, el, svg, state, list, num, fmt, plural, formatDate, table, dayLink, showTip, hideTip } from './util.js?v=f6ee5a92';
 
 function niceStep(max) {
   const raw = Math.max(1, max / 4);
