@@ -97,8 +97,7 @@ def test_unknown_override_id_is_reported_not_fatal():
 def test_ids_stay_stable_when_reports_are_appended():
     old = [report(1, 5), report(2, 2, district=None, province="Balochistan")]
     before = {i["id"] for i in incidents(old)}
-    later = old + [report(3, 6, day=11, first_seen="2026-12-12T00:00:00Z"),
-                   report(4, 2, district="Kech", province="Balochistan", first_seen="2026-12-12T00:00:00Z")]
+    later = old + [report(3, 6, day=11), report(4, 2, day=11, district="Kech", province="Balochistan")]
     assert {i["id"] for i in incidents(later)} == before
 
 
@@ -163,7 +162,7 @@ def test_sweep_is_idempotent_records_updates_and_survives_outage(project, monkey
     assert json.loads(data.read_text())["totals"]["confirmed"] == 3
     before = reports.read_text()
     monkeypatch.setattr(fetch, "sweep_sources", lambda *a: ([], ["all"], False))
-    assert cli.sweep(args, now) == 1 and reports.read_text() == before
+    assert cli.sweep(args, now) == cli.RECORDED_FAILURE and reports.read_text() == before
 
 
 def test_correct_command(project, monkeypatch):
@@ -185,8 +184,7 @@ def test_replay_does_not_depend_on_input_order():
 def test_a_later_total_cannot_dissolve_an_earlier_incident():
     base = {"district": None, "province": "Balochistan"}
     old = [report(1, 23, **base)]
-    later = old + [report(2, 23, publisher="AFP", district=None, province=None, kind="rollup",
-                          first_seen="2026-12-12T00:00:00Z")]
+    later = old + [report(2, 23, day=11, publisher="AFP", district=None, province=None, kind="rollup")]
     assert [i["id"] for i in incidents(later)] == [i["id"] for i in incidents(old)]
 
 
@@ -266,8 +264,8 @@ def test_each_report_records_the_branch_that_attached_it():
                report(5, 4, district="Nushki", province="Balochistan"),
                report(6, 7, publisher="Reuters", district=None, province=None, kind="rollup"),
                report(7, 9, publisher="Geo", day=20, district=None, province=None),
-               report(8, 9, publisher="ARY", day=20, district="Kech", province="Balochistan",
-                      first_seen="2026-12-20T12:00:00Z")]
+               report(8, 9, publisher="ARY", day=21, district="Kech", province="Balochistan", date="2026-12-20",
+                      date_basis="stated")]
     assert rules(incidents(reports)) == {
         "r-001": "seed", "r-002": "district", "r-003": "province", "r-004": "figure_only", "r-005": "seed",
         "r-006": "combined_total", "r-007": "late_match", "r-008": "seed"}

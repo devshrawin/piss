@@ -1,8 +1,10 @@
 {
  "date": "2026-12-18",
- "counted": 0,
+ "counted": 3,
  "incident_ids": [
-  "inc-20261218-4626"
+  "inc-20261219-4c9e",
+  "inc-20261219-c3af",
+  "inc-20261219-f32b"
  ],
  "articles": [
   {
@@ -28,15 +30,15 @@
    "published": "2026-12-18T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Not yet counted: it belongs to the incident on 18 Dec 2026 in Khyber Pakhtunkhwa, which is pending. Awaiting a second separately worded report or a tier-1 publisher.",
-   "outcome": "pending",
+   "why": "Used for the count: reports 1 death, matching the incident on 18 Dec 2026 in Bannu; placed by manual correction.",
+   "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261218-4626",
+     "id": "inc-20261219-f32b",
      "date": "2026-12-18"
     }
    ],
-   "rule": "seed"
+   "rule": "manual"
   },
   {
    "id": "r-1378387acc",
@@ -53,28 +55,107 @@
    "rule": null
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "at": "2027-01-01T20:57:37Z",
+   "incident_id": "inc-20261219-4c9e",
+   "type": "manual",
+   "text": "Manual correction (create 1, Bannu, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Rahimullah, Bannu. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:37Z",
+   "incident_id": "inc-20261219-c3af",
+   "type": "manual",
+   "text": "Manual correction (create 1, Bannu, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Rahimullah, Bannu. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:37Z",
+   "incident_id": "inc-20261219-f32b",
+   "type": "manual",
+   "text": "Manual correction (create 1, Bannu, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Rahimullah, Bannu. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:39Z",
+   "incident_id": "inc-20261219-f32b",
+   "type": "manual",
+   "text": "Manual correction (set_date 2026-12-18): The Express Tribune, published 19 December, says the officer was killed on Friday. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:40Z",
+   "incident_id": "inc-20261219-4c9e",
+   "type": "manual",
+   "text": "Manual correction (create 1, Orakzai, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Muhtaram Shah, Lower Orakzai. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:40Z",
+   "incident_id": "inc-20261219-c3af",
+   "type": "manual",
+   "text": "Manual correction (create 1, Orakzai, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Muhtaram Shah, Lower Orakzai. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:40Z",
+   "incident_id": "inc-20261219-f32b",
+   "type": "manual",
+   "text": "Manual correction (create 1, Orakzai, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Muhtaram Shah, Lower Orakzai. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:41Z",
+   "incident_id": "inc-20261219-c3af",
+   "type": "manual",
+   "text": "Manual correction (set_date 2026-12-18): The Express Tribune, published 19 December, says the officer was killed on Friday. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:42Z",
+   "incident_id": "inc-20261219-4c9e",
+   "type": "manual",
+   "text": "Manual correction (create 1, Peshawar, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is ASI Jan Khan, Peshawar. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:42Z",
+   "incident_id": "inc-20261219-c3af",
+   "type": "manual",
+   "text": "Manual correction (create 1, Peshawar, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is ASI Jan Khan, Peshawar. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:42Z",
+   "incident_id": "inc-20261219-f32b",
+   "type": "manual",
+   "text": "Manual correction (create 1, Peshawar, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is ASI Jan Khan, Peshawar. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:43Z",
+   "incident_id": "inc-20261219-4c9e",
+   "type": "manual",
+   "text": "Manual correction (set_date 2026-12-18): The Express Tribune, published 19 December, says the officer was killed on Friday. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:45Z",
+   "incident_id": "inc-20261219-f32b",
+   "type": "manual",
+   "text": "Manual correction (assign_report inc-20261219-f32b): Daily Excelsior (PTI) names the same officer, Constable Rahimullah, killed at home in Bannu. https://www.dailyexcelsior.com/police-constable-shot-dead-inside-his-home-in-northwest-pakistan/."
+  }
+ ],
  "discarded": [
   {
    "title": "Baloch Yakjehti Committee accuses Pak forces of targeting civilians as Baloch Farmer killed in drone strike",
    "publisher": "Dailyhunt",
    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPMFBiNWVibmlLbHNDXzF3dng3emRHV0tPbHFZMUNHVXlqWjFWeXk4TmdaWWpiZHFGOGRNSkxWMVRTZWJoeVRnb0lmWDlONGxwWGlnUERjb0Rvb21IN0RjZWVPWk1QeHZsZUVvUHpmSFN5TnY0cGdjMWUxcGZaaDloMi1rMjhTb0czaW5WQkhiUFJxTkQxWWdHWlFjc1Z6MEZZWEJNT2hYRE1RVnpJTWpMNmpBTHV5NFV4MHo1UGZRUmhoX2hxbWJDc1c5d3RhSnJHa28xSUdyb0dMUEF3cTFtc24xODczdmlocnBxelA2Rno4Uk9BMmhrQV8wOGtKRll0aEZoVjZrS1A3MHJNTTJRejB6TjQwLVAyd0J1TEJB?oc=5",
    "published": "2026-12-18T07:19:42Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Four Nepali Soldiers Killed in Israeli Attack in Syria",
    "publisher": "Ratopati",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdktlSlZwNWdwVjNhaF9BeUR1WjBwQ3NxQnFfX2dYT2xIZmFfNnREaFQxMk5uZzdOLVlZeEVQa3dOUmdhWG1OaFg1Y3ljVzdlS1N4UVFhVGtYZy1TSEVQb29wbGt4MlpzancycjYtd01mOC13N3lZbGctN2dBZmwtOEZuWG1FeFEtOGoyUFVfNnlRUEVYbHRETHkzX0U1S3RqNnBMNVlCaXJGSWEya2dyQlJoU2E1ZGZ1YjAyVFFyTFVSNUpLNHdqYUo4TjZreWZQcjJEMWczY0pBS1VGZXpXcGNBdzlSTmszTjZTOFpYNA?oc=5",
    "published": "2026-12-18T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Baloch Yakjehti Committee accuses Pak forces of targeting civilians as Baloch Farmer killed in drone strike",
    "publisher": "ANI News",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcUg4NEdtQjBQWnFrSUJSWTFhMTM2cTRtMm1OZW1nbTBHMlZmYWlPbmxwVDhIZXNpMXRYTHJKdjlkeWxYVFZxRllRYU0xUjViRU40UklzcXItOVVCUmVJTXR2d09LNi1PcFY2TERTQm9fY0VqaE55VjhMLWdqZlBlb29yRENCVXRfRVBoUzhyQllOc2dTLWY1YklUMzZoZlZ2ZXFoRGh4a0JoOXY2b2ptemVkcUlhNFVrMy1QVThqTVcxTVhKYlNPczhZeXR1dTh5MmdyU0Fmd1RaTzlicnMtTWM5Y1R0RXduelNLWS0tZkFReGc?oc=5",
    "published": "2026-12-18T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Pakistan's Gwadar dream wobbles as BLF claims 100-plus military deaths, China scales back",
@@ -88,7 +169,7 @@
    "publisher": "The Northlines",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNDdCXzVTQjJzaEVieENMVnVadTdRQUZCY3NFV0NQb0VrM1Zva1ZwYmZteGdZVWl2LW1XRS1DbG1zcS1QSHRDcTlSMmZPMTFZR05BV1pLQ2MwT2o3VHFkdVdISE1GRTdfczdKQzR6SkxXMG5IZHhWdlJFTmo5eDlkQnZBOXdiZkVyM0hmc0JVTHRScVcwU2hn?oc=5",
    "published": "2026-12-18T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Three terrorists killed in joint CTD, army operation in Peshawar",
@@ -102,7 +183,7 @@
    "publisher": "Rediff.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQU5SLURtVmlUYlVSa0xyVDhuUjAyWmJ3X1ZrbkFxVFNhQndIdXdzT3pheVdydkxOOXJrbUFRX3lzdTZ1MTlQMzB5bVJHWG9McXBIdjk1VDZqeWRUcXcwZXk1ZTVQV2hGT002TmRUelBLM21sb0xJRk9wejZabXZNZEZ1YlB2b0FHdGZCZktnNU4ySGEtTDJGLTBSM3lGdG8wTmdpd1dKNUrSAasBQVVfeXFMT3dxQTdKcVZXVUtoVGJuRnF1U1JIVm9NNExtNWtpMEZDdzAyNnA4dW1oRDAzQ3NDSFVOWndOTjhzdHZwYkFteWdMRHRtRFlGVlBTMkNNWGhVZnJvRHI4QkJTYWFwZDhuX25zWkZrM1puVzNXbFdZQTFkbW11MWEzZ3ZJSXdmMVl3NkkyRzA2ZDkySmotSW56T0I0M2ZEZWp5c1N2R213Snlwd1RV?oc=5",
    "published": "2026-12-18T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   }
  ]
 }

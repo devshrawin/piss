@@ -1,5 +1,6 @@
 tracking_start: 2026-12-01
-lookback_days: 4
+lookback_days: 4            # at least; a longer gap since the last good update is covered too
+min_items: 100              # fewer items than this from all sources together means the update failed
 repo: devshrawin/piss
 article_budget: 40          # full-article downloads per sweep (direct feeds only)
 
@@ -17,6 +18,10 @@ feeds:
 
 google_queries:
   - 'Pakistan soldiers martyred'
+  # the query above reaches Google's 100-item limit, so these narrower ones cover what it cuts off
+  - '"soldier martyred" Pakistan'
+  - 'soldiers martyred Balochistan'
+  - 'army jawans martyred Khyber Pakhtunkhwa OR Waziristan'
   - 'Pakistan soldiers killed militants'
   - 'Pakistan troops killed attack'
   - '"security personnel" martyred Pakistan'
@@ -86,4 +91,7 @@ domestic_publishers:
   [Dawn, The Express Tribune, Geo News, The News International, ARY News, The Nation,
    Associated Press of Pakistan, Business Recorder, Pakistan Today, Daily Times, Pakistan Observer,
    SAMAA TV, Dunya News, The Balochistan Post, Balochistan Pulse, The Friday Times, MM News,
-   BOL News, Tribal News Network, Express News, Aaj English TV, Aaj News, 24 News HD, Daily Pakistan, The Pakistan Daily]
+   BOL News, Tribal News Network, Express News, Aaj English TV, Aaj News, 24 News HD, Daily Pakistan, The Pakistan Daily,
+   UrduPoint, HUM News English, The Current, Minute Mirror, Times of Islamabad, Pakistan Connect, Islamabad Post,
+   Daily Ausaf, Aik News, Abb Takk News, SUCH TV, Dialogue Pakistan, Dispatch News Desk - DND, The News Pakistan,
+   Daily Independent]

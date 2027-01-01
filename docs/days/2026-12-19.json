@@ -1,7 +1,9 @@
 {
  "date": "2026-12-19",
  "counted": 0,
- "incident_ids": [],
+ "incident_ids": [
+  "inc-20261219-bfb0"
+ ],
  "articles": [
   {
    "id": "r-9b945b9494",
@@ -12,10 +14,15 @@
    "published": "2026-12-19T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Held for review, not counted: single death with no district; could be a different event in this province.",
-   "outcome": "held",
-   "incidents": [],
-   "rule": null
+   "why": "Not yet counted: it belongs to the incident on 19 Dec 2026 in Khyber Pakhtunkhwa, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20261219-bfb0",
+     "date": "2026-12-19"
+    }
+   ],
+   "rule": "seed"
   },
   {
    "id": "r-d623853021",
@@ -26,10 +33,23 @@
    "published": "2026-12-19T08:00:00Z",
    "kind": "rollup",
    "toll": 3,
-   "why": "Held for review, not counted: combined figure that does not add up to the listed incidents.",
-   "outcome": "held",
-   "incidents": [],
-   "rule": null
+   "why": "Supports the incident on 18 Dec 2026 in Peshawar and the incident on 18 Dec 2026 in Orakzai and the incident on 18 Dec 2026 in Bannu, but it reports 3 where the count is 1; placed by manual correction.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261219-4c9e",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "inc-20261219-c3af",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "inc-20261219-f32b",
+     "date": "2026-12-18"
+    }
+   ],
+   "rule": "manual"
   },
   {
    "id": "r-dcb480ae3f",
@@ -40,12 +60,12 @@
    "published": "2026-12-19T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Not yet counted: it belongs to the incident on 18 Dec 2026 in Khyber Pakhtunkhwa, which is pending. Awaiting a second separately worded report or a tier-1 publisher.",
+   "why": "Not yet counted: it belongs to the incident on 19 Dec 2026 in Khyber Pakhtunkhwa, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
    "outcome": "pending",
    "incidents": [
     {
-     "id": "inc-20261218-4626",
-     "date": "2026-12-18"
+     "id": "inc-20261219-bfb0",
+     "date": "2026-12-19"
     }
    ],
    "rule": "province"
@@ -58,7 +78,7 @@
    "publisher": "Indiablooms",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUkc4WWk1ZDZLaXl6T0JsS2QtSGZXWlNNNnRDS1d2d2JGRHo1RURYQUFMVnR5d085OFYzNDctaS1kUjdRM1k5RHRWbUY1Qzl2UEZBN3JIQlVQNHNUd0Q1czA1RVdKSXppT3U3Wk9XUnFuLWhGaEVwc25JMTRVUmZRZjJPaEVETjhSaDE1eEtmZXIyWnV2OWdRUVZLWEF0MUNjOGFodXd6VGdBcTdBT3A2dFFvbkVsdmgxa1NLR1p3Rll2VkhCb0VacC15b3M0UmVKbXdrVnNiOUxHdklOSU5TbmdNY0w3NWdqeUhRTUZwdmhacmJwRFpaelpUSQ?oc=5",
    "published": "2026-12-19T04:41:09Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Former Afghan Military Commander Killed in Pakistan",
@@ -72,21 +92,21 @@
    "publisher": "The Times of India",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUDFYcHAwQURwWWttY2xPNUZFVnFUbVZ5Y0p1aFZrWC1LMFdtdWxmNE11aU9Nd2lSZ2YxRDRObzVTTHFqQU1BZUJ6RzBJQnJZaUQ5TXh3aTd0clpTWlhyV21oU0VGeUZ5eU0wR1FKdF9qQ25iUlZ6a0NHS1lsbWxkOExuZ1BTVnN0cG5xRVY2Q1htaGVjWi1NclFjekdjY0ZpMEtJSnlodHZNenF0MzdNZHNIeFBqaXVtNkpyTUNhQzdQZ2s0NnNRc1k0MC1SVVVUb1lOeW5FTEY2T1lTZDY1N0h6dDNDY0MxXzN5aFp5YlpaRER4UzJMWWJaSlg4a3FwU1JaONIBigJBVV95cUxNMFRIWnY2dHMzLVhRcjBxRU95S05LWTk5bkhtUjNDRnYyZXpaajhONl9sd2pRY0M1cmNpUHBjODRTRW9aWm1ON1Y4TXRMNkh0dnJMNGFYOENEczlMMHpwYUh3dk83Y2hvNUdRT05PdkJPeGljeW5EXzhZX1Y4ZVBmdmlpbDBaSkpnby1HQTF1X1Bwd19oeFJWOGNQZURzVTM4YlJoSUdSN2V3TmgxQ1NvdVp5amIxS1lnTFBaNzBVNW5KQ3p4c3RyTC00TmRIRkhCeGd5TnA5RTJmWU5zVWI0a2wwT1ZsY1FPWHNMSWF5b0FMaWtkalRlNktCUHFaRklwekxSXzA5MnM1QQ?oc=5",
    "published": "2026-12-19T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim",
    "publisher": "NDTV",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUdIBuwFBVV95cUxOc1pRZFB4TFRCRndZUEZ3eUVsMGxhZWwzOHJWZlZEc3NhaE1LamdLTGpCU3BmZktOMEVMNFEzTmN4UFhUMjh3RnRBVU52Q2F3dHozZVB0aVFxRmxDSU9kUDdPajZ0RXF1dVptLU9ZT1Y1M1VZMnNVYkphVXZtQk5BcmlKcld6aWlsbEZPLUMxZUpCYmhwVUZHTmRFX3ZQbWFlZUY3U1ZPQVpZNTYxQUw3VkxRdzZ3VFljeERZ?oc=5",
    "published": "2026-12-19T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "What happened in Bangladesh? At least seven killed as Hasina supporters clashed with police and border guards",
    "publisher": "Nacionale",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdWpETG10Q3Bzb0x3X3hTZUtLTW5jLV9LRlF5OVJXX3pLc0Vob1NndktqVEhYNlFYaWh5ZmRlRWZWckJLdlo4M1V6NVk2bGtjS0NrcldsNnhIR2NUSXYtRThrMkVCRmh2NnNHcFFROHhiZTUzQ2xpRk9xS3NtLWdxazJqX2pCYlFWenJWTHlrcm9hUjh4dEVFbmdyY3g1MHpwQ0lrRURzT2hNOVdnRUZ4eWFfVmFjX2JMVE5KdTlGbGE?oc=5",
    "published": "2026-12-19T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Kohat DPO Assures Support for Martyred Constable’s Family",

@@ -16,7 +16,7 @@
    "published": "2026-12-12T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; it is the report that opened the incident.",
+   "why": "Used for the count: reports 1 death, matching the incident on 12 Dec 2026 in Bajaur; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
@@ -35,7 +35,7 @@
    "published": "2026-12-12T08:00:00Z",
    "kind": "incident",
    "toll": 4,
-   "why": "Not yet counted: it belongs to the incident on 12 Dec 2026 in Nushki, which is pending. Awaiting a second separately worded report or a tier-1 publisher.",
+   "why": "Not yet counted: it belongs to the incident on 12 Dec 2026 in Nushki, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
    "outcome": "pending",
    "incidents": [
     {
@@ -54,7 +54,7 @@
    "published": "2026-12-12T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -68,7 +68,7 @@
    "published": "2026-12-12T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -87,7 +87,7 @@
    "published": "2026-12-12T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -101,7 +101,7 @@
    "published": "2026-12-12T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -134,7 +134,7 @@
    "published": "2026-12-12T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -148,7 +148,7 @@
    "published": "2026-12-12T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -167,7 +167,7 @@
    "published": "2026-12-12T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -186,7 +186,7 @@
    "published": "2026-12-12T08:00:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -200,7 +200,7 @@
    "published": "2026-12-12T08:00:00Z",
    "kind": "incident",
    "toll": 8,
-   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; it is the report that opened the incident.",
+   "why": "Used for the count: reports 8 deaths, matching the incident on 12 Dec 2026 in Balochistan; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
@@ -213,13 +213,13 @@
   {
    "id": "r-6bf3aa8ade",
    "title": "Constable martyred, child hurt in attack on polio security team in Bajaur",
-   "publisher": "24NewsHD",
+   "publisher": "24 News HD",
    "url": "https://www.24newshd.tv/12-Dec-2026/constable-martyred-child-hurt-attack-polio-security-team-bajaur",
    "via_google": false,
    "published": "2026-12-12T09:58:16Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -238,7 +238,7 @@
    "published": "2026-12-12T10:59:47Z",
    "kind": "incident",
    "toll": 9,
-   "why": "Held for review, not counted: slightly higher than an incident in this province; possibly the same one.",
+   "why": "Held for review, not counted: Slightly higher than an incident in this province; possibly the same one.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -251,7 +251,7 @@
    "publisher": "Bota Sot",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSjZvMms5NlBqdDlRQU9mVFJiRTlWaGZZR1dXZElYakpGUnAtZXJzVFU5TTlYUGpISXF6dXlBbnlPWG94aGxBRFRzM1BJWC1ONjZfdGZQdDlhakZUN0FFQWVuLXd3VnZIeVlZZzdpM3p2S2JuOEtnUldsQThZYWRXckYyVUpEc1NpNU1IMVNDb1NzczhnVm1SVFNPOXlnZjhPTnNZNWo5T3lpdXJ1MTlmMmktVnQ4MHM4RlRYMGlwMnowRnh1MWJ0MnZpd1pWb21aSlZ6X042Rmg?oc=5",
    "published": "2026-12-12T00:55:19Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Pakistan Army Convoy Ambushed In Lasbela, 9 Killed; CPEC Highway Bridge Destroyed",
@@ -272,7 +272,7 @@
    "publisher": "UrduPoint",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVzNKVWNRNjRjbzFpZll0bXR1MS1lZS1VT3REV0tNSnVDendWeXZqVGc2WndIdS1MVVdiNTh1MHlDV1lXN1pXWjcycTJfb05UTlJzYzlvaXVHWWhPS2RSMWJmNUNGakNDRmdYOTZmYzBZRW9XZURDWnVIMWNRNWlaU3c5eUdWVjAwWWRycA?oc=5",
    "published": "2026-12-12T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "KP Raises Compensation and Benefits for Police Personnel and Martyrs’ Families",
@@ -286,7 +286,7 @@
    "publisher": "ARY News",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakppRUNXXzVaSm5OMGI4NGMxRzAyMHFTQ0owRE55eDlwU3ZVcjNxMkx3UExiNndRWGxLN0pVdDVnUU8tM0luSWhPRkxBcW1SRVY0dnFxY2dBcTc2WWNJVk5FX05adHFGcWg5cUlKSVdrODhOMkNrZ25UVUtveURRQmVWLTlyTkdGZk9naldyU2dVMVlxVktqYzJKTTlsY2Z6b1ctUDA0WQ?oc=5",
    "published": "2026-12-12T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Security Guard Killed Protecting Polio Team In Pakistan",

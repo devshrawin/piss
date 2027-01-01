@@ -1,7 +1,9 @@
 {
  "date": "2026-12-14",
- "counted": 0,
- "incident_ids": [],
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261215-4412"
+ ],
  "articles": [
   {
    "id": "r-29912dcf6f",
@@ -12,7 +14,7 @@
    "published": "2026-12-14T08:00:00Z",
    "kind": "incident",
    "toll": 2,
-   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; same district and matching dates.",
+   "why": "Used for the count: reports 2 deaths, matching the incident on 13 Dec 2026 in Shangla; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -31,10 +33,15 @@
    "published": "2026-12-14T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Held for review, not counted: matches more than one incident in this province.",
-   "outcome": "held",
-   "incidents": [],
-   "rule": null
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Dec 2026 in Bajaur; placed by manual correction.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-4412",
+     "date": "2026-12-14"
+    }
+   ],
+   "rule": "manual"
   },
   {
    "id": "r-48ca50764a",
@@ -45,7 +52,7 @@
    "published": "2026-12-14T08:00:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -59,10 +66,15 @@
    "published": "2026-12-14T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Held for review, not counted: matches more than one incident in this province.",
-   "outcome": "held",
-   "incidents": [],
-   "rule": null
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Dec 2026 in Bajaur; placed by manual correction.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-4412",
+     "date": "2026-12-14"
+    }
+   ],
+   "rule": "manual"
   },
   {
    "id": "r-813fbbe1f4",
@@ -73,15 +85,15 @@
    "published": "2026-12-14T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Dec 2026 in Bajaur; placed by manual correction.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261212-e824",
-     "date": "2026-12-12"
+     "id": "inc-20261215-4412",
+     "date": "2026-12-14"
     }
    ],
-   "rule": "district"
+   "rule": "manual"
   },
   {
    "id": "r-991ce80778",
@@ -92,7 +104,7 @@
    "published": "2026-12-14T08:00:00Z",
    "kind": "incident",
    "toll": 9,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -106,7 +118,7 @@
    "published": "2026-12-14T08:00:00Z",
    "kind": "incident",
    "toll": 8,
-   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
+   "why": "Used for the count: reports 8 deaths, matching the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -125,7 +137,7 @@
    "published": "2026-12-14T08:00:00Z",
    "kind": "incident",
    "toll": 2,
-   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; same province and matching dates.",
+   "why": "Used for the count: reports 2 deaths, matching the incident on 13 Dec 2026 in Shangla; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -136,7 +148,44 @@
    "rule": "province"
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "at": "2027-01-01T20:57:46Z",
+   "incident_id": "inc-20261215-4412",
+   "type": "manual",
+   "text": "Manual correction (create 1, Bajaur, Khyber Pakhtunkhwa): The Express Tribune reports CTD Constable Arif Khan killed in an operation in Khar on Monday 14 December, a separate death from the constable killed on 12 December. https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur."
+  },
+  {
+   "at": "2027-01-01T20:57:47Z",
+   "incident_id": "inc-20261215-4412",
+   "type": "manual",
+   "text": "Manual correction (set_date 2026-12-14): The operation in which CTD Constable Arif Khan was killed took place on Monday 14 December. https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur."
+  },
+  {
+   "at": "2027-01-01T20:57:49Z",
+   "incident_id": "inc-20261215-4412",
+   "type": "manual",
+   "text": "Manual correction (assign_report inc-20261215-4412): About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation."
+  },
+  {
+   "at": "2027-01-01T20:57:50Z",
+   "incident_id": "inc-20261215-4412",
+   "type": "manual",
+   "text": "Manual correction (assign_report inc-20261215-4412): About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation."
+  },
+  {
+   "at": "2027-01-01T20:57:51Z",
+   "incident_id": "inc-20261215-4412",
+   "type": "manual",
+   "text": "Manual correction (assign_report inc-20261215-4412): About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation."
+  },
+  {
+   "at": "2027-01-01T20:57:53Z",
+   "incident_id": "inc-20261215-4412",
+   "type": "manual",
+   "text": "Manual correction (assign_report inc-20261215-4412): About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation."
+  }
+ ],
  "discarded": [
   {
    "title": "Pakistan police kill two suspected militants after Bajaur polio workers' murder",

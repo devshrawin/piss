@@ -1,98 +1,138 @@
 # Methodology
 
-This document is the specification the code implements. If code and document disagree, one of them has a bug.
+An independent, automated research project. Not an official institute, and not affiliated with any government or institution.
+
+This document specifies the rules the software implements. Please report any discrepancy.
+
+Terms: an **article** is one news item; an **outlet** is who published it; an **incident** is one event or operation; a **figure** is a number of deaths stated in an article; the **count** is the number shown by this project.
 
 ## What is counted
 
-A **confirmed line-of-duty death of a member of Pakistan's security forces**, inside Pakistan or on deployment, with an event date on or after `tracking_start` (see `config.yaml`).
+A **reported death of a member of Pakistan's security forces**, in Pakistan or on deployment, on or after the start date (`tracking_start` in `config.yaml`). Deaths with signs of being unrelated to duty are held for review.
 
 | Branch | Includes |
 |---|---|
-| `military` | Army, Navy, Air Force; "soldiers", "troops", officers by rank |
+| `military` | Army, Navy, Air Force, peacekeepers; "soldiers", "troops", sailors, airmen, officers by rank |
 | `paramilitary` | Frontier Corps / FC, Frontier or Federal Constabulary, Rangers, Levies, Khasadar, Coast Guards, Anti-Narcotics Force (ANF) |
-| `police` | Police of every kind, including CTD, Elite Force, traffic and railway police |
+| `police` | Police of every kind, including CTD, Elite and Dolphin forces, excise, traffic and railway police |
 | `unspecified` | "security personnel", "security forces", or several branches together |
 
-An incident takes the specific branch named by most of the reports supporting its toll; reports that only say "security personnel" or similar do not count against it. It is `unspecified` only if none names a specific branch or the top branches tie.
+An incident takes the specific branch named by most of the articles supporting its figure; articles that only say "security personnel" or similar do not count against it. It is `unspecified` only if none names a specific branch or the top branches tie.
 
-Never counted: civilians, militants, private guards, peace-committee and other volunteer militia, foreign forces, injured, missing or abducted people.
+Never counted: civilians, militants, private guards, peace-committee and other volunteer militia, foreign forces, retired or former members, injured, missing or abducted people. A member found dead after being abducted is counted.
 
 ## From article to claim
 
-Each article is stored as one **report** in `data/reports.jsonl`, with the decision made about it. Reports are classified as:
+Each article is stored once in `data/reports.jsonl`, with the decision made about it:
 
-| Kind | Meaning | Effect on totals |
+| Kind | Meaning | Effect on the count |
 |---|---|---|
 | `incident` | States a number of security-force deaths in one event or operation | Yes |
-| `rollup` | Adds up several events ("two separate clashes", two or more provinces) | Supports existing incidents, never adds deaths |
-| `claim` | Figure comes only from a militant group or foreign government (e.g. "BLA claims") | None; shown as a disputed claim |
-| `recap` | Historical, periodic or statistical ("this year", "in November", think-tank reports, anniversaries) | None |
+| `rollup` | Adds up several events ("separate attacks", two places or provinces) | Supports existing incidents, never adds deaths |
+| `claim` | The figure comes from, or rests only on, a militant group or foreign government | None; shown as an attributed claim |
+| `recap` | Historical, periodic or statistical ("this year", think-tank reports, anniversaries) | None |
 | `opinion` | Opinion, editorial, explainer, fact-check, interview | None |
-| `ambiguous` | Deaths mentioned, but victims or number cannot be safely read ("24 killed or wounded", "5 killed in attack on police van") | None; goes to review |
+| `ambiguous` | Deaths are mentioned but victims, number or duty cannot be read reliably; also denials | None; goes to review |
 
 Articles with no relevant deaths are not stored.
 
-Reading rules worth knowing:
+### Who says so
 
-- A force member killed together with a relative, or in a private dispute or robbery with no sign of duty, is `ambiguous` ("may not be in the line of duty"). So are accidents and shootings by colleagues.
-- "Northwest Pakistan" is read as Khyber Pakhtunkhwa and "southwest Pakistan" as Balochistan. A bare "Dera" is not a location; the report goes to review.
-- A total such as "officers killed across districts" is a `rollup`, as is a figure of 10 or more given for unnamed "operations" alongside militant or civilian totals.
-- "Suspects in a constable's killing arrested" refers to an earlier death: it goes to review and counts nothing, and the suspects are never counted.
+Figures attributed only to militant groups or foreign governments never enter the count. Statements by Pakistani authorities are counted when outlets report them.
+
+- Any attribution is a claim, wherever it appears: "says the Taliban", "Kabul:", "BLA claims", a militant spokesperson.
+- A named group stated as the killer ("BLA kills 17 soldiers") is a claim unless a major outlet carries it or a Pakistani official source is cited.
+- A foreign state's or the Afghan Taliban's action ("Afghan forces kill 15 soldiers") is a claim unless a Pakistani official source is cited, whoever carries it.
+- Several outlets repeating a claim never turn it into a report.
+- A denial ("ISPR denies reports of 10 soldiers killed") is not a report of deaths.
+
+### Other reading rules
+
+- A retired or former member, an accident (ravine or gorge crash, being hit by a vehicle, avalanche), a shooting by a colleague, or a death in a private dispute or robbery with no sign of duty is `ambiguous`.
+- A place name shared with somewhere abroad (Poonch, Hyderabad, Punjab, Mirpur, Khar, Tank, Dasht, Bagh, Kotli) does not by itself show that a story is about Pakistan.
+- "Northwest Pakistan" is read as Khyber Pakhtunkhwa and "southwest Pakistan" as Balochistan. "Dera" alone could mean several places, so the article is held for review.
+- Where the dead were buried is not where they died. A weekday naming a coming event is not the date of the death.
+- "Suspects in a constable's killing arrested", or a militant "behind" an earlier attack being killed, refers to an earlier death: it goes to review and counts nothing.
 
 ## Same incident or a new one?
 
-Reports are replayed sweep by sweep; within a sweep, those naming a district go first, then province only, then no location. A sweep only looks at what was known by then, so later reports never remove an earlier incident id.
+Articles are processed **by the day they were published**, never by when an update fetched them, so the result does not depend on how often updates run. Within a day, those naming a district go first, then province only, then no location. Each day looks only at what had been published by then.
 
-Two limits apply to every match. A report cannot join an event dated after the report was published. Police deaths are not merged with army or paramilitary deaths, unless district and figure are the same and the dates are at most a day apart (outlets naming different forces); the branch label then follows the rule above.
+An incident covers a **span** of dates: those its articles state, up to three days apart (if none states a date, the first publication date and at most the next day). Matching uses the whole span. An article cannot join an event dated after it was published. Police deaths are not merged with army or paramilitary deaths, unless district and figure are the same and the dates are at most a day apart.
 
-A claim is matched to existing incidents in this order:
-
-1. **Same district**, event dates within 2 days (5 days if the figure is equal and at least 3): same incident. Exception: both dates are stated explicitly in the text, differ by 2 days or more, and the figures differ: new incident.
-2. **Province only on one side**, event dates within 1 day (2 days for an equal figure for a report published later that names no district and no event date): same incident if the figure is equal, or if it is the only candidate and the figure does not exceed it. A figure slightly higher than a province-only incident (by 1, or up to a quarter) goes to review as possibly the same event. If the figure equals the sum of several incidents in that province it is treated as a `rollup`. A single death with no district named on either side goes to review unless the headlines are near-identical: such deaths are too common to assume they are one event.
-3. **No location**: matched only when the figure equals exactly one incident within 1 day (2 days after it if the report gives no event date), or the sum of the incidents within 1 day (`rollup`). Otherwise it goes to review. A figure without a district that equals a known multi-event total is treated as that total.
+1. **Same district**, within 2 days of the span (5 days if the figure is equal and at least 3): same incident. Exception: both dates are stated explicitly, differ by 2 days or more, and the figures differ: new incident. A single death up to 7 days later joins an earlier single death only if both name the same victim or, naming nobody, the same post.
+2. **District named on one side only**, same province, within 1 day (2 days for an equal figure in an article that states no date): same incident if the figure is equal, or if it is the only candidate and the figure does not exceed it. An article naming a district never joins an incident without one if its figure is smaller. A slightly higher figure for a province-only incident (by 1, or up to a quarter) goes to review. A single death with no district on either side goes to review unless the headlines are near-identical.
+3. **No location**: matched only when the figure equals exactly one incident within a day, or the sum of the incidents within a day (`rollup`). Otherwise it goes to review.
 4. Otherwise a new incident is created.
 
-If more than one incident matches equally well, the claim goes to review rather than being guessed.
-A `rollup` is attached to the incidents it adds up (any subset, if its headline names the places; the largest such set, and among equally large ones the set closest in date to the report, then by incident id). Funeral, condolence, tribute and family-visit stories can support an incident but never create one or change its figure; anniversaries are `recap`.
+**Smaller later events are never absorbed.** A figure that no article gave for the incident, lower than its count and dated after its span, goes to review as a possibly separate event. So does a single death with no district next to an incident of three or more.
 
-## Which figure is used when sources disagree?
+If more than one incident matches equally well, the article goes to review.
 
-1. Keep only the **latest figure from each publisher**.
-2. Near-identical headlines with the same figure are treated as **one separately worded report**, however many sites carry them.
-3. A figure is **corroborated** if it is carried by two separately worded reports or one tier-1 publisher (listed in `config.yaml`), and has at least 20% of the support of the best-supported figure.
-4. The incident toll is the **highest corroborated figure**. Death tolls normally rise as wounded people die, so a lagging lower report does not reduce it. Genuine downward corrections are made through an override.
-5. Every other published figure is kept and shown as the low-high range.
+A `rollup` is attached to the incidents it adds up (a subset only if its headline names the places). "Separate attacks in Dera Ismail Khan" adds up only incidents in that district. A province-wide figure that equals the sum of the district incidents around it is treated as their total, whichever was published first. Funeral, condolence and family-visit stories can support an incident but never create one or change its figure.
 
-Corroboration means several newsrooms carried the figure, **not** that they verified it independently; most repeat one official statement. (The data files call this count `independent_sources`.)
+## Which figure is used when articles differ?
 
-An incident with no corroborated figure is **pending**: it is listed, but not in the total.
+1. Keep each outlet's latest figure, by publication time. A later **lower** figure replaces a higher one from the same outlet only if it says it is a correction.
+2. Near-identical headlines with the same figure are treated as **one separately worded article**, however many sites carry them.
+3. A figure is **corroborated** if it is carried by two separately worded articles or one major outlet (`tier1` in `config.yaml`), and has at least 20% of the support of the best-supported figure.
+4. A later rise is not outvoted: a higher figure carried by two separately worded articles or a major outlet, published after most of the coverage, counts without the 20% test if it comes from a major outlet or says the toll rose ("rises to six", "another succumbs").
+5. The count is the **highest corroborated figure**. Death tolls normally rise as wounded people die.
+6. Every other published figure is kept and shown as the low-high range.
+
+**Corroborated does not mean independently verified.** It means several newsrooms, or one major outlet, carried the figure; most repeat one official statement. (The data files call the status `confirmed` and the number of separately worded articles `independent_sources`.)
+
+An incident with no corroborated figure is **pending**: listed, but not counted. An incident is also held as pending (flag `possible_duplicate`) if it repeats another's figure, date and province under a different district and rests on a single article.
 
 ## Corrections
 
-`data/overrides.yaml` holds all human decisions and always wins. Each has a reason and is shown on the site. Nothing is edited in place: the dataset is recomputed from reports plus overrides on every run, so corrections survive updates and can be undone by deleting the entry.
+`data/overrides.yaml` holds all manual corrections, which take precedence. Each has a reason and is shown on the site. Nothing is edited in place: the count is recomputed from articles plus corrections on every run, so a correction survives updates and can be undone by deleting its entry. Each entry remembers its article ids, so it still applies when an incident's ID changes.
+
+| Action | `id` | `value` |
+|---|---|---|
+| `set_toll` | incident | the count |
+| `exclude`, `include`, `note` | incident | none |
+| `merge` | incident | the incident to merge into |
+| `set_date` | incident | `YYYY-MM-DD`, not in the future; a date before tracking began takes the incident out of the count |
+| `set_location` | incident | `District, Province` or `Province`, spelled as in `gazetteer.yaml` |
+| `reject_report` | article | none |
+| `assign_report` | article | an incident ID, or `new` |
+| `set_report` | article | the figure the article gives, where the software could not read it |
+| `create` | article | `N` or `N, District, Province`: opens an incident from the article. One article naming several deaths can be used more than once |
+
+The correction command checks an entry against the data it would produce before writing it. An entry that cannot be applied (hand-edited mistakes, unknown ID) is skipped, listed on the site as "Correction not applied", and fails `python -m pipeline.cli check`.
+
+## Updates
+
+An update is **failed** if fewer than `min_items` items come back or most Google News searches fail: the previous data is kept. It is **degraded** if more than a third of sources fail or far fewer articles than usual arrive: new data is published. Either is recorded with a reason, does not move the "last update" time, and ends in an error. The next update reaches back to the last successful one, up to 30 days.
+
+If a publisher changes the article at an address, the newer version **supersedes** the older, including when it no longer reports a death. The older version stays on record.
 
 ## Audit trail
 
-total -> incident -> claim -> report -> publisher link. Every incident also carries a history of each toll change and the report that caused it. Git history of `data/` keeps every earlier published state. Each report under an incident also records `rule`, the step that attached it (`seed` started the incident, `district`, `province`, `figure_only`, `combined_total`, `late_match` after first being held, `manual` by override), and `group`, its cluster of near-identical same-figure headlines (groups below `independent_sources` are the counted sources; combined totals and reports without a figure have none).
+Count -> incident -> figure -> article -> outlet link. Every incident also carries a history of each change and the article that caused it. Git history of `data/` keeps every earlier published state. Each article under an incident records `rule`, the step that attached it (`seed` started the incident, `district`, `province`, `figure_only`, `combined_total`, `late_match` after first being held, `manual` by correction), and `group`, its cluster of near-identical same-figure headlines (groups below `independent_sources` are the counted ones; combined totals and articles without a figure have none).
 
 ## Direct links and outlet icons
 
-Google News hides the publisher's address behind its own link. Each sweep looks up the publisher's link (at most 500 lookups, three tries per report, stopping early if Google starts refusing) and stores it as `direct_url`, with tracking parameters removed. The stored `url` never changes, because report ids derive from it. Where no direct link is known the site says "via Google News".
+Google News hides the publisher's address behind its own link. Each update looks up the publisher's link (at most 500 lookups, three tries per report, stopping early if Google starts refusing) and stores it as `direct_url`, with tracking parameters removed. The stored `url` never changes, because report ids derive from it. Where no direct link is known the site says "via Google News".
 
 `data/publishers.json` records each outlet's domain and, when one can be fetched safely from its own site, a small re-encoded copy of its icon (`docs/icons/`). Where the outlet's own site gives none, a public favicon service (Google's, then DuckDuckGo's) is asked, and is told only the outlet's domain. Blank icons, platform defaults and the services' placeholder images are rejected. Names and icons identify sources, belong to their owners and imply no endorsement.
 
 ## Day records
 
-`docs/days/YYYY-MM-DD.json` exists for every Pakistan-time date since tracking began. It lists the incidents **dated** that day and their counted deaths, every stored article **published** that day (so an article about a 7 December attack published on the 9th is under the 9th) with its outcome and reason, the toll changes and corrections that touch the day, and the discarded articles published that day. Outcomes: `counted` (its figure is the toll of a confirmed incident), `supports` (attached, with another or no figure), `superseded` (the same outlet later gave a different figure), `pending`, `excluded`, `combined`, `claim`, `held`, `ignored`, `rejected`. The build fails if a stored report is not in exactly one day file, or the days do not add up to the confirmed total.
+`docs/days/YYYY-MM-DD.json` exists for every Pakistan-time date since tracking began. It lists the incidents **dated** that day and their counted deaths, every stored article **published** that day (so an article about a 7 December attack published on the 9th is under the 9th) with its outcome and reason, the count changes and corrections that touch the day, and the discarded articles published that day. Outcomes: `counted` (its figure is the count of a corroborated incident), `supports` (attached, with another or no figure), `superseded` (the outlet later gave a different figure or changed the article), `pending`, `excluded`, `combined`, `claim`, `held`, `ignored`, `rejected`. The build fails if a stored report is not in exactly one day file, or the days do not add up to the total.
 
 ## Discarded log
 
-Fetched articles that are not stored, although the headline has both a death word and a security-force word, are appended to `data/discarded.jsonl` with the reason, once per address. Copies of an already stored article are not logged. Each sweep re-reads the logged headlines with the current rules; any that can now be read becomes a report and leaves the log. The log covers what sweeps and backfills have fetched; rejections before it was kept are only there if a backfill fetched them again.
+Fetched articles that are not stored, although the headline has both a death word and a security-force word, are appended to `data/discarded.jsonl` with the reason, once per address. Copies of an already stored article are not logged. Headlines rejected as not about Pakistan are never promoted from the log. Each update re-reads the logged headlines with the current rules; any that can now be read becomes a report and leaves the log. The log covers what updates and backfills have fetched; rejections before it was kept are only there if a backfill fetched them again.
 
 ## Known limits
 
-- English-language reporting only. Delays, press restrictions and under-reporting are likely; the number is a **count of reported deaths, not an official toll**.
+- English-language reporting only. Delays, press restrictions and under-reporting are likely; the number is a **count of reported deaths, not an official count**.
 - Much reporting relies on statements by ISPR (the military's media wing) that cannot be independently verified.
-- Extraction is rule-based. It is reproducible and free, but will misread some wording. It is tuned to hold back unclear cases, so the more likely error is an undercount.
-- Two separate attacks in one district within two days may be merged until someone splits them.
-- Google News supplies headlines only for many publishers, so those reports carry less location and date detail.
+- Extraction is rule-based and will misread some wording. Unclear cases are held back, which may cause undercounting.
+- Two separate attacks in one district within two days may be merged until corrected.
+- One event reported under two districts by several outlets each may be counted twice until corrected.
+- A story re-dated by Google News long after the event cannot always be recognised.
+- An incident's ID can change if an earlier article about it is found later; corrections follow it, but old links to it will not.
+- Google News supplies headlines only for many publishers, so those articles carry less location and date detail.

@@ -1,19 +1,25 @@
-"""python -m pipeline.cli sweep | rebuild | reclassify | correct"""
+"""python -m pipeline.cli sweep | rebuild | reclassify | correct | check"""
 import argparse
 import json
 import re
 import sys
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
+from statistics import median
 
 import yaml
 
-from . import build, days, fetch, icons, links
-from .common import (ROOT, config, digest, iso, norm_title, parse_iso, pkt_date, read_json, read_jsonl, write_atomic,
-                     write_jsonl)
-from .extract import classify, discard_reason
+from . import build, days, fetch, icons, links, overrides as corrections
+from .common import (ROOT, canonical_publisher, config, digest, iso, norm_title, parse_iso, pkt_date, read_json,
+                     read_jsonl, write_atomic, write_jsonl)
+from .extract import ABROAD, NOT_PAKISTAN, classify, discard_reason
 
-ACTIONS = ("set_toll", "exclude", "include", "merge", "set_date", "set_location", "reject_report",
-           "assign_report", "note")
+ACTIONS = corrections.ACTIONS
+# exit status of a sweep whose failed or degraded run was recorded: publish the files, then fail the job
+RECORDED_FAILURE = 3
+MAX_LOOKBACK = 30  # days
+# discard reasons that a headline read on its own must never overturn; older logs used the second pair
+NEVER_PROMOTE = (NOT_PAKISTAN, ABROAD, "The story does not appear to be about Pakistan.",
+                 "It is about strikes or attacks outside Pakistan.")
 FIELDS = ("kind", "toll", "branch", "district", "province", "date", "date_basis", "funeral", "excerpt", "why")
 
 
@@ -23,10 +29,15 @@ def paths():
             "publishers": ROOT / "data/publishers.json", "discarded": ROOT / "data/discarded.jsonl"}
 
 
-def load_overrides():
+def read_overrides():
     path = paths()["overrides"]
-    loaded = yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else None
-    return loaded or []
+    return path.read_text(encoding="utf-8") if path.exists() else ""
+
+
+def load_overrides():
+    """Every entry in the file, including bad ones: resolve() checks them and reports what it cannot apply."""
+    entries, problems = corrections.parse(read_overrides())
+    return entries + [o for o, _ in problems]
 
 
 def rebuild(reports, runs, now=None):
@@ -36,7 +47,7 @@ def rebuild(reports, runs, now=None):
     records = days.day_records(data, reports, overrides, discarded)
     for item in data["review"]:
         if item["type"] == "override_problem":
-            print(f"warning: override {item['title']}: {item['why']}", file=sys.stderr)
+            print(f"::error::Correction not applied: {item['title']}: {item['why']}", file=sys.stderr)
     build.write(data, paths()["docs"], records)
     return data
 
@@ -49,25 +60,43 @@ def read_claim(title, body, published, publisher):
     return classify(title, first["excerpt"], published, publisher) or first
 
 
+def _supersede(report, now, new_title):
+    report["superseded"] = (f"on {pkt_date(iso(now)):%d %b %Y} the publisher's article at this address changed; "
+                            f"its headline now reads \u201c{new_title}\u201d.")
+
+
 def ingest(reports, articles, now, discarded=None):
-    """Append reports for unseen articles and for articles whose headline or figure changed."""
-    by_url, by_title, ids = {}, {}, {r["id"] for r in reports}
+    """Append reports for unseen articles and for articles whose headline or figure changed. A newer version of
+    an address supersedes the older one, even if it no longer reports a death; the old one stays on record."""
+    by_url, by_title, ids = {}, {}, {r["id"]: r for r in reports}
     for r in reports:
-        by_url[r["url"]] = r
+        if not r.get("superseded"):
+            by_url[r["url"]] = r
         by_title[(r["publisher"], norm_title(r["title"]))] = r
     added = []
     for a in articles:
         claim = read_claim(a["title"], a["body"], a["published"], a["publisher"])
+        key = (a["publisher"], norm_title(a["title"]))
+        prior = by_url.get(a["url"])
+        changed = bool(prior) and norm_title(prior["title"]) != key[1]
         if not claim:
             why = discarded is not None and discard_reason(a["title"], a["body"], a["published"], a["publisher"])
             if why and a["url"] not in by_url:
                 discarded.append({"id": "d-" + digest(a["url"], 10), **{k: a[k] for k in (
                     "title", "publisher", "url", "published")}, "why": why})
+            if changed:
+                _supersede(prior, now, a["title"])
+                del by_url[a["url"]]
             continue
-        key = (a["publisher"], norm_title(a["title"]))
-        prior = by_url.get(a["url"])
+        rid = "r-" + digest(f"{a['url']}|{key[1]}|{claim['toll']}", 10)
+        if rid in ids and ids[rid].get("superseded"):  # the page changed back
+            del ids[rid]["superseded"]
+            if prior:
+                _supersede(prior, now, a["title"])
+            by_url[a["url"]] = ids[rid]
+            continue
         if prior:
-            if norm_title(prior["title"]) == key[1] and claim["toll"] in (None, prior["toll"]):
+            if not changed and claim["toll"] in (None, prior["toll"]):
                 continue
         else:
             prior = by_title.get(key)
@@ -75,15 +104,20 @@ def ingest(reports, articles, now, discarded=None):
             if prior and abs(parse_iso(a["published"]) - parse_iso(prior["published"])) <= timedelta(days=3):
                 if a["source"] == "google" or claim["toll"] in (None, prior["toll"]):
                     continue
-        rid = "r-" + digest(f"{a['url']}|{key[1]}|{claim['toll']}", 10)
+            prior = None
         if rid in ids:
             continue
+        published = a["published"]
+        if prior:  # an edited page is still about the day it was first published
+            published = prior["published"]
+            claim = read_claim(a["title"], a["body"], published, a["publisher"]) or claim
+            _supersede(prior, now, a["title"])
         report = {"id": rid, "url": a["url"], "publisher": a["publisher"], "title": a["title"],
-                  "published": a["published"], "first_seen": iso(now), "source": a["source"],
+                  "published": published, "first_seen": iso(now), "source": a["source"],
                   "direct_url": None, "link_tries": 0, **{f: claim[f] for f in FIELDS}}
         reports.append(report)
         added.append(report)
-        ids.add(rid)
+        ids[rid] = report
         by_url[a["url"]] = by_title[key] = report
     return added
 
@@ -108,7 +142,8 @@ def promote_discarded(reports, now):
     """Add logged articles the current rules can read, and drop them from the log. The log keeps no body text,
     so they are read from the headline alone."""
     rows = read_jsonl(paths()["discarded"])
-    readable = [d for d in rows if read_claim(d["title"], "", d["published"], d["publisher"])]
+    readable = [d for d in rows if d["why"] not in NEVER_PROMOTE
+                and read_claim(d["title"], "", d["published"], d["publisher"])]
     if not readable:
         return []
     added = ingest(reports, [{**{k: d[k] for k in ("title", "publisher", "url", "published")}, "body": "",
@@ -129,20 +164,53 @@ def update_icons(reports, now):
         print(f"warning: icon update failed ({type(e).__name__})", file=sys.stderr)
 
 
+def lookback_days(good, now):
+    """Reach back to the last successful update, with a margin, so that an outage leaves no gap."""
+    if not good:
+        return config()["lookback_days"]
+    gap = (now - parse_iso(good[-1]["at"])) / timedelta(days=1)
+    return min(MAX_LOOKBACK, max(config()["lookback_days"], int(gap) + 2))
+
+
+def degraded(articles, failed, good, backfill):
+    """Why an update that did return articles still cannot be called successful, or None."""
+    sources = len(config()["feeds"]) + len(config()["google_queries"])
+    if len(failed) * 3 > sources:
+        return f"{len(failed)} of {sources} sources failed."
+    recent = [r["fetched"] for r in good[-10:] if r.get("fetched")]
+    if not backfill and len(recent) >= 3 and len(articles) < median(recent) / 4:
+        return f"Only {len(articles)} articles arrived, far fewer than usual."
+    return None
+
+
+def record_run(runs, now, fetched, added, failed, reason=None):
+    run = {"at": iso(now), "ok": reason is None, "fetched": fetched, "new_reports": added, "failed_sources": failed}
+    if reason:
+        run["reason"] = reason
+    runs = (runs + [run])[-200:]
+    write_jsonl(paths()["runs"], runs)
+    return runs
+
+
 def sweep(args, now=None):
     now = now or datetime.now(timezone.utc)
     reports, runs = read_jsonl(paths()["reports"]), read_jsonl(paths()["runs"])
-    good = [r for r in runs if r["ok"]]
+    good = [r for r in runs if r["ok"]]  # failed and degraded runs never reset the freshness clock
     if args.if_stale and good and now - parse_iso(good[-1]["at"]) < timedelta(hours=args.if_stale):
         print("data is fresh; nothing to do")
         return 0
-    articles, failed, ok = fetch.sweep_sources(args.since, args.until)
+    days_back = lookback_days(good, now)
+    articles, failed, ok = fetch.sweep_sources(args.since, args.until, days_back)
     for f in failed:
         print("failed:", f, file=sys.stderr)
-    if not ok:
-        print("error: every source failed; no data written", file=sys.stderr)
-        return 1
-    first = args.since or (pkt_date(iso(now)) - timedelta(days=config()["lookback_days"])).isoformat()
+    if not ok:  # keep the previous data and record only that the update failed
+        runs = record_run(runs, now, len(articles), 0, failed, "Too few articles arrived or most searches failed.")
+        rebuild(reports, runs, now)
+        print("error: the update failed; previous data kept", file=sys.stderr)
+        return RECORDED_FAILURE
+    reason = degraded(articles, failed, good, bool(args.since))
+    fetched = len(articles)
+    first = args.since or (pkt_date(iso(now)) - timedelta(days=days_back)).isoformat()
     first = max(first, str(config()["tracking_start"]))
     articles = [a for a in articles if first <= pkt_date(a["published"]).isoformat() <= (args.until or "9999")]
     known = {r["url"] for r in reports}
@@ -157,13 +225,14 @@ def sweep(args, now=None):
     except Exception as e:  # links and icons are extras; they never stop the numbers being published
         print(f"warning: link lookups failed ({type(e).__name__})", file=sys.stderr)
     update_icons(reports, now)
-    runs = (runs + [{"at": iso(now), "ok": True, "fetched": len(articles), "new_reports": len(added),
-                     "failed_sources": failed}])[-200:]
     write_jsonl(paths()["reports"], reports)
-    write_jsonl(paths()["runs"], runs)
+    runs = record_run(runs, now, fetched, len(added), failed, reason)
     data = rebuild(reports, runs, now)
-    print(f"fetched {len(articles)}, new reports {len(added)}, failed sources {len(failed)}, "
+    print(f"fetched {fetched}, new reports {len(added)}, failed sources {len(failed)}, "
           f"confirmed {data['totals']['confirmed']}, pending {data['totals']['pending_deaths']}")
+    if reason:
+        print("error: degraded update:", reason, file=sys.stderr)
+        return RECORDED_FAILURE
     return 0
 
 
@@ -171,6 +240,9 @@ def reclassify():
     reports = read_jsonl(paths()["reports"])
     changed = 0
     for r in reports:
+        name = canonical_publisher(r["publisher"])
+        changed += name != r["publisher"]
+        r["publisher"] = name
         claim = classify(r["title"], r.get("excerpt", ""), r["published"], r["publisher"])
         new = {f: claim[f] for f in FIELDS} if claim else {"kind": "none", "toll": None}
         if claim:
@@ -184,43 +256,96 @@ def reclassify():
 
 
 def correct(args):
+    """Check a correction against the data it would produce, and only then write it."""
     reports, runs = read_jsonl(paths()["reports"]), read_jsonl(paths()["runs"])
-    overrides = load_overrides()
-    data = build.build(reports, overrides, runs, datetime.now(timezone.utc))
-    incidents, report_ids = {i["id"] for i in data["incidents"]}, {r["id"] for r in reports}
+    text = read_overrides()
+    existing = load_overrides()
+    now = datetime.now(timezone.utc)
+    before = build.build(reports, existing, runs, now)
+    incidents = {i["id"]: i for i in before["incidents"]}
+    by_report = {r["id"] for r in reports}
     action, target, value = args.action, args.id.strip(), (args.value or "").strip()
 
     def need(ok, message):
         if not ok:
             sys.exit("error: " + message)
 
-    need(args.reason.strip(), "a reason is required")
-    if action in ("reject_report", "assign_report"):
-        need(target in report_ids, f"unknown report id {target}")
+    merges = {str(o.get("id")): str(o.get("value")) for o in existing
+              if isinstance(o, dict) and o.get("action") == "merge"}
+
+    def current(ident):
+        """Follow earlier merges, so that A into B still works after B went into C."""
+        seen = set()
+        while ident not in incidents and ident in merges and ident not in seen:
+            seen.add(ident)
+            ident = merges[ident]
+        return ident
+
+    entry = {"action": action, "id": target, "value": value or None, "reason": args.reason.strip(), "at": iso(now)}
+    same = ("action", "id", "value", "reason")
+    if any(isinstance(o, dict) and all(str(o.get(k) or "") == str(entry[k] or "") for k in same) for o in existing):
+        rebuild(reports, runs)
+        print(f"already recorded: {action} on {target}")
+        return 0
+    try:
+        checked = corrections.check(entry, pkt_date(iso(now)))
+    except ValueError as e:
+        need(False, str(e))
+    entry["value"] = checked.get("value")
+    members = lambda ident: sorted(r["id"] for r in incidents[ident]["reports"])
+    if action in corrections.REPORT_ACTIONS:
+        need(target in by_report, f"unknown article id {target}")
+        if action == "assign_report" and value != "new":
+            entry["value"] = current(value)
+            need(entry["value"] in incidents, "value must be an incident id or 'new'")
+            entry["target_reports"] = members(entry["value"])
     else:
-        need(target in incidents, f"unknown incident id {target}")
-    if action == "set_toll":
-        need(value.isdigit() and 0 < int(value) <= 500, "value must be a whole number from 1 to 500")
-        value = int(value)
-    elif action == "merge":
-        need(value in incidents and value != target, "value must be another incident id")
-    elif action == "assign_report":
-        need(value in incidents or value == "new", "value must be an incident id or 'new'")
-    elif action == "set_date":
-        try:
-            value = date.fromisoformat(value).isoformat()
-        except ValueError:
-            need(False, "value must be YYYY-MM-DD")
-    elif action == "set_location":
-        need(value, 'value must be "District, Province"')
-    entry = {"action": action, "id": target, "value": value if value != "" else None, "reason": args.reason.strip(),
-             "at": iso(datetime.now(timezone.utc))}
-    header = "# Human corrections. Each entry: {action, id, value, reason, at}. See METHODOLOGY.md.\n"
-    write_atomic(paths()["overrides"], header + yaml.safe_dump(overrides + [entry], sort_keys=False,
-                                                             allow_unicode=True))
+        entry["id"] = current(target)
+        need(entry["id"] in incidents, f"unknown incident id {target}")
+        entry["reports"] = members(entry["id"])
+        if action == "merge":
+            entry["value"] = current(value)
+            need(entry["value"] in incidents and entry["value"] != entry["id"], "value must be another incident id")
+            entry["target_reports"] = members(entry["value"])
+
+    try:
+        after = build.build(reports, existing + [entry], runs, now)
+        days.day_records(after, reports, existing + [entry])
+    except AssertionError as e:
+        need(False, f"the correction would leave inconsistent data ({e}); nothing was written")
+    problems = lambda data: {(x["title"], x["why"]) for x in data["review"] if x["type"] == "override_problem"}
+    new = problems(after) - problems(before)
+    need(not new, "; ".join(f"{t}: {w}" for t, w in sorted(new)) + " Nothing was written.")
+    if action in ("create", "assign_report"):
+        holding = lambda data: {i["id"] for i in data["incidents"] if any(x["id"] == target for x in i["reports"])}
+        need(holding(after) - holding(before) if action == "create" else holding(after),
+             "the article would not belong to any incident (is it dated before tracking began, or rejected?)")
+
+    # append, so that hand-written comments and entries stay exactly as they are
+    body = yaml.safe_dump([entry], sort_keys=False, allow_unicode=True)
+    kept = [line for line in text.splitlines() if line.strip() and not line.startswith("#")]
+    if kept in ([], ["[]"]):
+        text = corrections.HEADER + body
+    else:
+        text = text.rstrip("\n") + "\n" + body
+    need(entry in corrections.parse(text)[0], "overrides.yaml is not a list of entries; fix the file first")
+    write_atomic(paths()["overrides"], text)
     data = rebuild(reports, runs)
-    print(f"recorded {action} on {target}; confirmed total is now {data['totals']['confirmed']}")
+    print(f"recorded {action} on {entry['id']}; confirmed total is now {data['totals']['confirmed']}")
+    if action == "create":
+        new_ids = sorted({i["id"] for i in data["incidents"]} - set(incidents))
+        print("new incident:", ", ".join(new_ids))
     return 0
+
+
+def check():
+    """Fail if any correction in overrides.yaml is not being applied. Writes nothing."""
+    data = build.build(read_jsonl(paths()["reports"]), load_overrides(), read_jsonl(paths()["runs"]),
+                       datetime.now(timezone.utc))
+    bad = [x for x in data["review"] if x["type"] == "override_problem"]
+    for x in bad:
+        print(f"::error::Correction not applied: {x['title']}: {x['why']}")
+    return 1 if bad else 0
 
 
 def main(argv=None):
@@ -232,6 +357,7 @@ def main(argv=None):
     p.add_argument("--until")
     sub.add_parser("rebuild")
     sub.add_parser("reclassify")
+    sub.add_parser("check")
     p = sub.add_parser("correct")
     p.add_argument("--action", required=True, choices=ACTIONS)
     p.add_argument("--id", required=True)
@@ -246,6 +372,8 @@ def main(argv=None):
         return correct(args)
     if args.command == "reclassify":
         return reclassify()
+    if args.command == "check":
+        return check()
     rebuild(read_jsonl(paths()["reports"]), read_jsonl(paths()["runs"]))
     return 0
 

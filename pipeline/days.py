@@ -5,25 +5,20 @@ from datetime import date, timedelta
 
 from .common import pkt_date, write_atomic
 from .links import is_google_news
+from .overrides import load
+from .resolve import sentence
 
 DAY_FILE = re.compile(r"\d{4}-\d{2}-\d{2}\.json")
-RULES = {"seed": "it is the report that opened the incident", "district": "same district and matching dates",
+RULES = {"seed": "it is the article that opened the incident", "district": "same district and matching dates",
          "province": "same province and matching dates",
          "figure_only": "no location is given, but the figure and date point to this incident only",
          "combined_total": "its combined figure adds up to these incidents",
-         "late_match": "it was placed once other reports had arrived", "manual": "placed by manual correction"}
+         "late_match": "it was matched later, when more articles were available", "manual": "placed by manual correction"}
 
 
 def _nice(day):
     d = date.fromisoformat(day)
     return f"{d.day} {d:%b %Y}"
-
-
-def _sentence(text):
-    text = " ".join(str(text or "").split())
-    if not text:
-        return "No reason was recorded."
-    return text[0].upper() + text[1:] + ("" if text[-1] in ".!?" else ".")
 
 
 def _place(i):
@@ -34,8 +29,10 @@ def _place(i):
 def decide(r, attached, held, rejected, start):
     """(outcome, why, rule) for one stored report. attached = [(incident, its entry in that incident)]."""
     toll = r.get("toll")
+    if r.get("superseded"):
+        return "superseded", "Superseded: " + r["superseded"], None
     if r["id"] in rejected:
-        return "rejected", _sentence("rejected by manual correction: " + rejected[r["id"]]), None
+        return "rejected", sentence("rejected by manual correction: " + rejected[r["id"]]), None
     if attached:
         rule = attached[0][1]["rule"]
         where = " and ".join(_place(i) for i, _ in attached)
@@ -44,29 +41,29 @@ def decide(r, attached, held, rejected, start):
         inc = attached[0][0]
         how = RULES.get(rule, rule)
         if inc["status"] == "excluded":
-            return "excluded", _sentence(f"not counted: it belongs to {where}. {inc['basis']}"), rule
+            return "excluded", sentence(f"not counted: it belongs to {where}. {inc['basis']}"), rule
         if inc["status"] == "pending":
-            return ("pending", f"Not yet counted: it belongs to {where}, which is pending. {_sentence(inc['basis'])}",
+            return ("pending", f"Not yet counted: it belongs to {where}, which is pending. {sentence(inc['basis'])}",
                     rule)
         if toll and toll == inc["toll"]:
-            return "counted", f"Counted: its figure of {toll} is the toll of {where}; {how}.", rule
+            return "counted", f"Used for the count: reports {toll} {'death' if toll == 1 else 'deaths'}, matching {where}; {how}.", rule
         later = [x for x in inc["reports"] if x["publisher"] == r["publisher"] and x["toll"] and x["kind"] != "rollup"
                  and x["published"] > r["published"]]
         newest = max(later, key=lambda x: (x["published"], x["id"]), default=None)
         if toll and newest and newest["toll"] != toll:
-            return ("superseded", f"Replaced: {r['publisher']} later reported {newest['toll']} instead of {toll} "
+            return ("superseded", f"Superseded: {r['publisher']} later reported {newest['toll']} instead of {toll} "
                                   f"for {where}.", rule)
-        figure = f"it reports {toll} where the toll is {inc['toll']}" if toll else "it gives no figure"
+        figure = f"it reports {toll} where the count is {inc['toll']}" if toll else "it gives no figure"
         return "supports", f"Supports {where}, but {figure}; {how}.", rule
     if r.get("kind") == "claim":
-        return "claim", _sentence("not counted: " + r.get("why", "")), None
+        return "claim", sentence("not counted: " + r.get("why", "")), None
     if r.get("kind") in (None, "none"):
-        return "ignored", "Not counted: the current rules read no security-force death in this article.", None
+        return "ignored", "Not counted: no security-force death was identified in this article.", None
     if pkt_date(r["published"]).isoformat() < start or r["date"] < start:
         return "ignored", f"Not counted: it is about events before tracking began on {_nice(start)}.", None
     if r["kind"] in ("recap", "opinion"):
-        return "ignored", _sentence("not counted: " + r.get("why", "")), None
-    return "held", _sentence("held for review, not counted: " + (held.get(r["id"]) or r.get("why", ""))), None
+        return "ignored", sentence("not counted: " + r.get("why", "")), None
+    return "held", sentence("held for review, not counted: " + (held.get(r["id"]) or r.get("why", ""))), None
 
 
 def _day(value):
@@ -83,17 +80,17 @@ def _changes(incidents, overrides):
         for h in i["history"]:
             if h["from"] is not None:
                 entry = {"at": h["at"], "incident_id": i["id"], "type": "revised",
-                         "text": f"Toll revised from {h['from']} to {h['to']}: {_sentence(h['why'])}"}
+                         "text": f"Count revised from {h['from']} to {h['to']}: {sentence(h['why'])}"}
                 out.append((_day(h["at"]), i["date"], entry))
         for o in i["overrides"]:
             value = "" if o["value"] is None else f" {o['value']}"
             entry = {"at": str(o["at"] or ""), "incident_id": i["id"], "type": "manual",
-                     "text": _sentence(f"manual correction ({o['action']}{value}): {o['reason']}")}
+                     "text": sentence(f"manual correction ({o['action']}{value}): {o['reason']}")}
             out.append((_day(o["at"]), i["date"], entry))
     for o in overrides:  # a rejected report belongs to no incident
         if o["action"] == "reject_report":
             entry = {"at": str(o.get("at") or ""), "incident_id": None, "type": "manual",
-                     "text": _sentence(f"manual correction: report {o['id']} was rejected: {o.get('reason')}")}
+                     "text": sentence(f"manual correction: article {o['id']} was rejected: {o.get('reason')}")}
             out.append((_day(o.get("at")), None, entry))
     return sorted(out, key=lambda c: (c[2]["at"], str(c[2]["incident_id"]), c[2]["text"]))
 
@@ -101,6 +98,7 @@ def _changes(incidents, overrides):
 def day_records(data, reports, overrides=(), discarded=()):
     """{date: record}, one for every date from data["days"]["first"] to ["last"]."""
     start = data["tracking_start"]
+    overrides = load(list(overrides), reports)[0]
     attached = {}
     for i in sorted(data["incidents"], key=lambda i: (i["date"], i["id"])):
         for x in i["reports"]:

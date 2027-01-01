@@ -6,17 +6,17 @@
   {
    "id": "r-72c84689dd",
    "title": "11 militants killed, four soldiers martyred in Kurram operation",
-   "publisher": "Bol News",
+   "publisher": "BOL News",
    "url": "https://www.bolnews.com/pakistan/11-militants-killed-four-soldiers-martyred-in-kurram-operation",
    "via_google": false,
    "published": "2026-12-08T21:13:43Z",
    "kind": "incident",
    "toll": 4,
-   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "why": "Used for the count: reports 4 deaths, matching the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261207-40f1",
+     "id": "inc-20261206-2d9a",
      "date": "2026-12-06"
     }
    ],
@@ -31,11 +31,11 @@
    "published": "2026-12-09T07:34:42Z",
    "kind": "incident",
    "toll": 4,
-   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "why": "Used for the count: reports 4 deaths, matching the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261207-40f1",
+     "id": "inc-20261206-2d9a",
      "date": "2026-12-06"
     }
    ],
@@ -92,10 +92,15 @@
    "published": "2026-12-09T08:00:00Z",
    "kind": "incident",
    "toll": 4,
-   "why": "Held for review, not counted: funeral coverage with no matching incident.",
-   "outcome": "held",
-   "incidents": [],
-   "rule": null
+   "why": "Used for the count: reports 4 deaths, matching the incident on 6 Dec 2026 in Kurram; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261206-2d9a",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "figure_only"
   },
   {
    "id": "r-772ed08a56",
@@ -106,7 +111,7 @@
    "published": "2026-12-09T08:00:00Z",
    "kind": "ambiguous",
    "toll": 1,
-   "why": "Held for review, not counted: death may not be in the line of duty.",
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -148,7 +153,7 @@
    "published": "2026-12-09T08:00:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -176,11 +181,11 @@
    "published": "2026-12-09T08:00:00Z",
    "kind": "incident",
    "toll": 4,
-   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same province and matching dates.",
+   "why": "Used for the count: reports 4 deaths, matching the incident on 6 Dec 2026 in Kurram; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261207-40f1",
+     "id": "inc-20261206-2d9a",
      "date": "2026-12-06"
     }
    ],
@@ -208,21 +213,21 @@
    "publisher": "The Times of India",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnZsN0ZSQlVoSXBaYTRpVmdNVXB5S3BuQTZ4OUhQcExZOFRFaTlJbVNBMlkzRVVyUEJUR0s0YUVkWWRaczBJanlIejZ5VkZXNUxuVldlRFV1d21IekxwUmMwTkV5dGhhS3NtYWdlM3B3bmpqM0d6WXMzOWJ5Z3U5dUw4QVhiek9iYmdjbE5FYlp5dmJ2VUdsUEtkeGd4STV6bS14Z3F6bVE1VzBHUUdJNjM1WThhOUxxTEpjX2tLMDVUckNjd0diNndMX29TbS1i0gHWAUFVX3lxTFBSeUpUUENTaVJnMHBIZm1ZOHg3Qy1oay1DcWpacnRra0xTZWFqQ19RcTVsYVhaam40S3NFQ3ZWRmZhQVZPT2pvdmFlQUlWQURxR0ZmN0g1VFdWek05N1luZ2VIZHQtUllXZUxWR0hBYktyOTdaWnYtUnpZazFQLUd2M3g5bWhfT091dlNBbWZ2SUtrOXlDMVhLUW9YWFQyQkl4N1hOeHpkMkZSSzhlX2JnZVlWTFdtSWxSdGM2c3ZNdk1meTNfWURaaURJbm9zTkJWTWZ3NlE?oc=5",
    "published": "2026-12-08T19:46:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Indonesian military evacuates 5,119 from riot-hit Wamena as Papua violence leaves dozens dead | World News",
    "publisher": "Hindustan Times",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZnVqTE5lb3M4MnpUMWRIV3JYa2lqLXlndHVVRm90c3RkQlRVd2doQnhhZmVGeUNScXNQX1VjY1B3UjRDTmlaSmhfOG9iazN1dko5dU9YLXdLTDFwdHhxNTdtbDZJVW05emt4dWJZcWR2cks1bDN2eVlqWlBXZ1ZjeTdtNFlrSlpjWXRxZmZPckM2ZDdFRFp2aDJsRzhkLUZTcjlsRjVpMDR1WHBabGpMNlExZEZPMk9oX2tsTmRhMVNzcG9CeXBtVWg2aVlCYWRQS1dsVjhiQjNaNU5fSW1jeWZwUUMwUVUtZERqdtIB8gFBVV95cUxPUGNTaWFIRVQxYmFBZTIxc01vN2JROVJJenQ2MmVYZ0p4VkROR0xodUJDVUdvdXNjM1BLeC1rdEgzVVZ2LVNoNTE5d2gxOGxBYkd4bnJfY19xblUwMVFrUU9nQWpKZnBkdDlfT3JWUkcxUG05RmVCbEpvTGRtYWx2U3NtUXQxWWVsNF83dmNQZGRSWHVEYkxxTW4tREU0cVhuNFVmQk9CWjhyZ2tmV1lGbWc2dURxNGVBX3VvTG5MQklucEpNajNtbVo5NFdwZ1BaUVlYNzRFVmlJYXA0U0lzNzkxd19BbzRyUVRGcEJyTlk3QQ?oc=5",
    "published": "2026-12-09T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Bengal: Double murder accused Noman Sheikh killed in police encounter",
    "publisher": "OpIndia",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUEZ6Q19KYUNjZjZoRFdRRXVjSFp3eGs5MV9BWjhlbkx5UHBXRUk5eHRva2psXzZhbWptUFV1NjQ4dTROTGlvVFhOV0Jfc2tqbVdhZFBvbzNiOUdvQThqc09fbllhZXBIR2VLaC1ORHF1THdkaE5XdzQxM0E0QmxBLUt1RjdTVTQ?oc=5",
    "published": "2026-12-09T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Australian soldier killed in Pakistan mine attack",
@@ -257,7 +262,7 @@
    "publisher": "The Times of India",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0dhQjNUMnNxdy1yekVLVEF4WkdsSktPbGdjTVVlQTRyT3huN0VwNzZKbVY0M3FUWTB3b2FOX1R4Vks2QU5jdjd6QzMwdUs2dFR5cmtqaXRfdGhiRUxrN0ZvUEUtVDFSUXFmdzJQUnVUaDVnMDg5QkNpUTFkaFJNQlpfVkF3TEdSUzRHQmRZSU5ROTRLQTVtaDRHdXRDaGtkdVR0YjM5clo2QlNGdEtnVzB2NURUT250cm1QNHhySmdKd9IBxwFBVV95cUxPUjF1OTI1ei1oOGMyUHpNb1FsWnhTTWE4d1Uwb2RlUE50aElWWHkzd2J4NnZOV0UzVFk1VWRGblJUX0tJcWFLbDJISno4VFlCYkZxX0xadlNuNkdqVHZlaHB0QWpsWnFSMmt1VV9KWXY5akE4U1VfT3ZpMXlyVDlNMTFpMXgtakYxMlduNFdPQXo5SUNod2Jja3o2VXRjNHdLam9JODdJY0F3QzBJZEk1RlBzOFpGM0JwblBrUUFIdVk2aTBRSjRZ?oc=5",
    "published": "2026-12-09T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   }
  ]
 }

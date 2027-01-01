@@ -12,15 +12,15 @@
    "published": "2026-12-07T08:00:00Z",
    "kind": "incident",
    "toll": 3,
-   "why": "Supports the incident on 6 Dec 2026 in Kurram, but it reports 3 where the toll is 4; it is the report that opened the incident.",
+   "why": "Supports the incident on 6 Dec 2026 in Kurram, but it reports 3 where the count is 4; same district and matching dates.",
    "outcome": "supports",
    "incidents": [
     {
-     "id": "inc-20261207-40f1",
+     "id": "inc-20261206-2d9a",
      "date": "2026-12-06"
     }
    ],
-   "rule": "seed"
+   "rule": "district"
   },
   {
    "id": "r-e49be73d41",
@@ -58,35 +58,35 @@
    "publisher": "The Economic Times",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYmV4UFgzLWFENmFabmF6X0t4aGwzbEtKRDhwSVVES2gyc0JfYThrYTd4dUZjdWQ1bTNZdENfdWpVbGpUcE1pcGRaWERsc1RaNTJlMm84T2tySnQtMFVnTWMteG9RVGZDQ09NT2wtMlZuYjN6Sk82Y1Znd3NhSFkycmszaGpzd0xURS0tVnZ1dE9RS1IzckY4blZSSExJc21TSHRZcmVTQ3NBaU5tejVRUFZVbF94V2s3emptQUlYMGNVelR0d1NZSXBsSWlQQVNKOUhnM1NnOHVFWmZCOC1TWXQ3VDRMT0NfZjN6NlZaWU5IM1g1SmfSAfsBQVVfeXFMUE1PZW9EOW8yTXFFTU9LdGt0QlVqSi1kQXJpMXMyUk1jTGhnVG5pQXV6VlpIUWV2UWt2VWJoNjU4enhoc3phNzluRkY5V1UzTlZGaVAtNHF2U1VYOURIUFk1anQtRFY1R3BicTFGcTBCSDluRU9BNzVOS0VYaFNWbGdwUzdVOW1oT3JfNlBOdWhLcFQtT2hCUDhQUXlhR2k0Z1JPZFBFMnhzYjNxeENYV0RtZ1JsUmpZbnBlZXJYN2Uzc0ZfTDhrMXhGc1FhbjFlUFROUE5faDZVT3FEZkM1TDY3bXlycTdKbnJQNEdXWnIyMW9ydDlVYl9vRW8?oc=5",
    "published": "2026-12-07T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Funeral plans set for Evan Sands, Barnegat cop killed in line of duty",
    "publisher": "Press of Atlantic City",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVkJkNkhLOFlEMHFTSGt4ckNuTkp6Nlo5LTFVRWhKZFFuV3EyMXZmdVlyZElYdndzZ09xZW9lMjZLQWlGbWs5bzd6Q0ZyNHNSS1dmY0o1Ykc1a0tNYWZfWmxMQ0gtTGRIT1JWMC1aWnhIZjROY0Z0SEJKWVAtdVd4OTlzNDFjNl8wLVloczU4dUdIUS1POFlN?oc=5",
    "published": "2026-12-07T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "UPDATE | Mug shot released of East Chicago cop accused of on-duty sexual battery on woman",
    "publisher": "nwitimes.com",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM0RPMmxHZV9fcE1DN0xIcGc3RTlRMlBTcmtRV1dyeVJBeGk4X3lPOUwtUFJLbEVMNDZIaDM0RkRYLVhfVDVXTTlldFBJblJra2RxWVk0ZzFQeGdCbWkyeTZDckdqSTlLUjRKNTV0d3RvOXRMcDFrR1pCamZyUTQ4bVI0SUlRNncxb2pTczhudGlETUprYnc0Qjh3?oc=5",
    "published": "2026-12-07T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Three Afghan soldiers killed in Pakistani airstrike in Nimroz province",
    "publisher": "Views Bangladesh",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEJicHU1Nzk2WXpZT3lyam9MVFpOS1pvLVpvOVJBRFlVT3ZacFJHOW9feDlvQl9PMTdVaTRsNEI4bXU5UjFQOGltUVJ1VHNjVTlTUlM3ZWlzZ1NieDQwSGF1UnNDNHlreUJndlVOMktxb2YxTVE1b1RjeTl0d2hjaEw5UHp5VEZEYjU5WmEzbGlkaVFtNl9aMDYwamF5Zkxj?oc=5",
    "published": "2026-12-07T08:00:00Z",
-   "why": "It is about strikes or attacks outside Pakistan."
+   "why": "The article is about attacks outside Pakistan."
   },
   {
    "title": "BNP activist killed, cops hurt in clashes with AL members",
    "publisher": "New Age BD",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbnY3emxYV05fZmxrSVhqWDZxTUJyT0JLX0RDdFlNZDlTVjRrRFZmUlluOXRWVzd1cmF5Y29GZzFfS2tTWi1LOXFzcGM0dWx3R2hpaDNwYTRmV0hCc2hpVU1pUElLSlFRNzdmdnNQa0loMmc3NWVKNGhuVERKb19nZzNJZXRjY05XY19VX0ZhbjhobGNSNlI3ZzlNZzdha0ZtTzc4NA?oc=5",
    "published": "2026-12-07T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Militant group blames Pakistani army for death of Australian man",
@@ -100,7 +100,7 @@
    "publisher": "The Daily Jagran",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTWkxTkZZYTZuazVGRGRzT2o1NFhQZFphWXJqUXIydXJPRzV5NXRSdjdEQklBejFSSjl0Q0x1MDRMbURzZkJlT3U4U3JYR1hRcFZZNGxOR210dXZTbjh3SktVRG9rV1kydVA4S3huSlJVV2FHS3VUbzBmRFBMdXJXVWtDSGx5VUpjZDF5cHFZdVBHa3Q3Q19qd0ctcUgyYTMwSjJKS0xqeS1uVENWQm9lalhrbWF0allKVjNpcNIBwwFBVV95cUxOdGFwRjdURFhkUXQ4aDFDRnp3UThyOE92MU5uVWQ3bGxVMGpIbWhLQS0zSTV3M0NJNWFTOXdVMjR0ZHhVdkdUdG1YU0pHaFZsNzRhS3Qta1J1N3lIUHNPSWJxeUJaeE11MDMzZW5WN010YjJiTHktb28wMkwxakpyMEpiNjJKd05qSTJRU3BSNHA3NFczb2tKdlpGTWRnV0thdU9OeEZUN1pvOGhpVXN0S1N1NFgzanJRR3FjTmNST0E2RVU?oc=5",
    "published": "2026-12-07T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   }
  ]
 }

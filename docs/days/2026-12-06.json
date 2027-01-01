@@ -2,7 +2,7 @@
  "date": "2026-12-06",
  "counted": 4,
  "incident_ids": [
-  "inc-20261207-40f1"
+  "inc-20261206-2d9a"
  ],
  "articles": [
   {
@@ -14,7 +14,7 @@
    "published": "2026-12-06T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 5 Dec 2026 in Chagai; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 5 Dec 2026 in Chagai; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -33,23 +33,23 @@
    "published": "2026-12-06T16:48:46Z",
    "kind": "incident",
    "toll": 3,
-   "why": "Supports the incident on 6 Dec 2026 in Kurram, but it reports 3 where the toll is 4; same district and matching dates.",
+   "why": "Supports the incident on 6 Dec 2026 in Kurram, but it reports 3 where the count is 4; it is the article that opened the incident.",
    "outcome": "supports",
    "incidents": [
     {
-     "id": "inc-20261207-40f1",
+     "id": "inc-20261206-2d9a",
      "date": "2026-12-06"
     }
    ],
-   "rule": "district"
+   "rule": "seed"
   }
  ],
  "changes": [
   {
    "at": "2026-12-08T08:00:00Z",
-   "incident_id": "inc-20261207-40f1",
+   "incident_id": "inc-20261206-2d9a",
    "type": "revised",
-   "text": "Toll revised from 3 to 4: Business Recorder reported 4."
+   "text": "Count revised from 3 to 4: Business Recorder reported 4."
   }
  ],
  "discarded": [
@@ -58,7 +58,7 @@
    "publisher": "thecanadianpressnews.ca",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeWU2TlBMb0JjSHM5c0xKZllKM0N0TTQwbjN6R0Z2TWh3YkVnR2hjU2dGbzZlVkUzTjV1MUdaOUdSbUxDMDlfYmNnSlduQVo1c2NaUzJUMWNzLU1vZjJubDBKaFRSWUFPWWk2bWhta1VpUEhRNHltcDlSMkp2TnhZYTRMMV9XeVM3enUyT3lCMFliOEo2TksyRjlmdEFDbUs2TjhHbHM1NnFmU1JJTm5vdTRQMU0zbjFnTzUyLWlpeWdsTF80bTJhSWF2MkFnb1JPUEc4blU0TlVfV29oWWRpbkViWExCOFV5OFpWbFIwX2YxVjNFdXo0UDJlVU5DS0k?oc=5",
    "published": "2026-12-05T20:43:02Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Major Shabbir Sharif paid tribute on 55th martyrdom day",
@@ -86,7 +86,7 @@
    "publisher": "The Indian Express",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMW1Kbmk2aV9zWEtaYUFfRXpBbjltMEcyamRybUNXV0lsWHI0T2Z4VjJLeVhDOEota3k0R0FLSVd6SGdFajhYNWpqUzRIOFI1dlU5OWVDeFRDa2NPNWVweW83X2plZ3dPVWtnRmFoR2RVSmNRTmxtYk1mYk01VmRpOS1BZ0NmY1MwdGJ4VmVpSlpSOGZVeF9abWZ0VnhFTmdLLVBNZHB4czhWSnZRbXJHb3kzaExOMjB2N0E1SE5hRHk2QjA5N1BTTHdBcmpKRUJGUE5wcjZ30gHcAUFVX3lxTE1nMmZiaVNmSnNoakFBS20xcG5WVGNKT084Uk5US0pNQkhQVDF2OTM2N21VQXpkTGJjNEtVNjVpMXZfUGRrcVhzTFBVVnZQR3JKTVpUVko1SWZhMm1YT3RvUEJIWVlWcHFXRDc1azVhY2Q2My1TcWtVdHp4elVCZkJwbVpXeDNpYmZHeHhTLVpjMXE4cUREMUNtckthb19VSm9LNU1FdndZeEwwT0hKNFhvbksxc1FCN25zQ0FIVFF0NUIxeWtXcWs1VHJad3M2NFJRTG8xbzRzWUtROWI?oc=5",
    "published": "2026-12-06T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Eight Hostages Killed, Including Three Foreign Nationals, as Pakistan Army Retakes Gold Mine; Seven Baloch Militants Eliminated",
@@ -100,21 +100,21 @@
    "publisher": "NKTV",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQODlUWDNuYnRkdl90SjRwTUhYZ3NBTkRXQUVPMGlyRWFOQXRXNm9ZT2RuWjJSaEkxVERQUnVNOUUxaks1RHFibmMwOG1lZkVpZU1YQ193TGw4ZjVPYUJKVlM4elo3c1pnYktGQnFyLXZweGRHUFV5cy1vdzJiXzZDekpmSkFhTko4S0JwTmtYM21SeFJONjVzQ0czV2xqeVR2XzI3b2R6ZDlxcHBYcC1UaDcxN08wT0JYRTRzMURWWWtmbDhqamxZSGI3cmF3UVVnd2gta1FTdk9Fc0NFLTZaNDVfQQ?oc=5",
    "published": "2026-12-06T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Man in serious condition after being shot by ICE officer during pursuit, police say",
    "publisher": "Yahoo",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeWpsSURSQjUwaTlVc2xvVFR0eUhBcHJMNE5xSjJTSEsxNWczdWVvbjdUUDdUbmQ0YUs3SjU2VV85TGd0ZmVWakxWQVEyUE5Ib3Q3Zzc1cWVaV2RfcnpTdXhHbUpCcHVuZ2VrMHVDa3hHb3ZYNVlzNGVvZm55eE02U1ZfMl9nTHMzZU1OaG1YeHY?oc=5",
    "published": "2026-12-06T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "New Jersey man kills his daughter, stepson and a police officer, then dies in a gunfight",
    "publisher": "News-Press NOW",
    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOYXBtclhVSGdKNXV5ZHZwcld2cWdLbWtoZzlZN3FlSDYxb3c4eEhhSWQ3SGhHNlczVHJEc2dLdjR5RDNXdGFuS0VvcEhzME9adUVIM3FzZHJPOTMtN19STUJLUEdpMGxBMW1OUWhTNnF5YUlWMnk3bXRZN1MyUkt3YUJRRktrZVJSY1FWbTU2RjB1RzNYWmtXcHE5QUlhUk1rRF9FOUZkQUNKT1BMY3lFZE5ydjNUU0gzeXpjMkVwSkhuZlhSUDI5cFB3TWs2UC1idXNRQVUyWHRPVjFzTVF2dGVHVW40d3h5UkpiQmJnTE81X1FhOG5kaWYzUTFaOWNsNGV0OUQ4RDB5Vy1UZWNodlV3?oc=5",
    "published": "2026-12-06T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Security Forces Rescue Reko Diq Hostages After Attack; Four Assailants Killed",
@@ -135,14 +135,14 @@
    "publisher": "Newswav",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWFXcXVWR0dhYTZvYVBqbzlIUW1GZGlVTEFfa0tDQVFRU0pIT0VvX2Z5b2N1dXVnNXNndlJDbVRzeXJRalhKWDFYUTJ0V3pRUkpic2FDd3VvRDBRbDN1cnFtSHdNX0kwM25ISnhwR3lwRTJlVmtnV1NLNHJodk5waTAzaDJPNWozRHBmMGZueEVJdUlWazFJTHFMUGZQdkxGYnRYQ3Yyaw?oc=5",
    "published": "2026-12-06T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Israeli military says chief of Hamas' armed wing killed in Gaza strike",
    "publisher": "Business Recorder",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1pwd3BsQnNDZGZfb01NUFo5eG56ZWpGYTRlVkxURGVCUGU1dXhJRUJlM251MkxBTVVRTnlkenVEcmZjYWE3U0s0WGpfSnBxOENRMUxQZUpGRURTcU54RzlBRGZlanY5SGk2Mld3MG5ucTgyZk51c0JOVXZfMXd6Q3drY0VDU0d3NDk3ZHAwQmNpa255ZjNSbWZITUNtQkVKMTFiVUptcV9WZ205OWfSAVZBVV95cUxNQkVVcEZQbUlhUnhyMVlyc3RFTEp0XzdUV1VxV1FqaHNSSktuUDM5bHNoWExGWVlxZVp6OC1qbjJ4dEpEWjV0NDlLZDlyazA4aTh5QWtodw?oc=5",
    "published": "2026-12-06T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Mohsin Naqvi pays tribute to Major Shabbir Sharif on 55th martyrdom anniversary",
@@ -153,10 +153,10 @@
   },
   {
    "title": "Armed Forces pay tribute to Major Shabbir Sharif Shaheed on 55th martyrdom anniversary",
-   "publisher": "24NewsHD",
+   "publisher": "24 News HD",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLS1yNGhyb1ZLd2hsY0x0b3U0YnJodk80WTRsbTdlNlNhMFhZcmhqTU16UUdLSUMyV2o5bUs0a1ctV2NzVWl4VVBadEhTanhsbndqLS1fdDhWNWhSZ1F3NHV3aG9ELW42ZVpnemZYQjNwQ1k5SV9uUkZ5aDlZa1RoaExVbG15VWM2czk3WkRlai0zLU5wYXRyaTY5NGhMTVMzeTdFSm9jWEEtcXcwM0Q0WkZueHFjSDA?oc=5",
    "published": "2026-12-06T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Army veteran identified as Australian killed in Pakistan mine attack",

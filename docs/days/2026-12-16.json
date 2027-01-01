@@ -12,7 +12,7 @@
    "published": "2026-12-15T19:06:16Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -40,11 +40,11 @@
    "published": "2026-12-16T02:51:06Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -73,11 +73,11 @@
    "published": "2026-12-16T06:06:44Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -92,11 +92,11 @@
    "published": "2026-12-16T06:12:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -125,11 +125,11 @@
    "published": "2026-12-16T06:27:48Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -144,11 +144,11 @@
    "published": "2026-12-16T07:16:35Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -163,11 +163,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -180,12 +180,17 @@
    "url": "https://elkodaily.com/news/local/business/mining/article_982e1690-4a00-4d1b-9024-08373dd43d5f.html",
    "via_google": false,
    "published": "2026-12-16T08:00:00Z",
-   "kind": "recap",
+   "kind": "incident",
    "toll": 1,
-   "why": "Not counted: historical, periodic or statistical round-up.",
-   "outcome": "ignored",
-   "incidents": [],
-   "rule": null
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-b9f7",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
   },
   {
    "id": "r-20aa0db823",
@@ -194,12 +199,17 @@
    "url": "https://www.reuters.com/world/asia-pacific/militants-kill-10-civilians-soldier-pakistan-after-barrick-mine-attack-this-2026-12-16/",
    "via_google": false,
    "published": "2026-12-16T08:00:00Z",
-   "kind": "recap",
+   "kind": "incident",
    "toll": 1,
-   "why": "Not counted: historical, periodic or statistical round-up.",
-   "outcome": "ignored",
-   "incidents": [],
-   "rule": null
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-b9f7",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
   },
   {
    "id": "r-22bf04ee50",
@@ -210,11 +220,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -229,11 +239,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -260,12 +270,17 @@
    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/16/militants-kill-10-civilians-soldier-in-pakistan-after-barrick-mine-attack-this-month",
    "via_google": false,
    "published": "2026-12-16T08:00:00Z",
-   "kind": "recap",
+   "kind": "incident",
    "toll": 1,
-   "why": "Not counted: historical, periodic or statistical round-up.",
-   "outcome": "ignored",
-   "incidents": [],
-   "rule": null
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-b9f7",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
   },
   {
    "id": "r-33bd45cad6",
@@ -290,11 +305,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -309,11 +324,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -328,7 +343,7 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "ambiguous",
    "toll": 1,
-   "why": "Held for review, not counted: the story does not say which Dera.",
+   "why": "Held for review, not counted: The article says only \"Dera\", which could be several places.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -342,11 +357,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -361,11 +376,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -380,11 +395,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -399,11 +414,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -418,7 +433,7 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -437,11 +452,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -456,11 +471,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -489,11 +504,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -508,11 +523,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -527,11 +542,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -546,11 +561,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -565,11 +580,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -584,11 +599,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -603,11 +618,11 @@
    "published": "2026-12-16T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -650,7 +665,7 @@
    "published": "2026-12-16T08:19:11Z",
    "kind": "incident",
    "toll": 4,
-   "why": "Held for review, not counted: funeral coverage with no matching incident.",
+   "why": "Held for review, not counted: Funeral coverage with no matching incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -664,25 +679,18 @@
    "published": "2026-12-16T12:13:27Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
    "rule": "province"
   }
  ],
- "changes": [
-  {
-   "at": "2026-12-16T07:16:35Z",
-   "incident_id": "inc-20261215-f60a",
-   "type": "revised",
-   "text": "Toll revised from 6 to 1: Daily Times reported 1."
-  }
- ],
+ "changes": [],
  "discarded": [
   {
    "title": "Pakistan military says 10 civilians killed in latest militant attack",
@@ -703,14 +711,14 @@
    "publisher": "Newschecker",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUkRLbnh2TmdKSmdzLWx1X1p6SnhQdTJ1a0liT2cxZktnSG9tMzFWcTQyM3RlNDloNFJXRW1jd1ExYkZRRVFNNXdQb3BCUFJQTG1DTWplblZjVXpRb1luU0gybks3bUU4TFctSm45WEEtY25sTThTZ1RfTEQ2dlpYeER3UXBmUnNGN0phSTdjbkpSdGdjNFhfbW9fNC1jaTRNT2tfRHNzSHlHampiMlNJZTR6dl9DdFMtZi1vZXJtdlJEaVN5VFNNWlVOcF9xbmsz?oc=5",
    "published": "2026-12-16T08:00:00Z",
-   "why": "It is about strikes or attacks outside Pakistan."
+   "why": "The article is about attacks outside Pakistan."
   },
   {
    "title": "Bengal coal mine blast: Death toll rises to 18, Army joins rescue operation",
    "publisher": "Business Standard",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRGJmZGdGLW1YaTJaVnA3TnBQeVdKZHBmbDFmTkhlQmVSZmhfSUFOVG5EVi1yV0lWRFlhaXJQQ0dhdDl1TzFiSFFxZ0ppaEVtU05OMnVWSEtyM1BaaEJNMDlQV3d1eXlpaXVrbm9CS2YwMEU4dklyUjVnMnlDb3c0M2NuNm90SXVTTFVYN3JLNWJ5NGdVSUMzWXZrMkFfcU84eUpPVXRCajlJWW1LYXNoa0ROYzRVZ1RLR1hpbVYwZ0d0SFExSnRWLUdMMnhlWWk1U1A2MtIB2gFBVV95cUxQRV9xd3YwQjNubVF0XzJjcUZySVpIelJIdnFoMjBZQlptM2RlMG9aWEZnUHNSTWNXZzRPb2RMc2toMnczWnFsVjFPUFd3d3Q3Yy1wOC16bHJQNlVoUGJKSWRxeHVBdDI4Q25PQkt1TlNpSE9WQkI0ZEVoMDNSVUpBM0N1d190dTZmY3RGTUJxY01oM3p6YXpHU2lDaGktT1VaRXhOd1FOMmNJYU45VnVmTlJDY1JoQkJBS3FseTVkWjdaaWpaVUI5dzVnaks3WjQtN1Y5QkpxcGVOUQ?oc=5",
    "published": "2026-12-16T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Pakistan army says six militants killed after Balochistan attack leaves 10 civilians dead",
@@ -731,7 +739,7 @@
    "publisher": "Hindustan Times",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPelZ5U2U3S3NXbWtldnhqMEYtSmdTUlRkRzVSc1M1ckt0QlQ0Z3hnNjMzLVRqdVVUZXlxSUszYjd0UDF2ZHVKWWhoaEhaTGlIQ29mUDhuMDd0SVlseUprcU5zaG1ncWkyZkNLRHhNNUN0c3FCNEJ2QmtlZWowdlN1MURXU1FDZTJvZlRha3Vjby1IX3ZESWtxWjlySk52UVdEVjJ1Mmo3dVdRRFkyMFlSQVVUU0VXRHdRN3ozdWxMZHAwQnFNQ3NHZ1N0ZDlnOENCVzdVTFJ6UdIB3AFBVV95cUxQLW5uNkpIS19xRWNZTlNOS21QcUdzUXdhckNZMUN3YzNqNHRJSDh5R1d3YmFIX0ZXSm1NYkxJZVBYMnFhcFM5cDJOS2NkZEpqOEZBUXpNd3FOd0NiUFQ5RFBwYzZoaXRIWnNrWkhKdmRPMXROQzBsMlJ4T2E4cWhGdXJlek5EUWF2NVZ1enlrLXFGQ0hTT0FETjhiVmlVdkVsRW1qLWlJLXhoT2ZacGZMVEYxNWl2ZEg1WWdsVWJIZkJvQ3N6bUQwbDhGMVJuQlhZeldIRV8tTHhQOVBz?oc=5",
    "published": "2026-12-16T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Pakistan security forces kill 11 militants in Khyber Pakhtunkhwa province",
@@ -745,7 +753,7 @@
    "publisher": "The Week",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ3FYN1dZNUdsVEJ3Qmk0WWpybmNjQ2tPbEpSbkxiOUw4WDU4UEhuaUtEbHoycmt3ZWQxb2c4b1NOOTdWV25rTVZQc1FGWkdtLS1vNzd6dzlHVWxyd1VKSTZqZ0xnZGdsZlpFMUpNMlI2X25weGhsM2hNMEtjbGVlTzBzYWtYQUdNZFExYVhFOHB1eFh1cVdyRWJHdTRIREFaWU03VXEtRnRnOVlHNFRuTTRCc1dvTVNmSlg2TVc2Z29COUNYbWM1Y0s4YTlzMnZQZmRGMGw2em52OTdKdzVlT3RCcG5mQ2xZVkHSAeoBQVVfeXFMTWdxWDdXWTVHbFRCd0JpNFlqcm5jY0NrT2xKUm5MYjlMOFg1OFBIbmlLRGx6MnJrd2VkMW9nOG9TTjk3Vldua01WUHNRRlpHbS0tbzc3enc5R1VscndVSkk2amdMZ2RnbGZaRTFKTTJSNl9ucHhobDNoTTBLY2xlZU8wc2FrWEFHTWRRMWFYRThwdXhYdXFXckViR3U0SERBWllNN1VxLUZ0ZzlZRzRUbk00QnNXb01TZkpYNk1XNmdvQjlDWG1jNWNLOGE5czJ2UGZkRjBsNnpudjk3Snc1ZU90QnBuZkNsWVZB?oc=5",
    "published": "2026-12-16T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Pakistans Frontier Corps Accused Of Killing 17-Year-Old Boy In Balochistan As Rights Body Demands",
@@ -836,7 +844,7 @@
    "publisher": "NBC 7 San Diego",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQU53dmlDUEdhdHZjdy0xLUdEWTB3QTRyRGtCcWFYbTdzcHZ1cTdEQzd1QTBKcjRtN3FvZVN4bHctWmVSdmd3Y2FfdHRHbThSdHN4VGRNdjRCQ2VvSWNQUm9NMFdqMEZyczhjaVFqVWZkYnVPeFBxYVJBUUFwVWNwM0V5eUlzTldkcmRkVk55bHJqMEpRQzBnTXBnYldnS1drUC1PUkNwcU5oUHfSAbMBQVVfeXFMUE5oaWVwLWgta3cwaUJ6NC1IMENka1REYVBTaWV2Q2JNN1d4clBCNkhKa2c5M1cyOTFYVnhCdEc1M2RQa0dZVXJjdl85dGFQVlRLRWR3NlN5V052VmNCRmllMkNvOFNuZFBTZjhxUkxPSVUxZFNVN3huZ3h2cGxpRW1hcmxXVFB1ZGpvWEozMkJDQlVxLVJSMTBqaG1VZy1RanVya1VOdXRzenhsTUlqSG5lR1U?oc=5",
    "published": "2026-12-16T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Pakistan military says 10 civilians killed in Balochistan militant attacks",
@@ -878,7 +886,7 @@
    "publisher": "Houston Chronicle",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUXB6R1gyUTBVZUpMNXdpNmtYVFFyc3dkck1WbG1pSjZrZzFXUU9WZ3YwcEFjcWlySnJIN2lIU0U3aWtpcTItYllSMElDaFpvM3I4QnQzZGxpWTM1eExETXpPQ2pvcGNWWFhMUUJpc3ZyWVNGLVBiTHlFY0dHT2JlSVZsdFM1aWZOX2pvSEN2UlJVQWY2cmN5Nkw4aWc3Q1hFbVFOelVvOXE4N0dZVXQ1SjdEdkVldmtrc2M2RzdJMzY2WkUt?oc=5",
    "published": "2026-12-16T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Pakistani military says 10 civilians killed in militant attack",
@@ -892,7 +900,7 @@
    "publisher": "NewsBreak: Local News & Alerts",
    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPTTdkMFFZbVllcjQyMm9aRDZLQW5xTU1MQkl2Y0NfVFRyYUstaktEcDNjOWFEekZnY1l3UmV3cG82dDZ4eEg2V2szU2tEdXE4Ul9hNVRJUWtpSEEyWlUxV0c5WU5ZRmRjTS10ZHZpbW54aWsxX014dXRQU1FlWWdmSUQ4bFc1UXFvbnVWVlNCaXQ5RWhwdy01WjZmN0VOSjNDT3VDUW5UeTV5bVFYQ2NJRF83ZXlXMnotNzVEVi1SeHZFTWlkdWE4Y1JONnRCNzhLV1VCN1oteWdrUWZvRHBnc0RxX2tzWWhOaFplX28ydm9SaVhiZG9paGFZZEtfVTRINS1wcDNTSjFKX0JBSWVMM1ItTFZndmsxUnFRWkNsbTQxWi12dFdDSUtZSTRGLUQyWWVIVG52bw?oc=5",
    "published": "2026-12-16T11:04:04Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Pakistani Forces Kill 11 Suspected Militants in North Waziristan",
