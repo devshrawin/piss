@@ -42,10 +42,6 @@ export function safeUrl(value) {
     return url.protocol === 'http:' || url.protocol === 'https:' ? url.href : null;
   } catch { return null; }
 }
-export function extLink(url, text) {
-  const href = safeUrl(url);
-  return href ? el('a', { href, rel: 'noopener noreferrer', text }) : el('span', { text: `${text} (no valid link)` });
-}
 export const hashLink = (id, text, cls) => el('a', {
   href: `#${encodeURIComponent(str(id))}`, class: cls, text,
   // a repeated click on the current hash fires no hashchange
@@ -74,6 +70,13 @@ export function table(headings, rows) {
   return el('table', {},
     el('thead', {}, el('tr', {}, headings.map((h) => el('th', { scope: 'col', text: h })))),
     el('tbody', {}, rows.map((cells) => el('tr', {}, cells.map((c) => el('td', {}, c))))));
+}
+
+export const dayLink = (date, text, cls) => hashLink(`day-${str(date).slice(0, 10)}`, text, cls);
+/** The Pakistan-time calendar date of a timestamp, as YYYY-MM-DD. */
+export function pktDate(iso) {
+  const time = Date.parse(str(iso));
+  return Number.isNaN(time) ? '' : new Date(time + 5 * 3600000).toISOString().slice(0, 10);
 }
 
 export function issueUrl(incident) {

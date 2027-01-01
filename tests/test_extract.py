@@ -1,7 +1,7 @@
 """Headline reading. Most cases are traps seen in real coverage."""
 import pytest
 
-from pipeline.extract import classify
+from pipeline.extract import classify, places
 
 PUB = "2026-12-20T05:00:00Z"  # a Sunday
 
@@ -142,3 +142,55 @@ def test_regions_give_the_province(phrase, province):
 
 def test_police_official_among_the_dead_is_police():
     assert read("Police official among three killed in Peshawar attack")["branch"] == "police"
+
+
+@pytest.mark.parametrize("title,kind,toll,branch", [
+    ("Gunmen Ambush Police Van In Pakistan's Khyber Pakhtunkhwa, 5 Officers Dead", "incident", 5, "police"),
+    ("5 members of security forces killed in militant attack in Pakistan", "incident", 5, "unspecified"),
+    ("22 TTP Terrorists Killed and Five Pakistani Soldiers Die in Operations in Khyber Pakhtunkhwa",
+     "incident", 5, "military"),
+    ("Pakistan Says 45 Militants, 23 Soldiers Die in Balochistan, KP Clashes", "rollup", 23, "military"),
+    ("Pakistan military operations kill 45 militants and 23 soldiers", "rollup", 23, "military"),
+    ("68, including 23 soldiers, killed in Pakistan operations, clashes", "rollup", 23, "military"),
+    ("18 Brave Sons of Pak Army embrace Martyrdom in Balochistan's Noshki Operation", "incident", 18, "military"),
+    ("Kohat DPO visits family of police official killed confronting terrorists", "incident", 1, "police"),
+    ("Gunmen kill six anti-narcotics personnel in southwestern Pakistan", "incident", 6, "paramilitary"),
+    ("Military says 16 militants killed after six anti-narcotics officers slain in Balochistan",
+     "incident", 6, "paramilitary"),
+    ("Police officer killed 2 injured in attack in northwest Pakistan", "incident", 1, "police"),
+    ("Attack on police post kills one officer, injures four others in Azad Kashmir", "incident", 1, "police"),
+    ("Pakistan operation in Kurram kills eight TTP terrorists, three Army officers", "incident", 3, "military"),
+])
+def test_headlines_the_discard_log_showed_as_misread(title, kind, toll, branch):
+    claim = classify(title, "", "2026-12-31T08:00:00Z", "UrduPoint")
+    assert (claim["kind"], claim["toll"], claim["branch"]) == (kind, toll, branch)
+    assert claim["funeral"] == ("family" in title)
+
+
+@pytest.mark.parametrize("title", [
+    "Two suspects in constable's killing killed in alleged police encounter in Vehari",
+    "Suspect in killing of two policemen arrested in Peshawar",
+    "Police kill killers of constable in Bannu encounter",
+])
+def test_an_earlier_killing_mentioned_in_passing_counts_nothing(title):
+    claim = classify(title, "", "2026-12-31T08:00:00Z", "UrduPoint")
+    assert (claim["kind"], claim["toll"], claim["why"]) == ("ambiguous", None, "refers to an earlier killing")
+
+
+@pytest.mark.parametrize("title", [
+    "Security forces kill 5 militants and arrest 2 soldiers impersonators in Bannu",
+    "Army operation kills 5 terrorists, weapons recovered in Bannu",
+    "Son of police constable killed in Peshawar",
+])
+def test_militant_and_relative_deaths_stay_uncounted(title):
+    claim = classify(title, "", "2026-12-31T08:00:00Z", "Dawn")
+    assert not claim or not claim["toll"]
+
+
+@pytest.mark.parametrize("town,district,province", [
+    ("Vehari", "Vehari", "Punjab"), ("Khanewal", "Khanewal", "Punjab"), ("Burewala", "Vehari", "Punjab"),
+    ("Mirpur Khas", "Mirpur Khas", "Sindh"), ("Mirpur", "Mirpur", "Azad Jammu and Kashmir"),
+    ("Thatta", "Thatta", "Sindh"),
+])
+def test_gazetteer_covers_punjab_and_sindh(town, district, province):
+    assert places(f"Constable shot dead in {town}")[0] == {(district, province)}

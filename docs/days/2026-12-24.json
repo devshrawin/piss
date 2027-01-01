@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-24",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-17bb830cc4",
+   "title": "At least 13 killed in bombing in northwest Pakistan, police say",
+   "publisher": "www.daily-sun.com",
+   "url": "https://www.daily-sun.com/index.php/pakistan/916453/at-least-13-people-killed-in-bombing-in-northwest-pakistan-police-say",
+   "via_google": false,
+   "published": "2026-12-24T07:38:55Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a6d8815ac7",
+   "title": "Afghanistan kills 60 Pakistani intelligence personnel in airstrike a day after Pakistan's attack",
+   "publisher": "The Economic Times",
+   "url": "https://m.economictimes.com/news/defence/afghanistan-kills-60-pakistani-intelligence-personnel-in-airstrike-a-day-after-pakistans-attack/articleshow/137003662.cms",
+   "via_google": false,
+   "published": "2026-12-24T08:00:00Z",
+   "kind": "claim",
+   "toll": 60,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-e23623a298",
+   "title": "At least 27 killed in bombing in northwest Pakistan at funeral, police say",
+   "publisher": "Global News",
+   "url": "https://globalnews.ca/video/12206157/at-least-27-killed-in-bombing-in-northwest-pakistan-at-funeral-police-say",
+   "via_google": false,
+   "published": "2026-12-24T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-5e0273d0be",
+   "title": "Afghanistan Claims 60 Pakistani Personnel Killed In Retaliatory Airstrike",
+   "publisher": "Pratidin Time",
+   "url": "https://www.pratidintime.com/world/afghanistan-retaliatory-airstrike-north-waziristan-pakistan-12943706",
+   "via_google": false,
+   "published": "2026-12-24T08:43:21Z",
+   "kind": "claim",
+   "toll": 60,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f2af0b5559",
+   "title": "Four Pakistani troops killed in cross-border terrorist attack",
+   "publisher": "Yeni Safak English",
+   "url": "https://en.yenisafak.com/world/four-pakistani-troops-killed-in-cross-border-terrorist-attack-3571627",
+   "via_google": false,
+   "published": "2026-12-24T08:54:09Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-1d995391a9",
+   "title": "At least 1 4 killed in bombing in northwest Pakistan, police say",
+   "publisher": "AOL.com",
+   "url": "https://www.aol.com/articles/least-1-4-killed-bombing-092100000.html",
+   "via_google": false,
+   "published": "2026-12-24T09:21:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8da871bd19",
+   "title": "At least 1 4 killed in bombing in northwest Pakistan, police say",
+   "publisher": "Yahoo News Singapore",
+   "url": "https://sg.news.yahoo.com/least-1-4-killed-bombing-092100535.html",
+   "via_google": false,
+   "published": "2026-12-24T09:21:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "IDF Says Hezbollah Military Chief Likely Killed in Airstrike South of Beirut",
+   "publisher": "The Media Line",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZE1tSURKY2p6UHEwakNwRXU0MW5XWWU4N185ZWROdFExVVhCRlhxeW5IbEpyUXdDazVwQ1YySHFLOTRXcEJyTWJvRG1GNnM2SnhHSU5oWTV2RURoVTNXNjRGcVNkMEpmZ1NIZXBwZ2FtelJLYXZ4RHlZOWZ6TWFLc1NOdDBSaldLRFk1dEVrNkJJWXF2b1FYN2psblpXTG5BMHI1U2VrUXdxeVNXc3hoQmNn?oc=5",
+   "published": "2026-12-23T22:39:49Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "On run after killing cousin, cop releases video blaming promotion denial for depression",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQa2dHa2MzdjFqMU0tQ2VhMTRmbXVQeThDMnlGeUtQWG5GeHZWN1F2anZSZHhRbXhxOGNSQVlmSkIwS2NHanVQTTJOdVhnbXdfcmRFRWhBRkw3NE9yYlhjbTJHd2NaTGhhREtnVWVDc0k5TTVaU0JSS2RqYmxtYVJiZDIxTGloWFp4d3ZodHY2X3JIZUQyZ04wd19aaVVWdlBWVnVYQ3FYUWg0WndfeHRTLUNzTXl6d0pDVTZPbUZDeE9PWmhkNVdOMURfdUMtYmFlblJYRlRXUzlCdWl2bU9RYkJELWtGckZvTUctZVN5TjBlamJ6YTNR0gH8AUFVX3lxTFBHOTE5czVMbHl1YXZwUUpLb2pFWnhGRFFWVk9TUDlPVTNLaUVtZUprd0VXTjFldUVTWUZQQnhYNnd5OEFhZTVkZjBENEc3OXMweWFyMTVEdTE0ZFNHVTZXXzVDcGxXdnp3dG9YWElERXVuSUJPS1o5NFZ6VVktQkpEMXRHelJZckhkeUtWR3ltZF9EemZuZlJITlh4V2tnZm9JRVk0N0pqSnpZYnBuaXBxM205UzdJNS1sRnAzaWF2M21SeU5yWmp2U2dhaUpxWE1wMmxFRENmeDYyWkxOcDdfVncyTERJTjdNYWgzOXd4VURVWm9hM0hvWE1wQg?oc=5",
+   "published": "2026-12-23T23:19:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Balaji Telefilms firing case: Accused attacks cop during crime scene visit, shot in both legs",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSHNwV1BqM0NSVWpFUmV2QkJ3ZExxeUpCMm1NRFRFdEplZ2RIaTFkQVV2d0FkcUV6SHkzeW9SemQzSldXODdnLTR1dGhGZm1qUmRKWjJ1eXZyM182MXlmTGk5WnBGdFRMRW9aV2NFeUVCYVB3QWFmMGUwQVNueHFVZ1hJUnB2RGxvMHdwRnh5NkREUnAxRGt6OGpYNjd6bmpmMTVvWV9zdVBpZ2d5Z3h2cHgyNlRxem9nWm1CeVBwOTkxRjBBNG1McFhRUjhMaGM5TVd2V2IyMjdwMHFISFhDSE1jVXhuWmtZZGloQ0lBSUV4NnRFRmo3M9IB_gFBVV95cUxOYXlFRzBicXF6TldXQXlnWE5ueEpGXzNCSEF1UjVySnRRd2dacnphUjNaS1psRUVOdDF1OUVpNVFtTmY1ZEZkMTBQOWtqUXNnbUIzSEJ3djY4eXN4cTU1aXVZa0Z1UHlCMDhLeGZ3LVRfOUlieG1fQ2hLbW1tRVFkUi10aTJDZnRaTTF4WnU0U1JRcUIzTDVCTG9nOV9OTEl3ZEkzZldaTFpHUE1yanFSMlROLWNITmxQM016SV8zWXBUd1RpUXJxZ09QZDg5SHNRSjc1T2VYQlJQblR1aWNMZEtDcVNYVDgwY09IS0V6ZXlXQ19vRlNTRV8xRWRzUQ?oc=5",
+   "published": "2026-12-24T02:39:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Indian Bus Driver Runs Over 21, Rams 45 Trucks In Singapore; Shot Dead By Cops",
+   "publisher": "The Daily Jagran",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORldQQVNhdmdtRmNFNkdrSkk3T3NfLUN0ajhSalAtYzQ2Z2ZyZWpTWVZiVW5NRnRFUHg0VWF6SWtjdzNUNTZMd1EtOFlMYkNUY19VS0NUVW5XeHlQSGtTTEVWeGJ3U1J1WGQ5T3JnRHdUaVc3S1diUzg5RU9paWZVOTRsZGdXLW04S1lfcDEzNk1ZeXNCZU5HSUVDZW9IZ2M1SWttbjFjblJ2WGpxLTd4LXgySXROSG9vOGhrR1lkQXM0SGI2bkFfbjdLZXpRSVcxZEtWMG41NmfSAd8BQVVfeXFMTk9CREhmOFlSQTdaYlVKYWt2TFNwRHhHeHRqeGdPYzN4a1dzcVZJU2NmT0ZwSjlSS1BhVkZMVC1tN3VCWnh4OXY4d3NhLWp4QV9saXhNNEc0eVdxTGM2ZlU2MkRvQ3RTc3hocERFTEFpaGFVSjNoMHlrblpvOUdBUGZmbWtVRGJ1MUFyWmhTcGswSEVoS1dOLTJNTmd0NDFVb0VfR3Nac0l2aE1aeGhtS3d1a2dtZWlwWVVVZkRucV9uZUJnbmhHOURGX3BaX1FUTXUwWkd2VXVVMWhKSlFpSQ?oc=5",
+   "published": "2026-12-24T04:26:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Indian bus driver shot dead by Singapore police after highway rampage injures 21, damages 45 vehicles",
+   "publisher": "Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNy04WlBnaFQ1X09QVjB6OGNncTRXV0RIeFgwWXI3MURPcm45SHRUcHlCM2dGR0lfMTctUDU4SmhEYTcwTVprdGlaTTBEdmNhUGZQZUcxdERiSVd4YjRLQ1hqMVJnWEtGX0p3NndTRWhqc1JWTGFESnNKeEFDUG9mSDVrWVpBaHVGUHpwT1ZDY0UzMkU5VU5MZ1p1ZUFpLVIyMjR3bVhta2JreVczdEN2QkpuRTVDM0JkWGpoQ2dTYVZtZ19CN2pGblNrVk13anRrbnVya2hGZUhoWXQ1RndEaFpRR2hkQTRiWFY4dFJmdTBjSlY20gH6AUFVX3lxTFBLUlJFQU53Y1plX0gtRXo1dFVMV2dua2VZRFZkWFY2LUhZeklIVU96bHQzMlhUaTBUQ2xDMWZQWURaSzhTbEJzUGMtOTk0WjFXSGUtTUNpQmIzdnlmQkVfZEtkSFNsdHU2VF9Ccmg1RVpkbGM4UVN3SlBWUF9sUGl1WXlxaWd6bmJ6X2ZtM195dE51RW1KTngwOWpOR0lCRFhrQW8xaDlrWTlzdktPQ0JsTTZiZHBMd1BYT1RoeXVjdzhpMkJ0ZzNha1lJNHZrVVlIU2s1SkM5cVBWYjBjS01JdjhET214TUFLcGVGeTRIU00zVXlJX3pRMHc?oc=5",
+   "published": "2026-12-24T05:06:34Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "A police encounter returns to Mumbai: When city’s cops killed nearly 600 people in 11 years",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPem5LajNQNnBBUEdCYk5XelM2UGpqbVZJcmNIV3RSSDZsc2NPUzIycEJTTi1xQmM3YlBmWjctRm5kMVY4LVNqNVJuaC11Z1lwc3d0U0xUdHQ4RzJkemxfSlVDS2xZcWNxNW1oOHdYalRZM3A0TGNEZFI1UHozN3Jhd05pM0t5WmRkMkFXaElyVWJhQTUtdW9wbHR6N0Z2b3dvUlVGU3g0bEhYVUY4dS1NbVgxU182eWtwOWRPVDkwWXpSdGvSAcoBQVVfeXFMUC1HZEpaTWY5blBNbGVGWU55RmxXczdlVE9ZbGd6V2p2UDkxZ1FpUmotQTN2V2pLTmk3RkN3VVZHTzQwTXdLaU5fLVRObzB3bHNCanBYMmZQTnZOeWtkbUVRVzRrT09vZGliaTRULXhoZHJ1czlLUDJTV0tUcVZja01Tb0RlX052aW1oU2h3ZmNmN1F4M3BzdGRlRlVhcU13R09IZUo3WEUzQkEzQXdxVWp2SzAxUXVEVkxxSkkxVjM4d3NTcXhSZ3Mzdw?oc=5",
+   "published": "2026-12-24T05:53:31Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Several people killed in bombing in northwest Pakistan, police say",
+   "publisher": "ThePrint",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJQalNXWW53Sy1sQmVYekhmbGI4NWRYajdaN05wcVZiRXJCdzZMZkdwNkkwQ2dhb0VPcVNub1lwbG9EdlBJN0ZxbW00XzRZR1JsQUFtam5kTXNsZ083aG1FdWlmanFRS2hyUFJIRm1EMGpPdXhFWldEcFVqNWxib25icnBGMnNSSnhFdkhLcW5SOWR4TDM3bzRyWUdBa0Yxc1HSAacBQVVfeXFMTTVuR01CMW1KRmFyVlBRYWlucjBURmt5WkE4TUhoRmMtai0yel8zMGVla1dmbUFCV2Z2WWszb0t6RWR5QkMyNFNTMV9JM09ub2xETF9xTENjdTF0ak9OZ2ptMWJiRUJkcG1PREpWVzN6QWNaOWtoTEJhOUpJSURoQWxGTlhfYkE1Z2ZIUFdET3dtMTVlanNsRTg5bkYxbm9vVURQYV9BQmM?oc=5",
+   "published": "2026-12-24T07:30:11Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+   "publisher": "Khaleej Times",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdS1sSFZmTktxam1DcXA0LS1QaDFXaG1tWkxadzNSR21relhVZHFxMnM2dEthTFdNaUVIMUg1OFZxZmNOMkNJcW4tUFQ4dWE3VVZRS0FmNTJSQndGMGVlVGNkUnpwWDBHa0Q3NTBTTmdWSGJoOHNNdzk4SHF5WDlQU0I3Z3hLMjRjN3FzUVZTbjJXZWJYRHpkUmtUdktZRy1TWlVJU0E1ZTV1TjU1Y0VUX05uWnpLTknSAb8BQVVfeXFMTV9JUE4waGRxNTd5ZzUtdUpOdXFqMVJPYXdwWjJ0eFJhaUFqZndFSnVJc1pDQVZTOURKZjJndFNHTXBLX0dRQ3RuRVJ0SmhEMkY1aF9Ud0RlZjBlTkg2SndPX3VHLTdaei14eGVUcVVKc0dETkIwOUtCTzdMdUx3X1VwVmRGUFJzMTVZZTdPNC1Lam4zdXNHZ0F3dVZjZ1FyTng0UHFvRTdISTJVVzQzbkJkQ2EzVHdpUVV2aDBub0k?oc=5",
+   "published": "2026-12-24T07:33:13Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+   "publisher": "Internazionale",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQkhteUp2aWIxX1g0dFpuUFdQby12OGpsNV9DbElYYktPR2RrYVUyeUxDQU9qaWpPaFNHLW1GUXlFU0NxQ25qNloyMF9iX0FZWXp5T1hHZVhGa2oyNmpKVGppY2FBZEd3anVSTi12NU12NWhDVk9xTnRRV1RhZDR5RDVGWHZmLWJJWGVWejhwUmpXaTBIT3NQUktEVkJsYi1KYWh3dWpuM2JfMzdtRjV0cGdvRl9JbjhXNzNoT1lydll0ZmVsb0tMZQ?oc=5",
+   "published": "2026-12-24T07:37:59Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Singapore police shoot dead Indian bus driver after two-hour chase",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSktoREpfRk1UT0tiWlBleUp6eDF6UWRvTXMzaWNLRHVYVmpoaFlfdGNfMEJ5VGU0dXduSndhdXZvYnprU0k2YTA3c3pQTm54OXpvLWxJQ2VHYjRBTU5PSkNlaFJvSHFELU5LOGpZUHB3QnI5TEdKVXo0anFZbVYwSllIaXRrbEdkOElkcmNMbHZNMm5DYmVyV1QwT0xrVENORmFZMlNFN281enBSU2NqNFN1dWdkcC1iU3QxU2dua3MxNlR1STJhMWphSHliazJkTUNCcVVxTVlHUdIB4AFBVV95cUxQM1pBX2EzdnpQOUtlMEZFQ2pkaFZhUjFTUFBGdmVBVWpwTXp4VGFCTzIwdzdUdUROMVc2OG1rUkdvMVhjNUhZVWxsLUpwR2xsV3phNmU4MjZBc3ZXTnlzaDREVkJPSXJ2c2VmVjh6U2w3MFl0NF8ydGlERWl6d3FJVmhFMk03d3p0MHpiYUp1UEowdDh2b2ZfTnhvTFV5YzVILXhlTHJra2xRVU4zeU5adXZvcUhhRkZ2cEZ0ckoySF9OX2o4cGRVd2w1MlEwajZ1ZlJBem5EbFRER21GZkJyRg?oc=5",
+   "published": "2026-12-24T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Indian bus driver shot dead by Singapore police after 21 injured in highway rampage | World News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbFpRTjJHdGE5VVh4SEhISGc1ZkRpT2dYMHJmb0tuMWUzSF93SkNENFBFSDc4VVZmTnRncFFtT0pRdGVrbEhObUVmNFgzX3lkbzQtMV95dFRVU2JBVW5ocHVHRE9uZFRkcnZOMy1HaUpjUTFQcVVFRlVueHNGaEVxUTE1WGhwdS1aOXJxd3BaRXBfc0hWWmlNVWxfbGh4RGNicS1kSllXQy1TSzBPRjB3WHhfN3FsVFBZZGQ5Q2dzZ1ZIZkdGQlBzbUxyUEs0WWhLOUYycDJxYkoyWS13c0xJ0gHkAUFVX3lxTFBsTUdGNTdoTy1aaVM2RXlNZ05RRUlfSktSNjJiVmNHdlBLZkEtSzNuNXZodno1dVAxTkoyaHZhT3B5Q1BxT1BxbmdLdDBPaWJrcDJpRzBsbDYyek04NVVJYmZCaF82VEtLQUFKWV9JTXZYNURqd05iVzFZQ0xHQlRtbWNEbzRONXRCV0JGNWQtSWxxU1UxeU9fbE9tZGJCRFp4aXZ0TmVBRzdwZEs5YlkwV2o1RDVXVGdEbUlHZk5CaUJtTFYwbDlXaW00Z2RqOGp0eGtpSVMycXF0WGVPaTdwOVBtMg?oc=5",
+   "published": "2026-12-24T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "1.5-Hour Chase, Vehicles Rammed, Then Gunfire: Singapore Police Explain Why Indian Bus Driver Was Shot Dead",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONi1jNjQ5OUNRM2RncC02QjNmY1VZdUF3RzlUSDZvZTgzZnQyNnp1YUJfbDBBWThWTllDT05uTUhXNXZoX2JfWVBZY2sxOWo2dDhWSlhZbkdZcS00UXBHbTd5cm94bndnbUNtbXkwZGZuM1J0d2xxMnU2WEpxU1pPU0h3YVJwdlFpazZSUXBJNk1OMHBqdFpzVmtDMnhqVGlic3BvS1BBTGprellKU3ZuU1RHWXRrV3l6TkpaRTkyRXRJWmI3MG1iWmJ6VVFNUzRwN3RCbTh2Ry1Rc2J3cnBJdEFn0gHnAUFVX3lxTE1Bc2hGSGlQQnYtUldyNXFpYWctcnBnNF9ZakwwbUV6RGJHVW5Va0k1MENlTXBHRkF4eGFvME5MNmEwOGdXMGZ4UHMzcUdqRW9NdHZGUmNfa2dmUWtodkpMRUhhVjFoMnU2UTF5OHhlakhoOFBCZ3c2eGpJbzBoY2llSjNBb1RqZURiRVY0NkpIY0ZaSGx2ZWw5QkdhOW5JSEVMNWJOMW45U3JNZnFHUnJBQnNTNk1ocmFVN1c2aUFrU2JFRnBoSkUxRTdZamhmUDdSRXVRcVdVa2tRdjhxa2t1dG5HQV9UTQ?oc=5",
+   "published": "2026-12-24T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Afghan Forces Carry Out Airstrikes In Pakistan's Waziristan, Dozens Killed Amid Tension Over Reko Diq Mine Attack",
+   "publisher": "The Daily Jagran",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQUNGOG5SVldibzlzLUlBOTdwNUtsZDBpVzF1c0N3UlhxOVpBODR2bU9OT1hqZHR2LVNtRVlDVEJkcW1JdlRCQ3RZTnVKdlJtS25Md0FnZlZoOVpUSFJuOUZHMXl0TUNrNmk2Q3g5V18tMUMzaFR5SGREU1pIV1dMMzdqNVRNQTBXV0dIX3hlQ1JkeTl0QUI0Mm5OUlpFeEo2RlJYazZIVFFvVjh4ZXhPODdmNGJ1RWk1cC05T0liVkhfZ0Z6TUZ6a2VyT09Zc3dLQmhNTXBaR0FKN00zUDdpci1ubHFwc1pDbU5RVVB1YmtaLWMt0gH7AUFVX3lxTE1rMW9sQ09QSlExcC05VHN3dG9leTdGSjlYYkNybm5HNmkyYk1rejB6a0tlY3Q3UmxyRS1yM1g2VURBNEdPNDFoeTQzZWFXSURtQ240dWJiSmJUYi1UcC01MnJyTk53QW5pTkJoTy12OFJfLXhFbW1oU0NfemlQVGtiVDhUczB0bjdUcFZhTmZkMFFVR3UwT2h2c3N5ejNmMlF6ZG9qY0pHY2ZxM1BqQi1LaHEydjdTTVN2ZXp0N0xzc0tXV3B1WGN5blhzaXZlQzBZT2lFS2pMVlVYR0hjTHZET2FuZm45RVpremlyZHd1M1ZDWWxaWGNRczBN?oc=5",
+   "published": "2026-12-24T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Several people killed in bombing in northwest Pakistan, police say",
+   "publisher": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VclE2RGl2WUdUWV93X2JqWDJyRGg4Rk1zOWxWY2FaV0JscGJrTWV6clNheHhVeWNTc0x1enZOWEVwTDY5WWpuZWFKN05ZcEdMR3JxLWkxam44NGZsWU5B?oc=5",
+   "published": "2026-12-24T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "'Public safety comes first': Indian bus driver injures 21 in Singapore; shot by police",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQnc3NldldHVMZDRBX2EzdTB6Yml4NTFzdG9lR0JlS2VsS0JIWVR0b0xsOHdUQUMtWllheEZFWEFlNklGc3hCRnBrT0R4WnhDcjZoT1FzcVh2T18wOEpQclEtQVMxNTBDeThKVnNkc3FoSFU3TkFLc2VERks5bWFFWDhVYUp2ZFF0eWJFTElfcFdvUG9GNDZHaU12aEd2QjF2c2hEZy1nSzlmUnZUb0xYbU4tblVaQjRFc3JGSW1DVzE5MnBHRFhvellGZGl2MWdLeGJWMEZ5SVJhNWRkV1Q2bU9hMXNKcktPcmVlOUVqUXZKNExic2RRSElqUmRNQdIBgwJBVV95cUxQUFJfbVYyV0pLWjUyMUJEVGFkWHlHT1BHbVlpZ2dDYWV4WmhXdjlQRFVYcDQzTkNhdlVSdW1TREhweUVxS2xxa1NYMEN4aUFoZDBoUVZSNnJPc1BDUmNiQ3FEQUFHdHVZT2xGWEgwS3k2RFAtUFZUQVpBdUU0VllsazdOeXBGcm1xejBubDNpT18tOVE1MmFQamZDR1pMWlRoODgwN08xOE5jSGFheFNqeVpvWmhPVGxkNGo2RkJUMXZQa3hEVFp4MXNIWDVQM0hPcUZQX19FVFBkc1pDM20xUS1udnphX3A2WlFGT1lvT0FBdXo2NmFXOVZTckVwUnNBVVc0?oc=5",
+   "published": "2026-12-24T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
+   "publisher": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XV094Q1FkMy1lVlh1ZV9oM2luVGdkS2paRGpVMTdQUHVOTzJQdlFGT0pzVEMzV3htM0dzUEotZndxYkY4LUlZZG1ORFRfVlRaV0FBa3BYdU9QX2tCVWRMbV9kcjc5Q0RmVTNxd3g1Zi1LZw?oc=5",
+   "published": "2026-12-24T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Singapore police shoot bus driver dead after dangerous driving injures 21",
+   "publisher": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0ZvUG5UYkRpVEVzSlppQjRBMnpnQ1Q3Vi1GalQ5aGxUVUJpM2ZsRVA4VFUtYkZ2X0ZGVk1HXzZWeElNM3doVHNJN2lvcVNQUi1zRExicVNOT3FEVmo4ZUpjSjRRbi1UZUt6TG1fdTI5bENZQkZ0SUNMUTViZTNYcXZmNGVBSElDNElQSW1TOExKZGduQmtZbEpjUlUwVkNvTUZSdDFTSGg0ckVRZWE5bQ?oc=5",
+   "published": "2026-12-24T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+   "published": "2026-12-24T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+   "publisher": "AOL.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMldHenJoQURtcEROcHphUC1ZWFhSVVpsWWN5dXYzU1JkRlJQM0x0UEk4Wm9fQlpPR093cGdEZ252TzhtV1B1NGlNaEdMQnA5YnNmUEg0TXRmSHc3bkdpdS1DN0U1VDFVX0t4X1pIY1VqQTZHZ3o1Y01MWXU5S21mYUliODdDa0pPdU1Sd0ZR?oc=5",
+   "published": "2026-12-24T10:49:12Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Drug trafficker shot in leg in police encounter",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQVBrbzN3bFBDR2VVaG02YktnUmFlT1dVQndmTjRkRk9ZUEl4em12OEN0eE5tMGpsNWNVUjhCd2hpbDdqWk5OXzltUHZrRjlKb0E0RnVoZWk5OU4wRUdhN2JOa29aNmNiWmhqa1MtNl9Ua282TGV3VnZWUl9QTERqSlFtREFsbURvNEY3d2dSQ0JsSFo2U0g0dHp2QjN5TS1MMGhzVF9iOE5QaHpLQzRjd0hQNkh1VmlhV2pINEtmUlVwMTdE0gHKAUFVX3lxTE1xRjBKWmFpTjJhX3loTmFvLS1FTGhxaFE1bHVURDJxYklCMkV0UjhFaHZtN3pDc2FFbVZ4UGJ3bEREY3ZvaWtVMXNnZlZmLXRsNGRfWmRVdEdfZnVtVUtHNmlTbEJiQVFEN3JGeU1nV1ZVdEZJOVNIWVB6U3FRNkN1czA3V3pMUlVKSEFQbnc2NVE0Nll0M3FJdEFYZmZtM0s4Z01aMGN6N3FpQkpCVldycXFnbmVVNnJEdE1wYm9HakprNE1NSnFSTXc?oc=5",
+   "published": "2026-12-24T13:45:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Balochistan: Civilian killed, four others forcibly disappeared by Pakistani forces",
+   "publisher": "The Hawk",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSTFlcThQbXJKc3FCZUxxZzlTZkZDMmJLSTd6Nzl3Ry10OTZWeWc4amw1NXo0QXNnS1BwZ1oyeU92dHBCZ3Y0OUpickI5ZGxWeTB0eUdkMlhmZVFaUGx2VXZsMV9rZ1dhakZaSXdFek5ldzFFaVRPUzNzeHk2eDl0UV9QZHFGbWFOYXlZVnMtZjBNWElDMTJmZVZHcDhIMnk5N1ZqdlphSVBfeG5scmlqd3ZlWDRzeGFyVm1CNUJmOE0?oc=5",
+   "published": "2026-12-24T16:03:16Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Balochistan: Civilian killed, four others forcibly disappeared by Pakistani forces",
+   "publisher": "Lokmat Times",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYWNaMHJmR2dZYnJvOF80YTdoS2VCT3N1RnFDT19NWnBDcU1XUjRsWHVkdllGUUVmVHBWQ3RMYXdBdjVsNE9KVmhfWTdGVzdBcmt2Ymt0dzM0eUpzYk5SNkNFNnUweVlzM3BuUlZQbFNPTFZEZjVSQXh0ZGZtaE1NT3piUWZYdndBQ2ZSWVdSNU9KUE5XMncxUmE5ZmMxWUZYMzQzM2o1SDlkYzlOQ3ZyUWE5N0NYVlhPTmkydDFLZlp3cnJ6MmtCdGphdmHSAdIBQVVfeXFMTktSMUk4by1lR1ZrUVNiWTNqOUdEZ29OdGJhQUl1MXdaY2lVNU9iQndJUDBjWS0tYWkzMTBtc2J5NXA2TDNmMkV0UzJOUXpXSExENkRpM3JnYS1VcXF2Y1FkaEt3VFVSLU14aXh2NktzeTNEdm1JMFdjTWpOeU4yVjZiRDM2MTkzM21IRmt2MVcza2wyclU0NTh1a3lidUdHQS1LeTEzeVV4T3NNSFNTR1NLZHV0RFc0aklDTVF1eURLNXBYV1dfV3ltTFZSMEhzdUJn?oc=5",
+   "published": "2026-12-24T16:19:36Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Balaji Telefilms office firing accused shot in leg after ‘attacking’ cops in moving jeep in bid to escape",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQdHJsVnB6THlSSUVhUHR1U3N4dlNlaU9lbnhDTGtSZE5ORl9Sa1ViSVhzeHNlWHMyclVDX1o5ZlVpQkVzQ05IYnRpcU5LNHpQbVQ2WmxXQzF0OElwam9JcXgzdHR4UWwycTRMZHUwSkYzVGlTUTh6ek44MTdTbWVMNkF2dTB2VEQxT3JCWkFLREduMjFoTkJzRGFuOC1INXQ4dHV1LW9MU1BuNV91aVk4RWpCaWxXZ2JmZVg0aFRhSjJvTUpwcjdxV2ZsY0hKVDdYNEo3ZVprUGlOc2NBY3hidUNseElEX0NqcjNsVHkzWVNSVlozb215V2xES0dJQzZ2ZDZJdTg3SmbSAY4CQVVfeXFMTVdHdHlZM3lZNExtd2tiTUtYdWZGcWZhRmg1Zi1sSE1uMnFhTG5GckhKYVhHZ05zVVQ0dzhTMENFeFFxWWVHMWtWZzBRTWhPWU9KaUp1eUpIQ0hmRXFSWGxiM1oyZkxMdzFMcWFPTjItWHhtREs5aFk0TjVGMldYQVV6X3BSSUQ4MkVCZERRTmM4QnBsX1hJYVk4RWdpWldLZGctaC1KdlJxeVRQbU5DWFFGTEF2b05odG1zVmEyYXVENW0tY05uOEpLVzJ6QVhWLVdJUy1XUlpnRTF6MWZqSW5XcXJCZ1ByRnMycm9JbTU2bnNRZ1ZMNFVodmFEUFN2czlzenc2Ym5oQlVmNjlB?oc=5",
+   "published": "2026-12-24T17:20:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  }
+ ]
+}

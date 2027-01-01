@@ -1,4 +1,4 @@
-import { $, el, svg, state, list, num, fmt, plural, formatDate, table, showTip, hideTip } from './util.js';
+import { $, el, svg, state, list, num, fmt, plural, formatDate, table, dayLink, showTip, hideTip } from './util.js';
 
 function niceStep(max) {
   const raw = Math.max(1, max / 4);
@@ -27,7 +27,7 @@ function drawChart(host, days, kind, selectDay) {
   const summary = kind === 'bar'
     ? `Bar chart of confirmed reported deaths per day, ${formatDate(days[0].date)} to ${formatDate(days.at(-1).date)}. Highest: ${fmt(value(peak))} on ${formatDate(peak.date)}.`
     : `Line chart of cumulative confirmed reported deaths, reaching ${fmt(value(days.at(-1)))} on ${formatDate(days.at(-1).date)}.`;
-  const chart = svg('svg', { viewBox: `0 0 ${width} ${height}`, height, role: 'application', tabindex: '0', 'aria-label': `${summary} Use left and right arrows to read days, Enter to list that day's incidents.` });
+  const chart = svg('svg', { viewBox: `0 0 ${width} ${height}`, height, role: 'application', tabindex: '0', 'aria-label': `${summary} Use left and right arrows to read days, Enter to open that day's record.` });
 
   for (let v = 0; v <= top; v += step) {
     chart.append(svg('line', { class: v ? 'grid' : 'axis', x1: pad.left, x2: width - pad.right, y1: cy(v), y2: cy(v) }));
@@ -108,11 +108,11 @@ export function renderCharts(selectDay) {
   for (const b of document.querySelectorAll('[data-range]')) b.setAttribute('aria-pressed', String(Number(b.dataset.range) === state.range));
 }
 
-export function renderDailyTable(data, selectDay) {
+export function renderDailyTable(data) {
   const days = [...list(data.daily)].reverse();
   $('#daily-table').replaceChildren(days.length
     ? table(['Date', 'Reported killed', 'Cumulative', 'Incidents'], days.map((d) => [
-      el('button', { type: 'button', class: 'linklike', text: formatDate(d.date), onclick: () => selectDay(d.date) }),
+      dayLink(d.date, formatDate(d.date)),
       fmt(d.deaths), fmt(d.cumulative), fmt(d.incidents)]))
     : el('p', { class: 'muted', text: 'No daily data yet.' }));
 }

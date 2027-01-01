@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-28",
+ "counted": 3,
+ "incident_ids": [
+  "inc-20261228-2d30",
+  "inc-20261228-447f"
+ ],
+ "articles": [
+  {
+   "id": "r-98f70950fe",
+   "title": "KP Police report 254 personnel killed and 552 wounded in 202",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/12/28/kp-police-deaths-in-terror-attacks-surge-60pc-to-254-in-2026",
+   "via_google": false,
+   "published": "2026-12-27T19:42:05Z",
+   "kind": "ambiguous",
+   "toll": 254,
+   "why": "Held for review, not counted: implausible figure.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-e1e624897d",
+   "title": "Two constables martyred in Jhal Magsi post attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2054266",
+   "via_google": false,
+   "published": "2026-12-27T23:41:58Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 28 Dec 2026 in Jhal Magsi; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261228-2d30",
+     "date": "2026-12-28"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-e60cf54878",
+   "title": "Three cops killed, three injured in separate attacks in Pakistan’s western provinces",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/three-cops-killed-three-injured-in-separate-attacks-in-pakistans-western-provinces-3011251",
+   "via_google": false,
+   "published": "2026-12-28T05:07:34Z",
+   "kind": "rollup",
+   "toll": 3,
+   "why": "Held for review, not counted: combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-17e625936b",
+   "title": "Terrorists Attack Police Checkpost in Kohat; One Cop Martyred, 4 Injured, 4 Abducted",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/kohat-shadi-khel-police-checkpost-attack-2321577.html",
+   "via_google": false,
+   "published": "2026-12-28T08:48:26Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 28 Dec 2026 in Kohat; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261228-447f",
+     "date": "2026-12-28"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-60eeae0822",
+   "title": "Police personnel martyred, several injured in terrorist attack on Kohat checkpost",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2647813/police-personnel-martyred-several-injured-in-terrorist-attack-on-kohat-checkpost",
+   "via_google": false,
+   "published": "2026-12-28T08:57:08Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b2775ae49e",
+   "title": "Policeman Martyred, Three Injured in Attack on Kohat Police Post",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/cop-martyred-three-injured-in-attack-on-poli-2321855.html",
+   "via_google": false,
+   "published": "2026-12-28T13:05:42Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 28 Dec 2026 in Kohat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261228-447f",
+     "date": "2026-12-28"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Hezbollah says military chief Abu Issa killed in Israeli strike",
+   "publisher": "Daily Voice Of Asia",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGhOY0hQVXFLcFJPUjBOa2xURHZrZnNFby0tVTNGRXVVdGJnQ3BnTXRzTHdHMWI1Y2VXcFpCZjI4N0lEM1JTQmxteXJCTlRRRnZoc0hwelJydnFQbk5CdE5xRXlBdDBUUmF0VDVoVUhOR3MxNUZuZ0RZXzBoTHNmcVVvT0tFQXIzZ2lnME5EOXV2N0NsVmwwcEJn?oc=5",
+   "published": "2026-12-27T19:13:06Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man found dead in Jaipur flat; police suspect he died two days ago",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSUloYmhWdExZTE9QeWNscmF1MlVZNThmc190aGtVVlF3Y0lvSWo1R0NpR1VYNk1wMktCTUdEZHdDU2pXMzBDZTJzNVlTM3NOLWhnUDlJU1BmcWx1dlpkd3pQd2c0Yk02RW1sbjNkY0dDeklKeVVoTmNodVpEUDk0X2ZpMndhUlVrRi15aDBkQ2N1ZHFKc2UtVlRvTkk4ckJuMXhvVHRIS1hZbUxPUWpVLThDU0t5ZE5NRFJUSFZnV0dwMENEQlB5cUhJbXZYLVZLMGdVak9n0gHbAUFVX3lxTFBfWVhHdi05aXM3NXJ0c2x6T3FXMEhybTM2UEJENmdLQU5XUWFuVEpWY0VuOGVpeTJCNFhHaG1lUmFXWUl6UmJ2SHlqWDZ0RExpUHFETTEtbjMwSXo2Y1owVVZab2FXdndqbFByNWpjeS1aOS1QTTlQdXcxZkt3Q01JWWpLNXU3VEZPYlA0NUtnMmQybmtzSjJWd1M5VnJLRGN0Vmh4VFFoSmpaaUN5aDRLcXZGNWtLM0FxdUl3ZVFwV0VPb2p6Z2JGNThDd3BrZjVhQm5vRldaZ1dnRQ?oc=5",
+   "published": "2026-12-27T21:35:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police foil robbery bid, kill suspect in Nasirabad",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCLUhqcHJvVWFzaDJvTDlYcHFsR2h2UGs3b3FHRXVsaHRMaTRZc3M0ckh0ckItMjVacXFPTm9lR05ISXQ0QnZUaA?oc=5",
+   "published": "2026-12-27T23:41:58Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bangladesh cop killed as Hasina faces arrest on return",
+   "publisher": "Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZjRQOVQ1SDNsc2JGMXNfMU9zWnY4UHRDWUNuQUR6ZEFjT21xbFBmUkdnNk1fUzBQZktmLUstSGlUbnYwVXA4RVNUX0tvMmZ2SV9CRmJTMkNORnNNRUlZT2J4RVVCTXhZX2lKMmVUYzNsWVFnV2FBekhpbGxqV3FOMU1NREczRXhveDZMM1cxaDBxVzY0N1hfOElR0gFWQVVfeXFMTXZXQmFsOGpHU083dDlyTlFnOHVRdk1HMHhYWE1kX1lWSE9yVVVfNFNkcTB0Qk9CZFNVSUFMbnk2LXpneU1TUllRUk84WWNHV3RKM1FJY0E?oc=5",
+   "published": "2026-12-28T00:03:56Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Bombing at funeral in Pakistan killed at least 19, say police",
+   "publisher": "The National | Your Number One Daily!",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUc3aFVMdGR2WThfT2VCcG9fTHJCRnUyTE4wbTdibWJDc2Q3YlgwZ1BnVGV2Y3JGcDdQemJnYUFTR3NVV3o2aE4wcUpLemg0UkpLSkV5UHN2SFBTUExSdEJIbnNveWx1VWVvNGNjcWg2NjRwWkQzWVhmU2dpc1ZvQzF5OEt6Ty1naWNPVnJoSzY5YVhBUW1r?oc=5",
+   "published": "2026-12-28T00:04:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Maharashtra National Law University student found dead had received notice over low attendance: Police",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNOTVnbWcwTDJRcTIyYllQNFNTLW1TdnRwZWoyRlMwWEI4ZHF0bV9zUUhFXzk0RzNjbzFUSlZqa0lCdTBoWWRwOE5YZ2RQS2RxR25KN3BsR2FQNDVOcWxQdklEZGFRSWwyQXZ2Ymp4T0VFWHEyemQ4a3ZQd3E4akpNeGROMWkxdW1JYkt5NVhSSXRxZVNwcklpWTdyWjM5QzFNUTBQWDg2SHJuN2xPSGVhN05WbWs5ZUNjN1NUajBrdlVMSjhDMmdIWUZyVG1jd01XWnEtbGt3aUh1clFrU1lpTEQ2YjVHZURFdEZ0RlNycXEwQzJfMkJRME5qYWEtVl9IRjc2VlkxRXVmR0XSAZACQVVfeXFMUDVuZHp6Y3dMeW9kMzdjWS05SmdIY1hrcEZPN2VweW9ma3dhek94UkQ4M19vYjZGbWhCeW1UaDVkTGdtbTZFM2xyZUJocTdJNUk1NVhFZy1vME9sRGQ4Um5VVkpJLVZPaktVcmE3enVmYW50VVl3eTlLZGI5UGpnaXlCQWNHNXdWOTRTUVJFYUo0NHJ1Q3ZmSHN2X3dOd0w4SnQ5enpPaF9yZUhPSUg4LUpOdU1uQzAteDFBb0xKSGxYZzYtLUR1Y1BoLU5xTHVmb0ZqU3JYVGJIZ3Z3bVdxelcxNFg4UzQweEVGWWM2XzlrZXR0Z1dzbEkycWRiR0NtZHJZMlVGVlR3Zkc4NGJQQmQ?oc=5",
+   "published": "2026-12-28T00:23:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suspected cable thief killed after vehicle tries to ram into police",
+   "publisher": "NST Online",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWjBRZG43TXAzeGkwWFZhZDRZY3MxaXJ0Mkd1VFlJZy15cWFTS19MVmpBNEsweGI2cHRwaVlHVUUwYUtob3FaWkVHOVJsZE5OWXh2U3RxdnQ1a2ZQVzh4ZXU0X1ZueFA4dWVkUDBwbThYTTBSVEpaRW1mVjVJTXVDWS1EOVlhSTNYeEpJMTRoWkFkOHA5bGRESF9UcjhHXzJtaHg4Q3k3UTkzZVU4ODJqdEVB0gG3AUFVX3lxTE5SanRWWUoxRXg3RlZvNnlDcXFTVHQ4ZU52VlFxemNabTI1RnNMeVZrd1hEX2FSSUk1amQzTTZ3YjFRRkpGdFhweFllb045TWdGMkM2LUM3aFhpR1puQUNpRUFJMGtfdmNPWk9RYkZMWGt0SmhCSlZISHZmeFpHQnBmNjV1NkZ0RWVMZFB2WWxpem9FT24xeEViNE9UTHJyUEl2Um9wVGlNX1hybjFZakRYVFVodlR6Yw?oc=5",
+   "published": "2026-12-28T01:10:49Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police Officer Shot Dead In Jashore As Bangladesh Braces For Hasina’s Return",
+   "publisher": "Odisha Bytes",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX195OHlzT2tseTRBSG5HQ2wtRXYzZ1o1aEhpUXNiLXBqYkVSMmFYY3lfczZ5LWhsa0laYWhlSWdDRC1NQk4wT3VvdHRFOS1sSWtoc3FPallnN2g2Q3pvNGJ2OHl3b3poYURSRUF3eC1BbEtvZ2xvTkFBWHBsZmtfWXdfdlNuX1llY0xCeHhQWE9xOGh1aUlJdmNkZUttcnlzRHfSAacBQVVfeXFMTVozeEVobTNGdlllWm13S0g3SlpVenQ3WU4wblUtbldKS1FWN3Fmd2psUjE3bnBrRm1PSFlWYmt6MUJad3RXYnN6c3AzQWhlY21OOWd2RVgtMkFvRzUza2dSYXRDUXM4NmN1d29vZzZBQlpLRlJwXzc4aXZqVHQ0RHdiQUh0V2NMcGx3Zk9uSUV4X0RiWHo0V0JOUVhMSlJGeTU3T2U1SWc?oc=5",
+   "published": "2026-12-28T02:28:05Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Calcutta HC rejects plea for second post-mortem of man shot dead by police",
+   "publisher": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2pLWTBsdTZNT3lmRFZfNTAwZDVWQ3p5SW1jUml6ZUFWQlNRRXY0THRYODlrakZ1N0E1YXFkNjZjTG82eU1jSFJHNHk0LVlnbktaTGVPdnNJUnpzWEFHWk16YjczRTB6WW5rZ3JnVFZqcko5bVdEc3k1LVpydkVfMnhlOVpaU1djVTFnaVByUUQ0dGdXUGRSSUh5aENWSDNOeWh3YTFCa185OUxMQXI1U0QtcVE4cDlOSkNWb1FoeG5xRGFUZ1RUNWQ4Rm0yOG1LX1AwLXBB0gHbAUFVX3lxTE9xRnFmUXhoT2dnRkxDcFB0VFNXcXBnTFhpamFVbl9zTzVHMFRtaDVtYXVmWjZTcElCaXVvc040Yy0tblBhNWliUHQxRWJaOFdsWi1kRFpqRjgydjRsaXJRRGozTUUwdXZaX29ZMm9RMW5JenBjeHUtblpGOXU4dnV2Ry1yWlRnazVLR090N3U1ZjNmdTFZdDZQYlBkRFpEX0V1RXdCbERLczRrTWF0SUd0MlBadGdkZUVRQzI0ZHFEMkdrd3piTVg0SUVRTW1IeHU1ZEZDY1J1SVJXYw?oc=5",
+   "published": "2026-12-28T03:06:33Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "7 killed, over 80 injured as AL activists clash with joint forces at Kalna Bridge",
+   "publisher": "The Daily Star",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ1pCbXg1Y29jN1puVU1Malo3ZXhvcWpfMk1wWmZYc1V3MS1mSFVIVGJySy15ajgwODNpVXFKejEtb0ItbkdmVGxIelVyS2tKRVBXOUMxVmtKbG9ZZS14eEZuQmlYZnhwaEw1dmo1TDMyU2lGTkRwemhuV0ZvQlV5ajNDdDd4b0VBV2ltY3BXZHUzQThQQ2dvUF9hNl9MRUxwal91RTdjUk14RjdTQUpyRzQ4RjZVbUxfLS14MFliYw?oc=5",
+   "published": "2026-12-28T04:47:26Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Awami League alleges \"shoot to kill\" orders by BGB in Narail; police say 2 killed during clashes",
+   "publisher": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWThINmRmSU5LcGl1Q0hJR0FLVEZ3MzZBeTJiTzlTZUR0NmpPNWNNRk5ydjV2aHlLaDJuVE1WWFJ3LWdmazFJLXlGUktldkNORjVfaUdaUHdwVTR0TndNVTJ2S1dCX1JsVVRZSmdmUUF0ZS1pX0x2aUN3Z0lKVnlUMlpfM2E3N05PMXBnUXhYeU5Wd3ZIckxtdUo5cnFqeTVjSGt6SGpkWDA2OGRmemNiZHpSMVZJUW8zVVd0ZG1FZ0NHSklIXzBkNjRWdTdzZ3NLRXFqYzg1SG03UVBQeWQxNw?oc=5",
+   "published": "2026-12-28T05:21:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Construction worker shot dead at family gathering in Diamond; security guard in custody",
+   "publisher": "News Room Guyana",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTXMwdG9LRWlLWlB4X1JFUWh3cDRvSGFkYlNVVVpic0ZCbXFqaTVYc2JlU1FhTWFPa1JwcHE2aVNwZ3ZPRHB5dkRsOWhXVVBYNks3X3lhYjF6bkFfUm5VaWJBLWJiSEhWOG9wQ1BCcDJhcURDVEMyMEhMZDZCZTh3U21Za0JkQTlJTnh5ZEZKRFowX213bGdTcFpIUWJGNnpXQXNvQlpMdXUtd0RObXBhUTg4bXVIMm5SV2c?oc=5",
+   "published": "2026-12-28T07:31:04Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Four Army personnel killed in Machil avalanche, third deadly incident in Kashmir in a week",
+   "publisher": "Deccan Herald",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaTN1eEtscFNCYWVIckVaRHJldThBMnFPTEdGbmxobkJDRkpaRURuclk1UVNJTThfV1M2WEVxU0JhUVNZeVVHb0VNSnJwaFVGcl9weTMtVk40cUVHdmoySW9vYlhCNFJHdWV4MnVnWlhBbmtRcm10akx4NDl4bDExQTg3WldCSUxpbTNTRGdNUllvN0dBV1pQZDR1Yjc0U3VtNEp2WGhyelJnYW5QS1RSQkN0OGtFZjJ4a2RpMm5xTmJ3N0pMNVBrdzJCNEtxM2RCZVBMN0x1ZVpxUWJPbUtXSGl5YkM?oc=5",
+   "published": "2026-12-28T10:35:07Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three Army soldiers killed in Kashmir avalanche, fourth missing",
+   "publisher": "Dailyhunt",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVmRhbW5oOWpNNGhZWXo2eWNmWlkycWJFTmhSb2J2Q3pIckFHQzdXN2VvcUp6WWJEbGUyRU1QTmt1VWF4X3Z4ajJXclNONC1NeXdPd2ZSU2ZWTW9oLUxWNjhNdHRWY00wOU9PRnJqOUFCUFQwMjhjREJ1TmdKd21jUjhaM0c3V1BsVkIxcm9oZjYxb1RfbjYwOUxseHVqakdEQ2RlaGNGUkRuZTdRUEk4b0o2SlMzeGQxRjFzZkMyOFZKdXhVUWhLNTZ1TFl2RGhGcDJ1WDUxSjNLREZGYU9sY2d1MUtvUQ?oc=5",
+   "published": "2026-12-28T10:39:37Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three Militants Killed in Security Operation in Hangu",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdV84NDNnVDVVYnNRdUZJcHVYS0FZSTJqSkpuazViOG1PT2NZbGRHdGZZX3VVeFp5aEt0X3c2VkNmY09WT1RDOU5BQ2NYLXZmYy01WXBDUE10SWluWF84WmF6Z0VLLWhfSWJxbUJFTDlFdHVsY0ZMWDBfSnhvbW00VnFKX0lzS19fbW1sVktJMkhhQkpsTkZ3TFJVa1Y?oc=5",
+   "published": "2026-12-28T11:01:08Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan security forces kill three terrorists in Khyber Pakhtunkhwa",
+   "publisher": "Latest news from Azerbaijan",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1A3SGxmODZCZkJqUzYtTFNwQklnNFA2VWttMzVVdGNwVmlFUUpkOE9OQWthTk1iYUZpZVEwR3c5YUJWSEQ1a3UxY1JMM1l5Q3Zselp5aU5MV29Zc1ZyZ0c0WFp2UUFsT29oZ0dhelpjRFVVZzRUS0I1Umt3LWZyQTlyT1N5ZjBncnhKUExhV3pHbFU?oc=5",
+   "published": "2026-12-28T11:20:05Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Gaza Death Toll Rises To 75,000 As Israel Continues Military Operations",
+   "publisher": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ESm1HR2Y1Vnp6aFBXQnRhdndidFpQMWZfMXVLZzNnYmt4dUJ5WGJUWVdqeDlmN1BHU3lZSFRQa2Zvd3d0dERCNVF5N1hYYVJEdHA5SnA0NmZEa0hRTkpyTW1pOA?oc=5",
+   "published": "2026-12-28T13:10:29Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "48 hours after 2 Bastar women cops went missing, 1 found dead; search for other continues along CG-Odisha",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUnBwU3U0WHVMcU9UNUhIQ2lYUGdvUjVEN1o1WUNWRFE1bkJidFNIUEtSNEdKOFhtVW5scDFzNVBDSzlpbVFnYzJWRHp5b2psMUI1UmpNUmg5aGZxanhDdWs3bmNwb1lpeTJEVmppaG1yMHZKNVlPeHJpajNWejBWa0tuclBqTmY2M1A4S2YwZjc2aTNpRDJQWlVab1JjM0VIZzNCOTVJQjgxWnI0S2ZaMF9hZW9STzFmZ2tvSmN5eUdZeHE2enlkLVRBT0NxTGRKT3ZfM3dGYmhlNlVBMDdId1Jqd0c2V2dQNkJTQzB2TTZ5NXpzVXB5UFZGcUZNb3ppWFY2Z2JpbWVCOFR5MXFYdWdn0gGXAkFVX3lxTE9DUzd3SWxFM3NZbmV5R2FIb1UxOGpZWkxqdG1GaS1mNkwxblFNT0dTQnVoZ2o5Y0ltOHV2RTF4eG1BbWJETGVVRGJTWXozLWc0c2JBb01pMlg0X19fR0RuN1FpcUJlSVVVVlBQY2cwRkhNWjlpanB0cFFjVU41SUI0MWlmUE9rVUxpNG9PVnUtU2k4bW51bTFoeS1yOGM1dlJFV2x4V2FWbjFCM2dkblZHSW5VTS1KLVJ5cEs2ZVpBTXpvb25HOU9CY1h2NkZZQUhveXRGVldnV1dHMmZab2hXdWZZanc5ZTFqeHFmci05SlpBTjlBcDRpM1RSbnNvQVdIQnNsMFU3T19pdEhhazJ3bE5mbE1fVQ?oc=5",
+   "published": "2026-12-28T14:04:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mozambique Police Say Gunmen Killed 8 at Cabo Delgado Market: Report",
+   "publisher": "The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdTFzNHl1Tmp4NEVDRW4zT09DQ2lDRTE2dnlYVTRPNTN1NjlrV0JHSlk3T3I4eXoxaFpPeVNWUml2Z1RUNlh3QWMtOExJUXRRSmNUSU1WWk0tVWhaSWJoNFdaQ1FGXzJJVGRwOVJBMVRqWnMxbE9WYmpoYTlFaWlvQnlBYmphZXpONTI0?oc=5",
+   "published": "2026-12-28T15:02:02Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Gaza death toll hits 75,000 as Israeli forces kill Palestinian nurse",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNlVVYmEyMGhIeFE3UjZDeEhIaVlJZFMwdWo4dTZpeXBzUi05WGJfVExITERTT19neW9nQmpGNWZvSWZQNnZ6d0Y1cm1sSUVvS00yaUtGUTZ5Nk5mc2sxelJTc1pkRlZQdEJsY05xUm5aWXpPeWlGQWtDc0wySnRYSUNqWDBrTG51TjlhWlJRSXRMcHZwR09HR2s1M1oxVklUYTJNeWFtd9IBrwFBVV95cUxQUUtDbk9XS0s0NnJrdkFmZndYUGdZVTV5X01oMVRST2djdU9JTVViNHBGVkRGSEk4aktvWUdUc1FuTllSYWd4aXItYzhHYjlLY3FlbU9HcXR5WDEwQXNDUVJTSG9Ca0t3SnVIYnZrS20tZFh0MVBBbDdvMXhHY19YZ0o0VzVOTGxQM2t3S2J6T3poRE1sX0ZVRUtVbU1fellGamlWLUNRVVpsU3loYV9v?oc=5",
+   "published": "2026-12-28T16:51:01Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Yemeni military announces death of senior commander during anti-Houthi operation",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVF84OXNleXEtOVRxR3o0MTJ4LUNRcDVkUFdzbFBwR2FQdXNJQ1k3Q3BHODZVck5SV2tIR1pjcnAxQ21UVTRtTDYzX2w1WWJPYXlTcE9HejJLZXZTOUF3QXFsRzB5TmRlNmtqRWtLaUN6aDVpYjdPMVM2X0N5VzdkNHhXaFNQa1NUT1dZSG9OejBDWkNRYmcyV19wNFVoRkRXQnQwdnNyTHk1bXZ5VlliYUdYUS1rOXEwREg3Qk9vVnUydw?oc=5",
+   "published": "2026-12-28T16:51:04Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Bodies of 4 soldiers killed in avalanche found; Kashmir death toll rises to 18",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ0dKZWdJUlJSUGNqYkc2MkZ1RHdJVDVKa1RMWjRLZnF3UEtaRmZ0YVBWbGxJMTN5czRFUjl3S3pOakpvaFNXcDZWeC1xajVQX3UwM1RGejJoTTFCVC03WUItdlotdFJFdWdKbUY3ZHZEckJ0cy1qUkw4a0dYTlZVZjN2YmpCaFFSR204VFhYTUpHQmdteFo0OFNBcEMySm9tUFk4RlZ0LXVmVGpDa3N0bEZSd25NQmhVN0xpeTc3SFJRS1lUTWVFVmlvLWNFSXhpaGQ1QkVMR2cwTmE2blHSAeMBQVVfeXFMTl9xSVVlVmhTT0YtSXh4blJ0WTk2VHFFMm1QbFA3TTNyR1UyZzNIR1RseHExNWpjY3ZmVTFIejlnaWxndHZaN0RRdThUd2NiR21LWVZTcG1VQm45a3k0TGdRejE4Z2dhcTdWc3NCX09vc1Y5WV9hajVLbzJSTUNUMldPNmZSX2hjbEpvODNPWEhsd2pmUXM1OW1DNkxaNXpFalQ4Wk1sUHZ1MG13R0tIY2k1WGdLcXZtY2tQZXk1bzR1SVItTmczejhUNHZZejVlZXhuZnBZdEwwdmd4cDJfWk01X00?oc=5",
+   "published": "2026-12-28T18:58:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  }
+ ]
+}

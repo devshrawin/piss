@@ -133,7 +133,7 @@ def test_google_and_direct_copy_are_one_article():
 def project(tmp_path, monkeypatch):
     shutil.copytree(common.ROOT / "data", tmp_path / "data")
     (tmp_path / "data/overrides.yaml").write_text("[]\n")
-    for name in ("reports.jsonl", "runs.jsonl"):
+    for name in ("reports.jsonl", "runs.jsonl", "publishers.json", "discarded.jsonl"):
         (tmp_path / "data" / name).unlink(missing_ok=True)
     monkeypatch.setattr(cli, "ROOT", tmp_path)
     return tmp_path
@@ -293,3 +293,12 @@ def test_groups_follow_the_independent_source_clusters():
     latest = ["r-002", "r-003", "r-004"]
     assert only["independent_sources"] == len({group[i] for i in latest}) == 2
     assert group == {"r-001": 2, "r-002": 1, "r-003": 1, "r-004": 0, "r-005": 1, "r-006": None, "r-007": None}
+
+
+def test_single_deaths_without_a_district_do_not_corroborate_each_other():
+    first = report(1, 1, "Daily Excelsior", district=None, title="Police constable shot dead inside his home in northwest Pakistan")
+    other = report(2, 1, "The Week", district=None, title="Police officer killed 2 injured in attack in northwest Pakistan")
+    copy = report(3, 1, "Some Copy", district=None, title="Police constable shot dead inside his home in northwest Pakistan")
+    incidents, review = resolve([first, other, copy])
+    assert len(incidents) == 1 and incidents[0]["status"] == "pending"
+    assert [x["report_id"] for x in review] == [other["id"]]

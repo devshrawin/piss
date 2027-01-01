@@ -1,0 +1,532 @@
+{
+ "date": "2026-12-08",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-07cb91de21",
+   "title": "Four soldiers martyred, 11 terrorists killed in Kurram operation: ISPR",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40452641/four-soldiers-martyred-11-terrorists-killed-in-kurram-operation-ispr",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-12074ea7a7",
+   "title": "11 terrorists killed, four soldiers martyred in Kurram operation: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2644568/11-terrorists-killed-four-soldiers-martyred-in-kurram-operation-ispr",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-1e0e067ac4",
+   "title": "Eleven militants killed, four soldiers martyred in Kurram operation",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1593102/eleven-militants-killed-four-soldiers-martyred-in-kurram-operation/",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-4e1b6f84c2",
+   "title": "Two Killed, Two Police Personnel Injured in Gilgit Firing",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/police-officials-civilian-killed-in-firing-i-2307092.html",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4f74354bd3",
+   "title": "Four soldiers martyred, 11 terrorists killed along Pak-Afghan border in Kurram: ISPR",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/694305-four-soldiers-martyred-11-terrorists-killed-in-kurram-ispr",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-50b19623a5",
+   "title": "Four soldiers martyred, 11 terrorists killed in Kurram operation: ISPR",
+   "publisher": "HUM News English",
+   "url": "https://www.humenglish.com/news/1000309",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-513c0b17cd",
+   "title": "11 Militants Killed, Four Pakistan Army Soldiers Martyred in Operation Along Afghan Border",
+   "publisher": "Aik News",
+   "url": "https://www.aiknewshd.tv/2612080026--3-",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-572b4b0d4c",
+   "title": "Pakistan says air strikes in Afghanistan killed dozens of militants; Kabul official says three soldiers died",
+   "publisher": "The Insight International",
+   "url": "https://theinsightinternational.com/pakistan-air-strikes-afghanistan-nimroz-zaranj-reko-diq-taliban-three-soldiers-december-8/",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "claim",
+   "toll": 3,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-6570a5c069",
+   "title": "Four soldiers martyred during 24-hour Kurram firefight: ISPR",
+   "publisher": "Islamabad Post",
+   "url": "https://islamabadpost.com.pk/four-soldiers-martyred-during-24-hour-kurram-firefight-ispr/",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-6f7987f082",
+   "title": "11 terrorists killed, four soldiers martyred in Kurram operation",
+   "publisher": "Minute Mirror",
+   "url": "https://minutemirror.com.pk/11-terrorists-killed-four-soldiers-martyred-in-kurram-operation-671295/",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-abba7e65c1",
+   "title": "Policeman killed after colleague’s pistol goes off accidentally in Karachi",
+   "publisher": "Minute Mirror",
+   "url": "https://minutemirror.com.pk/policeman-killed-after-colleagues-pistol-goes-off-accidentally-in-karachi-671438/",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": 1,
+   "why": "Held for review, not counted: death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b103b74180",
+   "title": "Policeman dies as colleague’s pistol goes off ‘accidentally’ in Karachi",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2049746",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": 1,
+   "why": "Held for review, not counted: death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d9c0d870e8",
+   "title": "11 militants killed, four soldiers martyred in Kurram operation: ISPR",
+   "publisher": "Daily Ausaf",
+   "url": "https://dailyausaf.com/en/featured/11-militants-killed-four-soldiers-martyred-in-kurram-operation-ispr/",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-e32d5560b3",
+   "title": "Pakistan: 11 terrorists, 4 soldiers killed in firefight near Afghan border",
+   "publisher": "Egyptian Gazette",
+   "url": "https://egyptian-gazette.com/world/pakistan-11-terrorists-4-soldiers-killed-in-firefight-near-afghan-border/",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-ebe6444823",
+   "title": "4 soldiers martyred in exchange of fire with terrorists along Pak-Afghan border in Kurram: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2049883",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-32fcc4d4ae",
+   "title": "Four soldiers martyred, 11 terrorists killed in Kurram border operation: ISPR",
+   "publisher": "24 News HD",
+   "url": "https://www.24newshd.tv/08-Dec-2026/four-soldiers-martyred-11-terrorists-killed-kurram-border-operation-ispr",
+   "via_google": false,
+   "published": "2026-12-08T12:39:32Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-12-08T08:00:00Z",
+   "incident_id": "inc-20261207-40f1",
+   "type": "revised",
+   "text": "Toll revised from 3 to 4: Business Recorder reported 4."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Parents of teen shot in head by cop move lawsuit to St. Louis court after fed ruling",
+   "publisher": "STLtoday.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGRIUGsweU5SV0d2RVVKNzNzazJwX3VGcWNIck04Vk5ucng1TDBmd1JTTEJCLTZIMjMxTDVibGo4VzBBNEhrWlplQlkzel9qdEV5VHVkT3pURk52eFRULVhGVXpoLXpqTWNCTWlZRV9KSEUtVHk3S2RVYlcxWHZ4RGgxeEV4LV9qal9lemh6anhoTm5NYzBpSjBrTlVPcEE?oc=5",
+   "published": "2026-12-07T19:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three security personnel killed, four injured in overnight Pakistani airstrike in Afghanistan's Nimroz",
+   "publisher": "Public TV English",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFktSkJSd2hFMy0za0hpZDZnU0V1ZzY3RlFaV0dsV2RaZmVtZVo3eERVaW9lWmJudDR2U3V0MlVmVnRFWVRJQzBhWGVyUkxTSHlwYWhKd2VZT0JxNlBPdDhyVGlxRWNxcTBnMVpTRW9DZDc5amRNQzVxY3dwSm9kZzZqajBEY0R4SGxDNU5LdUFUSFBwUnJ5cU5jZHRfOWN5Wm1zd3lEZHZTbFZDWDRSQURmdXI1LWRGcVVucjliVTM2a0R2R3B4WQ?oc=5",
+   "published": "2026-12-08T05:54:40Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Two Back to Back Attacks on Army Convoys in Balochistan Kill 9, Injure 8",
+   "publisher": "Dailyhunt",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTzduNXQ3a0xvZ2JBd3phX0ZsOEZ0eEhNYXJ2LWNLbm5rck1nOHZ2MDlsdTNtSDU1UFhQMDhzbG1xbndTcnlhLTdycldtTVFiTzFNMTVXWUpUZ0hySVI4NU9QVkVORVNmSjNnNld2YkJmb0pzdmh4ZlVxNUQydFdfZldJbGJWYnNhd0Zoanl0cU9tZFhYckNvenM5UFNKLUZGeEpKZnFnanktZ0JOeEJ3NEowMVdQazhHeC10OS1XMGdWQl9ETm1zWDNWVXlISlNTdUZZVVZXWWhNUWI3bDBWYTk0blp0RDJqQVZpNHM3YVdZMHNEcjFONw?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Airstrikes In Afghanistans Nimroz Kill Three Soldiers, Four Wounded",
+   "publisher": "ABP Live English",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZGtIc1FBTlJFZkJWRmdpVlp6OGlIS1dZRVFPSjhmV2doUUo4N2J5VmNtV1JMRGgtelloX3hwVmlxTnpKNlk4bFNjNVVPTnAtQkh2eFBPdmlBbmUzTDhodWktemliTWw5cEVtbVRjeU80cmVuSUFNaEZ0TW9Xa01xN1V5S1AzMWdwS1BFVWltWktnQ1VNYUhBeDRQZVhOaHFZU3JxVlZ4RV9XNURLbUxDQUc1UndmV25rU1NXV25JY2xlUGtxUE1KUlR3Yi1ia3hQb2fSAdcBQVVfeXFMTk1laDNJWV84SlJudnAwM2JFcV93T0tCZUJTSElRd3ROc2gxbkhNRG5aajFwcHFkY283SVlncENreWFTWktxQUlhM1FWYW1jcGdMTTZuMVg3NkFjZTZ5eGV5S0NYQzVQZ0NOVUNwYVQtSlQxWFFneXo0LTctZGpINGw2SHZxeXVkWFZMSWhqaW9jWVRtcmI5VmZPY0RNTVpHRTg4MXBJdm5ld2lCT2lPRXhhRTBocHZmeXRiMzQ0SVdNYUUyZ0c1M3hXVFlYa1hIVHFjdU8xakE?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Pakistan stikes Afghanistan's Nimroz province; 3 security personnel killed, 4 injured",
+   "publisher": "India TV News",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNnNZN3l2M2VpcTFMNlpXdkRrT0YxVlY2WnluOTBaMnQzR0VGczlXMVlIV2tzdlpVSjMxY192SHlHTUgwc0dUN0c1aDJHdHhlZUJlWGJkR2dmTkJpRUZzLURUQmw3U0NORzI2M0dNRkRsNjY0MUpTa3pfV0ZmWVJPVmdDN25mS3AweDV0R0IwclNwdEp2M0xBZ2ljMUZjR3NjdHpna1VxSzJMT2RTeHZtcmQ5Ml9LR1JVMEw0b1hVVjlvcXBoQ1FNeGNiQ1JxbURfbU5uS0Jn0gHbAUFVX3lxTFBsc1lWbXY3ZTlhbnAyODluQ0xoQzVaVHFISmFYR0lqcWUxMGpGQ21VTC1zN29felo2U1ozLXVFZHlBX0JFalB3NDJycjNZUmc3cU04ZGd1dWNkbngySEpVMTdVUjMxa1hCWUswQUxDQXpoalJRay1ySzUzV0gzRm4zY1VjS2ljNFQ5V3dZMGRuaXcxZld4S1NxT2dtbldLUU1iTnNTNUUtZTJGSE5RbC1pMllQazUzbHNVc2ZSMFBlRDNVX3NWTTdBVU82UTBiT04zX1RPSnUwclNOSQ?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Three Security Personnel Killed in Pakistani Airstrikes in Afghanistan's Nimroz",
+   "publisher": "Dainik Jagran MP CG",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa0MwN2t0SS1ESWN6N0pDM2hxRnlxdk9vSU9QcC05RFhKTG5mX21GTFRFdlZyYjNlYVRLSUZWbFVRWVotRFU4VHJCWjhYbWFXNzVUSkRZTlF4YmhLWE80RktJWl9yeUFod2dFN2tlcDVMT2ZxZllUNE9SNTJfRnd5SUlLWnl4Y3VmUHc1SmFnY2tqNjUyM2czZ0lJRkxJdFhCcEFnZ0EtcDZHTGdfYVNXaGRlc292MC1WVURCLXFRMDc3MDZwVWFiZjJTQUJhbnZiTDlEN3ZPWlNicFU?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "8-year-old raped, murdered in Indore; accused e-rickshaw driver shot in leg while evading arrest: Cop | India News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2lySlN5OXduZnUwRHRYVmdyYndQRVF2OWxDbWRfR0lHdHI0N3haMU02MzFfWGJ6TlVFVV9PNnBWRWZxVktIbVVmcTFYZFk5T0JrY3lIX2VsSmZqbEsyR3BfekFoMWNzR0F0ZEdzMHZlQ0FnYmZNYllUNEQyVksxZm9WcjlNOUtMNm53aG9sblgyOEY2bUdCN1NmUjNUdUl2UFBZR01QXzJlZkZwajVFTnRrdzVBeFdacHN6SXdEcTgxU01NM2dpNlRrTThaS0FXR2J5NVBiYWEwSTlaaGRV0gHkAUFVX3lxTE5LNDNrMlhndGk2bHFOZTR4aGR5cnBueXhmeUYtUDdtZ1MxWGVBMHhCTTdUeFhuT1FCZ2ZnYUMzWXN1QmxOek5PdG9WeWxvUERMckpUVTlvSlUzWEl6QnZGZVF6Q1RYb1hiUUZMUEhvNEJDWmJaTHdPSlg5MGVLa0s3V25MNUxaLXZvVE53RlZDUEk4SVp4X2RjQ3Mza3A5V3Z0bFRFMFluSU02dVYzOUU2aXVBbnU1WFlWTkx6M1BnUUwzUmhyWlpsRkVqbXNjY3kzel96elVYeEtLOXhYVDJ2UXR4Sg?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three security personnel killed, four injured in overnight Pakistani airstrike in Afghanistan's Nimroz",
+   "publisher": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTFJoeHd3UnRsdWJNN1pwWXplN2NqWk9QNDJ0QmZWdTNtTnF0MllYcGJtWTlCTWRQSnVjemVYTUp6cFF2aVA3SjZlS2dkZTVya1YtN2JfeG92RWVjblRVMmlXbS1zQUMxYldpRndXb0k4ZmxVdlRGVmtJSGlMbFR0M0FYZS04dTZPay1jRWpfUDFYSmRRaFpPS3F3bFlORWE3YjhGX3pRSTVCeXpIZ0NQcmwwaEpxYnJHbzdaa28xcGQ4bm95TWtGZjVJY2FfVWhZTlBGV3NEaWMtOGJITVN0WmRMbzhhUdIB8wFBVV95cUxNYmloUGU5UWEtb3NyZUFtVUlBNXFobGFvVktVRFhfby1tdUd1cFN0VzRrN1NuMVJnWjdmUzI4VXJWVHZodDZLMjFpZjJSalRiZ19RcFlJZ3locTdpUjltM1hZTldxa1Rxc3didkhLSlVPRGRxSnJCVFpQSEVjVm9vbEJ0dmNqZmtSeWIwMjNYOUdRbE4xRUNPMFZNVmJPM2o5MG1fa1hRSDNITmFnNzJndnRoaDFaTEdfTXN4b2tsU1VRWkpndXF2dUd1NC02WWJOVWp1U25FZDBiRUliSmpXM1BDUFJxZkJmQXc5U3RxTmtNUlU?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Pakistan Strikes Afghanistan's Nimroz After Reko Diq Attack, 3 Security Personnel Killed | News18",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORm5VVEJRbm56THl1cV9RMTVfSkNScUhDOFJ6NGdJU3Awc1k5dVRvYW1sSmlaeHVCbzQ4MkdBRU1FbVkzazgtcHJTWWNEMS1nQkFSaDJRWXdsb0xQZjVEZGg1T0VfbkpaQ04xQUZGZ28zMlh2ckdTUUtDdGt4UDJETGI0NTllU18zWjNZNkxsYkFld1hMSXVGblhqMXROT1dRdEM2SXB2VFBIbjF4eEdMR3BTcU1Gb2lsWl92MGFkYzg2bC1rLXBuNUcxdUJvTWEyZk11a3Fuc2RBN2hBVENUbkVZbk54QU3SAewBQVVfeXFMTXd1VExEWURhQlFTVGJHWDduUEJmRkVzNE9fcG1PN1pqTjVhQ1BFWWE1Q0xLdGtLaTZNcmFCVzRQZFd6SllyTVhPVHhGQWRiSVVxM1ByLWdBSkNhWGdGZDkxdm9iOWluMTlpV1VCWkpobE4wVmR4QkVsVW9WMFgyVFZpWVp3OTFIb2c1czQzNGk5NGVXbHF3cUZleXFNc0dpVk4zSmc2ak5fN1B6MW5MclpLOVFVcU5fcEF5WkdjNE1qLVdmWS1KTXRrRU1oUmVxbG5GbFRTekt4UFRvcFNRV2xORWx3RWNPUkc0NEs?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Pakistan Carries Out Airstrikes In Afghanistan, Days After Balochistan Mine Attack, 3 Afghan Soldiers Killed",
+   "publisher": "Times Now",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdXZQZHpoREVlXzZyV0xhM2Q5eEhrbDlpbHFlQzBlSFVQei1zazJ1V0VkRVhsNXc5VnhPQ1NIOUV6Nl83WVBEcEdDUGJtT1o2QTZHSkl4T1RVQUJzZU5ZMHRNbC13TnhBSWdlZVFnc1M0N3FxZE8tUV9Oa3lSeWx0dDJ1ZDFrTFBVUnQ3Wk11YUtVLUptRkVlM1o0dGctLXpXT3FaaUEzSThCM1c5d3p4MXAta3pZNTFkV1N5RmU3OFFTbEk2eW5vSlRkNk41Q29DODNKMWcyLUhnb29wN01IekNmRWZrM1ZmajhfLWFFajF4dTRsYnI40gH8AUFVX3lxTE91azlqTnozSUdEUV9UdWIwUktHOURNWU1DOEtuU1dZZXpYTWlSLUxPX2U1WmptcGM3TF9kVUgwcDZ4ZEJsT2lhR3l3ekltcUQ3N0dVZ3dqdXJDMFNpYWNWNldQWjRlc2VoYW9xdHBLenBtVnJDd1hIQnFaSE1MR2Nqb0Q2bEdVXzM0MWhEVE4xd19SYThrQ3JBQmh3NzVablBKZDlmd1d3TXBEMUZiSWM5b1FPNTEySW9Xc1RBVEgzM0pzRXNXeVVnU29NVlJnaGZKZzR4TEtPRXllVC0wcEVxeVk0a0MwR2VMLXJzdzM0RXdZdU5CV2pHV01DVQ?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Three Taliban Personnel Killed In Pakistani Attack On Nimroz, Says Mujahid",
+   "publisher": "Afghanistan International",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IQWtMb1JlWWRSMWZlVXVjZGNTc3BXYjRLQURNb0NwbVAzbjhlRk5NbmJwYWdHaGdNZkwyeExtNThLMWswQ2EwdFkxSUlHTnc?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "11 Militants Killed Along Afghan Border, Says Pakistan Army",
+   "publisher": "Afghanistan International",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kaXc5dHdGZURNaU5XenF1N1NIdWx1TERRUTdialc2b3Rjd3U0ZXRNV0xRYTA4VkVPbDNuZDJEcVlwVFFkUXdoSHk3dTNWWEk?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Three Afghan security personnel killed in Nimruz",
+   "publisher": "وكالة سبأ",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zMDRrNHhBd1NuMUVjZXFxV2hLbUNGdl9lN2hiNVFINjVSVVpmV3U1dWl5MHduSnpaWm9ydjZqajJhRXFjbk5OemVxUlVtZUE?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan bombs Afghanistan’s Nimroz after deadly attack on Balochistan mine; 3 personnel killed",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUkZXaEk2Tjd5Wkd4N19zVnZxLXI3LWotSHZrSkpxcHE3cHpSZHdIaVZNN3ZLNVIyRFpBSE13TmU0MnE3cUdYbENEOE5oXzJ5RFhRTng2Um42cndFb3lwNm5RdjdXYU5OX3dqZWNEaXUza2NjR0hkdUU2cDZscnAxTzQ5YUt3YlZVdy1CUWlGZmlHdXUxRmZsQlM1cnZPWnRGZVlXeDhlX3lMZzU2WDBPY0tQYkFneTdmbGx3ZUg2M0RRaU5DTkUwQk40emVxYkxiNmNMSDFxelZudTZyTV82ZjJSeTVKNG1ySldscUx2SFNUZWRRbzJxanU5NlV4V2fSAYQCQVVfeXFMUFRyS0RkeEJKOEpPLWh4RnRNczZyT2pPeGVUdTMyUFloRFBoUUMwYnAwNTdnNXZsSTZrUThkYkhvMXp3U2ZYWTVza3lJX3RQRjd0MUt1V1EwLWZDSzVDTXd0RmNKaV9CZng2dElFcThmWFZXaDRNT1VzRlJHWTlIUUVaSjVfUGxmTzBnSXdoZE5lS0xMYzJuRGtPMjdtQzBFWDJ0c2FvOThMbGJaSG5BOXNCSDRPckZxMWw5TTY3NGZ4Y1NfMzZkbmtQZ3Z4R2M1LUlTZUdicmxsd0ZuOWlVYmVpcGQ4ejJuYXN0QnVydzB0RXBtNmRxaUV2OTloVUlVdk5jNms?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Cop killed in 'accidental fire'",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11REZsVmc3X0dMTWJ1QWtGS3VSMlJST1BsTmxuOUlWQmpGSG9pSWhVV2tyeUE2NXNHRmtMWUFKdWExakhPM3VXWTcyY0txX2J1N3hXS1dTZ2Vtdjh0YTdfaUkwcGNpNTI2emdWLTB6aHpTUU920gF8QVVfeXFMTUdLdjdPdVNnMVJTSXFrdkRSLVk4ZzJLd1VrT3Y2ckg0VWc0TnE1OHJjRkxkc1FTUml2Y3M1T0hHSGpzSGc0NW02ZHJ1TkJHMzI4MmM4TEdMaWh0NDdrVEJWeFJTeS1IMC1hbXg0T1VUR1ZjSFpQRnJWQlY5bg?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three security personnel killed, four injured as Pakistan airstrikes Afghanistan’s Nimroz",
+   "publisher": "KalingaTV",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80RWtvdGpSVHBENXhMUDNLNXpmc0pWaURPdVlVc2doY044MkwyMTZkMlJ3VzBpdUQtdzlpY2JMejRiVVp6SnR6RzFISjBnSzV1ajBPUi0wMDZTdzdjV19ibWtxMl83QUxBaWV6WFVLd1k2RjJi?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Afghanistan Says Pakistani Airstrike Killed Three Security Personnel",
+   "publisher": "The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vY3VhZ0RDVXE0S3JDT1FjbV9CVzJFelRmUmtsd1U2QTI3QW05YWRuY1lrVVY2Y0M3c0NBSDFpTTZMVGwxbGVHNUFCd1RSMFhUaFREeDJYSy13U1R0aUFDNlhjc0xfeEIxdW9fdWJLSWZheUROTkNqVTlR?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Pakistan Security Forces Kill 11 Indian-Backed Terrorists Along Afghanistan Border",
+   "publisher": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84eE5vR0tMYXRYNXEtY1A0dTNnM25RRUFXMWlfSllURkNiZEQ5SGdWS0pzYktYcUR5U25aTmRoYUJGekxHQ1VJUFR1Yk9aYnc4WTQ2MzNZSmU2aWVhNjlUM3IyYnVieUJfbThnX1hqYUJHUWt5X2dfQl9tZzc?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Nigeria Orders Military Offensive as Plateau Death Toll Rises to 98",
+   "publisher": "The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kUjgyNFRiT1RIRHV6b2NiYWFYT0plVHZqald1R04xM19EckQ1c2x5ZzUtak1fa09BZHFWNDEyS3BwdGp1UW9URXgtVEJCMTRNZWF5bnlPS0RvMWJZNDBwMkpPTzZLRWoxbjJwV29JTDdfeUg5UXlnS05tcGdBUQ?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "16-year-old student found dead in bathroom, cops suspect suicide due to parents’ living separately",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUUlxMkE2OXpWOUQ1S0FRekZTVnhmU0gxdkFlelpZS0FqaTBEUUNBMXpWRHJxZDd5b2ZUQnNWWk9nT2dlbl9IWF9UQkxqRm5yMGdFeVdJbHpNMWRJYndCS1RuYkZILXhjMGJlVnUwNEhqUnhMUy1HWVROY2pLRHdoVlZ1SWxBTnU0R1JaVUtzMzJ2TVpIa0pnSnlHLUV1T1d1VGpjcldtLVNJYVU0R2hVTnJZLVdOdWg4eWlSclRVUmhCdU1yQ0tzeGx5TWNuZ3JWUXc4ZXBzS19HMzFnSzI4TExRaFZDZE40M2pmaTZKeWVRWFp6TU92TVQ2Z0dhbnpYWWl30gGIAkFVX3lxTFAxQ0tYYW9LVGRFa3d1TUxPSEN6S2YxTkFtLTI0aXJ3TGR0bVpIOWJBbXZrWjBXX08wb3YyYWpqUjJuMnBBUEx3bG5EWmdRTDVSTG5peDJfSEhIZDFmdnZSVXhhdmY2MTZHOFF5cmFpbThRSklPX3JBNnRJYWgtY3hrUnpWTEZCTHYySEY5VUIzRUNOTi1nbEljYlBhWW1OSmw0c1dLWEJqMFNTemdOVVE1UDJsOHdIdzFjVlgwZG9rd0FpOGNxczg0NEFORGV2Q01pRDZtUF9NZ1JDNFdDN2l4T29mZG83MWtFZXh0WHBNRFp6RkhRakFNVTlmT2w4M0ppYzFhWWRxbA?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Airstrike Nimroz: Islamabad Says Dozens of Militants Killed, Kabul Says Three Soldiers Dead",
+   "publisher": "theopenpress.in",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjJDT0M4Ty1jZVhldFVfYTNHLVBHWUUycWZYUWRkdlhmNzlSR0ZZbEo5WTgtRFZmTkRvTmNJb2ZCNnhDY0g1VF9RWUVxaThVMUFKQWNBY3lmMkRGWWZZa3VYMWFmM2JOSWZDa0hfTklKLUlGeEJPV2NqRllOb3JIejNScVBGb1k5ZXNHcFBDb2ZtUQ?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Karachi Police Investigate Deaths of Mother and Son in Surjani Town",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVi1ubUJ4TlVRWHExSEhxNmxrTllWRHNUcWpxOE5jVWRpb2J2VHV6RnFSYmg4TWRtOGZxc0EtMlAySnVDNVoyNDB5TFplaDJyeFRNeDdLN3dxb0hWZjRIaEVPOThSQ1FmbGVaRHJxcHJCbGYyRDR1OWY2OFF5ZDVrMXNGYlVKa3pZMVNSR1pUSFRMQQ?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "President Zardari Hails Security Forces Operation in Kurram That Killed 11 Militants",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORDVQLXB0UDRscFZvT2NBajhJQUlGWnpZd0tUdWw2bVJpX25HN1IxOEdoNmNjaWNJaXRRVHFYNlRJZXhHcEtHcXdrQXFyMDZ0WnYtODVRbWlSUnJuNGpZeTVPZVl3RzJaYm9Ydkx6eHdQSjJWdkk4VGJmbDEzNHN2OVMyQXRtdGFWU08weVBlS3FURlZvYVpOSUMxOWk?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani air strike kills three Afghan soldiers in Nimroz",
+   "publisher": "Daily Sun",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVBDeFV6TW5wMVJweDZSNXBQRlk3bnBTQ0xvZjVxclFyRjFISzZWUktrWnMyMHRnaHFoMGplaWdnV2lMN2UtSEIzU1JteHBxb2dRRnFuZHVYOHBsTGFldnhOdFhjT2wwTHI0UDItXzl2eXU1bmp3eEduZnZqT3oxXzd0UVhkMEU0Ykxia3JYYmVQd2ZkNHEyU2dTdXM?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Three Security Personnel Killed in Reported Pakistani Airstrike in Afghanistan’s Nimroz",
+   "publisher": "ariananews.co",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ2tzSlJGXzFwa3hoR0QtNm95X0FxdHRIQVNKWkJJS1N3TEszV3NjYlRhUm14cXJ2bFo1cERlbmMweTNSVS1COURiYW5laEVCckMxbm9PU3FGWGxVbFBKdHZqLXczdDlIczk2bVprZlR2S3NTbkV5Ti1vNEZhcXZVdXJGUmFCblBoM3BGaG4tQnZ4VGdqVDdPaGNvUFZyWFU?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "The Pakistan Army’s ‘kill and burn’ missions in 1971",
+   "publisher": "The Daily Star",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWlF0dzhPZTdqdHcteGtnLUhaT0RJSTRKaFZDaHdVMzVjYUJVWUxKd05iRG9lRGpYUHhKTUlBZlROMDR4Y0JUX2V1dExQZGNRclFkWGlHdTNHaGJlWFhneGotb1UzVXlsY3BMLUJIY0ZHVmhIelNPVVFxNmpOX3l1bFo1c3h3akczVC05R2l0azVCa29QVjFPQUwtbVphNGtkRXZDWWxvWGU?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "3 security personnel martyred in Pakistani airstrike on Nimroz checkpoint",
+   "publisher": "Pajhwok Afghan News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMU5SRW9LcFEtaVhIQlNqT0xpeEtlYlJXbXdyUFhCVFUxcXdVaUpqVXVuRGtDQldqNVlNT0JLU0twRjlsbTJZVlkyYVlhQUk4YmtsWVdGcVV0aFBWVFV4SHhLVmM5YnhwQXgtYjlZbVlYX0VVbUZyWmF0SGQ0TkIwb2FRbzdrQWt2cEZHX3NnS0w5Y0ZQR0xPU1k4SGhnZjB1WGJ2b0xMRFE?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Pakistani Airstrike In Afghanistan’s Nimroz Kills Three Security Personnel, Injures Four",
+   "publisher": "Arise News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2w2bmM2M2lRQ01mSmh6dThvQ1Q1dlBXWWwxVTExNVJqcnpuRHhvSWs4RGZ3NjduZjZpRlc0YXh5TDRqVGRLdVA1cFBENGRLUUpEcHJIeHNTajJSXzVwQ1RQN0M4TzQ4SjQyNjhia180OThfSjhNb3NpS1RnRUV5YXJkeVlGWkhaLXlGN1hGYnlyVnBiM3hCWU9zZ2lNTXFQVlFOLU5VSHlubGh0?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "3 Afghan security personnel killed in Pakistani airstrikes on Nimruz province",
+   "publisher": "جريدة القدس",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeFo0LWFiVjNoWVMzRml6c0FWSlFxM0U4RVZod1lRX3ZzSXF4cTZRVW9qV0xfT2RJVmtoVHp4cm4zX2dybEM1RDY2R1RlalBDNVdSNC1kR0w2XzN3dGd5VUk2OFpsY2ZzX3NJZ3FRZ3hxOG1tTmZxRWExMTdVcmtabFBFQWhnMXNlQm11VXhaV3gtNWlKMHdqT1JKZVJXeVVQOVBLUG11eWg0WVQ0cUVJRDNn?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORzU3RTFOVVBYSzZWc29fVHFlVXNWTEVFbW9kZElQRHZVWUVyM1J2S3NYejN4ZDF5b1lfSWlLUFJIay1YbU56NHFjMFNvd2JNNVp3RmtWZ2FiOFVra0NNMWFKSTdrVmdsTi0xaWNrcGViRF9QS3hxWFZSMW44LWw4UmRWT0dJQXU1Y3p0RGJoTF9CRGt1akVIUmc3V1NfMUJnTlZDQXg4QzVubjVKSTFNbXZkRGNCaWk2YnfSAb8BQVVfeXFMUDFsRW5xTHZ4cUh6RHB4djBVZEhxOEd4dHpYakFrYVBzWF8zbDktb3BaaDNVdURMdGtTZXJzT2ZnQ2pWanBFTkFLdmpUbGZpNTlKVHdIYTFFTUNEaUQ3bkJjS3V4R3RFOGhaZTBJdlZtWkpCYVB4elctNDd4aUFuNS02ZEw5NG5oVnRKcHpmd05oN21UQzBORm5RRGRRazZJRG5mdDZKTlVRWVlTei1hd1FNTXlDcld2ODU4SUcwdmM?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Pakistani airstrikes kill at least 3 security personnel in Afghanistan's Nimroz province",
+   "publisher": "CNBC TV18",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2dmRlpTbXRydW94WWNubVlVU1RsTEQzNkZtTjRjOXBzaldscGg5OURyQlpfQzFRR0VSaDZKbDFFRkNUTHZBMTIyVUFtM005Vnloc09VbVJDajhkSmJ2YURnbDV5RlRoUzhTSVlJWHFBazlZa2FsRU1tcFQ2Tnp1S1FCVDROWEpmMEw0VjdFdl9pTUJqakVXb2g4dlNKU3JpWENDdUlkYnpMWUF4Z3JEVDIwUkozTzhlLVE1eNIBwgFBVV95cUxNaEFnRWt2aUdRRmxCQlRMSWhfWkRVTldTVU9nMFMtODBlbmY5VWdDWXVLM0VmR0UzX2oybjcyRVlPVjJzbHFkdlV3LUNZOE05b09UaEtnMHNPUUhCYW1lbUNpZFdfZFFEcjc5cUROekhqd0NoNFZuWk5vZDR4Tl9qeXpxcXV1YS1kRjBLZkRoaVppNmhCUWRGMGVJSUpEVmQ1RWhuYTlPTTlWT3lYX0tzN1Fsb2tDOFVFM19vUFBZc0ZaZw?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Three security personnel killed, four injured in Pakistani airstrikes in Afghanistan’s Nimroz province",
+   "publisher": "News On AIR",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnNXTkRvUmc3am5wZndYT0dEaTI2WmNQdi1CMERyc2k4OUdOc2QweGdyejlkdTlQUjROQ3J5YV94am8tQ3FTdWZfSjJnMjJvRGJEREVhQU1OUnctSTVDVDdxOWxFVDZsNk9lNVVLOVpNdm9DTXhTRGVQOHFjQzg3dVpVd09Id0RZRldwR1dSZnhmWU92QlhGUUVVU3p5Z1FJMlRZOU9sRldGTm9meHIwMVlnRk9VZ1hjT1NldEJCTkFUOTlH?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Pakistani airstrike on Afghan intelligence building, three soldiers killed",
+   "publisher": "Agenzia Nova",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQazZncFlFWVNGak13NkxoMjlkSzlia2R2dHJkeFNLMk9wVnJrdUNoNUl4V3kxVndOWEV0MEtZRE1fT3pYMnFCc0xXUDRnYTdlc0xXWFFNajlkTVFIREl2VXpVeW1tZFJWTFcxZ2lEeGpPQ3RwWDZvY0RQbWNRUEpLMXQ1ck8tZVJKczRuZV9vSDlkVTJpNThjQW5QMV9MSWpMN0hNY3BGTnlRVHNxN2dmb0g5WDB6N21COS1sN3FIQmFFZDhuZW1zZEVn?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  }
+ ]
+}

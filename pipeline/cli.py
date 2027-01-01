@@ -1,14 +1,16 @@
 """python -m pipeline.cli sweep | rebuild | reclassify | correct"""
 import argparse
+import json
 import re
 import sys
 from datetime import date, datetime, timedelta, timezone
 
 import yaml
 
-from . import build, fetch
-from .common import ROOT, config, digest, iso, norm_title, parse_iso, pkt_date, read_jsonl, write_atomic, write_jsonl
-from .extract import classify
+from . import build, days, fetch, icons, links
+from .common import (ROOT, config, digest, iso, norm_title, parse_iso, pkt_date, read_json, read_jsonl, write_atomic,
+                     write_jsonl)
+from .extract import classify, discard_reason
 
 ACTIONS = ("set_toll", "exclude", "include", "merge", "set_date", "set_location", "reject_report",
            "assign_report", "note")
@@ -17,7 +19,8 @@ FIELDS = ("kind", "toll", "branch", "district", "province", "date", "date_basis"
 
 def paths():
     return {"reports": ROOT / "data/reports.jsonl", "overrides": ROOT / "data/overrides.yaml",
-            "runs": ROOT / "data/runs.jsonl", "docs": ROOT / "docs"}
+            "runs": ROOT / "data/runs.jsonl", "docs": ROOT / "docs",
+            "publishers": ROOT / "data/publishers.json", "discarded": ROOT / "data/discarded.jsonl"}
 
 
 def load_overrides():
@@ -27,11 +30,14 @@ def load_overrides():
 
 
 def rebuild(reports, runs, now=None):
-    data = build.build(reports, load_overrides(), runs, now or datetime.now(timezone.utc))
+    overrides, discarded = load_overrides(), read_jsonl(paths()["discarded"])
+    data = build.build(reports, overrides, runs, now or datetime.now(timezone.utc),
+                       read_json(paths()["publishers"], {}), discarded)
+    records = days.day_records(data, reports, overrides, discarded)
     for item in data["review"]:
         if item["type"] == "override_problem":
             print(f"warning: override {item['title']}: {item['why']}", file=sys.stderr)
-    build.write(data, paths()["docs"])
+    build.write(data, paths()["docs"], records)
     return data
 
 
@@ -43,7 +49,7 @@ def read_claim(title, body, published, publisher):
     return classify(title, first["excerpt"], published, publisher) or first
 
 
-def ingest(reports, articles, now):
+def ingest(reports, articles, now, discarded=None):
     """Append reports for unseen articles and for articles whose headline or figure changed."""
     by_url, by_title, ids = {}, {}, {r["id"] for r in reports}
     for r in reports:
@@ -53,6 +59,10 @@ def ingest(reports, articles, now):
     for a in articles:
         claim = read_claim(a["title"], a["body"], a["published"], a["publisher"])
         if not claim:
+            why = discarded is not None and discard_reason(a["title"], a["body"], a["published"], a["publisher"])
+            if why and a["url"] not in by_url:
+                discarded.append({"id": "d-" + digest(a["url"], 10), **{k: a[k] for k in (
+                    "title", "publisher", "url", "published")}, "why": why})
             continue
         key = (a["publisher"], norm_title(a["title"]))
         prior = by_url.get(a["url"])
@@ -70,7 +80,7 @@ def ingest(reports, articles, now):
             continue
         report = {"id": rid, "url": a["url"], "publisher": a["publisher"], "title": a["title"],
                   "published": a["published"], "first_seen": iso(now), "source": a["source"],
-                  **{f: claim[f] for f in FIELDS}}
+                  "direct_url": None, "link_tries": 0, **{f: claim[f] for f in FIELDS}}
         reports.append(report)
         added.append(report)
         ids.add(rid)
@@ -83,6 +93,40 @@ def wants_body(a, known_urls):
             and re.search(r"kill|dead|martyr|attack|blast|ambush|clash|funeral|shot", a["title"], re.I)
             and re.search(r"soldier|troop|police|cop\b|constable|security|army|FC\b|levies|rangers|major|captain|"
                           r"militant|terror", a["title"], re.I))
+
+
+def record_discarded(found):
+    """Append to the log of rejected articles, one entry per URL."""
+    rows = read_jsonl(paths()["discarded"])
+    seen = {d["url"] for d in rows}
+    new = [d for d in found if not (d["url"] in seen or seen.add(d["url"]))]
+    if new:
+        write_jsonl(paths()["discarded"], rows + new)
+
+
+def promote_discarded(reports, now):
+    """Add logged articles the current rules can read, and drop them from the log. The log keeps no body text,
+    so they are read from the headline alone."""
+    rows = read_jsonl(paths()["discarded"])
+    readable = [d for d in rows if read_claim(d["title"], "", d["published"], d["publisher"])]
+    if not readable:
+        return []
+    added = ingest(reports, [{**{k: d[k] for k in ("title", "publisher", "url", "published")}, "body": "",
+                              "source": "google" if links.is_google_news(d["url"]) else "feed"}
+                             for d in sorted(readable, key=lambda d: (d["published"], d["url"]))], now)
+    gone = {d["url"] for d in readable} | {r["url"] for r in reports}
+    write_jsonl(paths()["discarded"], [d for d in rows if d["url"] not in gone])
+    return added
+
+
+def update_icons(reports, now):
+    register = read_json(paths()["publishers"], {})
+    try:
+        icons.update_publishers(register, reports, paths()["docs"], pkt_date(iso(now)).isoformat())
+        write_atomic(paths()["publishers"],
+                     json.dumps(register, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    except Exception as e:
+        print(f"warning: icon update failed ({type(e).__name__})", file=sys.stderr)
 
 
 def sweep(args, now=None):
@@ -104,7 +148,15 @@ def sweep(args, now=None):
     known = {r["url"] for r in reports}
     thin = [a for a in articles if wants_body(a, known)]
     fetch.fetch_bodies(sorted(thin, key=lambda a: a["published"], reverse=True)[: config()["article_budget"]])
-    added = ingest(reports, articles, now)
+    rejected = []
+    added = ingest(reports, articles, now, rejected)
+    record_discarded([d for d in rejected if d["url"] not in {r["url"] for r in reports}])
+    added += promote_discarded(reports, now)
+    try:
+        links.resolve_links(reports)
+    except Exception as e:  # links and icons are extras; they never stop the numbers being published
+        print(f"warning: link lookups failed ({type(e).__name__})", file=sys.stderr)
+    update_icons(reports, now)
     runs = (runs + [{"at": iso(now), "ok": True, "fetched": len(articles), "new_reports": len(added),
                      "failed_sources": failed}])[-200:]
     write_jsonl(paths()["reports"], reports)

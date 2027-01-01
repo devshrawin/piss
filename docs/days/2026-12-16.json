@@ -1,0 +1,905 @@
+{
+ "date": "2026-12-16",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-9d7338c23a",
+   "title": "11 killed in Pasni militant attack as security forces eliminate six assailants",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/12/16/11-killed-in-pasni-militant-attack-as-security-forces-eliminate-six-assailants",
+   "via_google": false,
+   "published": "2026-12-15T19:06:16Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4b5f4d4caf",
+   "title": "BLF claims to have killed 46 Pakistani soldiers: Baloch fighters attack naval bases in Balochistan; gunfire..",
+   "publisher": "Bhaskar English",
+   "url": "https://www.bhaskarenglish.in/international/news/balochistan-blf-attacks-naval-bases-pasni-gunfights-latest-updates-140000743.html",
+   "via_google": false,
+   "published": "2026-12-16T01:33:18Z",
+   "kind": "claim",
+   "toll": 46,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-0cfe6e2abd",
+   "title": "Terror attack kills 10 civilians, one soldier in southwestern Pakistan",
+   "publisher": "TRT World",
+   "url": "https://www.trtworld.com/article/0e0f417df547",
+   "via_google": false,
+   "published": "2026-12-16T02:51:06Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-d1f096a23a",
+   "title": "BLF Claims 46 Pakistani Security Personnel Killed in Balochistan Attacks; Naval and Coast Guard Facilities Targeted",
+   "publisher": "Dainik Jagran MP CG",
+   "url": "https://english.dainikjagranmpcg.com/top-stories/-pakistan-blf-claims-46-soldiers-killed-in-balochistan-attacks/article-51651",
+   "via_google": false,
+   "published": "2026-12-16T04:56:04Z",
+   "kind": "claim",
+   "toll": 46,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-92e56eeca3",
+   "title": "Security Forces Kill Six Terrorists in Pasni Clearance Operation; 10 Civilians, Soldier Martyred",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/security-forces-kill-six-terrorists-in-pasni-clearance-operation-10-civilians-soldier-martyred/",
+   "via_google": false,
+   "published": "2026-12-16T06:06:44Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-223fd83205",
+   "title": "Pasni attack kills 10 civilians and a Pakistani soldier",
+   "publisher": "Antigua News",
+   "url": "https://antigua.news/2026/12/16/pasni-coastal-highway-attack-civilians-soldier-killed",
+   "via_google": false,
+   "published": "2026-12-16T06:12:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-5eca7229f0",
+   "title": "Balochistan: BLF says its fighters killed 46 Pakistani soldiers in Pasni",
+   "publisher": "OpIndia",
+   "url": "https://www.opindia.com/news-updates/balochistan-blf-says-its-fighters-killed-46-pakistani-soldiers-in-pasni/",
+   "via_google": false,
+   "published": "2026-12-16T06:22:23Z",
+   "kind": "claim",
+   "toll": 46,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-5ce3bde62e",
+   "title": "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack",
+   "publisher": "Kashmir Independent Media Service",
+   "url": "https://kimskashmir.com/separatist-militants-kill-10-civilians-soldier-in-pakistan-days-after-barrick-mine-attack/",
+   "via_google": false,
+   "published": "2026-12-16T06:27:48Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-986fe2838b",
+   "title": "10 civilians, soldier martyred in Balochistan Coastal Highway attack",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1596887/10-civilians-soldier-martyred-in-balochistan-coastal-highway-attack/",
+   "via_google": false,
+   "published": "2026-12-16T07:16:35Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-00da400285",
+   "title": "Pakistan army says Indian-sponsored militants killed 10 civilians and a soldier in Balochistan",
+   "publisher": "DW",
+   "url": "https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-01fd0a13a0",
+   "title": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month",
+   "publisher": "Elko Daily Free Press",
+   "url": "https://elkodaily.com/news/local/business/mining/article_982e1690-4a00-4d1b-9024-08373dd43d5f.html",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "recap",
+   "toll": 1,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-20aa0db823",
+   "title": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month",
+   "publisher": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/militants-kill-10-civilians-soldier-pakistan-after-barrick-mine-attack-this-2026-12-16/",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "recap",
+   "toll": 1,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-22bf04ee50",
+   "title": "Pakistan Militants Kill 10 Civilians and a Soldier in Balochistan Attack",
+   "publisher": "Arab Times Kuwait News",
+   "url": "https://www.arabtimesonline.com/news/pakistan-militants-kill-10-civilians-and-a-soldier-in-balochistan-attack/",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-234127b542",
+   "title": "Ten civilians, soldier martyred in Pasni terrorist attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645781/ten-civilians-soldier-martyred-in-pasni-terrorist-attack",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-2f248a12ee",
+   "title": "Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing",
+   "publisher": "NDTV",
+   "url": "https://www.ndtv.com/world-news/baloch-separatists-say-they-killed-46-pakistani-troops-days-after-reko-diq-bombing-12470505",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "claim",
+   "toll": 46,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-2f453cd9b7",
+   "title": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month",
+   "publisher": "Internazionale",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/16/militants-kill-10-civilians-soldier-in-pakistan-after-barrick-mine-attack-this-month",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "recap",
+   "toll": 1,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-33bd45cad6",
+   "title": "BLF claims 46 Pakistani troops killed in second phase of Operation Almas in Pasni",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/blf-claims-46-pakistani-personnel-killed-in-second-phase-of-operation-almas-in-pasni-3062131-2026-12-16",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "claim",
+   "toll": 46,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-371f450360",
+   "title": "Militants attack Pakistani navy base, killing 10 civilians, soldier",
+   "publisher": "Galaxy Television",
+   "url": "https://www.galaxytvonline.com/news/foreign-news/militants-attack-pakistani-navy-base-killing-10-civilians-soldier",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-42573afdd0",
+   "title": "Pakistan military says 10 civilians, 1 soldier killed in militant attack in Balochistan",
+   "publisher": "Gulf News",
+   "url": "https://gulfnews.com/world/asia/pakistan/pakistan-military-says-10-civilians-1-soldier-killed-in-militant-attack-in-balochistan-1.500785342",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-4dccee572e",
+   "title": "Police official among three killed in Dera attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2051485",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": 1,
+   "why": "Held for review, not counted: the story does not say which Dera.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-6d775003bf",
+   "title": "Pakistan: Balochistan security lapses exposed as 10 civilians, soldier killed in Pasni violence",
+   "publisher": "ANI News",
+   "url": "https://www.aninews.in/news/world/asia/pakistan-balochistan-security-lapses-exposed-as-10-civilians-soldier-killed-in-pasni-violence20261216022104/",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-75bb9f260c",
+   "title": "10 civilians, soldier martyred, six terrorists killed in Gwadar: ISPR",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453756/10-civilians-soldier-martyred-six-terrorists-killed-in-gwadar-ispr",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-83955842e0",
+   "title": "Ten civilians, 1 soldier killed in militant attack in southwest: Pakistan military",
+   "publisher": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/world/asia/pakistan-deadly-militant-attack-southwest",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-8d5c16c745",
+   "title": "Zardari Praises Forces After Pasni Attack Foiled; 10 Civilians, Soldier Killed",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/president-lauds-security-forces-for-foiling-t-2312987.html",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-8df299e730",
+   "title": "Police Official Killed in Dera Ismail Khan Attack",
+   "publisher": "Times of Islamabad",
+   "url": "https://timesofislamabad.com/16-12-2026/police-official-killed-in-dera-ismail-khan-attack/",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-311d",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-af1085f6cc",
+   "title": "Cairo condemns attack in Pakistan that killed 10 civilians and a soldier in Balochistan",
+   "publisher": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/16/cairo-condemns-attack-in-pakistan-that-killed-10-civilians-and-a-soldier-in-balochistan/",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-bb305bb572",
+   "title": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack",
+   "publisher": "Ariana News",
+   "url": "https://www.ariananews.af/militants-kill-10-civilians-soldier-in-pakistan-days-after-barrick-mine-attack/",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-bf9aabc65e",
+   "title": "Pakistan's Balochistan crisis deepens: BLF claims 11 security personnel killed in attacks on Coast..",
+   "publisher": "Moneycontrol.com",
+   "url": "https://www.moneycontrol.com/world/pakistan-s-balochistan-crisis-deepens-blf-claims-11-security-personnel-killed-in-attacks-on-coast-guards-navy-bases-article-14105273.html",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "claim",
+   "toll": 11,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d0b86d844b",
+   "title": "Baloch Rebels Kill 10 Civilians, Soldier In Pak's Balochistan: Army",
+   "publisher": "NDTV",
+   "url": "https://www.ndtv.com/world-news/baloch-rebels-kill-10-civilians-soldier-in-paks-balochistan-army-12470213",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-d69b3d6861",
+   "title": "Pakistan: Balochistan security lapses exposed as 10 civilians, soldier killed in Pasni violence",
+   "publisher": "The Economic Times",
+   "url": "https://m.economictimes.com/news/international/world-news/pakistan-balochistan-security-lapses-exposed-as-10-civilians-soldier-killed-in-pasni-violence/articleshow/136774843.cms",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-e3c8281ad1",
+   "title": "Interior Minister Naqvi Condemns Pasni Attack That Killed 11 Civilians and Soldier",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/naqvi-condemns-pasni-attack-mourns-11-civili-2312991.html",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-ea03f9845a",
+   "title": "Militants kill 10 civilians on Pakistan’s southwestern coastal highway, soldier dies in clashes",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/militants-kill-10-civilians-on-pakistans-southwestern-coastal-highway-soldier-dies-in-clashes-3010120",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-ea5f15f7ba",
+   "title": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack",
+   "publisher": "bdnews24.com",
+   "url": "https://bdnews24.com/world/south-asia/jqmfoxdpmj",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-eaaca12eb2",
+   "title": "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says",
+   "publisher": "ThePrint",
+   "url": "https://theprint.in/world/separatist-militants-kill-10-civilians-soldier-in-pakistan-days-after-barrick-mine-attack-army-says/3127733/",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-ed77076d5c",
+   "title": "Pakistan army says 10 civilians, soldier killed in fresh militant attack in Balochistan | World News",
+   "publisher": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/pakistan-army-says-10-civilians-soldier-killed-in-fresh-militant-attack-in-gwadar-balochistan-101797405771869.html",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-ffc3bb40cc",
+   "title": "Balochistan On Edge: BLF Claims 11 Pakistan Coast Guards Personnel Killed In Coordinated Attacks",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/balochistan-on-edge-blf-claims-11-pakistan-coast-guards-personnel-killed-in-coordinated-attacks-ws-l-10469440.html",
+   "via_google": false,
+   "published": "2026-12-16T08:00:00Z",
+   "kind": "claim",
+   "toll": 11,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-9fb72639ae",
+   "title": "53 Pakistani Personnel Killed In Second Phase Of Op Almas In Balochistan, Says BLF",
+   "publisher": "Ommcom News",
+   "url": "https://ommcomnews.com/world-news/53-pakistani-personnel-killed-in-second-phase-of-op-almas-in-balochistan-says-blf/",
+   "via_google": false,
+   "published": "2026-12-16T08:08:48Z",
+   "kind": "claim",
+   "toll": 53,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-50151d5938",
+   "title": "PM pays tribute to four soldiers martyred in Kurram operation",
+   "publisher": "The Nation",
+   "url": "https://www.nation.com.pk/16-Dec-2026/pm-pays-tribute-four-soldiers-martyred-kurram-operation",
+   "via_google": false,
+   "published": "2026-12-16T08:19:11Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Held for review, not counted: funeral coverage with no matching incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b0c90365b1",
+   "title": "Militants kill 10 civilians, Pakistani soldier in Balochistan",
+   "publisher": "Peoples Gazette Nigeria",
+   "url": "https://gazettengr.com/militants-kill-10-civilians-pakistani-soldier-in-balochistan/",
+   "via_google": false,
+   "published": "2026-12-16T12:13:27Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-12-16T07:16:35Z",
+   "incident_id": "inc-20261215-f60a",
+   "type": "revised",
+   "text": "Toll revised from 6 to 1: Daily Times reported 1."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Pakistan military says 10 civilians killed in latest militant attack",
+   "publisher": "The Manila Times",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR0Nhb2RzTXNYRjBORGtaVDkzazF6NGdpV1FjSHJ4Sk1KUGk5RHctSlBJalJxR2NpNEhpYVI2RzFnN1hoVkRGMlRaTWpIYXhMWEVPa3ZJaEVGSVVFLXFSMzJ0bjdnTlV2ejQ0SFY0UzVOeW0tVUt2YzdoN1BzM05jeThtQ1RiOVZHQVhTelFHcTVGQXRPazctd3lPanVQZmNFeENZQVFaZHREaVNyNGd1ZTh4MjBsYWZfNjRVUlBWQ1FCRjBnOE82eGtuXzhFYVXSAdQBQVVfeXFMTVBRcEsyci1Yd21pQzJTV1AxMUwxV2tKNk1jcEZuZjRKTHNKRDVrZE93dGo3TGV6dHdaUHQzbll0elplLUZOUmtZRGN0MW14OWthNm1GdER2YnMta0dDRXlTRWxGWVJVZjV4VF9uU3FSZ2xFeEJmcGlJS3QwLWV3bFVETk1HYlRkX3FyZzdmT0tVM3NkRDlDdU9MN3o2emNOOFAxR0JTWDJ4R3ZxalZWVkRIUWYwQnZKb2JTVkY3bzJpZVJIT21KX2FwaHRmckpQa2p1OVA?oc=5",
+   "published": "2026-12-16T02:01:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill six terrorists in Pasni attack; 10 civilians martyred",
+   "publisher": "Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0xIbFVKRXFydXpzTldrWWplaTNvWHlsd2Y2Yldvck5GZ01wa0ZsdFhiZW43REVHWUI4c3oyWWFGeloxRFBKTG1UaGVrMEppMENTeVZiZGw3bk15elljT29ybTk3cXVYWWpGRXNuUWRPNlEzZlBzREVfVThBb29rTUZvV0ZBTEhsb1NHT0tmdVAzcEx5VlRnQXlEaGMtZGQ1U1ludWN5RW4zbmth?oc=5",
+   "published": "2026-12-16T05:30:48Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Unrelated Video Shared To Falsely Claim Indian Soldier Killed In Pakistan's Strikes On Afghanistan",
+   "publisher": "Newschecker",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUkRLbnh2TmdKSmdzLWx1X1p6SnhQdTJ1a0liT2cxZktnSG9tMzFWcTQyM3RlNDloNFJXRW1jd1ExYkZRRVFNNXdQb3BCUFJQTG1DTWplblZjVXpRb1luU0gybks3bUU4TFctSm45WEEtY25sTThTZ1RfTEQ2dlpYeER3UXBmUnNGN0phSTdjbkpSdGdjNFhfbW9fNC1jaTRNT2tfRHNzSHlHampiMlNJZTR6dl9DdFMtZi1vZXJtdlJEaVN5VFNNWlVOcF9xbmsz?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "Bengal coal mine blast: Death toll rises to 18, Army joins rescue operation",
+   "publisher": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRGJmZGdGLW1YaTJaVnA3TnBQeVdKZHBmbDFmTkhlQmVSZmhfSUFOVG5EVi1yV0lWRFlhaXJQQ0dhdDl1TzFiSFFxZ0ppaEVtU05OMnVWSEtyM1BaaEJNMDlQV3d1eXlpaXVrbm9CS2YwMEU4dklyUjVnMnlDb3c0M2NuNm90SXVTTFVYN3JLNWJ5NGdVSUMzWXZrMkFfcU84eUpPVXRCajlJWW1LYXNoa0ROYzRVZ1RLR1hpbVYwZ0d0SFExSnRWLUdMMnhlWWk1U1A2MtIB2gFBVV95cUxQRV9xd3YwQjNubVF0XzJjcUZySVpIelJIdnFoMjBZQlptM2RlMG9aWEZnUHNSTWNXZzRPb2RMc2toMnczWnFsVjFPUFd3d3Q3Yy1wOC16bHJQNlVoUGJKSWRxeHVBdDI4Q25PQkt1TlNpSE9WQkI0ZEVoMDNSVUpBM0N1d190dTZmY3RGTUJxY01oM3p6YXpHU2lDaGktT1VaRXhOd1FOMmNJYU45VnVmTlJDY1JoQkJBS3FseTVkWjdaaWpaVUI5dzVnaks3WjQtN1Y5QkpxcGVOUQ?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan army says six militants killed after Balochistan attack leaves 10 civilians dead",
+   "publisher": "Telegraph India",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMkZDYk1OTDVtSFlHOUMzM2NxdE9JTjhSU09WNjAxN09MLWhzUUhRdjMyTFhVOUZOV2JzMTNCN0w3N3RRWU94Q0J5M3ZqRDFmaXI4RUF4bkI2VXBPUDk2N0o5eUk4TWhGY2RBZmZBRHF4ZnpfQl9XX0pmemMtVnFxNElMYkRmQ0RaN0M2QzlRX2xfRVg1WWRDNWpYUVpfSV8yakVfTUp5djA4aE5LT1ZZSHB3YkZHMU4yRDM5OGp3aHRqSGlCQ1d2VXhQY3RkV3R3WjIzddIB2gFBVV95cUxOdDZudU5peVlJQS1iN0pKWVVZT1ZiRmxUX1g2U0FaVmdGWUJ0YzhQY1ZQNThLcjcyY21yT1AyOHM3M3NZeElfaXhzNDkyREFuMlJteUtEcm5TTTZoS1hQWkJCQWlvUTJlalh6YmhYNS1Cb1kxNGpCekNNbjF4YmN0MDFsNVhDdG9LbzA4UTAwYlBzWUFaM3l4aUdfWUh0YV9jcFkwOU9teUNqS2ZGSlE1cmFLeHRMcFJCNU5NTTdOTnI4N3VRbzlHeGhLaHJoSnVLOG1FV2RjQjM2UQ?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Ten civilians killed in fresh militant attack in Balochistan, says Pakistan army",
+   "publisher": "Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOVYzTlAxNElVREJUMHU3ZzN4VzhWUHR3LUM5WV90Qm9lTU1xOGdybEMtTmdpMEQzV0poN095aWNpdTVFS19vWTBUd3h0cVJlZzFxUXRRczA2NkI5R0t0SnN4SG9NbERiNm1VR0JHcTBMcFNXUFc2U0c1aHZWSkRQd0ZkSHR3c0Y1TVVqOVJxUTQ2bFZtOTNZWkRoY0s2WFZqMVZUQVZqMnBXVmZmOHpNbDAtdXFTcXhQWHVUWjZqaWhNcnRFU3Z4ZEQ1U0xTZFYtMXhORkpR0gHbAUFVX3lxTE9RcVdNTW5ReTRsbGdoM3cxOWFXMnRyT25pMG1mSmxwUTlnVlB0WWJRSU1LX2JuaW1XZ1RzQzBtOHItLXBqOERUTjNWWE4xNS1qVUpKVlpNQ2t4QTQ3T2w4UmhyejFUempYZE1DLVRCdTZ5dVNsZEtWeFdFT1JuQ0tycm9pc1NSeGtORVIzdFhrX3ItZlZqdWdtOGFjcXYxenA3UDhfbmNlSGJDaWxHaUoxQ01sZGFlR0VHcGtfQUMwUU5oY0JWYkZhMDRBbU84SkVNQVJKVlVOenQ1bw?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Israeli shelling kills 3 Nepali UN peacekeepers in Syria; Indian soldiers safe | World News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPelZ5U2U3S3NXbWtldnhqMEYtSmdTUlRkRzVSc1M1ckt0QlQ0Z3hnNjMzLVRqdVVUZXlxSUszYjd0UDF2ZHVKWWhoaEhaTGlIQ29mUDhuMDd0SVlseUprcU5zaG1ncWkyZkNLRHhNNUN0c3FCNEJ2QmtlZWowdlN1MURXU1FDZTJvZlRha3Vjby1IX3ZESWtxWjlySk52UVdEVjJ1Mmo3dVdRRFkyMFlSQVVUU0VXRHdRN3ozdWxMZHAwQnFNQ3NHZ1N0ZDlnOENCVzdVTFJ6UdIB3AFBVV95cUxQLW5uNkpIS19xRWNZTlNOS21QcUdzUXdhckNZMUN3YzNqNHRJSDh5R1d3YmFIX0ZXSm1NYkxJZVBYMnFhcFM5cDJOS2NkZEpqOEZBUXpNd3FOd0NiUFQ5RFBwYzZoaXRIWnNrWkhKdmRPMXROQzBsMlJ4T2E4cWhGdXJlek5EUWF2NVZ1enlrLXFGQ0hTT0FETjhiVmlVdkVsRW1qLWlJLXhoT2ZacGZMVEYxNWl2ZEg1WWdsVWJIZkJvQ3N6bUQwbDhGMVJuQlhZeldIRV8tTHhQOVBz?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan security forces kill 11 militants in Khyber Pakhtunkhwa province",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRnJCeThFcHhuRzMxWjVLOEpJb1ZMb29aSUVXdy00bVpVMi02WllRaDRsdEsyN3AtdGs4ek41eGlVcHVTSzFhdmtNYkl6RjBOeS1VS19BaldBeTd4M28wb3FVbFMxWThSWVFRNlNwLS1xakVPTE9BM2w3VnA1bzdTQ3cyQW5kTHNMdnBYb1NqeVlVVW5VMDZ5NWlkVG9CQ1dXbHhaUnM1c2dtbV84SURzR1U1ck90MXZpaG1kaFhjdlllY3RieWs4eVBhMXRBQjRmcU82dDdFdElJYUs3ZTBjQmg4aVHSAeoBQVVfeXFMTzBmbE5keG5BTWhqU2FvZ1RaazhjR1BTeW9FSWRJU3hxX3FqQklPOC1lQ1M0WEEtVUp6dTlrc2JPWlo4cG9RY3loNUJZZ3ZqTGdnQ3dhNnhPUG5mV29BdXJWVVFtZXBOMGxXaEZqUFp0dmJhWVdvWW9rODdzZnE5MnQxVVFzb29RWjE2bmE2akt4eFBaemNlSHV1ZzBUNEt5U1JsdUU3V2ppbnA0R3RjR1JVSnRDbzRwTGdTWXIwZjFSNm1BVEY2VmsxZFhhdWE0TTJVWDhobm9ja0JBbjBMTk43X3RUMFNVYXdR?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Delhi Theft attempt turns fatal as robber gets killed RPF constable minor held for murder",
+   "publisher": "The Week",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ3FYN1dZNUdsVEJ3Qmk0WWpybmNjQ2tPbEpSbkxiOUw4WDU4UEhuaUtEbHoycmt3ZWQxb2c4b1NOOTdWV25rTVZQc1FGWkdtLS1vNzd6dzlHVWxyd1VKSTZqZ0xnZGdsZlpFMUpNMlI2X25weGhsM2hNMEtjbGVlTzBzYWtYQUdNZFExYVhFOHB1eFh1cVdyRWJHdTRIREFaWU03VXEtRnRnOVlHNFRuTTRCc1dvTVNmSlg2TVc2Z29COUNYbWM1Y0s4YTlzMnZQZmRGMGw2em52OTdKdzVlT3RCcG5mQ2xZVkHSAeoBQVVfeXFMTWdxWDdXWTVHbFRCd0JpNFlqcm5jY0NrT2xKUm5MYjlMOFg1OFBIbmlLRGx6MnJrd2VkMW9nOG9TTjk3Vldua01WUHNRRlpHbS0tbzc3enc5R1VscndVSkk2amdMZ2RnbGZaRTFKTTJSNl9ucHhobDNoTTBLY2xlZU8wc2FrWEFHTWRRMWFYRThwdXhYdXFXckViR3U0SERBWllNN1VxLUZ0ZzlZRzRUbk00QnNXb01TZkpYNk1XNmdvQjlDWG1jNWNLOGE5czJ2UGZkRjBsNnpudjk3Snc1ZU90QnBuZkNsWVZB?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistans Frontier Corps Accused Of Killing 17-Year-Old Boy In Balochistan As Rights Body Demands",
+   "publisher": "Free Press Journal",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTVh3OTR4ajZxNmJVVnlkSkRmLUVlb2hYTm53RHdUOTFwcEJDZDJocTNoQ1pVWHNuNHJnSEQxbmNfYmZuSkFNR0F4d0YxZUI1N2wxcnRlaGdWZWY3dkZiNWhrWVI0ekEzQ3pBM1F0UnBIYjMxU3VIZE51YjRpNG5OWEFxNEM3T3htcGhzbFFnZTJYZ1RqUXVKN0hGM28yN0dBaU9zUjJBYVl6a3VBcXlrNUlZalFIZHlZekt6MlFnQXZwSHFKSjRCSGJiYTNtNHlCa1ZKakZmR29vSG9UU3F0X2QtNV9IRk1xQlhHcVg0YnlzTURZaXln0gH8AUFVX3lxTFBMTGZmTVNHN3ZrdFhzekFSOV9lWnBMMUhHRjNRTFdxUnR5RzhCTmhvRWlnSmpTYUJ2aGF1WDNjczhqdnR4Y1NVcUhHR0FDa3dCdlFFT0ZlYTd2YkViNnk4NG5rVy1Zbi1sNE5rejVRR1U1RFhjTGlpaG9IVHNGSjRiMTY3blZBWmoybmZ0aHp3a0VPZ2JDV1Y2LWVZSmYyc0JUbHJpZ3A0bnVKNzBXZlk0aXdrQ3QxZ1lnekJZSVFrQlJwWHlhVGFrbjhDWjV0cHFiM0czdmhkSzVaOWRhM0luWWJMTFR6MmFFbnMyZjRhR1NXcFFDbF9QeEdnYQ?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 11 terrorists in North Waziristan, 'dislodge prevailing threat': ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10VkJkWW1MZktOLUx1MkNLMzhscEpvblNKUmVGY3gzaklkbEQtc1lVV09NLU92RDduY1dEYnBtc1BnRmpuU0ZuaQ?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan army says 11 killed in Balochistan separatist attack",
+   "publisher": "سانا",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyRlA1OHhYbllld3MyTUhNS0lxSVFCeldJMW5WNmxHT1NCaUJxSVVkdDJ0aTBfTmo3WWktWlFWREM2NW5UeWhLQXlTUFBuV1BZM1Q0?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "11 militants killed in Pakistan security operations",
+   "publisher": "Sharjah24",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zMVRDTzBEeExRbXZBd3VGVjNyX2I1clgwZ2hLcE5lQ3Ewa0pnWVpmdGt6VlVMMUhodUcybE43TzhUNmZHQkQyV0dqTC1ueFVqWkhpbmx5RkgxMXhG?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Security Forces Kill 11 Indian-Backed Terrorists In North Waziristan",
+   "publisher": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jcVpkaXQzbDFKZVFPTXFmRmZ3QS1HU21xa09ad2d5NUxvX29OU3hUVG1FNXdocy1VOUI4MjRaLWlyNFpaOXJSc2JBLTJ1M1JJbVpJM2RDYjQtY09WZ3NoT3prLUM5ZnZ1TGRnTjlvUjRKRFZPS25QNkxtS2s?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan military says 10 civilians killed in militant attack",
+   "publisher": "Yahoo News Singapore",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDZUZWJVcG9LNmxvTjExSTJyZzJYRDJWVnJOUVlYY3hlQWI0bjM3cTNGSlc5T2JqTWFYNVJiRlU4MGVVTW51UTFKZWVFdUYyQ0JKLXhKc3VETW9kdE54VEtLT3ZUMUJoMW9hcTUwR2VJUWdLSHZldmZYMU9VTVEwbmp3?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan military says militants killed 10 civilians",
+   "publisher": "Bangkok Post",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTjhCWGZhYm9oRWhjOWs4eDR6VXM4OGVET1NlYi1wSU16Q1VRODh5akJhVkpya3FjVkdkZUtfM2JtX2p3cmpHMW9ieHBMQ2lFTzZNRHNaWDdNS3pwZEtLSms4ejZSQ0RVN2ZoX19mUDdXY29OTjkzR3ZXcHJmOGR6bm1DVkVWNFJSOG1Hdjdkb0dTZ0I5bmZLa3Nn?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Naqvi Praises Security Forces After 11 Terrorists Killed in Datta Khel Operation",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUTlnRVNhT3d1V1V1UEcyOVM4N2dESFM5b194Z3A5d05SQWFjc1QtMzlvQWJJcGJ5T2FTSFZ6d3AxcFJkenh0by0xWUl5ejctbVM3QjVmc2ZCWVNaMUN5cWNhRE50OVQyWEFIUU9YUlhyT1pyNEVDNjVabEVreWRiS3M1TVhJbXJSNE5WQTZiSWt2a09jQndFZkZiVQ?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Zahoor Buledi Praises Security Forces After Pasni Operation Kills Six Militants",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVJ4UUJnTzdaNzNDME5MT1pkRDJnS2hBMjBxZDJZVzYxSldta09CT29RZWItRm5iUVduNHYtOXE5OHZFMDVTMlFmOTlJUVg5MjZCSlFVZGVsbUJjbmtxVkR5TVlEa2Z2a3lJSVhoZ1dlR1ZGeUZHVnNyU3ZMVnB3RzVnRk1MRTh5OXB6b28zLWtFeWswYmhsM1pxamM?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill six Indian-backed militants in Pasni, 10 civilians martyred",
+   "publisher": "ARY News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV04yTjlRbWswYkdnR1VZMlY4RDg5MXBnbVNxNmp0bUphY0RJbXpsUWRGVC1XUDA3a2xnVWl3VG9kNC1xbVN3WVRXTUo4a3JyVl9LMzl2dURqNXhvQ3A2Y2ZDN2dvXzBYVnZsVVE3ZDBLaEZ5QUZhSHFJNl9XVDhGeG4tMkhmcjFVRk9BRkFVUXVKZ3dWNDZrd1ZsREItME0?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan's military reports 11 dead in a new terrorist attack",
+   "publisher": "blue News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZmt0TUo3cEFDZF9ZRlQ0dURRSVEwOElRbmRPMUMwWDc3eFMyZTl1MHl3M21yNXdJZzZHOTZrZXBmeVMwZ3NOSld3N1ByOUNoWkhUZktlY291NEVQQ1UxbVlPUlNrZENfSHk5UXlWeDdjSnFKZ2tISWszZFY4amE0YlJwS3RiaTFKMjhBdmJPOGNnNDdXaTg2Z19GbkJYWndBOFNlT01n?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Eleven militants killed in Pakistan security operations",
+   "publisher": "The Peninsula Qatar",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb3YwR19QMHB3eU5hcnctUF9TZTRpNTRSMVk4Q3FBSUliRlpPTXVkVGZmVmR0QkVTalBqSjVXNEszS1lDNHVleWhtZ0pCN0QzTmtCQi1GOW9KckJSSm1xb013b095QTlzaXc5aS1wZWxhWjZ3eE1yMEJzUWFQYnZlQm4tNFRuWG5nZmZINTVmYXZwZGpZUTJ6NVEzM3YtSVRUWjc4d2RZZw?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Man killed by police mid-attack in deadly stabbing at downtown San Diego high-rise",
+   "publisher": "NBC 7 San Diego",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQU53dmlDUEdhdHZjdy0xLUdEWTB3QTRyRGtCcWFYbTdzcHZ1cTdEQzd1QTBKcjRtN3FvZVN4bHctWmVSdmd3Y2FfdHRHbThSdHN4VGRNdjRCQ2VvSWNQUm9NMFdqMEZyczhjaVFqVWZkYnVPeFBxYVJBUUFwVWNwM0V5eUlzTldkcmRkVk55bHJqMEpRQzBnTXBnYldnS1drUC1PUkNwcU5oUHfSAbMBQVVfeXFMUE5oaWVwLWgta3cwaUJ6NC1IMENka1REYVBTaWV2Q2JNN1d4clBCNkhKa2c5M1cyOTFYVnhCdEc1M2RQa0dZVXJjdl85dGFQVlRLRWR3NlN5V052VmNCRmllMkNvOFNuZFBTZjhxUkxPSVUxZFNVN3huZ3h2cGxpRW1hcmxXVFB1ZGpvWEozMkJDQlVxLVJSMTBqaG1VZy1RanVya1VOdXRzenhsTUlqSG5lR1U?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan military says 10 civilians killed in Balochistan militant attacks",
+   "publisher": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkdVdDJVSG5STHJlbUNYSlZ6SldxWGFhOGFyQ09odmZwSnJlT3l2aFFGNThDd09mZFNab2N3UExVNnBpYVpWOVZmbW13SGptZkVzVWtfQjR2ZW5Bb1RibU9wcEphb1E2OW82OFJwaC1iZTJ1VWE1TVh5dnVkUThiOTQ0ZnJjdF8zaElzaFptam1MWUVsMlUwSmJYV3YtTUk5RGlwcXdfSFBSbFV0eEpBMC1XcElqLWs?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan military says 10 civilians killed in latest militant attack",
+   "publisher": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN19RVk5ZLU1Jc1NoQ0lSbUdaZkFsZUEteE5BTnEtOFBweU1jTnFZSVBocGY3eTRWZTMzWkpHeDlVTUdCQVpsSHkwU05yRW1nd0d3bUMtTlZPUG1RN0ZGVnRvVVpOU2E4ZURrdllnSjRjbnFpcmd6YzgzeWpVODNLYUdSLWhpN0NuTUlnbFptaFBGZVlWeDR1MUxwNFhSczBiMlZiU0RmOEdabTd2bUQ2WV9PeDFtd2luTnZB0gHIAUFVX3lxTE1YdGJudEpaZlpDb1JRNm93azh2VVdLOTBTcmw5V2JkZmtVREtfbzdZb2ZDTWFHZGszampCcFVsVV9jenpWM3RONFA3Q2NFbC0zTUhrVDYzX3RlRGZ6a1NWT2N1REJ2MkY1U1JFLWRJcmxIU1VFVEFGb2NidjljNTJaZzBTZE9QMmJFQ1RjLUNZM1Z3a3BFcmg2cndjR1U0N1JlNmVQdE1PUDVzRVduTURXdXBQeHZkdUQ1VW80NklkTXhNMTBFVW14?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan military says 10 civilians killed in militant attack in Balochistan",
+   "publisher": "Kuwait Times",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd215TUNyZ2FxY0IwZnVGOFZkVFVoMjZsTDBqRXR2d0RCb2h1WFdDaWF6Q1VRcFVWVUtteU96cjh6anhLQW9WRE10Y1FxTXUtdVZMY1R2emlqZTlodmNkdVVnUkttNXpWNFlwSElJRWlsLUdyUkpkT3hZOUFib2FnT1FBVi1BbnM4Zmt4RkptSGZCN1BmX1I4Zko1Uml6WUpRVFhxZ1RkRkxyWVk0dHVROURkOHgySzlnbFZRVHhB0gHCAUFVX3lxTE5XNWxVblFBWmxFYTFaS0d0dnZ0ZU82NTJPdTN3dFdxU0E1QzlNSnF1d25sajl6bjdjQ3VBQ3JCS1JERzNueVBqQWFEOHFLRnhETlpZa0ZoeXZybEN2Q2h6d0lPdENGRmRZeW0ta2R3V28tVUZxXzc4WURqYzdKcmlDcFpOT2l2SEI4THZvS0Q4UU5Ma2g4SW0zVk8xNXFDcnhKTWNtNjhuVEI3RWQ1blJ4cW5yUnBuZnhNY19jUkZuVjZn?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Reports Civilian Deaths in Gwadar Clashes, Deadly Blast Outside Police Station in Sindh",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVmZURS1XRWVGUGtOWXQ5STNPTE5QZzBtcHM1UEFrM19rUjFISzhlWWJDcGdfMjM2TWdyZDZ6bkp2OXpISktoeFFjM2U1RlpoeFM4a2VuVi10ZlNWRzNfTldMMjFza1V3YVhHQkt2WF9wWVMwV1dpRGdzbFVHclFsSEwyR1U3Q0JWY1UxaXV1d0RLMTJsRmtCNkVTT0hsbE5zYVlobE4tVDFlQ0h0WWdHeFhvb2xVS09SNmZwZ3ZaTzZCamc?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan military says 10 civilians killed in militant attack",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYldSbW9tMU9kMnlhelktbHN3ZS1jLU9lc0RwWmFpQkxwTF9kX3pGM1ppQmhQekgxakpKY1Z0YmYya2NJZEZJX1Z0MDJhclhhc0lLaW94bVI1bU9XdUdGX1pFbGJDMGgtUmVBajYtLVV0ck45MXp4WGZKbWRrUmM1QUNSSFdqNlhpVkw2TTl6cTFha1F3TU5zbHVXcTBfSGswVDZXVENQZDNlNldzeDAzM181UmJsUi1GOS1nU3h5UDAxekXSAcoBQVVfeXFMUFVORjNuZklMd0VvM1Bidjh3MG9ObGphNTFVRHlINzN2UnZhektsV3VJdlMwcWFiVjRBMnpOdVlidlBVelQ2bXlMeWFHakNMUXNKdmMxUXFIQUdEbUxpckdLR2tkS0VOOXlpdXNYbzMyYUVob0ZUTnpwUTlicGJ2b3ZBZFNSTHVjTlRzeHo3cFNlV0FReFpSdnFvb2d0OHZXU1BFRXBfUFhjZUpBOG85dEk0WFU3MV9ZdExMb21LRlI3ZmczYlgzRVd0dw?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Baytown police officer convicted in fatal crash that killed 2 children",
+   "publisher": "Houston Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUXB6R1gyUTBVZUpMNXdpNmtYVFFyc3dkck1WbG1pSjZrZzFXUU9WZ3YwcEFjcWlySnJIN2lIU0U3aWtpcTItYllSMElDaFpvM3I4QnQzZGxpWTM1eExETXpPQ2pvcGNWWFhMUUJpc3ZyWVNGLVBiTHlFY0dHT2JlSVZsdFM1aWZOX2pvSEN2UlJVQWY2cmN5Nkw4aWc3Q1hFbVFOelVvOXE4N0dZVXQ1SjdEdkVldmtrc2M2RzdJMzY2WkUt?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani military says 10 civilians killed in militant attack",
+   "publisher": "Free Malaysia Today",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkdCWGFYZWxSalVqNWRydUdrTTBRNk50RFlxdm9qMnZ4VFMzMG1oTklfTms0U2p3MkRRMldlNzNuRWQxbTJ6MkcwSFh5b3o1RXNFT1dCYVVnZ29Vc09EYlBmcnlES1RITExQdUwzc3d4ZEJDNHhpVnFnRHR0Zm1iNWZrV1FEX3FyQmZXdC1wQXRqY0E5Y2kyYTloVWV0TjFWVDU3TU5nNk96WlJHRFU1Z1ZwWVd2VHEyZzRTZ1BNRQ?oc=5",
+   "published": "2026-12-16T09:36:01Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pet raccoon 'free to roam the house' attacks 4-month-old girl who later died after being left alone 'for an extended period of time' at unlicensed daycare: Cops",
+   "publisher": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPTTdkMFFZbVllcjQyMm9aRDZLQW5xTU1MQkl2Y0NfVFRyYUstaktEcDNjOWFEekZnY1l3UmV3cG82dDZ4eEg2V2szU2tEdXE4Ul9hNVRJUWtpSEEyWlUxV0c5WU5ZRmRjTS10ZHZpbW54aWsxX014dXRQU1FlWWdmSUQ4bFc1UXFvbnVWVlNCaXQ5RWhwdy01WjZmN0VOSjNDT3VDUW5UeTV5bVFYQ2NJRF83ZXlXMnotNzVEVi1SeHZFTWlkdWE4Y1JONnRCNzhLV1VCN1oteWdrUWZvRHBnc0RxX2tzWWhOaFplX28ydm9SaVhiZG9paGFZZEtfVTRINS1wcDNTSjFKX0JBSWVMM1ItTFZndmsxUnFRWkNsbTQxWi12dFdDSUtZSTRGLUQyWWVIVG52bw?oc=5",
+   "published": "2026-12-16T11:04:04Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani Forces Kill 11 Suspected Militants in North Waziristan",
+   "publisher": "thekabultribune.com",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ILWFlQjUzeVpJS3hZYTNBUlNRU25Wemc3V1RSc19iZnROS0dEUnNsSl91WGc0UHY1OWpVeTc4ZzZxeEV6NFRQSHQzZ1pWeG8?oc=5",
+   "published": "2026-12-16T12:49:35Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-09",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-72c84689dd",
+   "title": "11 militants killed, four soldiers martyred in Kurram operation",
+   "publisher": "Bol News",
+   "url": "https://www.bolnews.com/pakistan/11-militants-killed-four-soldiers-martyred-in-kurram-operation",
+   "via_google": false,
+   "published": "2026-12-08T21:13:43Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-ae8f9ee3e0",
+   "title": "Pakistan: Four soldiers killed in deadly border encounter, 11 TTP militants killed in Kurram",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/12/09/431597/world/pakistan-four-soldiers-killed-in-deadly-border-encounter-11-ttp-militants-killed-in-kurram/",
+   "via_google": false,
+   "published": "2026-12-09T07:34:42Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-19138fd11b",
+   "title": "Afghanistan Strikes Back With Airstrikes on Pakistan, Claiming 24 ISI and Military Personnel Killed or Wounded",
+   "publisher": "VOCO News",
+   "url": "https://news.vocofm.com/en/%E4%BA%9E%E6%B4%B2%E6%96%B0%E8%81%9E/217289/",
+   "via_google": false,
+   "published": "2026-12-09T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-2f41e8835d",
+   "title": "Retaliatory attack from Afghanistan on Pakistan: 24 soldiers killed",
+   "publisher": "Haberler.com",
+   "url": "https://en.haberler.com/retaliatory-attack-from-afghanistan-on-pakistan-24-2353405/",
+   "via_google": false,
+   "published": "2026-12-09T08:00:00Z",
+   "kind": "claim",
+   "toll": 24,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-3589253bd0",
+   "title": "Afghanistan Launches Airstrikes On Pakistan, Says 24 Intelligence And Military Officers Killed Or Wounded",
+   "publisher": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/international/afghanistan-launches-airstrikes-on-pakistan-says-several-intelligence-and-military-officers-killed-or-wounded-enn26120901815",
+   "via_google": false,
+   "published": "2026-12-09T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-5dcc2a4d5c",
+   "title": "Azerbaijan's Defence Minister offers condolences to Pakistan over deaths of four soldiers",
+   "publisher": "AzerNews",
+   "url": "https://www.azernews.az/nation/268903.html",
+   "via_google": false,
+   "published": "2026-12-09T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Held for review, not counted: funeral coverage with no matching incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-772ed08a56",
+   "title": "Cop and son shot dead in Gilgit",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2050004",
+   "via_google": false,
+   "published": "2026-12-09T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": 1,
+   "why": "Held for review, not counted: death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-7a622fbc2b",
+   "title": "Afghanistan Launches Retaliatory Airstrikes on Pakistan’s Balochistan, Claims 24 Personnel Killed or Injured",
+   "publisher": "Dynamite News",
+   "url": "https://www.dynamitenews.com/international/afghanistan-launches-retaliatory-airstrikes-on-pakistans-balochistan-claims-24-personnel-killed-or-injured",
+   "via_google": false,
+   "published": "2026-12-09T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-7f24c17295",
+   "title": "Afghanistan attacks Pakistan Army, ISI bases in Balochistan, kills 24 soldiers",
+   "publisher": "DNA India",
+   "url": "https://www.dnaindia.com/world/report-afghanistan-attacks-pakistan-army-isi-bases-in-balochistan-kills-24-soldiers-3225267",
+   "via_google": false,
+   "published": "2026-12-09T08:00:00Z",
+   "kind": "claim",
+   "toll": 24,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-82c7d7ac0d",
+   "title": "TTP’s Major Assault In Khyber Pakhtoonkhwa: 10 Police Personnel Abducted, 2 Killed | Exclusive",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/ttps-major-assault-in-khyber-pakhtoonkhwa-10-police-personnel-abducted-2-killed-exclusive-ws-klrt-10459779.html",
+   "via_google": false,
+   "published": "2026-12-09T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-bb6ae9e865",
+   "title": "Afghanistan claims 24 Pak troops killed or wounded as it strikes Balochistan",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/afghanistan-says-it-launched-retaliatory-airstrikes-in-pakistan-killing-or-wounding-24-personnel-3057286-2026-12-09",
+   "via_google": false,
+   "published": "2026-12-09T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d55219e56d",
+   "title": "Four soldiers martyred, 11 terrorists killed in KP operation: ISPR",
+   "publisher": "The Nation",
+   "url": "https://www.nation.com.pk/09-Dec-2026/four-soldiers-martyred-11-terrorists-killed-kp-operation-ispr",
+   "via_google": false,
+   "published": "2026-12-09T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Counted: its figure of 4 is the toll of the incident on 6 Dec 2026 in Kurram; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-e51a048faa",
+   "title": "Afghanistan Claims Retaliatory Strikes On Pakistan's Balochistan, Says 24 Military Personnel Killed Or Wounded",
+   "publisher": "Oneindia",
+   "url": "https://www.oneindia.com/international/afghanistan-claims-retaliatory-strikes-on-pakistans-balochistan-says-24-military-personnel-killed-8283665.html",
+   "via_google": false,
+   "published": "2026-12-09T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Wanted criminal shot in leg during encounter with police",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnZsN0ZSQlVoSXBaYTRpVmdNVXB5S3BuQTZ4OUhQcExZOFRFaTlJbVNBMlkzRVVyUEJUR0s0YUVkWWRaczBJanlIejZ5VkZXNUxuVldlRFV1d21IekxwUmMwTkV5dGhhS3NtYWdlM3B3bmpqM0d6WXMzOWJ5Z3U5dUw4QVhiek9iYmdjbE5FYlp5dmJ2VUdsUEtkeGd4STV6bS14Z3F6bVE1VzBHUUdJNjM1WThhOUxxTEpjX2tLMDVUckNjd0diNndMX29TbS1i0gHWAUFVX3lxTFBSeUpUUENTaVJnMHBIZm1ZOHg3Qy1oay1DcWpacnRra0xTZWFqQ19RcTVsYVhaam40S3NFQ3ZWRmZhQVZPT2pvdmFlQUlWQURxR0ZmN0g1VFdWek05N1luZ2VIZHQtUllXZUxWR0hBYktyOTdaWnYtUnpZazFQLUd2M3g5bWhfT091dlNBbWZ2SUtrOXlDMVhLUW9YWFQyQkl4N1hOeHpkMkZSSzhlX2JnZVlWTFdtSWxSdGM2c3ZNdk1meTNfWURaaURJbm9zTkJWTWZ3NlE?oc=5",
+   "published": "2026-12-08T19:46:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Indonesian military evacuates 5,119 from riot-hit Wamena as Papua violence leaves dozens dead | World News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZnVqTE5lb3M4MnpUMWRIV3JYa2lqLXlndHVVRm90c3RkQlRVd2doQnhhZmVGeUNScXNQX1VjY1B3UjRDTmlaSmhfOG9iazN1dko5dU9YLXdLTDFwdHhxNTdtbDZJVW05emt4dWJZcWR2cks1bDN2eVlqWlBXZ1ZjeTdtNFlrSlpjWXRxZmZPckM2ZDdFRFp2aDJsRzhkLUZTcjlsRjVpMDR1WHBabGpMNlExZEZPMk9oX2tsTmRhMVNzcG9CeXBtVWg2aVlCYWRQS1dsVjhiQjNaNU5fSW1jeWZwUUMwUVUtZERqdtIB8gFBVV95cUxPUGNTaWFIRVQxYmFBZTIxc01vN2JROVJJenQ2MmVYZ0p4VkROR0xodUJDVUdvdXNjM1BLeC1rdEgzVVZ2LVNoNTE5d2gxOGxBYkd4bnJfY19xblUwMVFrUU9nQWpKZnBkdDlfT3JWUkcxUG05RmVCbEpvTGRtYWx2U3NtUXQxWWVsNF83dmNQZGRSWHVEYkxxTW4tREU0cVhuNFVmQk9CWjhyZ2tmV1lGbWc2dURxNGVBX3VvTG5MQklucEpNajNtbVo5NFdwZ1BaUVlYNzRFVmlJYXA0U0lzNzkxd19BbzRyUVRGcEJyTlk3QQ?oc=5",
+   "published": "2026-12-09T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Bengal: Double murder accused Noman Sheikh killed in police encounter",
+   "publisher": "OpIndia",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUEZ6Q19KYUNjZjZoRFdRRXVjSFp3eGs5MV9BWjhlbkx5UHBXRUk5eHRva2psXzZhbWptUFV1NjQ4dTROTGlvVFhOV0Jfc2tqbVdhZFBvbzNiOUdvQThqc09fbllhZXBIR2VLaC1ORHF1THdkaE5XdzQxM0E0QmxBLUt1RjdTVTQ?oc=5",
+   "published": "2026-12-09T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Australian soldier killed in Pakistan mine attack",
+   "publisher": "7NEWS",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0k1VnpCZXM1YjNpemY1YXZwektrbHI3bHppa2U2OThWWjdHSHpUZWFhSk1leF9SSEZmM0JzNWhFczZhQnVwMFlnWGJmTmktXy1pamRIWGpkeHZFS3JLRzRBbmNnV1JNeUh1WXlJLXMwVWFxekpsX2o1RjVxSjJIUDZMUWNndGNaTE1VakRRX2lXcXNQZ0JOSTMxNHdzM0k?oc=5",
+   "published": "2026-12-09T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Qari Ubaidah: Former Head of Sirajuddin Haqqani’s Security Squad Killed in Pakistan",
+   "publisher": "Pakistan Observer",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWUhzd0ZlNFNZcUh0aktBZXRsTmM2X2RJWDFIOG5VR3p0MWEwVlI4dXc4UTUyckc1MUVjbFVQdUFrM0k3Rkx0V1o5WFJMR0p1V2RZMnpRaTkxVFR2cTI1Y0ZySEU5OEw1OG9rMGYxQjNMdjBxQ0VzWl9PVWVZc1E0clJ2RlI0azNVR0RwMHo5U2Vxdmx1bE9Ubko3ZGl3SWQzYXNOWDlCd3pwZw?oc=5",
+   "published": "2026-12-09T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Four terrorists killed as police foil attack on checkpost in K-P's Orakzai",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnptSTZMblhpWFRiazRSRGpIRUpJS2t3VUhsZHNFRjZCR1F2b0ZldGlrNDhyeHZ1b3psN1ZLMDVvaWtldXluR2NibmdqMFVVUGJjSWE1Z1NFVmlyTnhodVlmYlVGcmJGNGpCSnFMTmlhUnFuUDhKcEFIYXh1ZHJac00wWGIwSG9MdEk5bVdqX1BKcVBMaUR2a2dUaTlieE9xZzc5TlFGME02MVpwb2JZ0gG3AUFVX3lxTFBIZkVxV2NkU214TGJLbGI0RXdwRG9mMjQ4OUU3UWJUVFZwVWNEeEFIMVhwUmR2MThSa1FrdUFBM2MtMXBSS3N5THdxa2FBN2dhdW9NM3pCT1hfM1AzZWNCbExqUFB0c2trZXhHUERZUGJyd2JORW00UkxHTmhlU3B4MEFUVVlyQzJhdmp4WFBBYkNiVWFqSXliWmU4Nkx1OTc4T0t6aldJTHBkazdaY3BwallSZ3VSNA?oc=5",
+   "published": "2026-12-09T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 11 militants including wanted commander in Kurram operation",
+   "publisher": "Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMktTLUhPRlNVMGFwVURidHV0UVB0T2c5d0J4NlBDeVd5WXNsbS1mNzNyc1hkVFJ1NjdranQxaUE5aEcyemxYaWtXUm9CamZIZjNXQ2RfVmRIRkd3bTNHWG5MSWdpS0RsUGs4V090eG8zY01Scm5la0RLcEdZZDlrVEY4QVR1cnpFZjNzREdNSnhZV1FEYnFQbm14QnV1WHRmVHVodHUxQlpwR3hob2N4MS15SzhuQQ?oc=5",
+   "published": "2026-12-09T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Drug peddler attacks cop during transit, shot in leg",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0dhQjNUMnNxdy1yekVLVEF4WkdsSktPbGdjTVVlQTRyT3huN0VwNzZKbVY0M3FUWTB3b2FOX1R4Vks2QU5jdjd6QzMwdUs2dFR5cmtqaXRfdGhiRUxrN0ZvUEUtVDFSUXFmdzJQUnVUaDVnMDg5QkNpUTFkaFJNQlpfVkF3TEdSUzRHQmRZSU5ROTRLQTVtaDRHdXRDaGtkdVR0YjM5clo2QlNGdEtnVzB2NURUT250cm1QNHhySmdKd9IBxwFBVV95cUxPUjF1OTI1ei1oOGMyUHpNb1FsWnhTTWE4d1Uwb2RlUE50aElWWHkzd2J4NnZOV0UzVFk1VWRGblJUX0tJcWFLbDJISno4VFlCYkZxX0xadlNuNkdqVHZlaHB0QWpsWnFSMmt1VV9KWXY5akE4U1VfT3ZpMXlyVDlNMTFpMXgtakYxMlduNFdPQXo5SUNod2Jja3o2VXRjNHdLam9JODdJY0F3QzBJZEk1RlBzOFpGM0JwblBrUUFIdVk2aTBRSjRZ?oc=5",
+   "published": "2026-12-09T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  }
+ ]
+}

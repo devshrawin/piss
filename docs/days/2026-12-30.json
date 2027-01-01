@@ -1,0 +1,959 @@
+{
+ "date": "2026-12-30",
+ "counted": 7,
+ "incident_ids": [
+  "inc-20261230-7813",
+  "inc-20261230-e40f"
+ ],
+ "articles": [
+  {
+   "id": "r-40c9d9ea69",
+   "title": "Security Personnel Martyred in Tank as Heavy Weapons Attack Checkpoint",
+   "publisher": "Times of Islamabad",
+   "url": "https://timesofislamabad.com/30-12-2026/security-personnel-martyred-in-tank-as-heavy-weapons-attack-checkpoint/",
+   "via_google": false,
+   "published": "2026-12-29T20:54:17Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d5afbcbcb5",
+   "title": "Militants martyr five security personnel in KP",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455935/militants-martyr-five-security-personnel-in-kp",
+   "via_google": false,
+   "published": "2026-12-29T21:16:42Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-4695895ac1",
+   "title": "Five security personnel killed in militant attack in Pakistan",
+   "publisher": "Sharjah24",
+   "url": "https://sharjah24.ae/en/Articles/2026/12/29/Ma4",
+   "via_google": false,
+   "published": "2026-12-29T22:46:18Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-88a43136c2",
+   "title": "Two Police Officers Killed in Attack on Polio Security Team in Khyber-Pakhtunkhwa's Mohmand District",
+   "publisher": "thekabultribune.com",
+   "url": "https://thekabultribune.com/en/0011805",
+   "via_google": false,
+   "published": "2026-12-30T10:06:06Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 30 Dec 2026 in Mohmand; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-7813",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-e07f06484c",
+   "title": "Kohat DPO visits family of police official killed confronting terrorists",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/dpo-kohat-visits-family-of-martyred-police-of-2323006.html",
+   "via_google": false,
+   "published": "2026-12-30T10:32:01Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: funeral coverage with no matching incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a02fd3f425",
+   "title": "Six policemen martyred, three injured in separate attacks in KP's Dera Ismail Khan",
+   "publisher": "HUM News English",
+   "url": "https://www.humenglish.com/news/1001629/six-policemen-martyred-three-injured-in-separate-attacks-in-kps-dera-ismail-khan",
+   "via_google": false,
+   "published": "2026-12-30T11:12:20Z",
+   "kind": "rollup",
+   "toll": 6,
+   "why": "Held for review, not counted: combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-dad195881d",
+   "title": "Six terrorists killed, five policemen martyred in DI Khan gun battle",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/697044-five-policemen-martyred-in-di-khan-attack",
+   "via_google": false,
+   "published": "2026-12-30T11:39:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-5db6d1b2ff",
+   "title": "Mohsin Naqvi Condemns Attack That Killed Four Police Officers in D.I. Khan",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/interior-minister-condemns-attack-in-di-khan-2323093.html",
+   "via_google": false,
+   "published": "2026-12-30T11:42:02Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Replaced: UrduPoint later reported 5 instead of 4 for the incident on 30 Dec 2026 in Dera Ismail Khan.",
+   "outcome": "superseded",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-eb657dafcb",
+   "title": "Police Mobile Attacked in Dera Ismail Khan, Four Personnel Martyred, Driver Abducted",
+   "publisher": "Tribal News Network",
+   "url": "https://tnnenglish.com/police-mobile-attacked-in-dera-ismail-khan-four-personnel-martyred-driver-abducted",
+   "via_google": false,
+   "published": "2026-12-30T11:43:45Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the toll is 5; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-5989558e9b",
+   "title": "Five policemen martyred in DI Khan attack",
+   "publisher": "Islamabad Post",
+   "url": "https://islamabadpost.com.pk/five-policemen-martyred-in-di-khan-attack/",
+   "via_google": false,
+   "published": "2026-12-30T11:51:23Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-87023318d6",
+   "title": "Five policemen martyred in two separate attacks in DI Khan",
+   "publisher": "Daily Pakistan",
+   "url": "https://en.dailypakistan.com.pk/30-Dec-2026/five-policemen-martyred-in-two-separate-attacks-in-di-khan",
+   "via_google": false,
+   "published": "2026-12-30T11:52:52Z",
+   "kind": "rollup",
+   "toll": 5,
+   "why": "A combined total of 5, linked to the incident on 30 Dec 2026 in Dera Ismail Khan; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-c6d27daf5b",
+   "title": "Four KP Policemen Martyred in Twin Terror Attacks in DI Khan",
+   "publisher": "Pakistan Observer",
+   "url": "https://pakobserver.net/five-kp-policemen-martyred-in-twin-terror-attacks-in-di-khan/",
+   "via_google": false,
+   "published": "2026-12-30T12:02:23Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the toll is 5; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-80c851cc8c",
+   "title": "5 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2054772",
+   "via_google": false,
+   "published": "2026-12-30T12:02:51Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-9125efa42f",
+   "title": "At least 4 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2054772/at-least-4-cops-martyred-as-terrorists-attack-police-vehicle-in-kps-dera-ismail-khan",
+   "via_google": false,
+   "published": "2026-12-30T12:02:51Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the toll is 5; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-74aef55a0a",
+   "title": "Five policemen martyred in Dera Ismail Khan attacks",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/991028",
+   "via_google": false,
+   "published": "2026-12-30T12:05:38Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-b48694af16",
+   "title": "Five Police Officers Martyred, Two Injured in Two Attacks in Dera Ismail Khan",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/dera-ismail-khan-police-attacks-five-officers-martyred-2323121.html",
+   "via_google": false,
+   "published": "2026-12-30T12:06:33Z",
+   "kind": "rollup",
+   "toll": 5,
+   "why": "A combined total of 5, linked to the incident on 30 Dec 2026 in Dera Ismail Khan; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-9fa90ff856",
+   "title": "5 police officers killed in attack in northwest Pakistan",
+   "publisher": "The Week",
+   "url": "https://www.theweek.in/wire-updates/international/2026/12/30/5-police-officers-killed-in-attack-in-northwest-pakistan.html",
+   "via_google": false,
+   "published": "2026-12-30T12:15:11Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-336077e90a",
+   "title": "2 Policemen Martyred in KP Polio Campaign Attack",
+   "publisher": "Bol News",
+   "url": "https://bolnews.com/health/two-policemen-martyred-in-attack-on-anti-polio-campaign-in-kp",
+   "via_google": false,
+   "published": "2026-12-30T12:17:12Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 30 Dec 2026 in Mohmand; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-7813",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-dc55fbdd07",
+   "title": "6 terrorists killed, 5 police officials martyred in D.I. Khan",
+   "publisher": "samaa tv",
+   "url": "https://www.samaa.tv/2087363106-three-policemen-martyred-in-d-i-khan-firing-attack",
+   "via_google": false,
+   "published": "2026-12-30T12:18:22Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-8850d1a4b4",
+   "title": "Five policemen martyred in armed attack on patrol van in DI Khan",
+   "publisher": "Abb Takk News",
+   "url": "https://abbtakk.tv/five-policemen-martyred-in-armed-attack-on-patrol-van-in-di-khan/",
+   "via_google": false,
+   "published": "2026-12-30T12:22:28Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-898052cc8c",
+   "title": "Gunmen Ambush Police Van In Pakistan's Khyber Pakhtunkhwa, 5 Officers Dead",
+   "publisher": "NDTV Profit",
+   "url": "https://www.ndtvprofit.com/world/gunmen-ambush-police-van-in-pakistan-s-khyber-pakhtunkhwa-5-officers-dead-12531024",
+   "via_google": false,
+   "published": "2026-12-30T12:31:35Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-182fd48c65",
+   "title": "DI Khan Terror Attack: Five Police Personnel Martyred in Targeted Ambush",
+   "publisher": "Times of Islamabad",
+   "url": "https://timesofislamabad.com/30-12-2026/di-khan-terror-attack-five-police-personnel-martyred-in-targeted-ambush/",
+   "via_google": false,
+   "published": "2026-12-30T12:33:43Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-953191f174",
+   "title": "4 police officers killed in militant attack on police vehicle in northwestern Pakistan",
+   "publisher": "Report.az",
+   "url": "https://report.az/en/other-countries/4-police-officers-killed-in-militant-attack-on-police-vehicle-in-northwestern-pakistan",
+   "via_google": false,
+   "published": "2026-12-30T12:34:08Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the toll is 5; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-b3160ea6b3",
+   "title": "Five cops martyred in terrorist attack on police mobile in DI Khan",
+   "publisher": "ARY News",
+   "url": "https://arynews.tv/five-cops-martyred-in-terrorist-attack-on-police-mobile-in-di-khan",
+   "via_google": false,
+   "published": "2026-12-30T12:42:05Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-3721a150f0",
+   "title": "KP Governor Condemns Attack That Martyred Five Police Personnel in Dera Ismail Khan",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/governor-condemns-terrorist-attack-on-police-2323189.html",
+   "via_google": false,
+   "published": "2026-12-30T12:54:32Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-2623b5148f",
+   "title": "Five Policemen Martyred in Operation Against Militants in Dera Ismail Khan",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/samar-grieves-over-martyrdom-of-five-policeme-2323193.html",
+   "via_google": false,
+   "published": "2026-12-30T12:56:32Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-79b8b0e8d0",
+   "title": "Five Police Personnel Martyred in Separate Attacks in Dera Ismail Khan",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/five-policemen-martyred-in-di-khan-three-oth-2323195.html",
+   "via_google": false,
+   "published": "2026-12-30T12:56:41Z",
+   "kind": "rollup",
+   "toll": 5,
+   "why": "A combined total of 5, linked to the incident on 30 Dec 2026 in Dera Ismail Khan; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-ac7c1e0af9",
+   "title": "Pakistan says 45 militants and 23 soldiers killed in two separate clashes",
+   "publisher": "Howl.Link",
+   "url": "https://t.co/q0OGJbAh0i",
+   "via_google": false,
+   "published": "2026-12-30T13:00:00Z",
+   "kind": "rollup",
+   "toll": 23,
+   "why": "Held for review, not counted: combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-92fa1edb7c",
+   "title": "6 terrorists killed, 5 policemen martyred in D.I. Khan attacks",
+   "publisher": "samaa tv",
+   "url": "https://www.samaa.tv/2087363106-6-terrorists-killed-5-policemen-martyred-in-d-i-khan-attacks",
+   "via_google": false,
+   "published": "2026-12-30T13:13:43Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-dbe2c20e59",
+   "title": "Gunmen kill four police in northwest Pakistan, officials say",
+   "publisher": "Gulf News",
+   "url": "https://gulfnews.com/world/asia/pakistan/gunmen-kill-four-police-in-northwest-pakistan-officials-say-1.500800739",
+   "via_google": false,
+   "published": "2026-12-30T13:14:47Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the toll is 5; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-67c0692fc2",
+   "title": "Five Police Personnel Martyred in Terrorist Attack in Dera Ismail Khan",
+   "publisher": "MM News",
+   "url": "https://mmnews.tv/five-police-personnel-martyred-in-terrorist-attack-in-dera-ismail-khan/",
+   "via_google": false,
+   "published": "2026-12-30T13:17:58Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-5f0a7a96a9",
+   "title": "Four police officers die in an attack on a police vehicle in northern Pakistan",
+   "publisher": "Demócrata",
+   "url": "https://www.democrata.es/en/international/four-police-officers-die-in-an-attack-on-a-police-vehicle-in-northern-pakistan/",
+   "via_google": false,
+   "published": "2026-12-30T13:24:40Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the toll is 5; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-eee0a750e7",
+   "title": "Four police officers martyred in DI Khan attack",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1604132/four-police-officers-martyred-in-di-khan-attack/",
+   "via_google": false,
+   "published": "2026-12-30T13:34:10Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Replaced: Daily Times later reported 5 instead of 4 for the incident on 30 Dec 2026 in Dera Ismail Khan.",
+   "outcome": "superseded",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-2983e12da4",
+   "title": "Five police killed in clash in northwest Pakistan",
+   "publisher": "Amu TV",
+   "url": "https://amu.tv/260129/",
+   "via_google": false,
+   "published": "2026-12-30T13:37:53Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-9fa4533b7e",
+   "title": "Four Police Officers Killed in Terrorist Attack on Police Vehicle in Dera Ismail Khan",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/four-police-officers-killed-in-terrorist-attack-on-police-vehicle-in-dera-ismail-khan/",
+   "via_google": false,
+   "published": "2026-12-30T13:43:27Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the toll is 5; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-638d81a310",
+   "title": "4 killed in attack on Pakistan police vehicle",
+   "publisher": "Anadolu",
+   "url": "https://aa.com.tr/en/asia-pacific/4-killed-in-attack-on-pakistan-police-vehicle/4175914",
+   "via_google": false,
+   "published": "2026-12-30T13:48:27Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b08875454c",
+   "title": "Six terrorists eliminated, five policemen martyred in DI Khan: K-P police",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2648138/five-policemen-martyred-in-attack-on-police-vehicle-in-dera-ismail-khan",
+   "via_google": false,
+   "published": "2026-12-30T13:48:58Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-295b7836e7",
+   "title": "5 killed in attack on Pakistan police vehicle",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/5-killed-in-attack-on-pakistan-police-vehicle/4175914",
+   "via_google": false,
+   "published": "2026-12-30T13:51:38Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4a75c1b51f",
+   "title": "Five cops killed in twin attacks on police vehicles in Dera Ismail Khan",
+   "publisher": "Bol News",
+   "url": "https://bolnews.com/pakistan/five-cops-killed-in-twin-attacks-on-police-vehicles-in-dera-ismail-khan",
+   "via_google": false,
+   "published": "2026-12-30T14:30:21Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-b70748b46d",
+   "title": "5 policemen martyred in D.I. Khan attacks",
+   "publisher": "sabahnews.net",
+   "url": "https://sabahnews.net/english/news/5-policemen-martyred-in-d-i-khan-attacks/",
+   "via_google": false,
+   "published": "2026-12-30T14:33:03Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-055add9e99",
+   "title": "Four policemen martyred in terrorist attack on vehicle in DIK",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/12/30/four-policemen-martyred-in-terrorist-attack-on-vehicle-in-dik",
+   "via_google": false,
+   "published": "2026-12-30T15:39:57Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the toll is 5; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-8751cb8015",
+   "title": "Five policemen martyred in D.I. Khan attack; six militants killed",
+   "publisher": "Dialogue Pakistan",
+   "url": "https://www.dialoguepakistan.com/en/pakistan/five-policemen-martyred-in-d-i-khan-attack--six-militants-killed",
+   "via_google": false,
+   "published": "2026-12-30T15:55:17Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-ed03e58ff3",
+   "title": "Five Pakistani Police Officers Killed in Gun Attack in Khyber Pakhtunkhwa",
+   "publisher": "KabulNow",
+   "url": "https://kabulnow.com/2026/12/five-pakistani-police-officers-killed-in-gun-attack-in-khyber-pakhtunkhwa/",
+   "via_google": false,
+   "published": "2026-12-30T16:26:52Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-df88e13de3",
+   "title": "Funeral held for five police personnel killed in Dera Ismail Khan terrorist attack",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/funeral-prayers-of-five-martyred-police-perso-2323385.html",
+   "via_google": false,
+   "published": "2026-12-30T16:34:06Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-6363cd849a",
+   "title": "5 members of security forces killed in militant attack in Pakistan",
+   "publisher": "দৈনিক প্রতিদিনের কাগজ",
+   "url": "https://pkagoj.com/en/articles/640996",
+   "via_google": false,
+   "published": "2026-12-30T17:29:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-1b76d6a5ae",
+   "title": "Gunmen kill 4 police in Pakistan",
+   "publisher": "New Age BD",
+   "url": "https://www.newagebd.net/post/south-asia/329365/articlelist/79/theatre",
+   "via_google": false,
+   "published": "2026-12-30T18:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the toll is 5; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "figure_only"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Security forces kill six India-backed terrorists in Balochistan, KP operations: sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXd1WjBJbWlDdWpVN1FPUFkzMnhGQlBTd001SHJ6dG5rVi1iVzE5OFBvaUhkT2h6Qm5jZlQ5ZzdBUEFVNXNBOEhLWE1SRDVYQXpwQ2JzNjNpTTNNUi1vRW4xNl9SYVMwbzlZSjRCMEFBLVIyMmxIMzBoLUlPSUE2dWp0MksxSzRfeERsRGN6Y1M5TGRUNktCTUZyM0VpelFiYUotdDJpNk42akRFQkVpMHRaZzRCQk5RUUE?oc=5",
+   "published": "2026-12-30T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill six militants in Balochistan and Khyber Pakhtunkhwa",
+   "publisher": "Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOalQwWTNYNXEtQV9sRnl5ekJTM0hzTDczNnZxS3JyRk9VX3lPUDhqaGtrNFZLeVYtaU1HOEd6WmtLQlB2YTZncXVYUGJ5cklWbU0tYjhaQkQ0MnMzTGZWY0VocDBsRWtwaTlDR2QtajBNMktGSElEUlJrWHBtRmg0S2lzd0djR2c3N2VqWWh0d0FhcVc0dTdfOUEwYm9QQU0xNFpVNGJFeGtWUnc?oc=5",
+   "published": "2026-12-30T07:26:22Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Palestinians say Israeli troops kill teen in occupied West Bank",
+   "publisher": "ARY News",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ21rTDZOWEJQb2p2N29KTjdWNmNOZFNHSTBxMlN1dE1hSW1jWWZaUmNjTVMzLTJKQ1N4dU1aNEFtWjBLaHFwUWwwUnFZcFJBUGhpUnZlVEdrSUtnSzNwTHpsdVAtbmxXOHhERTUyQ3ZTU29hU1FweVllMVcwVzhuamU4Q3UzSWdDMkE?oc=5",
+   "published": "2026-12-30T07:50:53Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill six terrorists in operations in Balochistan, KP",
+   "publisher": "HUM News English",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWRQNHJqdi1nTnhqSGlUMFNoTXZ5bmNTRzVEeWh3YUhaOS1SVF9sYVQ5VHFHcXRvT2ltY2hFMnlzemY5YW5CZnk4eXFsVnJMLUdNekFRNi0wbHpIZG82a2N0VjN6UmRFbGsxZnBqT19URmQ5d0kxOW8yby1ndjZBOEtmYy1CdTlmbkFzSzZMaWRxRHRaQmpnQzRSNVFXd3FELWR3X29HQVZPbXPSAVZBVV95cUxON2taZjMxcDdDQ24wejh6TlJ1aTg4MmpjRXFtVV9wRERaR0hjS0gtX2NuN1lpdnB1V0pDdkZqZEhJa2ZmQ0t3WE1pRnFtMGU3ZzhTUDFLZw?oc=5",
+   "published": "2026-12-30T08:03:21Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security Forces Kill Six Terrorists in Balochistan, KP Operations",
+   "publisher": "Times of Islamabad",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSGw5WkFCRTFib0NHMEgxdGVUaGxkbW52QWw3clB1aXp1WG1qZnoxQ1p4dTV2NlJGMzliVTdWd05scmFad1BkTWNSaU51Y0hCX2xwMG5hZUxOM0N4aTMxeFB0cmc0ZnBoZV9faG9uVzhKRlJEWGxpU1pIRDlWMHZEdEFkUjRRZnl3ZktDM3pJdkZWMkxPemVSZjlQTklrcnFOQ2NtajJocHE?oc=5",
+   "published": "2026-12-30T08:15:11Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "JNU student found dead in hostel with head injury, police suspect murder | India News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUlFkZVplWDROOFl0a2tMZkRVOURPcVdBWnNDUFVlTG1BTUtmejlTOEJSRFhEbDlac2ROUnAzb0VKcEVLcDR6RE5OX09YclNUZnJKaFZWOHJHSHllakxONkVMY0t1UWk2VHA2RXZpYlg1TWVKd0JYYmhISHlISV92V3RGcmxuc0JuY1plQ1FEbmw3dU9TZFRfQ181QXQwcFUxMV90eVVmWGNhbHBKQ2N1UUU0SWEyelNPcFhmM2xRVdIBxAFBVV95cUxOQVJTbVEtNU9vdVM1ellLRjN1TkdtMHF5SXZMaUtSV2l5X0hVSGVrakV6MENuR0N6eG0yOE1GY2Examw1MW9BVDIzVlZDeGhfeVVSNm1ucFpjZUk3bm94d2g5NVpBSWdWSnBZUVh2b3NhR0YxUXpJR3dvb3NOSWVGZVY1enJNbmFzQU1BVHpSOWdjX0xfUHdZNkZuc2FBSXV2QXNlTXphYXBtdC1TLU5nOWNjbFFCWG1PTVBVMmREU3dzaWh2?oc=5",
+   "published": "2026-12-30T09:02:09Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cameroon Says 12 Soldiers Killed in Boko Haram, ISWAP Ambush on Lake Chad",
+   "publisher": "The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5bHhvTGdHRnp3MGRmV05rZVNyOFVUMnVKaWFXcU8xUUlMN2lRN0F2THIxRkl1UEUxUUVISE5xZ2Myb1RWQ0JCaEF1LWdmckRYanE0czBpNFY0Wl9BTGlqSVI1aUtFbUw0dUlTV3dHUlowQQ?oc=5",
+   "published": "2026-12-30T09:46:26Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Hanif Abbasi Praises Forces After Operations Kill Six Terrorists in Balochistan, KP",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmpoNGZvSVQ3VDVQUHhfYmxJRGl0eWdYQ1Z2S3gzaEhVLXUzMWhOZUk2Tld0Y2ZKUFBqYXVDVWFUcFhZYWVtWnNKVjNjMkhYVWxnSzNhZnpJYnVtWENUMDgwekdMMUF3bW1KNzNqWTl6WWNOLXZJVmx2QXV4eEJheVZnNGhnZXdibks0UnNjZzRfMk5TOV9EcnptY0M?oc=5",
+   "published": "2026-12-30T10:15:13Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Occupied Kashmir Avalanche Death Toll Rises to 23, Including Four Indian Soldiers",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGpQQ21aWTJXOU9jTFNTcmpPOVAtdVR3cXp2OUg1X3FJQ3ZCdXRhenFxVWpTUmFHT2NFZVBTTDVkWXB1TnhkUUEzak1MU3ppeV9xSU1leEpKS0pBZlc0MEFJVnpGc2pjVkd0WXF4anBGMzFIaVNRLXo3ZFU1MG05MEJaZ2duOHp6eE5QM19xclhoWnRnd01J?oc=5",
+   "published": "2026-12-30T11:33:33Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Six India-backed militants killed in security operations in Balochistan, KP",
+   "publisher": "Abb Takk News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObkMydG1vbnJIWGJEOGxfX0Ztd2owQ1pDMHZ3V1lZWFJqcVdiUnlXaWwyRk8zdENVb2lwM2xKYjNXR0lrU1pMcXpwcjlacUNQd2ctYUszaDZyNkxHNGVxRVRJN2lkekpPTkNheExrM3lrUnJOLUotM3hQNnBwN1RESURiMFUwSUtqX1BpRGJKWGZ6WlBxQjVIbVFR?oc=5",
+   "published": "2026-12-30T11:42:48Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "JNU BTech student found dead in hostel room with blunt-force injury to head; FSL team examines scene, pol",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxQOWtwSk54SnZOc0RTdUEyM3FCQ0xjR0Y5VEkyZGpNcDVBYUJOUEozbUlQeGtaZHpzUkV0MDB2WE9OQUY1VVlhY21iNUFHTkhSYWY1Uk05SFpEUmhmR0FwWDNpTFpzNnF3R2xucHd2TTJvejRDclJVazc3RkJVLXdlZ29nNWNxb0dOQzBoc2Vqbjhfa0Q2dDV4UmVwMFdTSWx2Uml5RFV0V1FDMGJWRGxpUmk2OUpORDRTRmdlNzNJa0FucTEtWDZHdko3aHNyOVhEaWJZMmJ0MXhxN2JHd1duSmlQMTNuV0VPVGUwV283dHZtbVVlSGlONXNzMmZzcEtvREVhRll5Q2x4dGlXLXc4eExkSEtXbkRiQXg0OU81YWJSNEhnVUdiVF9ZSkVVMG5KRFBRd3p3bVJZdmd1cmhXRFRJeFNtVUZTYWhfZDFDZjM5N2tXZ2c2bHl2NFZSbTFWRnRVa3FMN3RZcm1XNDB1UDhFZ0lkT1g3bS1EUHdxcUVNcUZMeXRYZDV2VDJ0WnZSMjBtb9IBmgNBVV95cUxOLXdVMFFEMGkxTjVPWHY1SGMyUjBlLXlDeUpCWUxKMklnUXhXLUlUcjlsaGx4OTc4V2xka25fLXh3MnVMRjR3VWplM1NodkNpU0xmNHZYUkVCLUZQQ2Fhd0hLNklMNzB3YUNNWUVfcE5kTERMcmtxd1VlM2d1T25HNDViT0x4NVJtb0NSQ1h2VWpwMjVIV1ppRTcwSUQ1NVh3elFGcUttTGl5b0s2em9ENm9xSmh1RGtCenZUNHUzZWQ5b1BSTExwS3RUdk9qc01pc241YXhpRmlKaFpJWDFhUlUtZGdranZvNW8tR05kbV84Mjd5RlBNZTR4UHhZRktFQVhLNkwwTm5waXNJV2tTLUs5LVFKb2xHbUxPeGltb0QydVNxeFppZ0Z0SVkzc3NiN3BpbllqRE9nelY4MGhsNE80Q0w4MWd2Nk8wM056aHFNdjNhRjFNTWRGRmlwc0NjWW1NRFM0ZDU0NmlWQzNLdU1BMDdneVU2Z1JKam15eGtXMVJGSVlDMDFKV1NMNnVqMVZ0NldHYWVvUQ?oc=5",
+   "published": "2026-12-30T11:52:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Video shows moments after Oregon cop fatally shot unarmed woman",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXFMajdNZW9mUGxycnprQ0JkVGtYcWhKS09lY1FPYVRHcC1NQkdZc0F5ZjlZTFcwWjNHMkxUam1LcWx3RVMxa1NES3REVkZ0SU5PUFhuMDM4eDBmSFZlUXNTUzJKYkRCUXNoMDItZ2FHZ1c0cFItOG1VdF9wYzEzV0VPYWEtVEROcDZfa2FIeXJVX1NzSDhLX1d3?oc=5",
+   "published": "2026-12-30T12:15:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police Kill Six Terrorists In Pakistan’s Dera Ismail Khan",
+   "publisher": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVYzc3hNT2o4WG1oZ09MeWRNMWNWcnI0YkNscmR5UnpIbll0cDJfdVk2a09MVV9qWEVlYmFfanZEZER4dDJiOUtNLWdDZjRNdlVzSXdyclp0NGNBd3MyaWxtaTR5eW1jdE9IRmEyTUlRcWd6cVczN3B1NkZMT1oyeFVGYlBFMXQ3cXY0?oc=5",
+   "published": "2026-12-30T14:06:03Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Germany Building Blast Death Toll Rises to 8; Police Suspect Sabotage",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa1dlZ2dsbmlyaUlaSE4ycDJKMmlURjlBcFhPYkIwcnN3c2dwVTNjSThPT2VnejlfSmR1QjE5RDgzZkJJUWEzRXRLNjRfVlBPdjBiMnQycjdVRHNXdldZenkzRTVmZkdlV0lUakdaVEs5enRndHBocFpocXgzcXVOSXJNNHV0UXh2SkFNMElHM1pNZ2pi?oc=5",
+   "published": "2026-12-30T14:33:18Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Santos FC goalkeeper Diogenes dies in boat tragedy that killed his son, mother and nanny",
+   "publisher": "The Eastleigh Voice",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUhCMEo0SVR5RXl4TEVZbTkxTkEzOThsNENRLS1pdjVqeW9GeFFRNXo0akhaNXVkLV9yXy1oWG5FTVltcE5IWUR4Um5kekJxN1N6U2FQZnBsVWZmRkxSdFV1NUY1T25mSHlZQlBHNk9Rbk1mYl95N1laYTFXZnZaNXEzSkU5YVFmVnRCUXRqVVl3ckJVc1ptNFVOVXJoWFhtZzNVS0ZleG94Z0RvTWNBTDRmMEpyZ2s2SkxWVWRjd01zWU5UY3J3ZnV3?oc=5",
+   "published": "2026-12-30T15:53:33Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Army, Air Force airlift 93 stranded passengers from Meenamarg-Zoji La axis as death toll rises to 7, auth",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOSGFBOENDNkJOZ2F0RFdfWm02TGo5UTN3ZzBZWkNpYmhlX0hPRFQ3ZjR1X1F1TzZJNGYxV0NfODdFYUVuVHR6UWRES1U5N0pLUGtuOTNUYU00SkpRVTRNOG82SlpRVDBPV294b0NfczVhVWw0Sl9TZFVaTmVlNUp2cVpoV3pDdkFFbGFZcFlZTDBxVWhZcjc4ZnlTSDNPTTc1MzVLTmNSTUhqb3ZldW9pcHBPZXN5ZGtLM1NwbVRsd3J3QXhqZms5NVRBNm5WZEdwRUFoWlN3VUwzelNQRlVCY2hGWnVxWEdvU3JVTG5FaW5yX2tRc2R6Y3FOT2lpUExHZjk0eFlkeUFIQUlvaExrTVpJR2NNOXJjWHFNZ3JtMEtYYy1uaVVYUXZUOU85TlpJcEHSAbcCQVVfeXFMUDVKbWlmSnJfS1pmZmJEY3pYWGMteFRSYkZFR0VpZWlGaFlFWm5nXzFEVjRUem5QOFlOQnI2ajZ2QWdHQ1g2RDlHbEpqTE5BaW5CQ2tnTUNkSThYbE52Z0ZPb0ZqOEV6OXNzYklaSWV2N3E0c1l3VnM1YVNJRExKS1ltY0VzWGhzNjdhVXIwZ0NLVHdzYm9mUUQ5SUprdGdxRWk0NUgtX21KOVZhX1A3NklmRTZFUmRFYUFSNWtvLTliLUxIRnFyVy0zd0lvbzRvSGpENUoyaFpxQXlyd3c5VVJ2NlFzNFZnV1BDNzdGaUI3bDN5Q1gtNV9RTkxLU2lUUVlHOVZaUlVIM3R6c0RFY0M4VnhYTHZqYjZ0YXhvWk1pVXB5amVxTE9zQnhNNTIwamVWdmZ2MEE?oc=5",
+   "published": "2026-12-30T17:45:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  }
+ ]
+}

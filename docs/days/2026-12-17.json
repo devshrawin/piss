@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-17",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-4a4e3246d9",
+   "title": "Pakistan military says 10 civilians, one soldier killed in militant attack",
+   "publisher": "Borneo Bulletin",
+   "url": "https://borneobulletin.com.bn/pakistan-military-says-10-civilians-one-soldier-killed-in-militant-attack/",
+   "via_google": false,
+   "published": "2026-12-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-9bfdb8a407",
+   "title": "Balochistan Attack on Pakistan: Families Identify 10 Civilians, Soldier Killed by Militants in Pasni",
+   "publisher": "ANI News",
+   "url": "https://www.aninews.in/videos/world/balochistan-attack-on-pakistan-families-identify-10-civilians-soldier-killed-by-militants-in-pasni/",
+   "via_google": false,
+   "published": "2026-12-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-af2147654e",
+   "title": "Pakistan separatist attack kills 11 civilians and soldier in Balochistan",
+   "publisher": "Capital FM Africa",
+   "url": "https://capitalfm.africa/pakistan-separatist-attack-kills-11-civilians-and-soldier-in-balochistan/",
+   "via_google": false,
+   "published": "2026-12-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-d0c5357946",
+   "title": "10 civilians, soldier martyred in Pasni",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453997/10-civilians-soldier-martyred-in-pasni",
+   "via_google": false,
+   "published": "2026-12-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-d91171f901",
+   "title": "Kohat DPO assures continued support to family of martyred ASI",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/dpo-kohat-visits-family-of-martyred-asi-assu-2314329.html",
+   "via_google": false,
+   "published": "2026-12-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 18 Dec 2026 in Khyber Pakhtunkhwa, which is pending. Awaiting a second separately worded report or a tier-1 publisher.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20261218-4626",
+     "date": "2026-12-18"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Punjab cop shoots wife, her male friend dead with AK-47",
+   "publisher": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWFU3V0VpMi1acW5VeENibGs4Rnp0VlZGZ2NVWmVLSUwwZnMwQWF0WXBPenFkbVpLX0VBSnNLeF8weDdwajJCNVZ1RzN4ZWJPX3U1OHFORHFGR0d4WkVPZWJfMkNiS3NmaVVDYktfM1NlQlRBWDhhWlBIaHVHTjFRbFhYcGMyWUt0X0tucG9pWTc3TFFnRUtEcjRLQlJPYTY0UTdLT1BPUVRxb1BXUTdYYnZUeC1INkFTWmQ0VjU0eDlnNFdIYjZFcnpNSVl0N3NHQmxV?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police head constable assaulted by drunk men dies in Tamil Nadu",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb2xvUFRlNXNsRjJqSzItdGwtbXNzeE05WHdHX09VODl3MzhPNk1JNEowclN2RlRfWk5tX3ktTU1lRUJwUjFtcTdmY1VrdmJHUDFRRE1PblV2Yll2Y1ZsME1BaG5HcE95OGZpemhuZEk0aHBLeV9rV3RpNkNId2tZX2FpVjFad2lITDVpRUdjS2FKN2czdWh0SHhmRVVHN0E1NWE5OFQ0b1hoS0VxOWtQNG5la1hfVUdlWVdid00yM2s4N1RTTUI5ZGpmaGl3eWR0akd2QWIzbzB2SVnSAeABQVVfeXFMTXVBeHQzeGRCbC1mbVdjZ3BRZl9DTkIyWXNKMU9iS0pmd1JWazU5V3ZVMDhJekJiSjBKeWhzZWU0THo1U1VMcFU2ZHdYal8tWFhBMWp3emN4V0loX1RMWElQMVRlUmhva2hobVhBS2t6d1MyYnFHbjVMN3QzNHVkVDlDMWpFamlUNTRJaUZqQkZmeG9BN1RXNXE1Q0N6TDRHU2l0Z1d2eWYzVUUxV3QxbEVhb1JxSkJVR3NNOGtPS1ZVWi1hYnRUOFRZN2NxNEVwYWtsY3VzZW9fZ0FQNWIwenI?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Japanese police arrest 5 men over alleged assault of army lieutenant who later died",
+   "publisher": "巴士的報",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT2pKYzV4MGsycXZJcXRBVjZYYm9NWkg4QjZQUFZIX2xjQWNTdzZWVGM0anVPdDVPOHRCNldnUnExUUxFc284ZjBEMUlhSWE2NUsyY1FPTGxxU3FpcUh3b1lCM2hwRnZnY3Ytd2tlajlMQ0hSSnZ4ZHppTUpHX0xROUFvdU5mdDczOWNLMjBtVm4zcG5VNjlvbU9RSFhjUktRc2hoUW94VFFkYklWaEdQUC1Xcmxmd0o3NlhSZkZvQkhGTWR6eThDUWF3NUsxbGh4SnVudVp3YWJLR1FZTlRz?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "BSF kills armed Pakistani intruder in Punjab under Operation Cutting Edge amid heightened security alert",
+   "publisher": "The Statesman",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMGRIQ051cUxiYzNHTWRNR3pHYnVjUEdHdjZISjVXcmpsczktRHlzcWRlMjNlRTVVOGp0ZmQxLVB4VnlEeUgtMFBfRmVjbkZTaXhIdWI5eUlOeG9aWGVjN2liQ0JaamJZSU1YMXVkSHFHeUFCemQzdFl0NDZjVlVqSVVDaXgzeC1DRDlRaFdtUHpscGdoVWp3MGxnSUZTU015Ni1EcVBtY0tGZXA1Ukw0ZDhxdldtNk84YV96SGg4MVlRNFZyUnA4VjFpS2wybjdrRDJfRXJMWkhOTVBET3U3VTY5ZEdlYXNqSlZ30gHwAUFVX3lxTE44clNoNkFMZ2I5RkVzbl9xTW05Slp0emVVOUJYM1NJY3NISk5ZWGtoOVIxUDdUMDR0X3A1ZGZ5ZUtkdVBkZHVLaDNyTUpha3psa0NRVlA5emRkSnNfbHljSXczWkE5V1Fta0xvNnNJTUFucmV2VDlLajhodGNQRTByWnIwb2Nqbm9OWTFKaFh6bzlJNnZUSE9lRWU4QWkwV0dscFVXZjlob2IyOVFYem0yZzVzZFBIdkdXV3lCQzBoei1nWmxKc18xVkRLYkZvaUdDS2RNdnNwR2NXNE5NZVg1WVlBRjJoQ3E0emtuYVhFcA?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Army, CTD kill three terrorists in Peshawar",
+   "publisher": "sabahnews.net",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQmJSS2xLbktfOU90RHpJTHFQc3BjUkdib1l3NzdSMWMySXM2VE1lMXdXMUtWZGJYRDZPSnN0ZkZGR25pZzdhMHRfV1RLX0F6NFFxR29iMjB5clFFSTRoUVlUcWlvQmFzNkRPX2Q3UnV3S3psMGJiWkttRjNoUllxOERucl9CeXhKMVZtUFQ4ZGk?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "UN Condemns Attack in Pasni That Killed Civilians and Soldier",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbHlobVE5XzVqZFlmZVhGd2dGcFJlQV9mVG10U3NIQWZpWHVnTzFocjRfMzZndFJ2T2JGOVBwVUdJWTU4T3BNdGQ0bWxRNnM0M2RyUEpxMG9HaURDSm1SeElBUnhVcm8tX3ZIRm9xS3ZmUmZnQU9fWlJGWS1jWXhDZUtJTU1GTVpMZTlhU3RWUkdUOGozLXRlSnU1OA?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Security Forces Kill Three Indian-Backed Terrorists In Peshawar",
+   "publisher": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbWhUMzFXd1VqUThyeEUxOEljaXVfNWpZU1dCNFAxcHYzUE05NzkxaGtXTHlDUDNoVnRMRFdFcHA1eHF1V1V6YXRLNnBORXNZTjNQVENhdm56ZTMyV2NUVXdQb0hNY2VhX0I5aC1aOF9rYXprUDJIWUNCMXpsdlhyTFdkOFNJVTVEQVJYcGlidWE2cGg0NEJFSXdfOHJzbDJs?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Three terrorists killed in joint CTD, army operation in Peshawar",
+   "publisher": "Dunya News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMWhkUmY1VkpSLTFDUjdnUEZLMW5FSFlXXy1EVnpOemhCQ3lseWxrOHRjWTMxSFJydWVublMwSkZ0eTV3ckNDMG1lLTlwQ2pLb2paV1cxbHAzcm4tTjRpbk1LM2JhcHctNi1qNzk3cVNpTW1WREllbFBPUUtfRTlaZERMUVQ4OE9JVjExdHZ2RXNIdGxjQk1Lai0tRy01TkhNOXFIYXhn0gFWQVVfeXFMT0FGellEOEN2SUtsOWFRaE0zYXZnTV9GaXR2TVZqYXViRW5qR1RZMm1mVTZYUFVPRXJySHBOalduUkw5OG84eWI0VmxzRloxMWhXWDZCOWc?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Balochistan: BYC Condemns Killing of 23-Year-Old Farmer by FC Personnel",
+   "publisher": "Balochwarna News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlI0a09MYURzNURLQUxENjljN0cwb25Va0JzTm9LY0lYVGdPa1Zmd25TTndBV0VfV0ZWMldNd2pCOEdGU1JWbzNzOHF6dXQ4a18zMUt6MjFxYS0ySjR4emZVZmN3YVVvMDJBdkR2RkMtNDVQSmkxc0VJaWZMSDZfcnFqRmZYa3ZnZ05FczRYVXNsWlBnTWNWNzRkdHp6SlFoYWxjY1BR?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Tehreek-e-Taliban Pakistan (TTP) Claims 185 Pakistani Security Personnel Killed In 282 Operations In November 2026",
+   "publisher": "MEMRI | Middle East Media Research Institute",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ2FRT2xCNFFyeG44ekxKSE93c2p6SUE5Y2ZDMmd2bk9wY051SEprY1lRV2xQTTJ1bzVOZUxOU1VYbVd0MDlldWxWM2wwaF96cm1JU0tFWWQ5bzBqa282LWVpc3hHZEoxSTh4cXE4M2V6ZkhpSlk1WkFjVWVqWEJYemhaem5xTW5LalVLSHJ5WnB1VnNhVll5TVdyUGFzVHE3MGNNdVJqUEdQeENZYUlXS3MtaGZQQUczU2VF?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Kamal Kishore Sharma Death: Cops Recover Car Used In Shooting, Main Accused Identified",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFJwYXk2Z2g5WDRYTFk3UlFTUHhvTHQ5aUFZWnZnZkVibEZYYTBvQktyNTdHeFBkN2lZWDV4aXkzem45X0VTS0VMOGhNU2kyTGFPOXJKdnhpczcyYzNCby1jMmxfUUxBbGNBRXFjV0JIYW5VMjVja3IzR1lOOGM3RW55bzhzMWRLS19ReUVCZjFGamQ4VmxDc28wS0FhWmV5S2hJZ1BjOUhxS1ZOc3Z3dHMzVWdFY1ZzZmk1Zi1iNVR1TXBwTWxCb0RUODDSAdIBQVVfeXFMUEM1NGxrUFlmTHduQWhUOUFVRkZsUC1FMy0wMjlLTmQ4WE8zM0FMaXoxTE5WUXRQMG5UczFDY0pfNGxyS3d5UDZ4ZlIybkpxbnB6aDZzd1JwMTN3S1BsMDdsRnN0MUlKSTlnTkl2YU5WX2ZETEo3bTdNMVpUM2tqRHVwUHFaWUpqaG1ickhvaVE3RFpEb2RBQ0dISjQ0QUJMbkdUNlhqTU93NGRjb3NrcHU4cWVHOFhEUWhSMFVmakE1aXo4N3IwakRCVlpQM0NHSFlR?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  }
+ ]
+}

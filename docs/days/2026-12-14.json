@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-14",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-29912dcf6f",
+   "title": "Two policemen martyred in Shangla attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645455/two-policemen-martyred-in-shangla-attack",
+   "via_google": false,
+   "published": "2026-12-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261213-be40",
+     "date": "2026-12-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-39b95e257f",
+   "title": "Three terrorists killed, cop martyred in K-P operations following killing of polio workers",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645526/two-polio-workers-killed-in-attack-on-vaccination-team-in-k-ps-bajaur",
+   "via_google": false,
+   "published": "2026-12-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: matches more than one incident in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-48ca50764a",
+   "title": "Two Killed in Firing Incident in Rawalpindi’s Mandra, Police Seek Suspects",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/cpo-rawalpindi-takes-notice-of-double-murder-2311212.html",
+   "via_google": false,
+   "published": "2026-12-14T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-65e88350cf",
+   "title": "Three terrorists killed in Bajaur, Tank operations; CTD official martyred",
+   "publisher": "Aaj English TV",
+   "url": "https://english.aaj.tv/news/330484823/three-terrorists-killed-in-bajaur-tank-operations-ctd-official-martyred",
+   "via_google": false,
+   "published": "2026-12-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: matches more than one incident in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-813fbbe1f4",
+   "title": "Two suspects in polio team attack killed, cop martyred in Bajaur operation",
+   "publisher": "ARY News",
+   "url": "https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation",
+   "via_google": false,
+   "published": "2026-12-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-e824",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-991ce80778",
+   "title": "Gunmen kill nine SOLDIERS in Pakistan",
+   "publisher": "The Manila Times",
+   "url": "https://www.manilatimes.net/2026/12/14/world/asia-oceania/gunmen-kill-nine-soldiers-in-pakistan/2489135",
+   "via_google": false,
+   "published": "2026-12-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 9,
+   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f5873a9ccd",
+   "title": "Eight Pakistani soldiers killed in attack on military convoy in Balochistan",
+   "publisher": "ABNA English",
+   "url": "https://en.abna24.com/news/1901485/Eight-Pakistani-soldiers-killed-in-attack-on-military-convoy",
+   "via_google": false,
+   "published": "2026-12-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 8,
+   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-b67d",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-f5f8480bf6",
+   "title": "Two Pakistani police officers killed in gun attack in Khyber Pakhtunkhwa",
+   "publisher": "امید رادیو",
+   "url": "https://omidradio.com/en/2026/12/14/two-pakistani-police-officers-killed-in-gun-attack-in-khyber-pakhtunkhwa/",
+   "via_google": false,
+   "published": "2026-12-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261213-be40",
+     "date": "2026-12-13"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan police kill two suspected militants after Bajaur polio workers' murder",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTWdVdnpLVWtvZWxpc1R0U3hIRlMzZFlvMC1UWlpScXRYYXllRkhNNmpwaU0tUEFWOFFKWWlza0d0RGVEeE1tQ09KdDY3b2RZZnBOcVhESDVfUHA4eE1WSmVqck1vWE1YcGFfODZScVBmd05wb0YyV1Jfcng1R0VFUDl2by0yVmNJX1lPakFMeUMtN3NqMWswMnBjWDNxTWRQTlQweHVxeXN6STcyRUFwcWoyTEotdExKV3J2dXhXTDlpSHlnbWZwRUZ4aWJoT0kw0gHWAUFVX3lxTE4tMTdmUFI0dTdTbVV4dTN5WGdwVkpFT01QcklCZlcyNVVLUnIteU9XMzg1QWtmc05IMVZ0dUY2aWhfendyZ1ltQjViU2FUMnlKalVBY05hS09HTEo3UTJZbjAyLWdJWHd0eFdhaVhfTG9DLTJTR2JXTVE2TmRnSmhTLTRsNktJUTVRRlJmRGNMUlpSM0JQXzhjSnRJek44dllxSzF3NXkxczR4ZE05bjZRclYzMlc4Y2FDSzRoQWdBcTBjcHVOandQWGJrQnpIeG9kQXB4R0E?oc=5",
+   "published": "2026-12-14T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Gunmen kill 2 polio workers in Pakistan, police protests disrupt vaccinations",
+   "publisher": "Free Malaysia Today",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUENGUXQxVWRTd0ZvLVNoVTVTT2ktTkRhSGdPM2JHLU96ZGh2WFQ4SmRoQUl0Y2FhbHM0aktRZmVXVkFZNDF2SW5vbmR4OXk0M0pLVmJJTHBycktaakRfSDVxOUJZV29oeHpIXzQtdG9Ud0R6ekFmNzI4RUlKTko1cmxIN2Q1bkVSZmhNeEhtaGRkLW5jUUFhSTVzc2NmaTdXZlhiYW1WaVBaanh6NjFqNDNwNnZGbjVrTVc3Qjl5WEUzUnlhZ3haZDNXY2hHb2VSR0E?oc=5",
+   "published": "2026-12-14T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police shoot dead 2 attackers in KP’s Bajaur after assault on polio vaccination team",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Bdk8taU1yUFc1TC1iS01IcU5CN3ZkUGQzbTFXUHkySU0xV1VfVjJnblJpTDJicm5tREExM0I1Q2FxLWRiRXZqWQ?oc=5",
+   "published": "2026-12-14T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill three militants in operations in Bajaur and Tank",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0d1V0tac25XVEViYm5SYmI1Qk5ZTGxoUlMzQV9rQ2xzUVhDUW5HN1R4dXBKY09GYzlMcWhhRS1iOW5IcEV6bWNNYlVQY2lQNFozVG5uVUp4NDMtcEdJWmxZS0lHcmpaMmNQSWpLOGlJMnZVaUJSSFVDdDdrbkVwTmQ3czdJa1dUckJHSUlFbXVES2lBUFdQT05FUEI?oc=5",
+   "published": "2026-12-14T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two polio vaccinators shot dead in KP's Bajaur, two days after policeman's killing",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjFpY3V6OG82MGhqRnM3ODVoS0FPei1lc0djOWhlN2FZTjV1d3N5NmFxZy1CMENoMDdvUGJaSWpuUW9WMC1mdng3X1RRMklXY0VjVDUxZzV4MHlmbDhKTXBIQkMxY2Z1SW5ldkltRlFoVmRRYWFfTEZub2dMQUFQdWdNc2pLOVluN2RRNFp2YW4zMFU3cndpOW1vdlNyeDhNMGl1MU05ODljWlBVQ1NMZDBR?oc=5",
+   "published": "2026-12-14T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "One Terrorist Killed, Two Injured in Security Forces’ Drone Operation in Kurram District",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGtpTXE1Q0d1U3FDem1QRjVqNW1pNW01czF1X0xhUEpVZm50a19fbFIyWTIxd21JQ1cyRUtfWjd4SWJmVFExM2RpWmxkcEc4cGNXQVJmeUR6d1JveWhPSjQwd2VtSHBSVnUtVkNiY3A4SllrdlZPNFlIZ1g3RkRsVGo2MVl6N0RERV96YmQ2VkY3U1hYc3VrLXlXaUdtTmVKU3NBUXBzSGJnNVdWTUxVdVBDRE9DclXSAbcBQVVfeXFMT1RraU1xNUNHdVNxQ3ptUEY1ajVtaTVtNXMxdV9MYVBKVWZudGtfX2xSMlkyMXdtSUNXMkVLX1o3eEliZlRRMTNkaVpsZHBHOHBjV0FSZnlEendSb3loT0o0MHdlbUhwUlZ1LVZDYmNwOEpZa3ZWTzRZSGdYN0ZEbFRqNjFZejdEREVfemJkNlZGN1NYWHN1ay15V2lHbU5lSlNzQVFwc0hiZzVXVk1MVXVQQ0RPQ3JV?oc=5",
+   "published": "2026-12-14T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Three terrorists killed as Polio team attack sparks CTD operations in KP",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaWhiTmlBSUMyMFkxU2x6VC05VTY0S1BHMUItRHp1WkpBNTBvaWRxYUNTOHpiTVAwMWFTSlR3UHNoY1FZSXV1Uzk0QnFrY1BYRTdTQkpGVWJ1V3pUd1hTTk9xeXh4X1R2RjdfUGNSSUF5WnJGUzdhbU5QN0dnWmNJS19Bb25sLTJXSGZ6c1NOVzRfMTg3dnpUa29YUDYzTm1kR2ppdjdkdkRsd19oa25aRUNZQXRqeEk?oc=5",
+   "published": "2026-12-14T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police Kill Suspected Dacoit in Ongoing Shikarpur Katcha Operation",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVBERnFLMWl5ZTJackJ6SzV0OHB6cV9KUG40Y0FsOUxiX0ktbXVQWjNUZHkwU19mLTg1cmFDeHpjeGZURHdxNFpWakhROFBCdUU4LVB4T093bXR5SEtoZ1d4SGVJTkNRb3JaSHlkek5CdlE3NkZEUmJKc2kzMjM0eDJRbkdBbjg5QlRuaDNrSTZodk1KZnNraGJYaw?oc=5",
+   "published": "2026-12-14T17:35:13Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ]
+}

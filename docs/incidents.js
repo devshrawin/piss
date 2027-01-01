@@ -1,32 +1,27 @@
 import {
   $, el, state, list, str, num, has, fmt, words, label, plural, plain, place, formatDate, formatTime,
-  extLink, issueUrl, hashLink, BRANCHES, STATUSES, FLAGS,
+  issueUrl, hashLink, dayLink, BRANCHES, STATUSES, FLAGS,
 } from './util.js';
+import { article, names, firstFew, copyButton, RULES } from './article.js';
 
 export const PAGE = 50;
-const FIRST_GROUPS = 5;
 const FILTERS = ['#f-q', '#f-province', '#f-branch', '#f-status'];
 const KINDS = { incident: 'incident report', rollup: 'combined total', claim: 'claim', recap: 'recap', opinion: 'opinion', ambiguous: 'unclear' };
-const RULES = {
-  seed: 'First report; it started this incident',
-  district: 'Same district and a nearby date',
-  province: 'Same province and a nearby date',
-  figure_only: 'Matched on figure and date; no location to narrow it',
-  combined_total: 'A combined total that includes this incident',
-  late_match: 'Held at first, matched once more was known',
-  manual: 'Attached by a manual correction',
-};
 const rows = new Map(); // id -> <li>, so that open records survive filtering
 
 function sortedIncidents() {
   return [...list(state.data.incidents)].sort((a, b) => str(b.date).localeCompare(str(a.date)) || str(b.id).localeCompare(str(a.id)));
 }
 
-// newest report that states this incident's own figure; combined totals and follow-ups only as a fallback
-export function headlineOf(i) {
+// newest report that states this incident's own figure; combined totals and follow-ups only as a fallback.
+// Funeral coverage is passed over whenever there is anything else to show.
+export function headlineReport(i) {
   const reports = list(i.reports);
-  return str((reports.find((r) => r.kind === 'incident' && r.toll === i.toll) || reports[0])?.title);
+  const plainOnes = reports.filter((r) => !r.funeral);
+  const pool = plainOnes.length ? plainOnes : reports;
+  return pool.find((r) => r.kind === 'incident' && r.toll === i.toll) || pool[0];
 }
+export const headlineOf = (i) => str(headlineReport(i)?.title);
 
 export const statusTag = (status) => el('span', {
   class: `status ${Object.hasOwn(STATUSES, status) ? status : ''}`, text: label(STATUSES, status) });
@@ -80,40 +75,30 @@ function summaryPanel(i) {
       ['Separately worded reports', fmt(i.independent_sources)],
       ['Distinct publishers', fmt(publishers.size)],
       ['Published range', num(i.low) === num(i.high) ? fmt(i.low) : `${fmt(i.low)} to ${fmt(i.high)}`],
-      ['Incident date', [formatDate(i.date), el('small', { text: basis })]],
+      ['Incident date', [dayLink(i.date, formatDate(i.date)), el('small', { text: basis })]],
       ['First report published', times.length ? formatTime(times[0]) : 'unknown'],
       ['Latest report published', times.length ? formatTime(times.at(-1)) : 'unknown'],
     ]),
     list(i.figures).length ? [el('h4', { text: 'Figures published' }), el('ul', { class: 'figures' }, list(i.figures).map((f) => {
-      const names = list(f.publishers);
-      const text = `${plural(f.sources, 'separately worded report')}: ${names.slice(0, 6).join(', ')}`;
+      const outlets = list(f.publishers);
+      const text = [`${plural(f.sources, 'separately worded report')}: `, names(outlets.slice(0, 6))];
       return el('li', {}, el('b', { class: 'mono', text: fmt(f.toll) }), el('div', {}, text,
-        names.length > 6 ? el('details', {}, el('summary', { text: `and ${plural(names.length - 6, 'more publisher')}` }), el('p', { text: names.slice(6).join(', ') })) : null));
+        outlets.length > 6 ? el('details', {}, el('summary', { text: `and ${plural(outlets.length - 6, 'more publisher')}` }), el('p', {}, names(outlets.slice(6)))) : null));
     }))] : null,
   ];
 }
 
-function sourceLine(r) {
-  return [
-    extLink(r.url, str(r.title) || 'Untitled report'),
-    el('div', { class: 'byline' }, [
-      str(r.publisher), `Published ${formatTime(r.published)}`,
-      has(r.toll) ? `figure: ${fmt(r.toll)}` : 'no figure',
-      label(KINDS, r.kind), r.syndicated ? 'syndicated copy' : '',
-    ].filter(Boolean).join(' \u00b7 ')),
-  ];
+function verdict(i, r) {
+  if (r.kind === 'rollup') return 'Combined total: never adds deaths';
+  const figure = has(r.toll) ? `states ${fmt(r.toll)}` : 'no figure stated';
+  if (i.status === 'pending') return `Pending, not counted: ${figure}`;
+  if (i.status === 'excluded') return `Excluded from the count: ${figure}`;
+  return r.toll === i.toll ? `Counted: ${figure}, the figure used` : `Supports: ${figure}; the figure used is ${fmt(i.toll)}`;
 }
 
-function firstFew(items, what) {
-  const ul = el('ul', { class: 'sources' }, items.slice(0, FIRST_GROUPS));
-  if (items.length <= FIRST_GROUPS) return ul;
-  const more = el('button', { type: 'button', class: 'button show-all', text: `Show all ${fmt(items.length)} ${what}`, onclick: () => {
-    const next = items[FIRST_GROUPS];
-    ul.append(...items.slice(FIRST_GROUPS));
-    more.remove();
-    next.querySelector('a')?.focus();
-  } });
-  return [ul, more];
+function sourceLine(i, r) {
+  return article(r, [verdict(i, r), r.syndicated ? ' \u00b7 syndicated copy' : '',
+    r.kind && r.kind !== 'incident' && r.kind !== 'rollup' ? ` \u00b7 ${label(KINDS, r.kind)}` : '']);
 }
 
 function sourcesPanel(i) {
@@ -129,16 +114,16 @@ function sourcesPanel(i) {
   });
   const groups = [...clusters].sort((a, b) => a[0] - b[0]).map(([, members]) => {
     const [lead, ...copies] = members;
-    return el('li', {}, sourceLine(lead), copies.length
+    return el('li', {}, sourceLine(i, lead), copies.length
       ? el('details', { class: 'copies' }, el('summary', { text: plural(copies.length, 'near-identical copy', 'near-identical copies') }),
-        el('ul', {}, copies.map((r) => el('li', {}, sourceLine(r))))) : null);
+        firstFew(copies.map((r) => el('li', {}, sourceLine(i, r))), 'copies')) : null);
   });
   return [
     groups.length ? firstFew(groups, 'report groups') : el('p', { class: 'muted', text: 'No source reports of its own.' }),
-    loose.length ? [el('h4', { text: 'Reports without a figure of their own' }), el('ul', { class: 'sources' }, loose.map((r) => el('li', {}, sourceLine(r))))] : null,
+    loose.length ? [el('h4', { text: 'Reports without a figure of their own' }), firstFew(loose.map((r) => el('li', {}, sourceLine(i, r))), 'reports without a figure')] : null,
     totals.length ? [el('h4', { text: 'Combined totals that include this incident' }),
       el('p', { class: 'muted small', text: 'These add up several events. They support the incident but never add deaths to it.' }),
-      firstFew(totals.map((r) => el('li', {}, sourceLine(r))), 'combined totals')] : null,
+      firstFew(totals.map((r) => el('li', {}, sourceLine(i, r))), 'combined totals')] : null,
   ];
 }
 
@@ -146,10 +131,10 @@ function historyPanel(i) {
   const byId = new Map(list(i.reports).map((r) => [r.id, r]));
   const history = list(i.history);
   if (!history.length) return el('p', { class: 'muted', text: 'No toll history recorded.' });
-  return el('ol', { class: 'history' }, history.map((h) => el('li', {},
+  return firstFew(history.map((h) => el('li', {},
     el('time', { class: 'mono', text: formatTime(h.at) }),
     el('div', {}, has(h.from) ? `Changed from ${fmt(h.from)} to ${fmt(h.to)}. ` : `First recorded as ${fmt(h.to)}. `, plain(h.why),
-      byId.has(h.report_id) ? [' ', extLink(byId.get(h.report_id).url, `Report from ${str(byId.get(h.report_id).publisher)}`)] : null))));
+      byId.has(h.report_id) ? article(byId.get(h.report_id)) : null))), 'changes', 'history', 'ol');
 }
 
 export const overrideText = (o) => `${words(o.action)}${has(o.value) ? ` = ${o.value}` : ''}: ${str(o.reason)}`;
@@ -161,29 +146,13 @@ function auditPanel(i) {
     overrides.length
       ? el('ul', { class: 'corrections' }, overrides.map((o) => el('li', { text: `${overrideText(o)}${o.at ? ` (${formatTime(o.at)})` : ''}` })))
       : el('p', { class: 'muted small', text: 'None. This record was assembled automatically.' }),
-    el('h4', { text: `Why each report is attached (${list(i.reports).length}; scroll to see all)` }),
-    el('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': 'Report audit' }, el('ul', { class: 'audit' }, list(i.reports).map((r) => el('li', {},
+    el('h4', { text: `Why each report is attached (${fmt(list(i.reports).length)})` }),
+    firstFew(list(i.reports).map((r) => el('li', {}, article(r, [
+      el('div', { text: has(r.rule) ? label(RULES, r.rule) : 'Attachment rule not recorded' }),
       el('code', { text: str(r.id) }),
-      el('span', {}, has(r.rule) ? label(RULES, r.rule) : 'Attachment rule not recorded', el('small', { text: ` \u00b7 ${str(r.publisher)}` })))))),
+    ]))), 'reports'),
     el('p', { class: 'small' }, el('a', { href: '#methodology', text: 'How reports are matched (methodology)' })),
   ];
-}
-
-function copyButton(id) {
-  const url = `${location.href.split('#')[0]}#${encodeURIComponent(id)}`;
-  const said = el('span', { class: 'copied small', role: 'status' });
-  const field = el('input', { class: 'permalink mono', readonly: true, value: url, 'aria-label': 'Permanent link to this incident', hidden: true });
-  const button = el('button', { type: 'button', class: 'button copy', text: 'Copy link', onclick: async () => {
-    try {
-      await navigator.clipboard.writeText(url);
-      said.textContent = 'Link copied.';
-    } catch {
-      field.hidden = false;
-      field.select();
-      said.textContent = 'Copy the selected link.';
-    }
-  } });
-  return [button, said, field];
 }
 
 function tabs(id, panels) {
@@ -213,7 +182,7 @@ function record(i) {
   return el('div', { class: 'record' },
     tabs(id, [['Summary', summaryPanel(i)], ['Sources', sourcesPanel(i)], ['History', historyPanel(i)], ['Audit', auditPanel(i)]]),
     el('div', { class: 'record-foot' },
-      copyButton(id),
+      copyButton(id, 'incident'),
       hashLink(id, 'Permanent link'),
       el('a', { href: issueUrl(i), rel: 'noopener noreferrer', text: 'Flag an error' }),
       el('code', { text: id })));
@@ -229,9 +198,7 @@ function row(i) {
       el('span', { class: 'c-status' }, statusTag(i.status), list(i.flags).map((f) => el('span', { class: 'flag', text: label(FLAGS, f) }))),
       el('span', { class: 'c-id mono', text: id }),
       el('span', { class: 'c-place', text: place(i) }),
-      el('span', { class: 'c-when' },
-        el('span', { class: 'c-date', text: formatDate(i.date) }),
-        el('span', { class: 'c-branch', text: label(BRANCHES, i.branch) })),
+      el('span', { class: 'c-branch', text: label(BRANCHES, i.branch) }),
       el('span', { class: 'c-toll mono' }, fmt(i.toll), el('small', { text: i.status === 'confirmed' ? 'killed' : 'not counted' })),
       el('span', { class: 'c-head', text: headlineOf(i) })));
   const build = () => { if (!details.querySelector('.record')) details.append(record(i)); };
@@ -245,7 +212,17 @@ function row(i) {
 export function renderLog() {
   const found = matching();
   const total = list(state.data.incidents).length;
-  $('#incident-list').replaceChildren(...found.slice(0, state.limit).map(row));
+  // rows are grouped under their date, which links to the day record
+  const items = [];
+  let date;
+  for (const i of found.slice(0, state.limit)) {
+    if (i.date !== date) {
+      date = i.date;
+      items.push(el('li', { class: 'date-head' }, el('h3', {}, dayLink(date, formatDate(date))), el('span', { text: 'day record', 'aria-hidden': 'true' })));
+    }
+    items.push(row(i));
+  }
+  $('#incident-list').replaceChildren(...items);
   $('#count').textContent = !total ? 'No incidents have been recorded yet.'
     : !found.length ? 'No incidents match these filters.'
       : `Showing ${fmt(Math.min(found.length, state.limit))} of ${plural(found.length, 'incident')}.`;

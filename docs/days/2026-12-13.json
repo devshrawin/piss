@@ -1,0 +1,482 @@
+{
+ "date": "2026-12-13",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20261213-be40"
+ ],
+ "articles": [
+  {
+   "id": "r-06e0b178f4",
+   "title": "Policeman guarding polio team martyred in KP gun attack",
+   "publisher": "The Nation",
+   "url": "https://www.nation.com.pk/E-Paper/islamabad/2026-12-13/page-1/detail-2",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-e824",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-2212bb63d5",
+   "title": "8 Pak soldiers, 1 civilian killed in BLA attack days after Reko Diq incident | Pak then launched airstrikes against Afghanistan | Inshorts",
+   "publisher": "Inshorts",
+   "url": "https://inshorts.com/en/news/8-pak-soldiers--1-civilian-killed-in-bla-attack-days-after-reko-diq-incident-1797150903738",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 8,
+   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-b67d",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-2d5e13f516",
+   "title": "Two counterterrorism cops killed during militant attack in northwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/two-counterterrorism-cops-killed-during-militant-attack-in-northwest-pakistan-3009888",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261213-be40",
+     "date": "2026-12-13"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-31c7748613",
+   "title": "Balochistan Ambush Kills Eight Pakistani Soldiers Days After Reko Diq Mine Attack",
+   "publisher": "The Daily Jagran",
+   "url": "https://www.thedailyjagran.com/world/news/balochistan-ambush-kills-eight-pakistani-soldiers-days-after-reko-diq-mine-attack-10339688",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 8,
+   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-b67d",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-4c7a13a84a",
+   "title": "Two police personnel martyred in Shangla firing, Governor Kundi expresses grief",
+   "publisher": "Daily Independent",
+   "url": "https://www.dailyindependent.com.pk/2026/12/13/two-police-personnel-martyred-in-shangla-firing-governor-kundi-expresses-grief/",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261213-be40",
+     "date": "2026-12-13"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-4e45504e43",
+   "title": "Two policemen martyred in Shangla attack during polio campaign",
+   "publisher": "samaa tv",
+   "url": "https://www.samaa.tv/2087362101-two-policemen-martyred-in-shangla-attack-during-polio-campaign-pakistan-news",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261213-be40",
+     "date": "2026-12-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-6a93533900",
+   "title": "Attack on Pakistani military convoy in Balochistan; soldiers were killed",
+   "publisher": "خبرگزاری صدای افغان(آوا)",
+   "url": "https://www.avapress.com/en/news/372790/attack-on-pakistani-military-convoy-in-balochistan-soldiers-were-_killed",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-7b7245f573",
+   "title": "Cop martyred, child injured as gunmen attack polio team in Bajaur",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1595283/cop-martyred-child-injured-as-gunmen-attack-polio-team-in-bajaur/",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-e824",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-7b9dfb9bd4",
+   "title": "2 CTD constables martyred by armed assailants in KP's Shangla",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2050969",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261213-be40",
+     "date": "2026-12-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-82074d5e5f",
+   "title": "Two Policemen Guarding Polio Teams Killed In Pakistan",
+   "publisher": "Rediff.com",
+   "url": "https://www.rediff.com/news/report/two-policemen-killed-guarding-polio-teams-in-pakistans-kpk/20261213.htm",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261213-be40",
+     "date": "2026-12-13"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-8221d56adc",
+   "title": "Two CTD constables martyred in Shangla attack",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/12/13/two-ctd-constables-martyred-in-shangla-attack",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261213-be40",
+     "date": "2026-12-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-85d50d6879",
+   "title": "Cop martyred in Bajaur ambush",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645277/cop-martyred-in-bajaur-ambush",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-e824",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-8c3d11bd00",
+   "title": "Cop martyred in attack on polio team in Bajaur",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453360/cop-martyred-in-attack-on-polio-team-in-bajaur",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-e824",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-ba43638b1e",
+   "title": "Pakistan horror: Two police constables shot dead while protecting polio vaccination teams",
+   "publisher": "Indiablooms",
+   "url": "https://www.indiablooms.com/world/pakistan-horror-two-police-constables-shot-dead-while-protecting-polio-vaccination-teams/details",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261213-be40",
+     "date": "2026-12-13"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-c61f3d2325",
+   "title": "8 Pakistani soldiers, one civilian killed as militants ambush military convoy in Balochistan",
+   "publisher": "WION",
+   "url": "https://www.wionews.com/world/8-pakistani-soldiers-one-civilian-killed-as-militants-ambush-military-convoy-in-balochistan-1797103703112",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 8,
+   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-b67d",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-da95e4ed54",
+   "title": "8 soldiers and a civilian killed in an armed attack in Pakistan's Balochistan province - reports",
+   "publisher": "CGTN",
+   "url": "https://news.cgtn.com/news/2026-12-13/news-1SPAZD5byCI/index.html",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 8,
+   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-b67d",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-fd73808ce2",
+   "title": "Eight Pakistani soldiers killed in armed attack in Balochistan",
+   "publisher": "امید رادیو",
+   "url": "https://omidradio.com/en/2026/12/13/eight-pakistani-soldiers-killed-in-armed-attack-in-balochistan/",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 8,
+   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-b67d",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-ffa10cc37f",
+   "title": "Eight Pakistani soldiers killed in attack on their convoy",
+   "publisher": "Mehr News Agency",
+   "url": "https://en.mehrnews.com/news/250098/Eight-Pakistani-soldiers-killed-in-attack-on-their-convoy",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 8,
+   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-b67d",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-257e22ae8f",
+   "title": "Samar Bilour mourns martyrdom of cops in Shangla attack",
+   "publisher": "Associated Press of Pakistan",
+   "url": "https://www.app.com.pk/domestic/samar-bilour-mourns-martyrdom-of-cops-in-shangla-attack/",
+   "via_google": false,
+   "published": "2026-12-13T17:34:31Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Leaders pay tributes to security personnel killed in 2001 Parliament terror attack",
+   "publisher": "The Hawk",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTGs3Q3IwS1VoajNjU3VLc3ptWXZrTFYwWnV1b0s5UUVjY2VuV01KUFBHU2dwUVNiOHByV3JBQXpNZlJLNjlSaWdic043eW9lWUItc0FuNVBJMTFsX0ZRREpKZDlRTEpSY0hUN3o5aHZMT3NwR2hWQ0xqZ2o1cHQxSEdwRUFTbHU2SHROeHgxcGoxS1ZSSjZhbDJhd2t5VU83T0ZnMDdpcDFEUHA4cHhKaGh6LTQtdzA?oc=5",
+   "published": "2026-12-13T06:31:32Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 Karachi cops arrested, 3 questioned over junk dealer's killing, allegedly for refusing to pay extortion",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jYTIyUUc5eWE2QlA3TldFSnpTa2dCajhWazh5SU9fTDM3Y0d4aURkZlRnRzJXYklhZ2tVV1ZZbC1SWEExU1FqcQ?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Six killed in Indonesian military helicopter crash",
+   "publisher": "Sharjah24",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZ25CX0lzQWZlXzMzczNmMGZaSUFBeWZXbjRsTXJOT3dCR0VKZGZYVGxJZ0VKV2xzc3hNdEFDd1ZjNUk1a0lvTTRMMUFjMkhnOW5qQldkMEYxRkE?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 17 terrorists, including five key commanders, in Tank and Waziristan",
+   "publisher": "Pakistan Connect",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iTjNFRWFqZXNrNFM3d0RESGZlb0g3cTlqUGdsMGh5UWlRYnYzWThSdkZCUXBmRDdLUk1PT0paUEliS09mQWN6OTlKbVBxdkhLZ01HbDhUbzdEX3FtWWVYSnphZmNOc0FVTWd4M01zS2FuTExQ?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Six soldiers killed in drone attack in Colombia",
+   "publisher": "Envanter Medya",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmMl9wdDRoc2U0TndWUkp1S3AwV01hLS1mNThaZ0kzZ0h1cFl2cFB4cmlfdEEtZDZmakZmazNfYTRHeDdSR081WWhNRHNsa2Z2bXJMa3FXWXZOR3psTThRYTI3VXdQQ0Zjd3VlY2xfNUR6YjZyNFJwV1dfd00?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Nigerian troops free 98 kidnapped people in north-west, kill commander Abba Salma",
+   "publisher": "3News",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUnVFcDZ2a2UwVmdiVFAwZnp2Ym9LZ2J4bjRNdUpUOE9GWWZlYzU3OHctVVE5MGRHejI2allDOUlUN3dCUFZZb2YwTFJwUEVOTFNMNThRMDUwSFI4Mk1hZXh6UHlSb09vaDRQMndFcUxzdE1nc1NKQ3ExQ2ZqbVdSSA?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Six soldiers killed in drone attack in Colombia amid wave of violence",
+   "publisher": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY2xsVWtmQVZ3WTVEMUVqeG1JZnB3UXVkdjE3dnE1SnFJdlRYMWtzNjBGSGZ2UGkxY2xEMUFzRV9BZFVJc1kxY2oxenRjeFozNTNkTkJiWW9KbUlhdHNNNWRvd3FYeFI3T1VKZ3pGa0NFTHF5dXBFcldLQzlnY05IbXFJUWg5TF9LdXB4U3kycEU4Ukk?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces eliminate six terrorists in KP, key commander among dead",
+   "publisher": "ARY News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS1NlRWt2T3JhVmNlRHJTQ3hUV2lwREdBd2xKbXhPM3lJSXl2Tk5LSElpSE1BMm9hc3Z1RnpNM2ZrQTNUaE94RXFsaXZ5U1dTeTM4ZVJiZEFsd0ZfTFQxMzZSM3Z0YllHYTBVNVdrcUwzVldXUGR0a1pOaVVoelBFcVFFS0xFUW1QcjR1eHQ2R1RSTWQt?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Wanted criminal shot in leg after opening fire at Rewari police, bullet hits cop's bulletproof jacket dur",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNLXpzRF9pWDR3Q0RVaDB4cGdfWkxrWGRIYjUwZHJ4X1RSZDQ1bnFuT3RZUXotU1g0THZFdFpsVDRxSnE5WW5rOUhFT1FPRW0zRzVMTjY1OU54RkhEcEdiYzl2Q0Q0ZUlGNU5rZ0hLeF9GbER5bXR5STJiS2lMdlJQWlMyZS1JalpDYTk0Wl9tbkZKVTRDVjdMNXotOVJWX2o5MXhRcThTcGJyVF9tV1c3My0xQUpVSFM4dDdIRUhNUUpwUHlyMjFVVzJSZnRhWXotNnprV3RGdENPclhxb2k4QWVOZ1NxaEFtQlpyY2cyRGt6cnlrZzk1RmdyeEN5SWhTcVVvNlNtNzNaOUV0Y1NMVU9xVG10ZUxIaEw40gGgAkFVX3lxTFBhczlQYWRqS1QzSTIwZ2Z2T19kRlhTQTlDdzU1am8zS1RpVGxQdnd3T00tWF9XcEdfZHpDdmJkNjR5TGN2VlhBdlAyRTltaUJnY3NKcGtFREpSUEhZanBUNlFqSm94NHlybldtRUhnZ0ZHV1pBc3hscjlNay1VU3JFSE9Rc2U5b09CTWlJaERnSmxZX2NaYUc3QnhxQmJGNGV4STVWWWpVRzJUbTFzZUROell4TW16WUI2LU5NMW8waW5vUFlTaEw3d2ViamNYQWhPVkVsTzVOUElnSGJRR2s3WjFoakxYaEljdWFzUlZpaFVFNHVUWFI0NGRwVUd3ZTlId2UyNy1YUmtuQW1TTGtIMmlJaVpFVUVDUS1IUENycg?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boy Killed in Lahore Shooting While Friends Record TikTok Video, Police Say",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmtCQW9xZVp6eHJTV3NSUWsxNXpqRWo2Um9XcFJrSVY4U2FxM3M3V3dpaDhfWkFKeWNBUlRnMWJqaHpmb1hfUDcwc3ZoSVd4WW9ubVk4Q2NpcjZZRjhuNURZTnNnaTlDV2xneGtUT204aFZINjVZRTU0ZlZ4SXExNjNJRWF0Ym9KRW5KZ1hvRV9vOExDQi1pMTYxcWs?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Six soldiers killed in attack with explosive-laden drones in Colombia: army",
+   "publisher": "24NewsHD",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXpUTmdoVXN3ejg5Y1NMSWEzZFcxbFdKUE1GaTdFbFpNWjdub3RlZWl6OVo0LVZ3QS04WEpPbDMyNy1fbGI2c0tmNHg0TDNwSlVMcXdiekgweXFBWVNEYzhsSE8tWnJoLXE0V3FjWFUxVGhhRjBqV1ZLVnloVlJkYWRYOXY0TDctMHdnWS1PRHNUUHhyWEg1OWZYbkQ4RnVX?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Karachi scrap dealer shot dead as police face extortion allegations",
+   "publisher": "Minute Mirror",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWtvQk9ZbzUwdE9XREl1X2dEcS1BLVJOdFM5d2tHdEU0SHFiQ1dRZmtpd0NJUXlrT0JRQThaRmp4TkRGd2t0MlJjMFV5UjFybC1sLV9GNU1CaFBzWGg0VnJjTmZqSzZ1dDF5MnFFTzJVSGRlSFpwZDBhUkNWNVYxRXJZaHpqS3RrNXVwdVNGYy1nNUtfeEtTdEtjcjdkcTdERHlfWkhn?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "6 soldiers killed in military helicopter crash in Indonesia",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORGcxWG0tbGxKSExFSENfdnRCT3BSa3QzaUZGclVzRmdlZklWRDlnWVF4RldPWFlIR0JvZ2xVX09TX1NPMjNDblNxYWFLRXdIN3dLVGFGZlpKWTUwVFdhUF9BU3cxOEJqSVlqOXEwVThrZmo0QVNNSURRb254T1ZyajlrUHZVZk1vSGl4bFdVdVZEZ0lBN18yNmRNQjlNVnZ1bVRsSWF3?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two policemen arrested over scrap dealer’s killing in Karach",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSlhJcldrQ1NNMFZib2FQVTV5UjQ2MDMxOGlTaHRJRXdRSHZWS1ZpRGk3UkxuLWM4VlJSOHBJOVpnTTFVX3V0aFBDcTVlM3JObEZWTWFrR0JDU3JCNHl4WDF5blpZenRhOEd2anNJYloyZFJzLUVPY3phRG9tc1Zra0xqTHBidzhSd1prMzg0X3liTngtblVtRnhXQ1ZraWVhaGRfN2FFNA?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Militants force passengers off bus, kill nine in Pakistan's Balochistan",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaEN3VjRDWEpxc3pWUHV5UUppZzdkQ3hpUnhkUWh5bHY0U0Y1cFFzSWh5aWg4RVM2bFpVa09xaFpvcFBZNTB4WHQwNnJuejBvQnZOMF9idTBnYkJmWGdGMjl3OHRPaHFnc2xoemUwSGlmWWpOSzZpTjFnVnpXNDFxRnBMVU9mb1UwVWdjM2lCdEJGUG5vWlNLTGtOaV9zQjVQVHlmT005ODk2QXgzZWRfa3ktSmNUeEcyWGfSAb8BQVVfeXFMT0F3aUNncjBWaUFacF9fN1BYMHBkRGNCWHNsWHJ6NmR1MmYyWmdPWUVnYmxtdERLRVQ2S3RpX09VNWZ2dkNlNmtlaTU2YzBNTi1LQUwzTGh0YkwxcjAxc1g4Q0RDOXBnb3VYaUx3cHIyWDN1MURLemxtUUlvR1Bpai1TNW1XX01UY1RoRzA5QkZmVEdMM05lc25EamJsRTljNTZnZ3hjRjMwSnpBQ0wxUms3bVNYRUVxZl9QSlJtS3M?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two policemen arrested after junk dealer killed in alleged extortion shooting in Karachi",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVV9vWHRXdExrX3hIYkdWRzh1Sy1jd2NUZi1BSTdBT2NCVnVrMzZzT0JBZF93Z3hEZmw2YmNVMGMtekZ4YmRkVlEwQWpxeXluXzFZU1hRZldOcHJYWlZhN0VWMWJUQVV4TENjZE9MNnRrSjhqMk41aHp3NDZCYXhQUWd6MVpQUWVDcFV0anhPUklwYzZ4UzlHRUlIdUowVXJYN3RITVktSFcwRWhDRTJEU24tVXlYampVYWNYelh5SFo1SjU4bU9KdU1PeWs?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Attacks on Police During Polio Campaign Leave 3 Personnel Martyred in Two Days",
+   "publisher": "Tribal News Network",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaXlObEg5bFhDYklIWEFJaXVkdkwydVpWdkJ5VU0tOGZOMlB5SWptMnFVTnlFd2dsTWlYUk9jbEs3Y25xNDlScHZMbllXMHozSWpOZXdtVmdHMG5jRlZvQ3BEcDVWUHFxa0RtR2tldWRzX2dFVk1oZTU3b1F5SlpVVFE3TUYwczI1MkxnYmZYc2JnRjRaTGRCVTRsbVU0YU9WcDVj?oc=5",
+   "published": "2026-12-13T13:26:32Z",
+   "why": "The story does not appear to be about Pakistan."
+  }
+ ]
+}

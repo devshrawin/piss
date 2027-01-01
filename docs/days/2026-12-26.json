@@ -1,0 +1,407 @@
+{
+ "date": "2026-12-26",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261226-ebf0"
+ ],
+ "articles": [
+  {
+   "id": "r-5120be716f",
+   "title": "BLA claims responsibility for 19 attacks across Balochistan, says 35 Pakistani personnel killed",
+   "publisher": "Social News XYZ",
+   "url": "https://www.socialnews.xyz/2026/12/25/bla-claims-responsibility-for-19-attacks-across-balochistan-says-35-pakistani-personnel-killed/",
+   "via_google": false,
+   "published": "2026-12-26T04:24:02Z",
+   "kind": "claim",
+   "toll": 35,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-daa034172f",
+   "title": "35 Pakistani Personnel Killed in 19 Coordinated BLA Attacks",
+   "publisher": "The Avenue Mail",
+   "url": "https://avenuemail.in/35-pakistani-personnel-killed-in-19-coordinated-bla-attacks/",
+   "via_google": false,
+   "published": "2026-12-26T05:22:21Z",
+   "kind": "claim",
+   "toll": 35,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-39b3b43575",
+   "title": "BLA claims responsibility for 19 attacks across Balochistan, says 35 Pakistani personnel killed",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/news/international/bla-claims-responsibility-for-19-attacks-across-balochistan-says-35-pakistani-personnel-killed-1155976",
+   "via_google": false,
+   "published": "2026-12-26T05:38:03Z",
+   "kind": "claim",
+   "toll": 35,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-70efb0f0a4",
+   "title": "Militant drone attack kills cop, injures two laborers in northwest Pakistan— police",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/militant-drone-attack-kills-cop-injures-two-laborers-in-northwest-pakistan-police-3011102",
+   "via_google": false,
+   "published": "2026-12-26T08:49:41Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 26 Dec 2026 in Orakzai; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261226-ebf0",
+     "date": "2026-12-26"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-3c7a73cb76",
+   "title": "BLA claims responsibility for 19 attacks across Balochistan, says 35 Pakistani personnel killed",
+   "publisher": "BizzBuzz",
+   "url": "https://www.bizzbuzz.news/international/bla-claims-responsibility-for-19-attacks-across-balochistan-says-35-pakistani-personnel-killed-1422368",
+   "via_google": false,
+   "published": "2026-12-26T09:09:26Z",
+   "kind": "claim",
+   "toll": 35,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-eda5c75773",
+   "title": "Police constable woman killed in separate attacks in northwest Pakistan",
+   "publisher": "The Week",
+   "url": "https://www.theweek.in/wire-updates/international/2026/12/26/police-constable-woman-killed-in-separate-attacks-in-northwest-pakistan.html",
+   "via_google": false,
+   "published": "2026-12-26T10:45:09Z",
+   "kind": "rollup",
+   "toll": 1,
+   "why": "Held for review, not counted: combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-81bada94ae",
+   "title": "Police constable, woman killed in separate attacks in northwest Pakistan",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/news/international/police-constable-woman-killed-in-separate-attacks-in-northwest-pakistan-1156076",
+   "via_google": false,
+   "published": "2026-12-26T10:49:38Z",
+   "kind": "rollup",
+   "toll": 1,
+   "why": "Held for review, not counted: combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-14d9c1c5ab",
+   "title": "BLA claims responsibility for 19 attacks across Balochistan, says 35 Pakistani personnel killed",
+   "publisher": "Tripura Chronicle",
+   "url": "https://tripurachronicle.in/world-news/bla-claims-responsibility-for-19-attacks-across-balochistan-says-35-pakistani-personnel-killed/",
+   "via_google": false,
+   "published": "2026-12-26T12:18:06Z",
+   "kind": "claim",
+   "toll": 35,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-748701fbc0",
+   "title": "BLA claims responsibility for 19 attacks across Balochistan, says 35 Pakistani personnel killed",
+   "publisher": "Cityairnews",
+   "url": "https://www.cityairnews.com/content/bla-claims-responsibility-for-19-attacks-across-balochistan-says-35-pakistani-personnel-killed",
+   "via_google": false,
+   "published": "2026-12-26T16:04:42Z",
+   "kind": "claim",
+   "toll": 35,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ddfbed0e76",
+   "title": "Orakzai Police Official Martyred After Succumbing to Injuries in Drone Attack",
+   "publisher": "Tribal News Network",
+   "url": "https://tnnenglish.com/orakzai-police-official-martyred-after-succumbing-to-injuries-in-drone-attack",
+   "via_google": false,
+   "published": "2026-12-26T18:19:18Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 26 Dec 2026 in Orakzai; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261226-ebf0",
+     "date": "2026-12-26"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Israeli military confirms to family: 18-year-old soldier was abducted alive on October 7, killed two days later in Israeli strike",
+   "publisher": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0VnbXpMVElsVjdyS2w2UEgwREl3MkJ5U1gyMGZkN1VKdTlrWU81ZGZNcms1UXdKZUF6cm5NVDBjdjhDcWlSTzRybmU2TFh0QkpFaHJ5aG0wSzhnejE4ajhFdjM0R2xvSlo4N0VZNkxNM2E2Q1VLdnNNUnBCOENMeXl0S2N3U2FUS2NUZ0ZLd1h1ZHR3NF9TQ3dzR0tKS2pTbDRaeQ?oc=5",
+   "published": "2026-12-25T22:50:16Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Chad-Boko Haram clash: Heavy casualties of soldiers, including five Senior officers, reportedly killed as Colonel abducted in Lake Chad attack",
+   "publisher": "ZAgazola",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNQlR1V3d5WEhoaVd2LXNxUzJFRkpfMjRUU0JYaUp6NkdXano4S0Z3UVd3b2phS093S3dKa3k3NzJFNkhkUzJHNVJhb295SkJ0ZHJpWGpmUmxqLUw0Z3dwZi1hOUJWOFVOb3VjcGJmWl9aQTgxdi1NVHU4N1FGS051N212b3dDU1RPc2FqbzlRdUNDZTZzdkJJeVlMQ1RodW9falhxR0ZpOFBrdHBGNTFyRFN5T09aNFJPMmZOQ3NqV2pqSHZzb0NZcVFrMC1yR0hXQmtGWkFYZzltaUR4WDJ3dkhEUFlHaDdxT195OHpieTRuNEx2LUFVQ184WjZPN3ZwZ2hWTXItcEEwTGY0MjVRbkF3?oc=5",
+   "published": "2026-12-25T23:12:34Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Accused in fatal WB van crash shot dead by cops | Hindustan Times Noida - newspaper",
+   "publisher": "Magzter",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMW02VzI0M203cEZXVXlRQnVRZlVTN0E1Q3RnNVBHeWotQlhJcWZIZUplN01UZDl6SjZ2T1hwZGNFNG1ZRWgxR2J0MWtpMks4c0Z6Nmpma3dqeDVfX1c4TDViVk81eEJYbXJtZm0zRDNOSU5QcThFTnBpdjFSTGFITU5aRHVIY1BjdzlIVDZwWUh2ZlNoYmJaeGRVVktDcVIyQjB2U29KZGlGQmx2YXdxeQ?oc=5",
+   "published": "2026-12-26T02:33:30Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boko Haram attack on military patrol in Chad kills 56 soldiers",
+   "publisher": "www.daily-sun.com",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16NXBTRFZsWWRwbUpEVG1BdjZVVE53bWd0SFhBQTdYaE1CdmlkZkxvVnVfdVZtM0lfZ3lMSEp6TXY4XzZoMy1VUDFCYzU0Tkk?oc=5",
+   "published": "2026-12-26T06:20:01Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boko Haram attack on military patrol in Chad kills 56 soldiers: army",
+   "publisher": "NST Online",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0cxakNhejQ2Ti0wd3pYS010cU0tcWFNT28ybUNYUUQ0MzdFN3F2a0RDU1hWVHJncVpoRWRudFFTVDhlYzN4Q1JsX3dyWXFNbU1ZVm1nUGhqYkNmel96bVBidjlDbFZWRXp0TDh1bVRVN050TUM2T3d1VjdpVFhxbFl6cGNHUGNoYy1KQkctWGNIUm0yU0ZUMldaS0QxdFFSQ0kydWlQLU04LTBYTHlrU1pn0gG3AUFVX3lxTE43cHpBRmJPTGhQdEtZYmpJd2MzYWZheGNkNnN0Q0tsaGZpWkJ0czF2Qy1aUjVqNnhRVWpLZllmZ2poRjRaaDN4SGx3NnZCc2xJYnhIUTdwcHk2clNOUkc0V1RzemU5cklweHNmX0tkU05mNTdkUmtiZ3RRTlhKNllPY3N4Sng2MzA4cjRvNWQ5TU9iWkJoQmRJaGpoVUQ1ZjcyYlZ1Yl81V25rNE9vTzZ5Q1FxYVEwNA?oc=5",
+   "published": "2026-12-26T06:26:38Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Chad confirms 56 soldiers killed, 145 injured as military claims over 200 Boko Haram fighters eliminated",
+   "publisher": "ZAgazola",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYkxybzk2ZDQzWkQ4Q3h3ZGZXRDZKWURoZy11aVA4WkZkVFdRV1dHb3JwTUFXdmZ2cVFISTFNMFR5NUJsdHhReFE4WW5vLUJ4TWlYall6WWRSc3g1RFczUTFzall2bWJVUmJKODE2LXNoUjFkcXZKVHp0MVEwSFdiZWkyUFRWWVphdjZwRFJSQVhpeWxaU3RnVDJpTXE2cVF2VUZzb05Gd2FOekhqWkVHbU85T1N4SS1NXzhkNWxLbjE4SjJvd0MydmJ3ZEJVWmMydHY5czlWdTBFUEplOGQ0LS1n?oc=5",
+   "published": "2026-12-26T06:43:45Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boko Haram attack kills 56 Chadian soldiers, injures 145: Army",
+   "publisher": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObzZxNXJNNG5ETmtYaEF4bGlIV3Z2MjFFODFKLUNYVzBVbDgyMzMzRGFjTWo3TWszT004TXp2b3VJWlRPRVh6RWhWZ0EyTXNWSXpEdkNUdjRMWXZhVjNQVXhrbFRJTEk1R1pQRUczY1NQamhQXzIxRnJ3WnlUQkp2UXBldkxHQjViczFkelFBTkZlS2NzbXVna2lON3ctODBoblJhVWNNUUdBVERpZ29zcTZoM1NiaGlhSmFqaVk1bndpTU01ZGNEOWJUS1BWXzJlMThKbWh1Qms2dWtp0gHiAUFVX3lxTE5ycC1PQ0VEaFFtUWFGRTZjM1B3MXo0RWhyZGY4MHVHTTZYT1RfVTZnWlBuZXZEQVhsTnhxa1pyelBoSmRkUVYxeEM2WHF2M2Y3cFdfLXFxUXhPUWhlTDJyeEQtNm9JV3ZiSkljQ09FQ0dtY05RaWFRUGl6Wmc4Z0VGZF9TZjE1NUh3Tl93em1RWWRFOFJGaE44cm9aVzl0bTQ5TjQxdWp0bEEwMExlZTVrNHh2NnE4UmZ3Wnc3bWc4TUkxNXpGRUJITGRncWN0bmRnOGctRGhrdEFWLVNJd0ROdlE?oc=5",
+   "published": "2026-12-26T06:46:45Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boko Haram attack kills 56 Chad soldiers, injures 145",
+   "publisher": "The Canberra Times",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVWhiQk9rcnZyMXdfTW52eURGd1hLNHdDZUQyRHZNdFVXUV85cHVBVkZDanpMVEdpZnBGRElZUlQyZ0EtT3hscFBfaFhGM3RpVnFkUkRCQ0hHODNIWUEwWFpJZXpGekR4dXR2N280Y0tnaUVlVno5NHBQOW1INGFNdzhwWGdhb25IcGdGRnlMNlgxdVQ2eDhEVDhXRkQ0YUNNcUE?oc=5",
+   "published": "2026-12-26T07:11:35Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+   "publisher": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcndpOVdubGcza1BUUEE5TE10WWNwOUZqUEdocFFZT1V1dXJXczlDMHBrMWZ0dWp4aHBha2x3ZjBQQnlsa3lSZzlxVlhaajN6VEptNUt0WjljVGFiMWFabTV2NGdBQWMtbFMxcGo4RTAtQ3RIT0NlQ3hOMV9wdGRwNmxuSDd1eFMwT20xc0dBYldtODZmYm1xNVdhZTRiUQ?oc=5",
+   "published": "2026-12-26T07:15:13Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boko Haram attack on military patrol in Chad kills 56 soldiers: army",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZkNaMW5MNC03Mk9lWTJPQXlhS2RQcWtSVENpQ2Z2MjZHTXNoWTVCUldNS1JCMEVhQTBjejdZUk9iakpQSEd6Q18zNHBsRWxjbGVVSlY3Zk9BYTkwc0ZCV0ZiTXhCcXloSDdETnRicUhMaGhuVjdRX0hMOW80Y3MzSEhEUWRiaE5ZRkotc0FkYWl0azBEV0RVV1lXM2ZOanpvVlhsZ3Vjc2g?oc=5",
+   "published": "2026-12-26T07:24:28Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boko Haram attack kills 56 Chadian soldiers",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYVcza1hCNE1SSE5tRkhGTDZNdDl0YllqQlN5NlEzajZRWHVlblNwUXpTNjBqMFNPaldsdWdXN0NfQndkamFrc3U5Ulp4TENjSXhzY1U1QmtxamxKencteGEyekhSS0dDY2JwVnpaWDUtRllkbDFYcFdJOXYzNEp0ckxUTmd5cTBCaXFjLUdyT1ZGYkpEVGc?oc=5",
+   "published": "2026-12-26T07:45:04Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Chad Says Boko Haram Attack Killed 56 Soldiers, Wounded 145",
+   "publisher": "Khaama Press",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCRDRDandGX1VsMFBPbXUyWTNUQ1ZDYWlHcGY4QVpOTVd1TXFta2NhbGI4M0w0YlVVbmpQc1duUjZWV29iSXZtUnNOcG1kWnpJalJYbmVfMjBOR3A0VDNpR3RtcXRwbTBHczlHYXhXbHozYzg?oc=5",
+   "published": "2026-12-26T08:13:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan police kill two terrorists in Khyber Pakhtunkhwa operation",
+   "publisher": "Latest news from Azerbaijan",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb3dTUG92TzBWQ3k2X3BMdmRWRUg4VS13ek9VLVNDNG5DUmctblZKOGlEOF80ZkFxOEdvb3F2a1FITF9FOENwYldzcGZod3hGVXJmSU9kUUVSaDJQZHlfT09UVWpBR2xPT1ctUURKZGtkTE5pQ0RKNFNTN3BCMENTZnN2eDdZRUFGUTd6WlJHUWEyQQ?oc=5",
+   "published": "2026-12-26T08:22:23Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+   "publisher": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeVVKbTU0dV9TdEVUR3JKY215ZFFVdlk5c3hmOU1iSHRFS1EwNi1sTUtiT1o2ZXZ2YmNva2YtOFM3NDBWYzlXbDQ0ZGM2aTZ1THA3RWdIVnJlWnVFSmstWm40dTN4Z0k1aEVZOWJOUmp5ZWhGejlIZi00WU50SHIyLThOVVotR2ZBci0xWGpuOC1OQU9DLWgxVVJJSXVacVhHdlQyaThlZXBGWFRmUUluOC1XZUZnRkMyd0tvMzgybW1vY1JFaUdHLWMzRnlPcDNhY09mV3U5cDRvNDJYOHpjbFpxQXhPbklf?oc=5",
+   "published": "2026-12-26T08:52:57Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Chad Army Says 56 Soldiers Killed, 145 Wounded In Boko Haram Attack In Lake Chad Region",
+   "publisher": "Times Now",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbjRhemxBX0pabFN0bU9qald0RDhBeW45XzVkNGdwRmpVNmd2YWFFYmRIU1c1S0gxNU1qdzNGQV9DRDQ1XzNMd2lBMGRTMURGY2E3RXRzTWZtaXlnLUxoM2xUR3g4aTBjelFqamt0NXMxRTc0VFJJWWp1Ql9XbXFLblo0RWthdVVNc2UyMmY5ZWN0OVpQaDZWNDZYbmpLUU9rRUd1bWJ5R0dseExPUUVwR1hyNHBQQzRXakx6Tlc3clJUSmtkRjVtUzlRbHdzR3YyNVJDOHZn0gHbAUFVX3lxTE85UlRaNkdkUjdabGEyek5XaUlMS0F5ZnJwOWZ4SzJFQk90NmI4MktSY3Q4MHdya2kwcC00UE4wSHZLRHl5QTQtdGFzR3Q3Qm1DQjF1S2VfOGkwdzcyRjI1ZUczNWRJZ2oxUkdVdFBUQTNEQjZIVTBEdlZZeTVGblNGR25jaWFxNFRVT0xnM3FLalltT2RxZ24yUzhWLWhSNnBoczRrMUlIVHp1TXFkNkhIRzdpMnQ3Unc3MXUzTEtDUGNuTF9kQl9GUXlsLWl3SlBicHdsVTNRRXNJaw?oc=5",
+   "published": "2026-12-26T08:54:18Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Accused in fatal WB van crash shot dead by cops | Hindustan Times Gurugram - newspaper",
+   "publisher": "Magzter",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2NUX2lFWHZpNnRLNGJOeU0zYmE3YjEtUjFlcUsxdEFEWWEwdzhmOU9Pc3JZRGQtMlBKdjNHUGRYYWNBRHZVdHdjSHVzclNvRUFQV3dNS0x6a0lIWUhoRUlIS0lCMC1jbFlZdFVjQnNkbUVZUlBuU2VvUXNqVDJHcnIwYlJpWjV6czg2VGhEV1FEMFJ5TDZDTDR6YzZpSkFWaTItMUF5ejQ3T05vUnRMSExoM20?oc=5",
+   "published": "2026-12-26T09:00:33Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+   "publisher": "The Bakersfield Californian",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMVl1aU5WclhrMkU5NlpvS0VjSld4cE5IYXdzOW9iUEFvMWJoVUZzUU5wbkZHVVJlbW0tNElDcEVlNFBYUU82WGlNbzRqcHNvLTl4eE1lN1FFNzlWc2ptQnQ3Tnk3bm1xLTNZUzR6cHdGS2ZNS1dEclN2RnZKRnpzbE0zR1FUZ28wSHlpdnJ4WXVDUTlqRFRCVU82dEQybm0wb294Z3BnVldBTjE4cmI3c0Z6MnhlMGQxa2JhMHNxeVowWnBUa0l1R1hXTmRENnQzSDhXRFZuYnNPSlR0TXduOGFjUlFJcHdJM3BST1FRV3FBTnNsbDBEQzdaT3dEeHhzUnpOSjVR?oc=5",
+   "published": "2026-12-26T09:03:59Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "56 Chad soldiers, over 200 Boko Haram fighters killed in clash",
+   "publisher": "Jagonews24",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42N2h4Zk1Qb242VnZnbVFZTDlFZ2RpdFljSXkybXVKX2pVVnJ0VjVlaXRJUEhlMWhTQldSSEpYVGlXRlJXSjVVZHJIV2hGeUd1cm9YcmlFZ1dKTVpVR24weW1hM3FNUQ?oc=5",
+   "published": "2026-12-26T09:06:22Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police constable killed, another injured in truck collision in Tangail",
+   "publisher": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1g5d0FpMmg2V1FDV2sydEZKS21rR0ZDWlh6MFM2UmJKWHd4WkVYOHZVWTdRSGZ6YXd1bmdyUzZ2TVlKcFpDeXhuaU80ZE1vVGpnUUM5Rmg1ODJUS09zUXdWdDdNaDdoRnFRSXlReEF6MXdHZVZ6WWROQ3RjSVhnU1VaandLSDd5alppdkVXTHUzSzl4ZGpWME5Ma0tjV05raFVicGFNektIRzR0Yk82RkgxUmE?oc=5",
+   "published": "2026-12-26T09:08:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Chad says 56 soldiers killed in Boko Haram attack",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5",
+   "published": "2026-12-26T09:30:18Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boko Haram Kills 56 Chadian soldiers near Niger border in deadly attack as Jihadist violence escalates in the region",
+   "publisher": "The Pamphlet",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNelVhc1RSR3RmdFA4NFhKWWEtNkZTSUl0Yk5rNENlczVvYmRHaHljTWhKb3g1NTdZNzAtemJSTjBoRFk5QUJEUWZQakJ0LVJsR0VTUS1uX25malVqUll0Y3hpM0ZSRW8yQ0Y1WW1qZ3ZEQXFDSWk5Sl9HUnp0NF9Pejh0bXhpTzRwQjFMa1JEaWdSVnBBckNDT2VscTNfdWFWbHZlcnVpTzZJb25leV9WSE0zV0owald2cFRqcW1KdXJsaDI3M1FzTk5NN3J2bEVDQ2JVOFQ2RQ?oc=5",
+   "published": "2026-12-26T09:33:29Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "A Boko Haram raid kills 56 Chadian soldiers",
+   "publisher": "seMissourian",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX2l1RGN6aEY5ZVZQZVhDVkd4WW9LWlRVRXJoTmtQNzJnNWowWGQ0b3NOdzhRTm9DTS1HTzV2UVVHNVRtVVNUeUw0SEU1NGtPc1QtSWpiQlBEbzRxcV9MMG13eHFpOUFtOWhyVWZQSGJaZmhBTmJJR2wwWVlBdnBoNk40aHktYlVYQWVGUHROWWR0dTN2S3hIWEZmR3hYWmVwN3hpVW0teWlQaHoteklwdDdBWGNuSUhoa3l6Qm9XYTlNRXF2dF9YRw?oc=5",
+   "published": "2026-12-26T09:50:27Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+   "publisher": "DW",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVBoRmhINmlGSVlla1N0UzNJcEJKYnFtX3BmN0dpU0liUzlCcFhCeDdscXhocWhheC1BWDhoMmtLeHpYc21PZk83VUlCaWRNQXRCT2lGNGJYZnF0NGU4QmFrb19HMjA4Vnp1TWdfRFBfVXlWeldqUmJvTEZfNzNNZFpCLThkS2lKTGRxMGJWUdIBjwFBVV95cUxPcHNzM2hqTlpkWGNHY0dxVnhQWGgxcGE5UWNFS1Z5cUJJQ1NwX0xlbnpBNzZjdXF1a3QteDhINkl4Z3ppZkl2VW1wQ3p6QW50cWliMFY2SjZidkh6VmloX3dfdUM4TWxlYW13U3V1ZmZvZXh6UEt1d3M0ZGEyb3dQcE5TSXdjdnhYUVlxT3gwRQ?oc=5",
+   "published": "2026-12-26T09:56:18Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "What happened in Chad? Boko Haram attack kills 56 soldiers near the Niger border",
+   "publisher": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWklYcXRnNkk5MkdLZGVvdlJNbWlRTU5FdEpuMnEwbGJLb0hSbW1lZWRBU1YzM1F2TWMtWExudkdReFVwb0U2UWVWbDZXMHZFVjFOZWNvSm5HbEtyaVFUdl9LQTJWQjdQUHFYelBTcE4tM25leDVTcUJoQ0xHdVZpNGs2cm9IYVA4TG92Yl9vQmQzcEt0VjlMSXRWcEZMWC1XRGlSZ2kyN1pKaEljRG9SZVEteDR4OXowem9V?oc=5",
+   "published": "2026-12-26T11:23:46Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boko Haram attacks kills 56 Chad soldiers, 200 militia members",
+   "publisher": "Inquirer.net",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnRvNF9JcWxSTDRDMHlQVjhPZHMtUEdKSzNHNTZFcF9FYV80bmdEbkNrd0piVkZtYktGQ19LZDh0dkdKenJNUkN1ZS1EWlZ5U3dmc1d1LWw5dnhmRHQzWlJxUTBCUmtOaDBDYmowdGVsVThHdFNMUll6bW1qTUM0SEhVeExCbHA4OE9kMm11SS1lQWZrS0h0WU5jSm41TzN1X1dNetIBqgFBVV95cUxPak1KallDU1pybTBqa2QwSnZ5X00tWWtNT0lyR3hGaDFSazA4MEVkNFpRSWRFQmNNb25jUzlsMGcxZ3RuUnE3MW14bFdIMXZlZl8zdndVT0pyY3BvQ3JuRTJoYlB0VnlIdkMtM3RkSjdWSWxfWmJOR1hac0FVeFc5VV81cWlYcDZsTHdpby1iSVdOVmFpYi1jcE1EZGZXZDVkSXFwVkd4bW05dw?oc=5",
+   "published": "2026-12-26T12:03:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Four Border Guard Bangladesh personnel injured, Awami League supporter shot as Bhanga shutdown sparks clashes and highway blockades",
+   "publisher": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNUm1aOTFXYk9WRE9GcTE3aUJ2OHVfMUM1UkZsMk1teXk2cUhTWGt0YTJrRnNMMnhzYXJjZkxJN1VjM2c2ODlEQTZENEIzeV84WDlOMWpKMk9SLTRVbEdqLWZrUm5NS2YzbXZRSmlsSnpWMUZ1Q0hpZ1hxMm9KOW1wWDIzSG5hOXhyNHNNWjhDQ0w3NEtWb3BBa0VCN3ZQUnNjcGprbU5uZTFMN0p1ZHNZWEZNQXppNzRsM1RVRnd4QVNtQ0VRdUx1TmQwczRndFNUT3hZcDB2MjJRaHlELThPTkhNQTRnY2F3bmhjVjVxY0tkWU91NVZKSlp6c3Mxdjh2dG5hUUpiWUd5OENZWUVaVlZB?oc=5",
+   "published": "2026-12-26T12:25:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Chad: 56 Soldiers Killed, 145 Injured in Boko Haram Attack; 200 Militants Killed in Counteroffensive",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQanUzZU5HT0htWVBCalZOT0lpWDJjaDl5RlYtMTNsYk5temZEc3loVE0tY0lxT0lUUmg0UUdWQWh1OGZFNTljMVdySXdLNzRMNy04cFFlT29rSElneGJZMTR3RkltV1hiLVEzdVhzYzRYUUVqcklIOTNUaXkxejZycWk1SGFWcmRyUEJmUDNZbw?oc=5",
+   "published": "2026-12-26T12:45:51Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "56 Chadian soldiers killed in Boko Haram attack",
+   "publisher": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN1ZpcC0zNnlVbzVOdkEyRmlLS3FqZ0JpcEphNWxCQ25hak44OWYyNTdZQWRmV3d5R1R5SnFpQk9oRTVJWWtkMXJsYWlYWlR4QUZkN3djcFRUdzRyLU5lTHdtOFduaVNCRVBEbG9DS3FNMkZPZ2hRRkpCRVFqbFIxRmtKSXFIVlNOVjRrTTR1QVk3UEVKVnAzX9IBqwFBVV95cUxPaFgwa3ZCYWlBakdQRnUzM1liQlIyQ2NaaTRUT3JYTFMzQXBmd1o2dUdCcWs2SE4tMTdkMkVVcndEd1Z4REIxN3NLWGF3YTZHcTZZMGI1aWwyeTFBYVBkdFJlajV4YVpuMm5uSmpGdy1kSzBsOGZoZ0RTT3RBR1U1Yk04ODVtZ3V1OWdiR0JwcVNXRzlqWkw4SWRtVkJuWnlsWEZRUHp4c3Q1WVk?oc=5",
+   "published": "2026-12-26T12:46:21Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+   "publisher": "AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rWHhQZ1BEenNOX0JUdmlPRlNfanRRa2g1ZU9xdjRycjdhWk42N0JHTG96Y3A0SXZFN3VaLUpvNWlQSkM0eXdBSjNMNTB0c1EyNkNwRWFOazhKZ0U3QmJfR2F6c2U3eHNVN2szSEFmclUtSS15N1Ewcmw1QQ?oc=5",
+   "published": "2026-12-26T13:12:11Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+   "publisher": "AOL.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YnZReWptcGtkSXhpd08yMXhmX0VEQ3ZtYXBwZ2pYNFVaLUtyQXVNY0xFZXlkYTRYbktyb0JrU3VMVEg1Z2o2Y1ByRllYM1Z6UXJCM09QUC16Y21qMDlOcDAwWHpKdlhnOUMyX3FSeDRSQVE2dXA0NGloc1FEZw?oc=5",
+   "published": "2026-12-26T13:12:11Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "56 Chad Soldiers Killed in Boko Haram Attack, 145 Injured Including Local Commander in Nearly 5-Hour Battle",
+   "publisher": "VOCO News",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ManJnLThjd3dtWXN0cGJxYk94aGhNelFoZHB4OFFxdG1GbEJXbnc5emNzSFczWXRWbzFTRHVWN2o4ckFraHc3NU9HZVhxUjIxMFdTYWc0LWoyZkRkcGY3eE5CSnZyWkRsdjdZSHk1WjcyOGF2WlUxN1l1MA?oc=5",
+   "published": "2026-12-26T13:25:32Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Yemen Army Says Houthi Drone Strike on Taiz School Shelter Killed 7",
+   "publisher": "The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2ZKTEVtYzNfa3pXemVDNElDZW5JNUlQaDJEaDRXUkl3ekQzX0RYSVg1c1U2NWhhdUhaYjZyMmxMYjJVREdhb1lPdHVjVVpLeW1HSDh6dGI3aHZzbGFhUXVuSVlGR0dpaW93amE5clk1SlEzNDMtY2hTQW9JVDFWdUFpUW0xQ1hESlc0ejU0NXFxWmlTeloxRTFPUldnc1Y3Y0RLdDA0X2hnQQ?oc=5",
+   "published": "2026-12-26T14:39:02Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man Killed, Passerby Injured in Sukkur Firing, Police Say",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWVxbExZYUJIb2NHaHhEdWtMd0x2X0RNQlNrdkZLZ1ByLVE2S044NFhuSGNYUXhKd0cxYVdJdGJCcDlNSVRLZzJTU19LNExWUWFHQUkteFJyRjBVbjFST1NRWVY0dnFVMHpkaDRnX0ItNjlwN3h4bnFNb3EzVmFGM3A1ZWNsZk51dTBwQUxHbko0RWN1a1JoampaUVk?oc=5",
+   "published": "2026-12-26T15:11:02Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Over 8,500 Police Personnel to Guard Benazir Bhutto’s 19th Death Anniversary Gathering",
+   "publisher": "Daily Independent",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVHp2UDdpNkllcXVERkdlaWY2dE5ZLVNoeVN6Z0g0OGVkelEyb1BCa0F5LUt4aEJiUHVldmw1T1dfS0hVaDFieXh4M1AyX3huMkxLYkFzNDB5NE1qWFRVMjFTM244ZE1tR0hJRGRLZXpaTmxlMmRybEpLRjB6ZnRTR3NnWkYza2lmTkRLSUFXVEpUR1dlWlMwN3VjamxpaEI5TGQ1d3hXaDFPZlZfQjhKTEl5MDZRQlBoWGZ0TnIxMzcyRktLa3dTUnUwd0Y?oc=5",
+   "published": "2026-12-26T18:08:41Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cairo condemns Lake Chad attack that killed 56 Chadian soldiers",
+   "publisher": "Daily News Egypt",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa1ZwN2VXM1hWNkltTkVmUjJfcGpJVDA4QmprZWVjWkdpNVFhOEVQdnROSU0tU2luQjQwUWZfTHJxTUlEb01tbFdsMWx1RXk0dzAzZ1dReFVVYU9FRG9IRURVWlpyOFpEVG9ESmtaYkNVRlYwTzNVUVpFWXUtTzNlOEF4SVZwbDU1YXJBb0FhVlQ5YldLTHN4MFJzR1FHUF9UZW9kSQ?oc=5",
+   "published": "2026-12-26T18:43:45Z",
+   "why": "The story does not appear to be about Pakistan."
+  }
+ ]
+}

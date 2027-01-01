@@ -1,0 +1,157 @@
+"""One file per Pakistan-time date: what was counted that day and what happened to every article."""
+import json
+import re
+from datetime import date, timedelta
+
+from .common import pkt_date, write_atomic
+from .links import is_google_news
+
+DAY_FILE = re.compile(r"\d{4}-\d{2}-\d{2}\.json")
+RULES = {"seed": "it is the report that opened the incident", "district": "same district and matching dates",
+         "province": "same province and matching dates",
+         "figure_only": "no location is given, but the figure and date point to this incident only",
+         "combined_total": "its combined figure adds up to these incidents",
+         "late_match": "it was placed once other reports had arrived", "manual": "placed by manual correction"}
+
+
+def _nice(day):
+    d = date.fromisoformat(day)
+    return f"{d.day} {d:%b %Y}"
+
+
+def _sentence(text):
+    text = " ".join(str(text or "").split())
+    if not text:
+        return "No reason was recorded."
+    return text[0].upper() + text[1:] + ("" if text[-1] in ".!?" else ".")
+
+
+def _place(i):
+    where = i["district"] or i["province"]
+    return f"the incident on {_nice(i['date'])}" + (f" in {where}" if where else "")
+
+
+def decide(r, attached, held, rejected, start):
+    """(outcome, why, rule) for one stored report. attached = [(incident, its entry in that incident)]."""
+    toll = r.get("toll")
+    if r["id"] in rejected:
+        return "rejected", _sentence("rejected by manual correction: " + rejected[r["id"]]), None
+    if attached:
+        rule = attached[0][1]["rule"]
+        where = " and ".join(_place(i) for i, _ in attached)
+        if attached[0][1]["kind"] == "rollup":
+            return "combined", f"A combined total of {toll}, linked to {where}; it adds no deaths of its own.", rule
+        inc = attached[0][0]
+        how = RULES.get(rule, rule)
+        if inc["status"] == "excluded":
+            return "excluded", _sentence(f"not counted: it belongs to {where}. {inc['basis']}"), rule
+        if inc["status"] == "pending":
+            return ("pending", f"Not yet counted: it belongs to {where}, which is pending. {_sentence(inc['basis'])}",
+                    rule)
+        if toll and toll == inc["toll"]:
+            return "counted", f"Counted: its figure of {toll} is the toll of {where}; {how}.", rule
+        later = [x for x in inc["reports"] if x["publisher"] == r["publisher"] and x["toll"] and x["kind"] != "rollup"
+                 and x["published"] > r["published"]]
+        newest = max(later, key=lambda x: (x["published"], x["id"]), default=None)
+        if toll and newest and newest["toll"] != toll:
+            return ("superseded", f"Replaced: {r['publisher']} later reported {newest['toll']} instead of {toll} "
+                                  f"for {where}.", rule)
+        figure = f"it reports {toll} where the toll is {inc['toll']}" if toll else "it gives no figure"
+        return "supports", f"Supports {where}, but {figure}; {how}.", rule
+    if r.get("kind") == "claim":
+        return "claim", _sentence("not counted: " + r.get("why", "")), None
+    if r.get("kind") in (None, "none"):
+        return "ignored", "Not counted: the current rules read no security-force death in this article.", None
+    if pkt_date(r["published"]).isoformat() < start or r["date"] < start:
+        return "ignored", f"Not counted: it is about events before tracking began on {_nice(start)}.", None
+    if r["kind"] in ("recap", "opinion"):
+        return "ignored", _sentence("not counted: " + r.get("why", "")), None
+    return "held", _sentence("held for review, not counted: " + (held.get(r["id"]) or r.get("why", ""))), None
+
+
+def _day(value):
+    try:
+        return pkt_date(str(value)).isoformat()
+    except (ValueError, TypeError):
+        return None
+
+
+def _changes(incidents, overrides):
+    """[(day made, day of the incident, entry)]."""
+    out = []
+    for i in incidents:
+        for h in i["history"]:
+            if h["from"] is not None:
+                entry = {"at": h["at"], "incident_id": i["id"], "type": "revised",
+                         "text": f"Toll revised from {h['from']} to {h['to']}: {_sentence(h['why'])}"}
+                out.append((_day(h["at"]), i["date"], entry))
+        for o in i["overrides"]:
+            value = "" if o["value"] is None else f" {o['value']}"
+            entry = {"at": str(o["at"] or ""), "incident_id": i["id"], "type": "manual",
+                     "text": _sentence(f"manual correction ({o['action']}{value}): {o['reason']}")}
+            out.append((_day(o["at"]), i["date"], entry))
+    for o in overrides:  # a rejected report belongs to no incident
+        if o["action"] == "reject_report":
+            entry = {"at": str(o.get("at") or ""), "incident_id": None, "type": "manual",
+                     "text": _sentence(f"manual correction: report {o['id']} was rejected: {o.get('reason')}")}
+            out.append((_day(o.get("at")), None, entry))
+    return sorted(out, key=lambda c: (c[2]["at"], str(c[2]["incident_id"]), c[2]["text"]))
+
+
+def day_records(data, reports, overrides=(), discarded=()):
+    """{date: record}, one for every date from data["days"]["first"] to ["last"]."""
+    start = data["tracking_start"]
+    attached = {}
+    for i in sorted(data["incidents"], key=lambda i: (i["date"], i["id"])):
+        for x in i["reports"]:
+            attached.setdefault(x["id"], []).append((i, x))
+    held = {x["report_id"]: x["why"] for x in data["review"] if x["report_id"]}
+    rejected = {o["id"]: o.get("reason", "") for o in overrides if o["action"] == "reject_report"}
+    changes = _changes(data["incidents"], overrides)
+
+    first, last = (date.fromisoformat(data["days"][k]) for k in ("first", "last"))
+    records = {}
+    for n in range((last - first).days + 1):
+        day = (first + timedelta(days=n)).isoformat()
+        dated = [i for i in data["incidents"] if i["date"] == day]
+        records[day] = {
+            "date": day, "counted": sum(i["toll"] for i in dated if i["status"] == "confirmed"),
+            "incident_ids": sorted(i["id"] for i in dated), "articles": [],
+            "changes": [entry for made, about, entry in changes if day in (made, about)], "discarded": []}
+
+    stored = []
+    for r in sorted(reports, key=lambda r: (r["published"], r["id"])):
+        found = attached.get(r["id"], [])
+        outcome, why, rule = decide(r, found, held, rejected, start)
+        records[pkt_date(r["published"]).isoformat()]["articles"].append({
+            "id": r["id"], "title": r["title"], "publisher": r["publisher"],
+            "url": r.get("direct_url") or r["url"], "via_google": via_google(r), "published": r["published"],
+            "kind": r.get("kind"), "toll": r.get("toll"), "why": why, "outcome": outcome,
+            "incidents": [{"id": i["id"], "date": i["date"]} for i, _ in found], "rule": rule})
+        stored.append(r["id"])
+    for d in sorted(discarded, key=lambda d: (d["published"], d["url"])):
+        record = records.get(pkt_date(d["published"]).isoformat())
+        if record:
+            record["discarded"].append({k: d[k] for k in ("title", "publisher", "url", "published", "why")})
+
+    listed = [a["id"] for record in records.values() for a in record["articles"]]
+    assert sorted(listed) == sorted(stored) and len(set(listed)) == len(listed), "a report is not in exactly one day"
+    assert sum(r["counted"] for r in records.values()) == data["totals"]["confirmed"], "day counts differ from total"
+    return records
+
+
+def via_google(r):
+    return not r.get("direct_url") and is_google_news(r["url"])
+
+
+def write_days(records, folder):
+    """Write changed day files and remove those for dates that no longer exist; other files are left alone."""
+    folder.mkdir(parents=True, exist_ok=True)
+    for day, record in records.items():
+        path = folder / f"{day}.json"
+        text = json.dumps(record, ensure_ascii=False, indent=1) + "\n"
+        if not path.exists() or path.read_text(encoding="utf-8") != text:
+            write_atomic(path, text)
+    for path in folder.iterdir():
+        if path.is_file() and DAY_FILE.fullmatch(path.name) and path.stem not in records:
+            path.unlink()

@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-23",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261223-82f0"
+ ],
+ "articles": [
+  {
+   "id": "r-2ecc4f89e8",
+   "title": "Nowshera traffic cop martyred, 2 assailants killed",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2647017/nowshera-traffic-cop-martyred-2-assailants-killed",
+   "via_google": false,
+   "published": "2026-12-23T03:11:37Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 23 Dec 2026 in Nowshera; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261223-82f0",
+     "date": "2026-12-23"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-51d572d5cb",
+   "title": "In Pakistan, more security personnel were killed in terror incidents than civilians this year",
+   "publisher": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/pakistan/in-pakistan-more-security-personnel-were-killed-in-terror-incidents-than-civilians-this-year/",
+   "via_google": false,
+   "published": "2026-12-23T06:10:57Z",
+   "kind": "recap",
+   "toll": null,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Youth found dead in Mansa village; kin allege drug overdose, accuse police of inaction",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdnF6NFROanA0TldTTWJTWG5hMzh2MnNZRTdwc05qTzljWHkwTWM3SjhNMWFLdF84SGlkODdSYjdKZkh0bXBOYlJaQnlTS19MRnR6bzFhanpzYmFyOExWOFpsYmxGaV9ScEh3d1d6Q3ZqRGlqYlhwTEwzSm80YXMtTWV6TGR5cjBlekZtS1g2bUVRSGt1NEJJZEhlRTRiZWU2S18xTmExeDFsRU9kNGNuNFNJREF2VEl2OXg5eXhkdmo0OXllZ3BBbHNtakpTTEh1WHNWeWR1cjNhdXVBR2FHTHUtekR5MDRpUDd6MGtnbjdHa0lv0gH6AUFVX3lxTE5QcjExV05WSU4zRFozLXhuakNseXN3aWF5TUdIM3VTM19ueVdKZS0wVHpZQVFhQ1pSUlotRTBELUlkTkUwUEw4WGVhMGdZUjI1U2lTa19SNWZPUENlR2FBRV9vTi1zWjYzdVBoaC03dmVpclBYN3QyM2l2UDY0YUZfLWFUVVg1bGtsamtRX3VlNGJpa0tZTk9kT0N3dm41MlpXcHQzNjVnTzhSdzN1NUxKS3VnNDgxUm9GdlZwb3JwZ0RpSGZxcDQyWVdOa0FtOGU0dEpOWTRSYUpCcnVqbG9ESTNSaVl0YXFfTTg0YllNdzF3cUNpRGlJUGc?oc=5",
+   "published": "2026-12-22T19:53:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "12, Mostly Children Killed in Pakistan Military Strike on Residential Homes at Afghanistan",
+   "publisher": "KalingaTV",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWVF4bzNpTEx0QWZYbWxWM1RJbnVoMEUyMjl4ZmwtZ3dsVGVSdVFLdHZ0SEV6MG16c0FqcHNUUUp6d3FUM1hsdV92WlY1ZC13dzNQU0c0QUJVbE5XcTVIS3dfcG05VnA2MUtiWUdPa2NZOGF0NUNDYmEwVzRRN09NN3ctRkFBa1QtUXV6UUJ0c1YxVHJkN3c1N0gzbi16UmxVQXc4YVo3SHRHSWpjdm94WUZzVEsxS1JRb0E?oc=5",
+   "published": "2026-12-23T05:10:36Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Firing at Kohat toll plaza leaves three security guards dead",
+   "publisher": "Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYm0yUVRyN2lVY2s4OVJwM2k4aElKbHlVM3VFVjdhMFJNWXk2YkhSSGdXVThmYzNRaW41Umo1LTdWSzNUTVZtMWtMWk5KbExfRDFKVnVyTld3Q2M3dWJIRmJXbUp2UjNBYTEyb0JHc3N5QjlpRklkY0x5cUU2dnJONUZaVHhMbmlMb3BWT0pQMHBPOXlySFZ4cGRMNA?oc=5",
+   "published": "2026-12-23T05:37:32Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suspended Glynn police officer dead after allegedly killing wife, boyfriend",
+   "publisher": "The Brunswick News",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRTBzd3BkZWx4WERuOFNJd0dPdm9jX2d0Mm1pS0dRVVFUTFhhbWpUcEwxNmdLd29FNWF3VnJkMnpUVnhpdWh5bGhVR2J5czYtQWdfVWx0UWVQcjFPcmcxZTdwaWJXMEZlSDJQOTk2bFZ0NTE2c2stQ1lrQi1lNGlqWlVZbGpJejZfbGE2WlVzYU5OV2dfbm0tUnBoRUVXM19sZzNGTUw2ZnhRLVdUUmQwUXNYcF9zejJvbFVuRjhURk5BelJRUlJsYXdtSkQxVGh1TlRGTWtJcjE2U2Q5N1Y5a1QtQml5ZWhDMGN4MlZnek1OU2tU?oc=5",
+   "published": "2026-12-23T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+   "publisher": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbjlrZllQU01qaWJkRmU1X0toNjBQa1VtcFI5OERnQ0pWRVM4VnFtSFJYNkQwcDlwTFRUeGFsVkxwbHp4c0xsV2VtN3NkUHBCZHBIMHdwM1JyU05hOVNCTEUxVGJlMWcxb0Rjdy1yNzE4SDAzMGVDVThSSndJNkp5ZTBZU09QNWZRMkVZcWtaa3A?oc=5",
+   "published": "2026-12-23T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Nepal Demands Answers After Israeli Strike Kills Four UN Troops",
+   "publisher": "ClashReport",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWTZUaVBfZnJSM3F4LXdONmJRV1ZoYVQ3ZUJ4ckRZVXl4M3I0OU1oS0k3LThXY1FGQk5Tb05QaWQ5YWtrYTZFUjM5cl9ZT3UxaGx5TWhBUUVnNDEyNnR5VWt3UHVaeG9MN0taUnk5YTN3OFBXZF9Cc0daZHk3b0k1NEZid0pIdkhzaEFlMC1BYzVSa3BweGZiSXlVRWZIYmpsbVRmSFRsdHJvcHpkTTRIWFNMUnp0RzFq?oc=5",
+   "published": "2026-12-23T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 20 India-backed terrorists in Balochistan IBOs: ISPR",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON2Q2XzhvZExBYWtVQlBlOVN2OTQ0Q2QyaVc0bzJmeVlUYjRBR2dBVnFQTTJxdjY4ZU5fRFZlNUNfVXRtMEdvT3BlWnF2bHRiNjVfei1iTFNfQjZ2VmZBMUVMVGRPbVpuMktia1pVcldVUjdDV3VfOGx4VEVvWC1GWU1WRUw1Z01FRjhVZ2I2TXBLWGxqR0RDZk5wb0FDZ3RLY29MRlV2YVI?oc=5",
+   "published": "2026-12-23T08:18:46Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 20 terrorists in intelligence-based operations in Balochistan's Harnai and Kech: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iRi05YkpaTzctd01ibXRJNEl5eDg2N2YtaWl6QnhMSWE3a1hPbHlDZnpjTGt3dmF5dzNvWURLWG1aV1NyUkNCMA?oc=5",
+   "published": "2026-12-23T08:37:01Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 20 terrorists in Balochistan IBOs: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWJxVjMzNTRybXlheEh1NnUwblMzVGNVdlFXZU55YXFGZktVVWZrNGg2V3pHWVZUYVFDTi11UVloU2FVU3pZYnRBZktpdVZKQjByZVNLTjlEbi1Ua2hoMWJqdXdnQkRGR1daYWRZSUo3d2Zhb3BwWVk1bTk4NWV6cDNnSE9lbW1JUEdSbGJKZmZaX0Zad1Z6a1hDbVI?oc=5",
+   "published": "2026-12-23T08:37:59Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security Forces Kill 20 Militants in Operations in Harnai, Kech: Interior Minister",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbnRiRU9SODhrYkZhSnc1aDdyclFMd3FLbzl3XzdiMFFMRDJRN2lQb19MRnRTSmdrQ00teVAzVndmQWVfRG9WekZoUFdUTDBjaEYyWmI1WjNSWEpXVExETFA0c1VDVGtjSVRoRXp1TGkxSkRCNmw0ZGlfa1hvaGxxWFBld2xQbTdtRVVSemJkcmFzY1JQdDhsQkZON0o?oc=5",
+   "published": "2026-12-23T08:50:10Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 20 terrorists in Balochistan operations, ISPR says",
+   "publisher": "Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZDRiaDRQbV9MdlJaQ0E4M3pWVlVFaVJ5NFZ2cG1IUmZLR1VzUm1TVW5nanRuZlVVOTVkYjFYUTc5SVFoSlJmNUNJQ1lPdGFBU0dIekh0QWFZU3NDUkNqYm8yX3dNWU9OdWpYRndRYV80TVRtemNzTFdFUmJoREdmQ0k2NDNMN3N3allTVWR6N3RLbDYxdDUyTzZqODhOUmlEelJWZ0VrS2tTMmpJN1k00gFWQVVfeXFMT25qc0wyVnRoSmp1RmtlVTJMckhVU3gwR3lpU3hGRUpoX0tWMVNpVl9UNXFSem9neXZVdUJ0R2Z4R2NSa3k3YnlWS2twRmtGRVZCQS1OaGc?oc=5",
+   "published": "2026-12-23T08:54:24Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Maryam Nawaz Praises Forces After Operations Kill 20 Terrorists in Balochistan",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZkxRNkxTejM4NFFZNklqLVB5Y0FUanlsLTNuTmFicXRRZ25uRTB4ZVczTG5OODg5YzZjOHZCWnZlVVZ4cUswaHNaT3UzR3ByV3laRFR1Y1ZmSUJ4S2RPajE1OTZJeW80c3J4X1cya1V0TmtnVFlIOGJLa25BWTg2TndFSi0xZDdWOUxvMEhUa1MxWGF3NGExd0tvUQ?oc=5",
+   "published": "2026-12-23T10:00:54Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "20 terrorists killed in Balochistan in last four days: Pakistan Army",
+   "publisher": "Daily Excelsior",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVhKWlpMMTZnUXg3WWVxcVRfWlQweFFRcDdOR0ZmZ3VIMF8zeThuWXdkVTNKNk50WGRtSlMtRGxkVDIwcHpqLXVXZ2EzY1NTbnkyYTlpRGpjZ3hTQ3ViYVVpWUhtTVhLTGEtNDRDc1hpSk1VUjdfbnlyT2dDekdsMURoSFp0Y2k5MDJ1eHFWOE1OYm9SVzYtZnBEbEVjQU1u0gGkAUFVX3lxTFBfS2RHY1oxUVdNd191WGV3WUtXMUtlTzJSdk5fS3VaUnlWQWZqSXRESUcwelZZQmVQLVh1aGZ5dmRjLWVSUkowT3NXaWktZWt1WnRlcU1aLUkybXhTWG01NzhZNkFneUFiY3psQXBtT2ZJeU1vbXQ2SFRZaEZtRW1WeWF4Q21wV1MwaFpsZmxXWl95ZWNkNW0yYkRjaG9KRDVKekVh?oc=5",
+   "published": "2026-12-23T11:54:13Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ]
+}

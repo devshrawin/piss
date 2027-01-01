@@ -2,7 +2,9 @@
 
 PISS, the "Pakistan Institute of Security Studies", is an independent, automated project. The name is a joke. It is not a real institute and is not affiliated with any government.
 
-The Casualty Monitor is a public web page counting line-of-duty deaths of Pakistani security forces (military, paramilitary, police) **as reported in English-language news**. It shows a running total, a daily timeline, a breakdown by branch and province, an evidence record for each incident linked to its source reports, and a Research Desk listing what was held back or revised. Here "casualty" means deaths only.
+The Casualty Monitor is a public web page counting line-of-duty deaths of Pakistani security forces (military, paramilitary, police) **as reported in English-language news**. It shows a running total, a daily timeline, a breakdown by branch and province, an evidence record for each incident linked to its source reports, and a Research Desk listing what was held back or revised.
+
+Every date also has a **day record** (`#day-YYYY-MM-DD`): the count, a sentence explaining it, the incidents dated that day, every stored article published that day with the decision made about it and why, changes, discarded articles, and a CSV of the day. It is reached from the charts, the daily table, a date picker and the dates in the incident list. Each article is shown with its outlet's icon and name, its headline linking to the source, and the destination domain (or "via Google News"). Outlet names and icons identify sources, belong to their owners and imply no endorsement. Here "casualty" means deaths only.
 
 It is a count of reported deaths, **not an official toll**. Civilians, militants and injured people are not counted. The full rules are in [METHODOLOGY.md](METHODOLOGY.md).
 
@@ -33,7 +35,7 @@ No API keys or secrets are needed.
 | `data/overrides.yaml` | Every human correction |
 | `data/runs.jsonl` | Recent sweep results |
 | `config.yaml`, `gazetteer.yaml` | Start date, sources, place names |
-| `docs/` | The website, `data.json` and `incidents.csv` |
+| `docs/` | The website, `data.json`, `incidents.csv`, one file per day in `days/` and outlet icons in `icons/` |
 
 ## Correcting mistakes
 

@@ -1,5 +1,6 @@
-import { $, el, state, list, str, num, has, fmt, label, words, plural, plain, formatTime, formatDate, extLink, hashLink, place } from './util.js';
+import { $, el, state, list, str, num, has, fmt, label, words, plural, plain, formatTime, formatDate, hashLink, dayLink, place } from './util.js';
 import { filterBy, overrideText } from './incidents.js';
+import { article } from './article.js';
 
 const PAGE = 20;
 const FEED = 6;
@@ -53,13 +54,13 @@ function renderQueue() {
   $('#review-count').textContent = !all.length ? '' : `Showing ${fmt(Math.min(items.length, view.review))} of ${plural(items.length, 'item')}.`;
   $('#review-list').replaceChildren(...(items.length ? items.slice(0, view.review).map((r) => el('li', {},
     el('span', { class: 'kind', text: label(TYPES, r.type) }),
-    el('div', {},
-      r.url ? extLink(r.url, str(r.title) || 'Untitled report') : el('span', { text: str(r.title) }),
-      el('div', { class: 'why', text: plain(r.why) }),
-      el('div', { class: 'byline' },
-        [str(r.publisher), r.published ? `Published ${formatTime(r.published)}` : ''].filter(Boolean).join(' \u00b7 '),
-        r.report_id ? [' \u00b7 report ', el('code', { text: str(r.report_id) })] : null,
-        r.incident_id ? [' \u00b7 incident ', hashLink(r.incident_id, str(r.incident_id))] : null))))
+    article(r, [
+      el('div', { class: 'why-line', text: plain(r.why) }),
+      r.report_id || r.incident_id ? el('div', { class: 'byline' },
+        r.report_id ? ['report ', el('code', { text: str(r.report_id) })] : null,
+        r.report_id && r.incident_id ? ' \u00b7 ' : '',
+        r.incident_id ? ['incident ', hashLink(r.incident_id, str(r.incident_id))] : null) : null,
+    ])))
     : [el('li', { class: 'empty', text: all.length ? 'Nothing of this type is waiting.' : 'Nothing is waiting for review.' })]));
   $('#review-more').hidden = items.length <= view.review;
 }
@@ -84,7 +85,7 @@ function renderChanges() {
   $('#changes').replaceChildren(...(items.length ? items.slice(0, view.changes).map((c) => el('li', {},
     el('span', { class: 'kind', text: c.kind }),
     el('div', {}, el('div', { text: c.text }),
-      el('div', { class: 'byline' }, c.at ? `${formatTime(c.at)} \u00b7 ` : '', `${place(c.i)}, ${formatDate(c.i.date)} \u00b7 `, hashLink(c.i.id, str(c.i.id))))))
+      el('div', { class: 'byline' }, c.at ? `${formatTime(c.at)} \u00b7 ` : '', `${place(c.i)}, `, dayLink(c.i.date, formatDate(c.i.date)), ' \u00b7 ', hashLink(c.i.id, str(c.i.id))))))
     : [el('li', { class: 'empty', text: 'No corrected figures yet: no toll has changed since it was first recorded, and no manual correction has been made.' })]));
   $('#changes-more').hidden = items.length <= view.changes;
 }

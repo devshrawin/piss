@@ -1,11 +1,12 @@
-"""Turn the resolved dataset into docs/data.json and docs/incidents.csv."""
+"""Turn the resolved dataset into docs/data.json, docs/incidents.csv and docs/days/."""
 import csv
 import io
 import json
 from collections import Counter
 from datetime import date, timedelta
 
-from .common import config, iso, parse_iso, pkt_date, write_atomic
+from .common import config, iso, pkt_date, write_atomic
+from .days import day_records, write_days
 from .resolve import resolve
 
 IGNORED_KINDS = ("recap", "opinion", "claim", "ambiguous")
@@ -13,7 +14,7 @@ CSV_COLUMNS = ["id", "date", "district", "province", "branch", "toll", "low", "h
                "independent_sources", "publishers", "urls"]
 
 
-def build(reports, overrides, runs, now):
+def build(reports, overrides, runs, now, publishers=None, discarded=()):
     start = date.fromisoformat(str(config()["tracking_start"]))
     incidents, review = resolve(reports, overrides)
     swept = [r for r in runs if r["ok"]]
@@ -45,7 +46,13 @@ def build(reports, overrides, runs, now):
         by_province[i["province"] or "Unknown"] += i["toll"]
     assert total == sum(d["deaths"] for d in daily) == (daily[-1]["cumulative"] if daily else 0)
     assert total == sum(by_branch.values()) == sum(by_province.values())
+    known = [date.fromisoformat(i["date"]) for i in incidents] + [pkt_date(r["published"]) for r in reports]
+    names = {r["publisher"] for r in reports} | {d["publisher"] for d in discarded}
+    register = publishers or {}
     return {
+        "publishers": {n: {k: register.get(n, {}).get(k) for k in ("domain", "icon")} for n in sorted(names)},
+        "days": {"first": min([start, *known]).isoformat(), "last": max([end, *known]).isoformat()},
+        "discard_log_since": min((pkt_date(d["published"]).isoformat() for d in discarded), default=None),
         "generated_at": iso(now), "last_sweep_at": last_sweep, "tracking_start": start.isoformat(),
         "repo": config()["repo"],
         "totals": {"confirmed": total, "today": since(1), "last_7d": since(7), "last_30d": since(30),
@@ -76,6 +83,7 @@ def to_csv(data):
     return out.getvalue()
 
 
-def write(data, docs):
+def write(data, docs, records):
     write_atomic(docs / "data.json", json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     write_atomic(docs / "incidents.csv", to_csv(data))
+    write_days(records, docs / "days")

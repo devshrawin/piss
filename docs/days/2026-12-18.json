@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-18",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20261218-4626"
+ ],
+ "articles": [
+  {
+   "id": "r-020d5fb776",
+   "title": "100 Pakistani troops killed near Gwadar? Baloch strike raises stakes",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/india-today-insight/story/100-pakistani-troops-killed-near-gwadar-baloch-strike-raises-stakes-3064391-2026-12-18",
+   "via_google": false,
+   "published": "2026-12-18T08:00:00Z",
+   "kind": "opinion",
+   "toll": 100,
+   "why": "Not counted: opinion, explainer or fact-check.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f237499a7b",
+   "title": "Police constable shot dead inside his home in northwest Pakistan",
+   "publisher": "Daily Excelsior",
+   "url": "https://www.dailyexcelsior.com/police-constable-shot-dead-inside-his-home-in-northwest-pakistan/",
+   "via_google": false,
+   "published": "2026-12-18T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 18 Dec 2026 in Khyber Pakhtunkhwa, which is pending. Awaiting a second separately worded report or a tier-1 publisher.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20261218-4626",
+     "date": "2026-12-18"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-1378387acc",
+   "title": "Over 100 Pakistani personnel killed in Gwadar, claims Balochistan Liberation Front",
+   "publisher": "Social News XYZ",
+   "url": "https://www.socialnews.xyz/2026/12/18/over-100-pakistani-personnel-killed-in-gwadar-claims-balochistan-liberation-front/",
+   "via_google": false,
+   "published": "2026-12-18T11:45:42Z",
+   "kind": "claim",
+   "toll": 100,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Baloch Yakjehti Committee accuses Pak forces of targeting civilians as Baloch Farmer killed in drone strike",
+   "publisher": "Dailyhunt",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPMFBiNWVibmlLbHNDXzF3dng3emRHV0tPbHFZMUNHVXlqWjFWeXk4TmdaWWpiZHFGOGRNSkxWMVRTZWJoeVRnb0lmWDlONGxwWGlnUERjb0Rvb21IN0RjZWVPWk1QeHZsZUVvUHpmSFN5TnY0cGdjMWUxcGZaaDloMi1rMjhTb0czaW5WQkhiUFJxTkQxWWdHWlFjc1Z6MEZZWEJNT2hYRE1RVnpJTWpMNmpBTHV5NFV4MHo1UGZRUmhoX2hxbWJDc1c5d3RhSnJHa28xSUdyb0dMUEF3cTFtc24xODczdmlocnBxelA2Rno4Uk9BMmhrQV8wOGtKRll0aEZoVjZrS1A3MHJNTTJRejB6TjQwLVAyd0J1TEJB?oc=5",
+   "published": "2026-12-18T07:19:42Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Four Nepali Soldiers Killed in Israeli Attack in Syria",
+   "publisher": "Ratopati",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdktlSlZwNWdwVjNhaF9BeUR1WjBwQ3NxQnFfX2dYT2xIZmFfNnREaFQxMk5uZzdOLVlZeEVQa3dOUmdhWG1OaFg1Y3ljVzdlS1N4UVFhVGtYZy1TSEVQb29wbGt4MlpzancycjYtd01mOC13N3lZbGctN2dBZmwtOEZuWG1FeFEtOGoyUFVfNnlRUEVYbHRETHkzX0U1S3RqNnBMNVlCaXJGSWEya2dyQlJoU2E1ZGZ1YjAyVFFyTFVSNUpLNHdqYUo4TjZreWZQcjJEMWczY0pBS1VGZXpXcGNBdzlSTmszTjZTOFpYNA?oc=5",
+   "published": "2026-12-18T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Baloch Yakjehti Committee accuses Pak forces of targeting civilians as Baloch Farmer killed in drone strike",
+   "publisher": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcUg4NEdtQjBQWnFrSUJSWTFhMTM2cTRtMm1OZW1nbTBHMlZmYWlPbmxwVDhIZXNpMXRYTHJKdjlkeWxYVFZxRllRYU0xUjViRU40UklzcXItOVVCUmVJTXR2d09LNi1PcFY2TERTQm9fY0VqaE55VjhMLWdqZlBlb29yRENCVXRfRVBoUzhyQllOc2dTLWY1YklUMzZoZlZ2ZXFoRGh4a0JoOXY2b2ptemVkcUlhNFVrMy1QVThqTVcxTVhKYlNPczhZeXR1dTh5MmdyU0Fmd1RaTzlicnMtTWM5Y1R0RXduelNLWS0tZkFReGc?oc=5",
+   "published": "2026-12-18T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan's Gwadar dream wobbles as BLF claims 100-plus military deaths, China scales back",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU2VlRjEzQWVKUE1SenVvVTVuQnJUdjN5SXpNZ2RXYUxGYkFCS0pHOXBhbVNlbm12d3R5c0IyZXA3TVBmdS1SNm5HYkVxREJQQVBVVWdNTm8zUk1kN2RlUHNxSGJ6NGwxUFY1TW1QRUJPcFRQREs3aHFvVy1DcnA4dGtNTTBxbmtzWHlnNWRYaGdYRWpJb1lzVFlYR1BPbUlheWVmV0t0enFlX2ZORWRMazRNZHM1SmZjWXpsLVMzVU5aZnpHdEhWTTRteHV2TDJvUGtNRHlXalVja3dtbjVLdUZkcXJqLVFjN04xV21OM05UR0F3NU130gH8AUFVX3lxTE9QWmJTcGJ1ZXdtbUxfcU1GVVMtTHhlWnAtWnFlV0ZmZXpPOFQwVHdUNHgxakhkb1ozYUtBNkk2aEhSREliN1cybXZqSVhMdGJldWJmQWhLSTNjVHhFNmtiT19CWFd0eHFfZWFQUFJDOWZNaWtHMnpMTXNpck5RVnNGd0Z5OXVxNXRmTmIwbVVNUXB0RlRZT3JfWlVtaVJXbWZjV29ZM0xQeHVqZ240SmhFeXdvaldVMTJIU1BTcEdiNU82ZTFjYmpFODdGU1MzRmhoTjFyODJZSWZWUXpSUlNPTHU4MG5PcG5MRUhza2RfWU94UzJtTVkyZzhEQg?oc=5",
+   "published": "2026-12-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Army Pays Tribute to Ladakh Soldier Martyred in Siachen Avalanche",
+   "publisher": "The Northlines",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNDdCXzVTQjJzaEVieENMVnVadTdRQUZCY3NFV0NQb0VrM1Zva1ZwYmZteGdZVWl2LW1XRS1DbG1zcS1QSHRDcTlSMmZPMTFZR05BV1pLQ2MwT2o3VHFkdVdISE1GRTdfczdKQzR6SkxXMG5IZHhWdlJFTmo5eDlkQnZBOXdiZkVyM0hmc0JVTHRScVcwU2hn?oc=5",
+   "published": "2026-12-18T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three terrorists killed in joint CTD, army operation in Peshawar",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0REY09mRkdtYVk5TEQ2MVVqdHRJSTRNTEJkbDdqUy1kVElYUl9jWTVoV1VqZ0xEN3RCVzV3LTRWcUpISkhQMVdXV1lhX3pOekxEOGdEQW5ldHNmS0tYUEJkTk5fdXYya0d0dHBMSlZtcVpuTFNqZ3BXU3hBbVZGZFhBMDJFeFJZenhEMnZzNTZnZFg4SEUzOGJVXzEzTWxBZ0E?oc=5",
+   "published": "2026-12-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Manipur Police Constable Killed By Colleague",
+   "publisher": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQU5SLURtVmlUYlVSa0xyVDhuUjAyWmJ3X1ZrbkFxVFNhQndIdXdzT3pheVdydkxOOXJrbUFRX3lzdTZ1MTlQMzB5bVJHWG9McXBIdjk1VDZqeWRUcXcwZXk1ZTVQV2hGT002TmRUelBLM21sb0xJRk9wejZabXZNZEZ1YlB2b0FHdGZCZktnNU4ySGEtTDJGLTBSM3lGdG8wTmdpd1dKNUrSAasBQVVfeXFMT3dxQTdKcVZXVUtoVGJuRnF1U1JIVm9NNExtNWtpMEZDdzAyNnA4dW1oRDAzQ3NDSFVOWndOTjhzdHZwYkFteWdMRHRtRFlGVlBTMkNNWGhVZnJvRHI4QkJTYWFwZDhuX25zWkZrM1puVzNXbFdZQTFkbW11MWEzZ3ZJSXdmMVl3NkkyRzA2ZDkySmotSW56T0I0M2ZEZWp5c1N2R213Snlwd1RV?oc=5",
+   "published": "2026-12-18T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  }
+ ]
+}

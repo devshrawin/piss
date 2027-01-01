@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-07",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-cdae7c75e5",
+   "title": "Eight Militants Killed, Three Pakistani Soldiers Martyred in Lower Kurram Operation",
+   "publisher": "Tribal News Network",
+   "url": "https://tnnenglish.com/eight-militants-killed-three-pakistani-soldiers-martyred-in-lower-kurram-operation",
+   "via_google": false,
+   "published": "2026-12-07T08:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 6 Dec 2026 in Kurram, but it reports 3 where the toll is 4; it is the report that opened the incident.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261207-40f1",
+     "date": "2026-12-06"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-e49be73d41",
+   "title": "Reko Diq Attack: BLF Claims Over 97 Pakistani Personnel Killed, Blames Army For Foreign Deaths",
+   "publisher": "ABP Live English",
+   "url": "https://news.abplive.com/news/world/reko-diq-attack-blf-claims-over-97-pakistani-personnel-killed-blames-army-for-foreign-deaths-1879242",
+   "via_google": false,
+   "published": "2026-12-07T08:00:00Z",
+   "kind": "claim",
+   "toll": 97,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Who Killed Foreign Nationals At Balochistan's Reko Diq Mine? BLF Blames Pakistan Military",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdTdISHRwMVVtS1VDUlg3bEwtUy1pbXJZVS1WZkxyTndJQzJDVEtfWkMyUFBuWTJNakw3WU1LcDBYbkxLd1RiVndhU0FRSHFrbG55UzBsTENJZ1RwZmxDbGhMVkI4YnVXR1ZaR01Wd0VSOEtmbEc1SGZ6Sm9QbDhOR3hjOTZIMk85em9HdHppcUJDc2FmR1pucUVKWVI5UzZ0bXJfS2lUVDFGamViZkxKY2ZWOU5JNXE1alZnT0VtNXVXZjZzTVkwVDc2MEhwZkxzdFHSAdcBQVVfeXFMTkhzYVMyQjZjaXBmRmh2QkZkRnFRUHFNeThDOXNPUG9zLW5CX0tFWmZqaGxzQjJqWEwwZjZORGpWOHhEenR4aUczQkdVaXdQLXEza1VtT2pJeHNlZlhNQVFRamtiaWpvOXZkUkVuTXY4TWNIQ0prc3R5UWY5WEpkTnlWVFpBdUlWUEx5M2JibFhnR01yWENmN25GRk8tamdEcGd6eWdWYnlUeXRLOXlnakYzRFZiOUJtdFN5Wm5fTkdZMldlcVdvcW5QMnFQcFJqY28ycEhTVUE?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Former Aussie soldier Shane Hudson killed in Pakistan mine attack",
+   "publisher": "The Australian",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOODJoR244QXpKNS03S01TOG9HMzNWWjFXUmw5QnBTVXFWaGROd25SLWJkZFRMN0c4T0U3LXFUQjdqa1NBUFhFN1d2cTVpWnpyeDRGSmtJZDQ0SDNfckRIcmtCY3NXZHRHZFFSbEI3WUVobGpaZExQby11bGJ2SEMweWtaTUNIcjluLVdYZW5zdW9wazFybnNZeVZpblVwSzdMN3MzcVBlTmdaRV80Q3pYU0RLT085cWQ3ZTlmWUtObVdLZVhqVkltaTJHcGd4M2JmTFVN?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "New Jersey Crime: Man shoots grandmother, later found dead in car, cops launch probe; here’s what we know",
+   "publisher": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYmV4UFgzLWFENmFabmF6X0t4aGwzbEtKRDhwSVVES2gyc0JfYThrYTd4dUZjdWQ1bTNZdENfdWpVbGpUcE1pcGRaWERsc1RaNTJlMm84T2tySnQtMFVnTWMteG9RVGZDQ09NT2wtMlZuYjN6Sk82Y1Znd3NhSFkycmszaGpzd0xURS0tVnZ1dE9RS1IzckY4blZSSExJc21TSHRZcmVTQ3NBaU5tejVRUFZVbF94V2s3emptQUlYMGNVelR0d1NZSXBsSWlQQVNKOUhnM1NnOHVFWmZCOC1TWXQ3VDRMT0NfZjN6NlZaWU5IM1g1SmfSAfsBQVVfeXFMUE1PZW9EOW8yTXFFTU9LdGt0QlVqSi1kQXJpMXMyUk1jTGhnVG5pQXV6VlpIUWV2UWt2VWJoNjU4enhoc3phNzluRkY5V1UzTlZGaVAtNHF2U1VYOURIUFk1anQtRFY1R3BicTFGcTBCSDluRU9BNzVOS0VYaFNWbGdwUzdVOW1oT3JfNlBOdWhLcFQtT2hCUDhQUXlhR2k0Z1JPZFBFMnhzYjNxeENYV0RtZ1JsUmpZbnBlZXJYN2Uzc0ZfTDhrMXhGc1FhbjFlUFROUE5faDZVT3FEZkM1TDY3bXlycTdKbnJQNEdXWnIyMW9ydDlVYl9vRW8?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Funeral plans set for Evan Sands, Barnegat cop killed in line of duty",
+   "publisher": "Press of Atlantic City",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVkJkNkhLOFlEMHFTSGt4ckNuTkp6Nlo5LTFVRWhKZFFuV3EyMXZmdVlyZElYdndzZ09xZW9lMjZLQWlGbWs5bzd6Q0ZyNHNSS1dmY0o1Ykc1a0tNYWZfWmxMQ0gtTGRIT1JWMC1aWnhIZjROY0Z0SEJKWVAtdVd4OTlzNDFjNl8wLVloczU4dUdIUS1POFlN?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "UPDATE | Mug shot released of East Chicago cop accused of on-duty sexual battery on woman",
+   "publisher": "nwitimes.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM0RPMmxHZV9fcE1DN0xIcGc3RTlRMlBTcmtRV1dyeVJBeGk4X3lPOUwtUFJLbEVMNDZIaDM0RkRYLVhfVDVXTTlldFBJblJra2RxWVk0ZzFQeGdCbWkyeTZDckdqSTlLUjRKNTV0d3RvOXRMcDFrR1pCamZyUTQ4bVI0SUlRNncxb2pTczhudGlETUprYnc0Qjh3?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three Afghan soldiers killed in Pakistani airstrike in Nimroz province",
+   "publisher": "Views Bangladesh",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEJicHU1Nzk2WXpZT3lyam9MVFpOS1pvLVpvOVJBRFlVT3ZacFJHOW9feDlvQl9PMTdVaTRsNEI4bXU5UjFQOGltUVJ1VHNjVTlTUlM3ZWlzZ1NieDQwSGF1UnNDNHlreUJndlVOMktxb2YxTVE1b1RjeTl0d2hjaEw5UHp5VEZEYjU5WmEzbGlkaVFtNl9aMDYwamF5Zkxj?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "why": "It is about strikes or attacks outside Pakistan."
+  },
+  {
+   "title": "BNP activist killed, cops hurt in clashes with AL members",
+   "publisher": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbnY3emxYV05fZmxrSVhqWDZxTUJyT0JLX0RDdFlNZDlTVjRrRFZmUlluOXRWVzd1cmF5Y29GZzFfS2tTWi1LOXFzcGM0dWx3R2hpaDNwYTRmV0hCc2hpVU1pUElLSlFRNzdmdnNQa0loMmc3NWVKNGhuVERKb19nZzNJZXRjY05XY19VX0ZhbjhobGNSNlI3ZzlNZzdha0ZtTzc4NA?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Militant group blames Pakistani army for death of Australian man",
+   "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRzFmeVg4OXJqUnJHR2FsWjN1d0tsbWQ0dmlHOXViY1drUFVSMHY4MjdIbldCck4zVWdvY21OdGhqNVdia05VQnZhdjVubXFac0Q2Wnl4bHV4SXNDRmFNaFVDR09IdmtNXzlrMzl3SEp6VTJCZUJHNjhIajQtc2tCTHFPWG1jQ2tsUFNBaURoUnEtNkI2OElMM1pCdDBVNHJDbGlXUQ?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Somalia: 80 Soldiers Killed In Deadly Baidoa Clashes Amid Power Struggle; Families Struggle To Bury Loved Ones",
+   "publisher": "The Daily Jagran",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTWkxTkZZYTZuazVGRGRzT2o1NFhQZFphWXJqUXIydXJPRzV5NXRSdjdEQklBejFSSjl0Q0x1MDRMbURzZkJlT3U4U3JYR1hRcFZZNGxOR210dXZTbjh3SktVRG9rV1kydVA4S3huSlJVV2FHS3VUbzBmRFBMdXJXVWtDSGx5VUpjZDF5cHFZdVBHa3Q3Q19qd0ctcUgyYTMwSjJKS0xqeS1uVENWQm9lalhrbWF0allKVjNpcNIBwwFBVV95cUxOdGFwRjdURFhkUXQ4aDFDRnp3UThyOE92MU5uVWQ3bGxVMGpIbWhLQS0zSTV3M0NJNWFTOXdVMjR0ZHhVdkdUdG1YU0pHaFZsNzRhS3Qta1J1N3lIUHNPSWJxeUJaeE11MDMzZW5WN010YjJiTHktb28wMkwxakpyMEpiNjJKd05qSTJRU3BSNHA3NFczb2tKdlpGTWRnV0thdU9OeEZUN1pvOGhpVXN0S1N1NFgzanJRR3FjTmNST0E2RVU?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  }
+ ]
+}

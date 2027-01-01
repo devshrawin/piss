@@ -1,0 +1,203 @@
+{
+ "date": "2026-12-10",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261210-50d0"
+ ],
+ "articles": [
+  {
+   "id": "r-12d7fd2064",
+   "title": "Police constable martyred, three injured in Lakki Marwat checkpost attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2644872/police-constable-martyred-three-injured-in-lakki-marwat-checkpost-attack",
+   "via_google": false,
+   "published": "2026-12-10T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 10 Dec 2026 in Lakki Marwat; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261210-50d0",
+     "date": "2026-12-10"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-3780939cb6",
+   "title": "Over 23 Pakistani personnel killed in 20 attacks across Balochistan, says BLA",
+   "publisher": "MorungExpress",
+   "url": "https://www.morungexpress.com/over-23-pakistani-personnel-killed-in-20-attacks-across-balochistan-says-bla",
+   "via_google": false,
+   "published": "2026-12-10T08:00:00Z",
+   "kind": "claim",
+   "toll": 23,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-49117ceba4",
+   "title": "Constable martyred in drone-assisted Lakki Marwat attack",
+   "publisher": "Minute Mirror",
+   "url": "https://minutemirror.com.pk/constable-martyred-in-drone-assisted-lakki-marwat-attack-672017/",
+   "via_google": false,
+   "published": "2026-12-10T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 10 Dec 2026 in Lakki Marwat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261210-50d0",
+     "date": "2026-12-10"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-9ac98a4a23",
+   "title": "One Policeman Martyred, Three Injured in Attack on Police Checkpost in Lakki Marwat",
+   "publisher": "Tribal News Network",
+   "url": "https://tnnenglish.com/one-policeman-martyred-three-injured-in-attack-on-police-checkpost-in-lakki-marwat",
+   "via_google": false,
+   "published": "2026-12-10T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 10 Dec 2026 in Lakki Marwat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261210-50d0",
+     "date": "2026-12-10"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-acb97e7130",
+   "title": "Cop martyred, 3 injured in terrorist attack on Lakki Marwat checkpost - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2050305",
+   "via_google": false,
+   "published": "2026-12-10T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 10 Dec 2026 in Lakki Marwat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261210-50d0",
+     "date": "2026-12-10"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-ad5aed849f",
+   "title": "Policeman killed, 3 injured in attack on security checkpoint in northwestern Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/policeman-killed-3-injured-in-attack-on-security-checkpoint-in-northwestern-pakistan/4154432",
+   "via_google": false,
+   "published": "2026-12-10T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 10 Dec 2026 in Lakki Marwat; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261210-50d0",
+     "date": "2026-12-10"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-e130d7f816",
+   "title": "BLA claims 20 Pakistani soldiers killed in nine days of attacks",
+   "publisher": "امید رادیو",
+   "url": "https://omidradio.com/en/2026/12/10/bla-claims-20-pakistani-soldiers-killed-in-nine-days-of-attacks/",
+   "via_google": false,
+   "published": "2026-12-10T08:00:00Z",
+   "kind": "claim",
+   "toll": 20,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ef503337df",
+   "title": "Policeman martyred in Lakki Marwat checkpost attack",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1594121/policeman-martyred-in-lakki-marwat-checkpost-attack/",
+   "via_google": false,
+   "published": "2026-12-10T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 10 Dec 2026 in Lakki Marwat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261210-50d0",
+     "date": "2026-12-10"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Four terrorists killed, abducted cops recovered in Orakzai",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41TkhLU05zd2FoekY3MFk2LXdmWU1BaEVqdmx2al82Qk5hRWozWHRDZzdNZVRoWGV1ZnNrcXFxanVlUXdNek5zag?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Taliban Interior Minister's Former Security Chief Killed In Pakistan, Says Daily",
+   "publisher": "Afghanistan International",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Da1FuY0NPbDFpTzdxWk5EUzAyVGVfZjJQMXBkdzRvaFExaEFQRHVTbTJ0dS1sU0g4QU44azdxVGxDRmtHRUN3RkdrLXNvc2c?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Attack on Lakki Marwat Police Post Kills One, Wounds Three",
+   "publisher": "thekabultribune.com",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NDNSSFFkcDdVR2Fwc01DWm9GZktmc0FDZ2o4SDJ2SDNKdnZ2dzRuNndWY3ZrbjJsd3lEMjdudkhES2pPZVZNWWZDYzFWeU0?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Palestinian police officer martyred, two others injured in Israeli strike on vehicle in Gaza",
+   "publisher": "وكالة سبأ",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWd3NnYTkxRWFXeFFBMmJMeEIxc1VOUERLcmVkajZxS1VPdFZIYlNXaWFiQVpPQ194TnV0UkxQRUdXdzRiYy1RdU9OUnFMM2s?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop’s Killing: SIA Searches 14 Locations In South Kashmir",
+   "publisher": "Kashmir Observer",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3Rzb0xuMDhyaGxma1oxTWZUVGhySWxtU0l2YnBTaEswakoyODBZZF9wQkRJZ3pOSzZITXZLaEt1M1lvbzJYZEloclN6NnRaaml1NUNMNkpNV3hKMW9Ya3p2S0VvOVFxTHI5TGxTQVhZQl9ZaUdkWk9UMXIyLUxqWVRnUll6QzV4MXpmcUdHOTBoQU1VUUFXUDNB?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "‘Loved his country’: Heartbreaking tribute from daughter of Australian soldier killed at Pakistan mine",
+   "publisher": "News24",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQQjhxRkEzVjd5MnZkNnBXdEtpdlNlTEx2eFpGTmZ5ZWt6SnQ0bGpZbm0ya0lJcHJpb002VEdfVjJHQWJjS3FKM1Jjd1Bta18wNzFQZXYyRUhCaFRJMllXNURvZXlWYU5JZ05KZWcydGVfM2Z6SmhGcDB5SW1GR2QtbElWc3JMaHFUbDNJcWNPLWVhYzltQzkzMDBoVWVHcUJsajBhUWJvOS1USzhtY0JGMjZ6b1VBR3BoSlJHZGF3ZExfTkZrZGY1UXN4RG5wS20wRHdCc09zdkdEVUlYbUJnSVJVbHJXSW1DaUlaUzNiT09LOVJKZm1oS1VsdndKLTF0R0FpNUk4X19qMkVVa1BnWVR3X3V0V2tUU0UyY0RLbl8tYnl0OWt1ckFR0gGvAkFVX3lxTFB1S3ZMYW1HZGhLZjZnSFVjUTJvX2o0eEdfMklUcVNlS2Z1bE50eDV5clZlQzJURDFQTG5rYS1PMENSdWVqWWxKNjE0VzFSX3pXSUxqd1ItX1lHQVBnUnZHcmF3X1ZlS2ZLbzFLdUZDaTZyaFpRQ0MxYWhCaWN2aVJVU29zMWhzRl9yeGxyUXNzM1loZ3lTV1gzMEFhTHVZUWtzWWY1cmUwMUZnZEdpMkk2RDIyb1RTNHlrYmttZ3pXM2hIUkt0WWNhWGZVRFVtTGU2YU5xUzRjVlZEMXNvY1labTY3LUg2d2xGZ2tqZ212NUlwRE5sZGh0WEI3ODF6cU1IdTJLcTBhakFtTUVVa3hObmVNT3V3aWRseGxCTU1TNHVQSjBPazU4RUwyX1lUYw?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security Forces Kill Two Terrorists in Dalbandin Operation",
+   "publisher": "Times of Islamabad",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTlZXblE3U2JwWnc3VmxYVmZDdmdUdGNEaE9pYmwzZmJ5ZF9vS0xsR256NFpkUjF5aFpZU3hpekZFV1hJZTFlLWlZc1BCUW9KUmtOd3BoaU04M05nMUpNNWg2UmhwOGVub1FNb1dQdDVQZk1NQWp2Y1RIT212TXB4alBPdUtwX2V2TnZ2UVJvc0hoNDRYWTBHUE1VaUxKS1JP?oc=5",
+   "published": "2026-12-10T17:42:21Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ]
+}

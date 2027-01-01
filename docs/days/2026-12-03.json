@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-03",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-13c9db6e20",
+   "title": "FC man martyred in Bagh shooting; IED blast claims lives of two kids",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2048697",
+   "via_google": false,
+   "published": "2026-12-03T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 2 Dec 2026 in Bagh; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261202-9c31",
+     "date": "2026-12-02"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-1e4e90b70b",
+   "title": "Policeman martyred, four injured in AJK attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643593/policeman-martyred-four-injured-in-ajk-attack",
+   "via_google": false,
+   "published": "2026-12-03T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 2 Dec 2026 in Bagh; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261202-9c31",
+     "date": "2026-12-02"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-c83f545602",
+   "title": "Pakistani Taliban attack checkpoint in northern Pakistan, killing 6 soldiers",
+   "publisher": "Bota Sot",
+   "url": "https://www.botasot.info/en/azia-bota/2421989/talebanet-pakistaneze-sulmojne-piken-e-kontrollit-ne-veri-te-pakistanit-humbin-jeten-6-efektive/",
+   "via_google": false,
+   "published": "2026-12-03T09:57:29Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Counted: its figure of 6 is the toll of the incident on 1 Dec 2026 in Washuk; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261202-e733",
+     "date": "2026-12-01"
+    }
+   ],
+   "rule": "figure_only"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Ghaziabad man, 70, found dead at home after daughter alerts cops from Kenya: Police | Hindustan Times",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN0M1cERLWjhhTHg1cHFmbGRWU1FyWWZSd3B6SmJiYkYtZHZtTDBrWXI0YTgwX0lTQkhldVl2UHBZeWVkRjNoOWNsQVMxVHZfWHYtQWNPZ3JUOVVkVmxsSl92QlY5UkJIMDRsOGZkZzRxRzVTd1VGWnZFTTVNYlJKRjgxQXZNX3ZBS0pOZmJTZjBNQzBQV1lEcEJic0IwRVBXUjk4Njg2NGdmc1dmZzdURjg2UGsyVmp3NjlfRThsRUl5c285Z1phbHJqR3RZUGl2NkVIWWZiLTk0TGg0OVNxa3A1eVDSAeoBQVVfeXFMUE1EZXZBUXZzSExTQ0tlcW5Pc3U2R3VCVTUzRHJTbE8tMXhJZzkwRUIzSUMxb1Y1WFlnaUpMUlFfczlzNk42NDlDUFVSQW1YQ2RXbDAxOFdBUVFRRWZRaHFabTU5X2ozX3Nzdm9TNVJrUHJyT255N0s3Y2pvSFAwbE1kYl9YM29KRG4yd3R6bnlqaWhjYVJ1aU1ubXJpWVJWS2JWSWZNY0s5eTNabFF2aWozSm9ScW5qNGV5dENfMUl6d0pOU0hiWEpDS3k1OGZLOHNqTEFxem9zTWlPbXRjZnNnYmlzMmp4aWd3?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Syrian soldiers killed in Houthi strike on Saudi Arabia: Report",
+   "publisher": "The New Region",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tU3gwZXR2ZFp0NFVNbHRaZWxsZVNlTURrQVdWTm1FNk9wazh1V3BDSGZFTWd4WFM5bFZHT0c3WVhCc1c1cWJ0d2JnYw?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "JS Speaker pays tribute to martyred FF Captain Mahbubur Rahman",
+   "publisher": "Bangladesh Sangbad Sangstha (BSS)",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmVEZtQ0RqeXdJYnZtbDRLdzdSNGlFd0lOZkZiWkdTNUxXR01qREYzYlFxcTM0WHAtWmZ0S1dpd2E3ZERfQ3VrQnk5QQ?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Roadside bomb targeting forces kills three in Bannu",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYnlUSGJUN3lmamMxV1Fialp3YTJVVU54TGJZNTJoY3BiU1F6RGR4TE0xRGpQaktaR0RDeFNjdVB5bjg3YWJYWHlJUXZTNERjbDhUT2dvaF9hNDVvalVfYklldHVPNWNubnVZZ2VjU0p5cWJBT3Fzc3lrYWFqUTRBOUp5c0REalIxa3ZmbndWVzZEQdIBmgFBVV95cUxPcV9jMkVRSWs5d3RtS0hVa0hENi04dGVIMjB1SDFzWjNBS0JDc2dQUHlVVU5VMHJFVVdQVFYtNkdVT1UxSlEwQVBWNThEbFUtLVpMc0tmWkdteWtvMHRwOElVWjFSNGxkVk1rWHBmT294eVRGWkN0V1NwMnY3czhOYVIycEhGdGRSazdGVUNsQTRFYUNmSkFGQ2Jn?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Houthis say they were behind Syrian troop deaths in Saudi Arabia",
+   "publisher": "The New Arab",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcHlLMnRkTkY1NFlsZS1wYl9MbEVMTmFTTW5NNVQ3bkNfX0FvbGhoN0w5c05FbmdlV2tSbmF2NGEwb2gtRm1waDIxLUVLVnpMR2JvR1EwY1lRUUROcVR6WVZUelBUUC1kZnlSVWhPUk1iaGVHYVNWZTkxTVRldy1LdHlud2p5NmxNekw2ZTYtQWUyaVMx0gGaAUFVX3lxTE1JbmFOX0VjOGl6OV9MM2FlRTNWTHFkVVoyQy1KZ016QTB3aEo2QVlQTm4zVmxteEV2Q3VyNl9pOUpXb2NmOGFxUjdwU2VHMmd3cG96SUFJbVZ5dmxjal9yb3lVZGpoNnZMdm9YYlF2SlpzWnp0Vnd0RVd3ek8wU3N6T3EzUjd2eU1FTm1TVWJ1dk1kaFhzMDhFZ2c?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Syrian Troops Killed in Houthi Strike in Saudi Arabia, AP Says",
+   "publisher": "ClashReport",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSzc0ZnE4Q2p6V2toaFJwQmdYNXFUODV6ZC1xUkNJYU1pa0wzTWVaVkZqTlIxYUMxRURNUzZTOWs1NzhrOTBscFRGczR5Uko5UDljelJhVkplcDRxOUJLTHFteFBIcGVTRVkzUlk0ckxrQzd5VElUSXZ1OEpiakxkeGRYd0pURlpnQjdZSU1CMzBjZkRMd2c?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Congress passes new Epstein bill; Fuel shortages in Gaza; Ansarallah strike kills Syrian military officials in Saudi Arabia",
+   "publisher": "Drop Site News",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRHA1UjhZOHVoUWJFakthajhaSTZ4dTNmYzFiQ3ZtVERWUjhyTmt3RDZheTdVZC1ibXRXUWFtWHY4TXlVX0xuWEoyRUY0NmRuX05KOGlwYU8xWlp0WVlnVWxDWUhySkx5NWtVa3BCck16MVFTZUVBbU9pa29PQzczT1FSNFF2QkhsSHphZXdfTXBPSWRwVU0zWlpNQmc?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan military says it killed 74 'terrorists' in raids",
+   "publisher": "Genocide Watch",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU01fS0FQLXc3STcxVVg2RzNNbmZFeGIzdFUtTGRSM3Q5THNGS2dVampPUG15TnlUNzVuRVBJTmJ1LVN2SGszZ0xuUlV5TWFuaHRkc21xaG1RQkJFLXFEaXRlOHNkc0pEb2paZ3BnRjRwTW9Vek1nVWh2NndpT0J0MUoxVVU3VmZta0hXOTNrbHY2ZGZGQVdJOEpUVkw4QQ?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Who is the man found in a Swiss glacier? Police don't know, and think he died 70 to 100 years ago",
+   "publisher": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmozcEFDWF9IYUlRLW1KUFc2NFZEaWFXT1ljM3RLdGs2Nmg4R2VZUlY3RE40SmpkS1owT3JrZjVPeFczOWt0RzVaQVRBY19aSzFhWldvZC1lb3FkMUswSlV3a2VETkh4eE1VQXlDNjFoeS11WFBibVdiYnJJNkRVenVvam5ERi1hN21PaEZMekNRRkQ0cDBnRUQ3U2pvb1VtT1djMA?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Four Syrian soldiers killed in ‘military exercise’ in Saudi Arabia",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOek9VYk0wbGY0ZE9HWWFHZU53aU5jZlAxZmdaSEw4dWZ6WVdyZnpTZVA5NFppNE9nQTdmcGFNXy16LUxPQ2dac2FJcTdSVjk3RGs2eFRtM1A2bWM2M3pfM3BDZ1Jvb3B5UlZraUJUaW5VNVNSQTNfb1dzNW9VU19SRldTTV9oX3dSOWdCcmRYanhLTWZYUWoxVl8zdnpfWE5aYVJVY0twTUVJSnV20gGyAUFVX3lxTE56SWVUaVBVT3pRWlp4UUlPNVRZa3g3T2tTQnFxYnphTHVWZ05oYzM3VzRZeEo3Y1lKZU0xamswSmZPVGtJaXZPUDljTmhXbmdmZXRQa3hvRVU0YmJsb1g5UWh1NkFMWG5GRG5sUHE5Z28zQVNOQzVWT0xFenZkeVdxOWlUMGp2azNKQ2paLUpRQUgtenFfaXNSemZfa1hJOWlaU2V1eHNLODNhT3ZOdjk3b2c?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Syrian naval commander and three army officers killed in Houthi strike in Saudi Arabia",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMm92TFBKZER6SGdtcEJNWHRzXzRhMHlSLXl4alNPSVVxUXdjR1F4bXd0MHduNDBPZ3VhRnpESDM2d2RPTXlOU0cxVnJPMF9Hc0Y5aWlqMDU4d04zNG1pREpVc0UwSlFIb1JsY0plRHNSQUFGNi1MVS1TR19ITnB5SDZicW50OHBpUzBBSl9OSTVjclhPZVplUWFNS0l0UFNEcHVkVlA5cEJPZHBDWWJzTjUtXzkweHhLRjB4VGtOdjhqcjhmeWhsY2ln?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Multiple Syrian soldiers killed, injured in accident during Saudi naval exercise",
+   "publisher": "TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fQlFJSXpHWFB0Y0dFYXJBWjdRNXl6UkFTY0xXbEhjeU11Q0xxZXlFV1o2c3htcDV4OUo5Tl8ybDBWVHpzVmZFRkY1U2hWU1gyNElYUlJROEc?oc=5",
+   "published": "2026-12-03T13:13:26Z",
+   "why": "The story does not appear to be about Pakistan."
+  }
+ ]
+}

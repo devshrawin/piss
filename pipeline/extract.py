@@ -46,7 +46,7 @@ def sentences(text):
 
 NUM = r"\d{1,3}"
 _QUAL = (r"(?:(?i:pakistani?|army|military|police|paramilitary|security(?: forces?'?)?|FC|frontier corps|frontier "
-         r"constabulary|levies|rangers|CTD|ANF|anti-narcotics force|pak|KP|K-P|punjab|sindh|balochistan|counter-?terrorism|intelligence|elite force|traffic|railway|law[- ]enforcement|coast guards?|khasadar|"
+         r"constabulary|levies|rangers|CTD|ANF|anti-narcotics force|anti-narcotics|pak|KP|K-P|punjab|sindh|balochistan|counter-?terrorism|intelligence|elite force|traffic|railway|law[- ]enforcement|coast guards?|khasadar|"
          r"local|brave|other|off-duty|young|senior|army's|head)[ -])")
 _RANK = (r"(?:constables?|majors?|captains?|colonels?|lieutenants?|sepoys?|havildars?|naiks?|subedars?|"
          r"DSPs?|SHOs?|ASIs?|SIs?|SPs?|sub-inspectors?|inspectors?)")
@@ -56,7 +56,7 @@ _NOUN = (r"(?:soldiers?|troops|troopers?|cops?|policem[ae]n|policewoman|policewo
          r"m[ae]n|personnel)|(?<=army )(?:officers?|m[ae]n|personnel|officials?)|(?<=military )(?:officers?|personnel)|"
          r"(?<=FC )(?:m[ae]n|personnel|officials?)|(?<=Levies )(?:m[ae]n|personnel|officials?)|"
          r"(?<=Rangers )(?:m[ae]n|personnel|officials?)|(?<=Constabulary )(?:m[ae]n|personnel|officials?)|"
-         r"(?<=Corps )(?:m[ae]n|personnel|officials?)|(?<=ANF )(?:personnel|officials?)|(?<=Guard )(?:personnel|officials?)|(?<=Guards )(?:personnel|officials?)|(?<=CTD )(?:personnel|officials?)|(?<=enforcement )(?:personnel|officials?)|"
+         r"(?<=Corps )(?:m[ae]n|personnel|officials?)|(?<=ANF )(?:personnel|officials?)|(?<=narcotics )(?:personnel|officials?|officers?)|(?<=Guard )(?:personnel|officials?)|(?<=Guards )(?:personnel|officials?)|(?<=CTD )(?:personnel|officials?)|(?<=enforcement )(?:personnel|officials?)|"
          r"(?<=Pakistani )personnel|(?<=police )drivers?|levies(?:man|men)|police|personnel|rangers)")
 _MENTION = re.compile(
     rf"(?:\b(?P<num>{NUM}|a|an|another)\s+(?P<more>(?:more|other|additional)\s+)?)?(?P<qual>{_QUAL}*)(?<![\w-])"
@@ -73,17 +73,17 @@ _FOREIGN = re.compile(r"\b(Afghan|Indian|Taliban|Israeli|Iranian|American|US|U\.
 
 # words that may follow "X killed" when X is the victim (otherwise X is the one doing the killing)
 _AFTER = (r"(?:in|as|during|at|when|after|by|while|and|on|near|outside|inside|along|following|responding|defending|"
-          r"fighting|amid|last|this|yesterday|today|overnight|from|with|here|there|due|over|near|whilst|close|across|"
+          r"fighting|confronting|battling|combating|tackling|chasing|amid|last|this|yesterday|today|overnight|from|with|here|there|due|over|near|whilst|close|across|"
           r"protecting|guarding|of|to|are|were|was|is|monday|tuesday|wednesday|thursday|friday|saturday|sunday|DATE)")
 _PASSIVE = (r"(?:(?:were|was|are|is|have been|has been|had been|also|reportedly|been|got|later)\s+){0,3}"
             r"(?:(?:martyred|killed|shot dead|shot and killed|gunned down|slain)"
-            rf"(?!\s+(?!{_AFTER}\b)(?i:[a-z0-9]))"
+            rf"(?!\s+(?!{_AFTER}\b|{NUM}\s+(?:others?\s+)?(?:injured|wounded|hurt)\b)(?i:[a-z0-9]))"
             r"|dead\b|dies?\b|died\b|succumbs?\b|succumbed\b"
             r"|embraced? (?:martyrdom|shahadat)|embraces (?:martyrdom|shahadat)|attain(?:s|ed)? martyrdom"
             r"|(?:lost|loses?|laid down) (?:his|her|their) (?:life|lives))")
 _NONSEC_ITEM = rf"(?:{NUM}|a|an|his|another)?\s*(?:[a-z-]+\s+){{0,2}}?{_OTHER}\b"
 _CONNECT = re.compile(
-    r"(?P<names>(?:\s+(?!(?i:killed|martyred|shot|dead|among|including|attack|assault|blast|operation|injured|wounded|embraces?d?)\b)[A-Z][a-z]+){0,3})"
+    r"(?P<names>(?:\s+(?!(?i:killed|martyred|shot|dead|die[sd]?|dying|succumb(?:s|ed)?|lose[sd]?|lost|laid|among|including|attack|assault|blast|operation|injured|wounded|embraces?d?)\b)[A-Z][a-z]+){0,3})"
     r"(?P<doing>\s+(?:woman\b|(?:guarding|escorting|protecting) (?:[\w'-]+ ){0,3}?(?:team|workers?|vaccinators?|convoy|post)))?"
     r"(?P<of>\s+of (?:the )?(?:[A-Z][\w-]*\s?){1,4})?"
     r"(?P<incl>,?\s+including [^,.;]{1,60}?(?:,|(?=\s+(?:were |was |have been )?(?:martyred|killed|shot|dead|died|lost|embraced))))?"
@@ -91,8 +91,11 @@ _CONNECT = re.compile(
     r"\s*")
 _ACTIVE = re.compile(
     r"\b(?P<verb>(?i:kill(?:s|ed|ing)?|martyr(?:s|ed|ing)?|shoots? dead|shot dead|gun(?:s|ned)? down|"
-    r"claim(?:s|ed)? (?:the )?(?:life|lives) of|martyrdom of|death of|killing of))\s+(?:at least\s+|over\s+)?"
+    r"claim(?:s|ed)? (?:the )?(?:life|lives) of|martyrdom of|deaths? of|killing of))\s+(?:at least\s+|over\s+)?"
     rf"(?i:(?:{NUM} (?:civilians|people|persons|labourers)(?:,| and) (?:a |an )?)?)\Z")
+# the same, with militants killed listed first: "operations kill 45 militants and 23 soldiers"
+_ACTIVE_BOTH = re.compile(r"\b(?P<verb>(?i:kill(?:s|ed|ing)?))\s+(?:at least\s+|over\s+)?"
+                          rf"{NUM}\s+(?:[\w'-]+\s+){{0,2}}?(?i:militants|terrorists|insurgents|fighters|attackers)\s*(?:,|and|,\s*and)\s*\Z")
 _RISES = re.compile(r"(?:toll|number)\b(?P<mid>[^.;]{0,60}?)\b(?:rises?|rose|risen|climbs?|climbed|mounts?|mounted|"
                     rf"increases?|increased|reaches|reached|jumps?|jumped) to (?P<n>{NUM})\b", re.I)
 
@@ -143,9 +146,25 @@ def _foreign(text, start, qual):
     return bool(_FOREIGN.search(text[max(0, start - 30):start] + qual + " "))
 
 
+_MEMBERS = re.compile(rf"\b({NUM}) (?:members|personnel|officers|officials|men) of (?:the )?(?:Pakistan(?:i|'s)? )?"
+                      r"(security forces|police|army|military|paramilitary forces?|frontier corps|frontier constabulary|"
+                      r"levies|rangers|FC)\b", re.I)
+_SONS = re.compile(rf"\b({NUM}) (?:(?:brave|valiant|gallant) )?sons of (?:the )?(?:Pak(?:istan)? )?(army|police)\b", re.I)
+_POLICE_TARGET = re.compile(r"\bpolice (?:van|vehicle|mobile|station|post|check ?post|checkpoint|patrol|convoy)\b", re.I)
+
+
+def _reword(text):
+    """Put indirect ways of naming the dead into the "<number> <force> personnel" form."""
+    text = _MEMBERS.sub(lambda m: f"{m[1]} {m[2].lower()} personnel", text)
+    text = _SONS.sub(lambda m: f"{m[1]} {m[2].lower()} personnel", text)
+    if _POLICE_TARGET.search(text):  # "gunmen ambush police van, 5 officers dead"
+        text = re.sub(rf"\b({NUM}) (officers?)\b", r"\1 police \2", text, flags=re.I)
+    return text
+
+
 def scan(sentence):
     """Security-force deaths stated in one sentence."""
-    text = _numbers(clean(sentence))
+    text = _reword(_numbers(clean(sentence)))
     found = Found()
     consumed = -1
     pending = []                             # security items waiting for a shared verb ("Major, soldier killed")
@@ -158,7 +177,8 @@ def scan(sentence):
             pending = []
             continue
         if re.search(r"\b(?:killers?|murderers?|suspects?|accused|kin|family|families|heirs|widow|son|funeral prayers?) of "
-                     r"(?:the |a )?$", before, re.I) and not re.search(r"funeral", before, re.I):
+                     r"(?:the |a )?$", before, re.I) and not (re.search(r"funeral", before, re.I) or (
+                    _FUNERAL.search(text) and re.match(r"\s+(?:killed|martyred)\b", after, re.I))):
             continue
         n, phrase = _count(m), (m["qual"] + m["noun"])
         hit = False
@@ -170,10 +190,16 @@ def scan(sentence):
             hit = True
             if m["num"] is None and n == 1 and among["verb"] == "martyred" and among["total"]:
                 n = None if int(among["total"]) > 1 else 1
+        elif (re.search(rf"\b{NUM}(?:\s+(?:people|persons|others))?\s*,?\s*including\s+$", before)
+              and re.match(rf"(?i)(?:\s*(?:,|and)\s*{_NONSEC_ITEM})*\s*,\s*(?:(?:were|was|are)\s+)?(?:killed|dead|died|martyred)\b",
+                           after)):
+            hit = True
         elif incl and not re.match(r"\s+(?:were |was )?(?:injured|wounded)", after):
             hit = True
         # "... 2 soldiers" after an active verb: "militants kill 2 soldiers"
         active = _ACTIVE.search(before)
+        if not active and m["num"] and not re.match(r"\s*(?:arrest|captur|recover|detain)", after):
+            active = _ACTIVE_BOTH.search(before)
         if active and not re.match(r"\s*(?:said|says?|sources|spokes|claim|officials? said|(?:were |was )?(?:injured|wounded)|"
                                    r"in (?:an? )?(?:operation|encounter) )", after):
             bare_collective = m["num"] is None and n is None and m["noun"].lower() in ("police", "troops", "personnel")
@@ -343,15 +369,35 @@ _DUTY = re.compile(r"militant|terror|attack|ambush|encounter|operation|raid|shoo
                    r"\bTTP\b|\bBLA\b|IED|blast", re.I)
 _FUNERAL = re.compile(r"\bfuneral|laid to rest|\bburied\b|namaz-e-janaza|last rites|condol|\btributes?\b|pays? (?:homage|respects)|"
                       r"\bfamil(?:y|ies) of (?:the )?martyred|martyred [\w' ]{0,30}famil|visits? (?:the )?famil|compensation|\bmourns?\b", re.I)
+_VICTIM = (r"(?:(?:police )?(?:constables?|cops?|policem[ae]n|police (?:officials?|officers?|personnel)|soldiers?|"
+           r"ASI|SHO|DSP|inspector|FC (?:man|men|personnel)|levies (?:man|men|personnel)|rangers?))")
+# "suspects in constable's killing ...", "killers of two policemen ...": the death is older than the story
+_EARLIER = re.compile(rf"\b(?:suspects?|accused|killers?|murderers?|wanted|involved)\b(?:[^.;:,]{{0,30}}?\b(?:in|of|for))?"
+                      rf"(?: (?:the )?(?:{NUM}|a|an)\b)?(?: the)?\s+{_VICTIM}(?:'s|s')?(?: (?:killing|murder)\b)?", re.I)
+
+
+def _refers_back(title):
+    """True if the only force death in the headline is an earlier one it refers to."""
+    text = _numbers(title)
+    refs = [m for m in _EARLIER.finditer(text) if re.search(r"(?:killing|murder)$", m[0], re.I)
+            or re.search(r"\b(?:killers?|murderers?) of\b|\b(?:killing|murder)(?: of)? (?:the |a |an )?(?:\d+ )?" + _VICTIM,
+                         text[:m.end()], re.I)]
+    if not refs:
+        return False
+    rest = _EARLIER.sub(" the case ", text)
+    rest = re.sub(rf"(?i)\b(?:killing|murder) of (?:the |a |an )?(?:\d+ )?{_VICTIM}", " the case", rest)
+    return not scan(rest).count
+
+
 _VIOLENT = re.compile(r"kill|dead|death|die[sd]?\b|martyr|attack|blast|bomb|ambush|clash|operation|funeral|laid to rest|"
                       r"terror|gunm[ae]n|militant|shot|IED|firing|encounter|raid|assault|toll", re.I)
-_ABOUT_PK = re.compile(r"\bPakistan(?:i|'s)?\b|\bISPR\b|\bAzad Kashmir\b")
+_ABOUT_PK = re.compile(r"\bPakistan(?:i|'s)?\b|\bPak (?:soldiers?|troops|army|forces)\b|\bISPR\b|\bAzad Kashmir\b")
 _ELSEWHERE = re.compile(r"\b(?:India|Indian|IIOJK|IOJK|Srinagar|Afghanistan|Afghan|Gaza|Israel|Iran|Iranian|Lebanon|Syria|Iraq|"
                         r"Yemen|Ukraine|Russia|Sudan|Somalia|Nigeria|Thailand|Myanmar|Congo|Mali|Niger|Colombia|Mexico|"
                         r"Turkey|Bangladesh|Nepal|Indonesia|Australia|Kashmir|Manipur|US|China)\b")
 
 
-_LOCAL_WORDS = re.compile(r"martyr|shahadat|constable|terrorist|militant|checkpost|polio|across (?:\w+ )?districts|\bDera\b|\b(?:TTP|BLA|FC|Levies|Rangers|SHO|DSP|ASI|CTD|IED)\b")
+_LOCAL_WORDS = re.compile(r"martyr|shahadat|[Cc]onstable|terrorist|militant|checkpost|polio|across (?:\w+ )?districts|\bDera\b|\b(?:TTP|BLA|FC|Levies|Rangers|SHO|DSP|ASI|CTD|IED)\b")
 
 
 def _about_pakistan(title, lead, publisher):
@@ -393,7 +439,8 @@ def classify(title, body, published, publisher):
     if _VIOLENT.search(ctitle):
         body_hits = [(s, f) for s, f in ((s, scan(s)) for s in lead) if f.count or f.vague]
     counted = [(s, f) for s, f in body_hits if f.count]
-    if not (head.count or head.vague or body_hits):
+    earlier = _refers_back(ctitle)
+    if not (head.count or head.vague or body_hits or earlier):
         return None
 
     # which sentence supplies the figure: the headline, else the first counting body sentence
@@ -430,6 +477,9 @@ def classify(title, body, published, publisher):
         return out("opinion", "opinion, explainer or fact-check")
     if _CLAIM.search(ctitle) or _ENEMY_STATE.search(ctitle) or (not head.count and _CLAIM.search(support)):
         return out("claim", "figure attributed to a militant group or foreign government")
+    if earlier:
+        claim["toll"] = None
+        return out("ambiguous", "refers to an earlier killing")
     if _RECAP.search(ctitle) or (not head.count and _RECAP.search(support)):
         return out("recap", "historical, periodic or statistical round-up")
     if re.search(r"killed (?:or|and) (?:injured|wounded)|casualties", ctitle, re.I) and not head.count:
@@ -441,8 +491,31 @@ def classify(title, body, published, publisher):
         return out("ambiguous", "the story does not say which Dera")
     if figure is None:
         return out("ambiguous", head.vague or (body_hits[0][1].vague if body_hits else None) or "unclear figure")
+    if (not provinces and figure.count >= 10 and re.search(r"\boperations\b", ctitle, re.I)
+            and re.search(rf"\b{NUM} (?:militants|terrorists|insurgents|fighters)\b|\bincluding {NUM}\b", _numbers(ctitle), re.I)):
+        return out("rollup", "adds up more than one event")
     if len(provinces) > 1 or _ROLLUP.search(ctitle) or (not head.count and _ROLLUP.search(support)):
         return out("rollup", "adds up more than one event")
     if figure.count == 0 or figure.count > 100:
         return out("ambiguous", "implausible figure")
     return claim
+
+
+_DEATH_WORD = re.compile(r"\b(?:kill(?:s|ed|ing)?|dead|deaths?|die[sd]?|dying|martyr\w*|shahadat|slain|shot|succumb\w*|"
+                         r"(?:lost|lose|loses|laid down) \w+ (?:life|lives))\b", re.I)
+_FORCE_WORD = re.compile(r"\b(?:soldiers?|troops?|troopers?|police\w*|cops?|constables?|security|army|military|"
+                         r"paramilitary|forces?|personnel|FC|frontier|levies|rangers?|jawans?|major|captain|colonel|"
+                         r"lieutenant|sepoy|CTD|ASI|SHO|DSP)\b", re.I)
+
+
+def discard_reason(title, body, published, publisher):
+    """Why an article that classify() rejected was left out, if its headline names a death and a force; else None."""
+    title = clean(title)
+    if not (_DEATH_WORD.search(title) and _FORCE_WORD.search(title)):
+        return None
+    lead = [s for s in sentences(body)[:5] if not _BACKGROUND.search(s)]
+    if not _about_pakistan(title, " ".join(lead[:3]), publisher):
+        return "The story does not appear to be about Pakistan."
+    if _ABROAD.search(title) and not _ENEMY_STATE.search(title):
+        return "It is about strikes or attacks outside Pakistan."
+    return "No death of a member of Pakistan's security forces could be read from the headline or opening lines."

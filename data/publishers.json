@@ -1,0 +1,982 @@
+{
+ "24 News HD": {
+  "checked": "2027-01-01",
+  "domain": "24newshd.tv",
+  "icon": "icons/24-news-hd.png"
+ },
+ "24NewsHD": {
+  "checked": "2027-01-01",
+  "domain": "24newshd.tv",
+  "icon": "icons/24newshd.png"
+ },
+ "ABNA English": {
+  "checked": "2027-01-01",
+  "domain": "en.abna24.com",
+  "icon": "icons/abna-english.png"
+ },
+ "ABP Live English": {
+  "checked": "2027-01-01",
+  "domain": "news.abplive.com",
+  "icon": "icons/abp-live-english.png"
+ },
+ "ANI News": {
+  "checked": "2027-01-01",
+  "domain": "aninews.in",
+  "icon": "icons/ani-news.png"
+ },
+ "AOL.com": {
+  "checked": "2027-01-01",
+  "domain": "aol.com",
+  "icon": "icons/aol-com.png"
+ },
+ "ARY News": {
+  "checked": "2027-01-01",
+  "domain": "arynews.tv",
+  "icon": "icons/ary-news.png"
+ },
+ "ASHARQ AL-AWSAT English": {
+  "checked": "2027-01-01",
+  "domain": "english.aawsat.com",
+  "icon": "icons/asharq-al-awsat-english.png"
+ },
+ "Aaj English TV": {
+  "checked": "2027-01-01",
+  "domain": "english.aaj.tv",
+  "icon": "icons/aaj-english-tv.png"
+ },
+ "Abb Takk News": {
+  "checked": "2027-01-01",
+  "domain": "abbtakk.tv",
+  "icon": "icons/abb-takk-news.png"
+ },
+ "Afghanistan International": {
+  "checked": "2027-01-01",
+  "domain": "afintl.com",
+  "icon": "icons/afghanistan-international.png"
+ },
+ "Aik News": {
+  "checked": "2027-01-01",
+  "domain": "aiknewshd.tv",
+  "icon": "icons/aik-news.png"
+ },
+ "Al Arabiya English": {
+  "checked": "2027-01-01",
+  "domain": "english.alarabiya.net",
+  "icon": "icons/al-arabiya-english.png"
+ },
+ "Al Jazeera": {
+  "checked": "2027-01-01",
+  "domain": "aljazeera.com",
+  "icon": "icons/al-jazeera.png"
+ },
+ "Amu TV": {
+  "checked": "2027-01-01",
+  "domain": "amu.tv",
+  "icon": "icons/amu-tv.png"
+ },
+ "Anadolu": {
+  "checked": "2027-01-01",
+  "domain": "aa.com.tr",
+  "icon": "icons/anadolu.png"
+ },
+ "Antigua News": {
+  "checked": "2027-01-01",
+  "domain": "antigua.news",
+  "icon": "icons/antigua-news.png"
+ },
+ "Apa.az": {
+  "checked": "2027-01-01",
+  "domain": "en.apa.az",
+  "icon": "icons/apa-az.png"
+ },
+ "Arab News": {
+  "checked": "2027-01-01",
+  "domain": "arabnews.pk",
+  "icon": "icons/arab-news.png"
+ },
+ "Arab Times Kuwait News": {
+  "checked": "2027-01-01",
+  "domain": "arabtimesonline.com",
+  "icon": "icons/arab-times-kuwait-news.png"
+ },
+ "Ariana News": {
+  "checked": "2027-01-01",
+  "domain": "ariananews.af",
+  "icon": "icons/ariana-news.png"
+ },
+ "Associated Press of Pakistan": {
+  "checked": "2027-01-01",
+  "domain": "app.com.pk",
+  "icon": "icons/associated-press-of-pakistan.png"
+ },
+ "AzerNews": {
+  "checked": "2027-01-01",
+  "domain": "azernews.az",
+  "icon": "icons/azernews.png"
+ },
+ "Balochistan Pulse": {
+  "checked": "2027-01-01",
+  "domain": "balochistanpulse.com",
+  "icon": "icons/balochistan-pulse.png"
+ },
+ "Balochwarna News": {
+  "checked": "2027-01-01",
+  "domain": "balochwarna.com",
+  "icon": "icons/balochwarna-news.png"
+ },
+ "Bangladesh Sangbad Sangstha (BSS)": {
+  "checked": "2027-01-01",
+  "domain": "bssnews.net",
+  "icon": "icons/bangladesh-sangbad-sangstha-bss.png"
+ },
+ "Banglanews24": {
+  "checked": "2027-01-01",
+  "domain": "en.banglanews24.com",
+  "icon": "icons/banglanews24.png"
+ },
+ "Bhaskar English": {
+  "checked": "2027-01-01",
+  "domain": "bhaskarenglish.in",
+  "icon": "icons/bhaskar-english.png"
+ },
+ "BizzBuzz": {
+  "checked": "2027-01-01",
+  "domain": "bizzbuzz.news",
+  "icon": "icons/bizzbuzz.png"
+ },
+ "Blue Mountains Gazette": {
+  "checked": "2027-01-01",
+  "domain": "bluemountainsgazette.com.au",
+  "icon": "icons/blue-mountains-gazette.png"
+ },
+ "Bol News": {
+  "checked": "2027-01-01",
+  "domain": "bolnews.com",
+  "icon": "icons/bol-news.png"
+ },
+ "Borneo Bulletin": {
+  "checked": "2027-01-01",
+  "domain": "borneobulletin.com.bn",
+  "icon": "icons/borneo-bulletin.png"
+ },
+ "Bota Sot": {
+  "checked": "2027-01-01",
+  "domain": "botasot.info",
+  "icon": "icons/bota-sot.png"
+ },
+ "Business Recorder": {
+  "checked": "2027-01-01",
+  "domain": "brecorder.com",
+  "icon": "icons/business-recorder.png"
+ },
+ "Business Upturn": {
+  "checked": "2027-01-01",
+  "domain": "businessupturn.com",
+  "icon": "icons/business-upturn.png"
+ },
+ "CGTN": {
+  "checked": "2027-01-01",
+  "domain": "news.cgtn.com",
+  "icon": "icons/cgtn.png"
+ },
+ "Capital FM Africa": {
+  "checked": "2027-01-01",
+  "domain": "capitalfm.africa",
+  "icon": "icons/capital-fm-africa.png"
+ },
+ "Cityairnews": {
+  "checked": "2027-01-01",
+  "domain": "cityairnews.com",
+  "icon": "icons/cityairnews.png"
+ },
+ "ClashReport": {
+  "checked": "2027-01-01",
+  "domain": "clashreport.com",
+  "icon": "icons/clashreport.png"
+ },
+ "DNA India": {
+  "checked": "2027-01-01",
+  "domain": "dnaindia.com",
+  "icon": "icons/dna-india.png"
+ },
+ "DNP India": {
+  "checked": "2027-01-01",
+  "domain": "dnpindia.in",
+  "icon": "icons/dnp-india.png"
+ },
+ "DW": {
+  "checked": "2027-01-01",
+  "domain": "dw.com",
+  "icon": "icons/dw.png"
+ },
+ "Daijiworld": {
+  "checked": "2027-01-01",
+  "domain": "daijiworld.com",
+  "icon": "icons/daijiworld.png"
+ },
+ "Daily Ausaf": {
+  "checked": "2027-01-01",
+  "domain": "dailyausaf.com",
+  "icon": "icons/daily-ausaf.png"
+ },
+ "Daily Excelsior": {
+  "checked": "2027-01-01",
+  "domain": "dailyexcelsior.com",
+  "icon": "icons/daily-excelsior.png"
+ },
+ "Daily Finland": {
+  "checked": "2027-01-01",
+  "domain": "dailyfinland.fi",
+  "icon": "icons/daily-finland.png"
+ },
+ "Daily Independent": {
+  "checked": "2027-01-01",
+  "domain": "dailyindependent.com.pk",
+  "icon": "icons/daily-independent.png"
+ },
+ "Daily News Egypt": {
+  "checked": "2027-01-01",
+  "domain": "dailynewsegypt.com",
+  "icon": "icons/daily-news-egypt.png"
+ },
+ "Daily Pakistan": {
+  "checked": "2027-01-01",
+  "domain": "en.dailypakistan.com.pk",
+  "icon": "icons/daily-pakistan.png"
+ },
+ "Daily Times": {
+  "checked": "2027-01-01",
+  "domain": "dailytimes.com.pk",
+  "icon": "icons/daily-times.png"
+ },
+ "Dailyhunt": {
+  "checked": "2027-01-01",
+  "domain": "dailyhunt.in",
+  "icon": "icons/dailyhunt.png"
+ },
+ "Dainik Jagran MP CG": {
+  "checked": "2027-01-01",
+  "domain": "english.dainikjagranmpcg.com",
+  "icon": "icons/dainik-jagran-mp-cg.png"
+ },
+ "Dawn": {
+  "checked": "2027-01-01",
+  "domain": "dawn.com",
+  "icon": "icons/dawn.png"
+ },
+ "Demócrata": {
+  "checked": "2027-01-01",
+  "domain": "democrata.es",
+  "icon": "icons/democrata.png"
+ },
+ "Dialogue Pakistan": {
+  "checked": "2027-01-01",
+  "domain": "dialoguepakistan.com",
+  "icon": "icons/dialogue-pakistan.png"
+ },
+ "Dispatch News Desk - DND": {
+  "checked": "2027-01-01",
+  "domain": "dnd.com.pk",
+  "icon": "icons/dispatch-news-desk-dnd.png"
+ },
+ "Dunya News": {
+  "checked": "2027-01-01",
+  "domain": "dunyanews.tv",
+  "icon": "icons/dunya-news.png"
+ },
+ "Dynamite News": {
+  "checked": "2027-01-01",
+  "domain": "dynamitenews.com",
+  "icon": "icons/dynamite-news.png"
+ },
+ "ETV Bharat": {
+  "checked": "2027-01-01",
+  "domain": "etvbharat.com",
+  "icon": "icons/etv-bharat.png"
+ },
+ "Egyptian Gazette": {
+  "checked": "2027-01-01",
+  "domain": "egyptian-gazette.com",
+  "icon": "icons/egyptian-gazette.png"
+ },
+ "Elko Daily Free Press": {
+  "checked": "2027-01-01",
+  "domain": "elkodaily.com",
+  "icon": "icons/elko-daily-free-press.png"
+ },
+ "Fana News": {
+  "checked": "2027-01-01",
+  "domain": "fananews.com",
+  "icon": "icons/fana-news.png"
+ },
+ "Firstpost": {
+  "checked": "2027-01-01",
+  "domain": "firstpost.com",
+  "icon": "icons/firstpost.png"
+ },
+ "Free Malaysia Today": {
+  "checked": "2027-01-01",
+  "domain": "freemalaysiatoday.com",
+  "icon": "icons/free-malaysia-today.png"
+ },
+ "Free Press Journal": {
+  "checked": "2027-01-01",
+  "domain": "freepressjournal.in",
+  "icon": "icons/free-press-journal.png"
+ },
+ "Free Press Kashmir": {
+  "checked": "2027-01-01",
+  "domain": "freepresskashmir.news",
+  "icon": "icons/free-press-kashmir.png"
+ },
+ "Galaxy Television": {
+  "checked": "2027-01-01",
+  "domain": "galaxytvonline.com",
+  "icon": "icons/galaxy-television.png"
+ },
+ "Geo News": {
+  "checked": "2027-01-01",
+  "domain": "geo.tv",
+  "icon": "icons/geo-news.png"
+ },
+ "Global News": {
+  "checked": "2027-01-01",
+  "domain": "globalnews.ca",
+  "icon": "icons/global-news.png"
+ },
+ "Greenwich Time": {
+  "checked": "2027-01-01",
+  "domain": "greenwichtime.com",
+  "icon": "icons/greenwich-time.png"
+ },
+ "Gulf News": {
+  "checked": "2027-01-01",
+  "domain": "gulfnews.com",
+  "icon": "icons/gulf-news.png"
+ },
+ "HUM News English": {
+  "checked": "2027-01-01",
+  "domain": "humenglish.com",
+  "icon": "icons/hum-news-english.png"
+ },
+ "Haberler.com": {
+  "checked": "2027-01-01",
+  "domain": "en.haberler.com",
+  "icon": "icons/haberler-com.png"
+ },
+ "Hindustan Times": {
+  "checked": "2027-01-01",
+  "domain": "hindustantimes.com",
+  "icon": "icons/hindustan-times.png"
+ },
+ "Hindusthan Samachar English": {
+  "checked": "2027-01-01",
+  "domain": "english.hindusthansamachar.in",
+  "icon": "icons/hindusthan-samachar-english.png"
+ },
+ "India Today": {
+  "checked": "2027-01-01",
+  "domain": "indiatoday.in",
+  "icon": "icons/india-today.png"
+ },
+ "Indiablooms": {
+  "checked": "2027-01-01",
+  "domain": "indiablooms.com",
+  "icon": "icons/indiablooms.png"
+ },
+ "Inner East Review": {
+  "checked": "2027-01-01",
+  "domain": "innereastreview.com.au",
+  "icon": "icons/inner-east-review.png"
+ },
+ "Inshorts": {
+  "checked": "2027-01-01",
+  "domain": "inshorts.com",
+  "icon": "icons/inshorts.png"
+ },
+ "Internazionale": {
+  "checked": "2027-01-01",
+  "domain": "internazionale.it",
+  "icon": "icons/internazionale.png"
+ },
+ "Islamabad Post": {
+  "checked": "2027-01-01",
+  "domain": "islamabadpost.com.pk",
+  "icon": "icons/islamabad-post.png"
+ },
+ "KabulNow": {
+  "checked": "2027-01-01",
+  "domain": "kabulnow.com",
+  "icon": "icons/kabulnow.png"
+ },
+ "KalingaTV": {
+  "checked": "2027-01-01",
+  "domain": "kalingatv.com",
+  "icon": "icons/kalingatv.png"
+ },
+ "Kashmir Independent Media Service": {
+  "checked": "2027-01-01",
+  "domain": "kimskashmir.com",
+  "icon": "icons/kashmir-independent-media-service.png"
+ },
+ "Khaama Press": {
+  "checked": "2027-01-01",
+  "domain": "khaama.com",
+  "icon": "icons/khaama-press.png"
+ },
+ "Khaleej Times": {
+  "checked": "2027-01-01",
+  "domain": "khaleejtimes.com",
+  "icon": "icons/khaleej-times.png"
+ },
+ "Khmer Times": {
+  "checked": "2027-01-01",
+  "domain": "khmertimeskh.com",
+  "icon": null
+ },
+ "Latest news from Azerbaijan": {
+  "checked": "2027-01-01",
+  "domain": "news.az",
+  "icon": "icons/latest-news-from-azerbaijan.png"
+ },
+ "Lismore City News": {
+  "checked": "2027-01-01",
+  "domain": "lismorecitynews.com.au",
+  "icon": "icons/lismore-city-news.png"
+ },
+ "MM News": {
+  "checked": "2027-01-01",
+  "domain": "mmnews.tv",
+  "icon": "icons/mm-news.png"
+ },
+ "Mathrubhumi English": {
+  "checked": "2027-01-01",
+  "domain": "english.mathrubhumi.com",
+  "icon": "icons/mathrubhumi-english.png"
+ },
+ "Mehr News Agency": {
+  "checked": "2027-01-01",
+  "domain": "en.mehrnews.com",
+  "icon": "icons/mehr-news-agency.png"
+ },
+ "Minute Mirror": {
+  "checked": "2027-01-01",
+  "domain": "minutemirror.com.pk",
+  "icon": "icons/minute-mirror.png"
+ },
+ "Modern Ghana": {
+  "checked": "2027-01-01",
+  "domain": "modernghana.com",
+  "icon": "icons/modern-ghana.png"
+ },
+ "Moneycontrol.com": {
+  "checked": "2027-01-01",
+  "domain": "moneycontrol.com",
+  "icon": "icons/moneycontrol-com.png"
+ },
+ "MorungExpress": {
+  "checked": "2027-01-01",
+  "domain": "morungexpress.com",
+  "icon": "icons/morungexpress.png"
+ },
+ "MyIndMakers": {
+  "checked": "2027-01-01",
+  "domain": "myind.net",
+  "icon": "icons/myindmakers.png"
+ },
+ "NDTV": {
+  "checked": "2027-01-01",
+  "domain": "ndtv.com",
+  "icon": "icons/ndtv.png"
+ },
+ "NDTV Profit": {
+  "checked": "2027-01-01",
+  "domain": "ndtvprofit.com",
+  "icon": "icons/ndtv-profit.png"
+ },
+ "NST Online": {
+  "checked": "2027-01-01",
+  "domain": "nst.com.my",
+  "icon": "icons/nst-online.png"
+ },
+ "Nacionale": {
+  "checked": "2027-01-01",
+  "domain": "nacionale.com",
+  "icon": "icons/nacionale.png"
+ },
+ "New Age BD": {
+  "checked": "2027-01-01",
+  "domain": "newagebd.net",
+  "icon": "icons/new-age-bd.png"
+ },
+ "News18": {
+  "checked": "2027-01-01",
+  "domain": "news18.com",
+  "icon": "icons/news18.png"
+ },
+ "NewsBreak: Local News & Alerts": {
+  "checked": "2027-01-01",
+  "domain": "newsbreak.com",
+  "icon": "icons/newsbreak-local-news-alerts.png"
+ },
+ "NewsBytes": {
+  "checked": "2027-01-01",
+  "domain": "newsbytesapp.com",
+  "icon": "icons/newsbytes.png"
+ },
+ "NewsCord": {
+  "checked": "2027-01-01",
+  "domain": "newscord.org",
+  "icon": "icons/newscord.png"
+ },
+ "Ommcom News": {
+  "checked": "2027-01-01",
+  "domain": "ommcomnews.com",
+  "icon": "icons/ommcom-news.png"
+ },
+ "Oneindia": {
+  "checked": "2027-01-01",
+  "domain": "oneindia.com",
+  "icon": "icons/oneindia.png"
+ },
+ "OpIndia": {
+  "checked": "2027-01-01",
+  "domain": "opindia.com",
+  "icon": "icons/opindia.png"
+ },
+ "Operativ Məlumat Mərkəzi": {
+  "checked": "2027-01-01",
+  "domain": "operativmm.az",
+  "icon": "icons/operativ-mlumat-mrkzi.png"
+ },
+ "Organiser": {
+  "checked": "2027-01-01",
+  "domain": "organiser.org",
+  "icon": "icons/organiser.png"
+ },
+ "OrissaPOST": {
+  "checked": "2027-01-01",
+  "domain": "orissapost.com",
+  "icon": "icons/orissapost.png"
+ },
+ "Pajhwok Afghan News": {
+  "checked": "2027-01-01",
+  "domain": "pajhwok.com",
+  "icon": "icons/pajhwok-afghan-news.png"
+ },
+ "Pakistan Connect": {
+  "checked": "2027-01-01",
+  "domain": "thepakistanconnect.com",
+  "icon": "icons/pakistan-connect.png"
+ },
+ "Pakistan Observer": {
+  "checked": "2027-01-01",
+  "domain": "pakobserver.net",
+  "icon": "icons/pakistan-observer.png"
+ },
+ "Pakistan Today": {
+  "checked": "2027-01-01",
+  "domain": "pakistantoday.com.pk",
+  "icon": "icons/pakistan-today.png"
+ },
+ "Peoples Gazette Nigeria": {
+  "checked": "2027-01-01",
+  "domain": "gazettengr.com",
+  "icon": "icons/peoples-gazette-nigeria.png"
+ },
+ "Pioneer Press": {
+  "checked": "2027-01-01",
+  "domain": "twincities.com",
+  "icon": "icons/pioneer-press.png"
+ },
+ "Pratidin Time": {
+  "checked": "2027-01-01",
+  "domain": "pratidintime.com",
+  "icon": "icons/pratidin-time.png"
+ },
+ "PressTV": {
+  "checked": "2027-01-01",
+  "domain": "presstv.co.uk",
+  "icon": "icons/presstv.png"
+ },
+ "Public TV English": {
+  "checked": "2027-01-01",
+  "domain": "english.publictv.in",
+  "icon": "icons/public-tv-english.png"
+ },
+ "Rediff.com": {
+  "checked": "2027-01-01",
+  "domain": "rediff.com",
+  "icon": "icons/rediff-com.png"
+ },
+ "Report.az": {
+  "checked": "2027-01-01",
+  "domain": "report.az",
+  "icon": "icons/report-az.png"
+ },
+ "Republic World": {
+  "checked": "2027-01-01",
+  "domain": "republicworld.com",
+  "icon": "icons/republic-world.png"
+ },
+ "Reuters": {
+  "checked": "2027-01-01",
+  "domain": "reuters.com",
+  "icon": "icons/reuters.png"
+ },
+ "Revolution Radio": {
+  "checked": "2027-01-01",
+  "domain": "revolutionradio.com",
+  "icon": "icons/revolution-radio.png"
+ },
+ "SSBCrack": {
+  "checked": "2027-01-01",
+  "domain": "news.ssbcrack.com",
+  "icon": "icons/ssbcrack.png"
+ },
+ "SUCH TV": {
+  "checked": "2027-01-01",
+  "domain": "suchtv.pk",
+  "icon": "icons/such-tv.png"
+ },
+ "Sada Elbalad English": {
+  "checked": "2027-01-01",
+  "domain": "see.news",
+  "icon": "icons/sada-elbalad-english.png"
+ },
+ "Samaa TV": {
+  "checked": "2027-01-01",
+  "domain": "samaa.tv",
+  "icon": "icons/samaa-tv.png"
+ },
+ "Sharjah24": {
+  "checked": "2027-01-01",
+  "domain": "sharjah24.ae",
+  "icon": "icons/sharjah24.png"
+ },
+ "Social News XYZ": {
+  "checked": "2027-01-01",
+  "domain": "socialnews.xyz",
+  "icon": "icons/social-news-xyz.png"
+ },
+ "South China Morning Post": {
+  "checked": "2027-01-01",
+  "domain": "scmp.com",
+  "icon": "icons/south-china-morning-post.png"
+ },
+ "TRT World": {
+  "checked": "2027-01-01",
+  "domain": "trtworld.com",
+  "icon": "icons/trt-world.png"
+ },
+ "The Avenue Mail": {
+  "checked": "2027-01-01",
+  "domain": "avenuemail.in",
+  "icon": "icons/the-avenue-mail.png"
+ },
+ "The Canberra Times": {
+  "checked": "2027-01-01",
+  "domain": "canberratimes.com.au",
+  "icon": "icons/the-canberra-times.png"
+ },
+ "The Current": {
+  "checked": "2027-01-01",
+  "domain": "thecurrent.pk",
+  "icon": "icons/the-current.png"
+ },
+ "The Daily Inqilab": {
+  "checked": "2027-01-01",
+  "domain": "en.dailyinqilab.com",
+  "icon": "icons/the-daily-inqilab.png"
+ },
+ "The Daily Jagran": {
+  "checked": "2027-01-01",
+  "domain": "thedailyjagran.com",
+  "icon": "icons/the-daily-jagran.png"
+ },
+ "The Defense Post": {
+  "checked": "2027-01-01",
+  "domain": "thedefensepost.com",
+  "icon": "icons/the-defense-post.png"
+ },
+ "The Eastleigh Voice": {
+  "checked": "2027-01-01",
+  "domain": "eastleighvoice.co.ke",
+  "icon": "icons/the-eastleigh-voice.png"
+ },
+ "The Economic Times": {
+  "checked": "2027-01-01",
+  "domain": "economictimes.com",
+  "icon": "icons/the-economic-times.png"
+ },
+ "The Express Tribune": {
+  "checked": "2027-01-01",
+  "domain": "tribune.com.pk",
+  "icon": "icons/the-express-tribune.png"
+ },
+ "The Federal": {
+  "checked": "2027-01-01",
+  "domain": "thefederal.com",
+  "icon": "icons/the-federal.png"
+ },
+ "The Financial Express": {
+  "checked": "2027-01-01",
+  "domain": "today.thefinancialexpress.com.bd",
+  "icon": "icons/the-financial-express.png"
+ },
+ "The Hans India": {
+  "checked": "2027-01-01",
+  "domain": "thehansindia.com",
+  "icon": "icons/the-hans-india.png"
+ },
+ "The Hawk": {
+  "checked": "2027-01-01",
+  "domain": "thehawk.in",
+  "icon": "icons/the-hawk.png"
+ },
+ "The Hindu": {
+  "checked": "2027-01-01",
+  "domain": "thehindu.com",
+  "icon": "icons/the-hindu.png"
+ },
+ "The Insight International": {
+  "checked": "2027-01-01",
+  "domain": "theinsightinternational.com",
+  "icon": "icons/the-insight-international.png"
+ },
+ "The Maitland Mercury": {
+  "checked": "2027-01-01",
+  "domain": "maitlandmercury.com.au",
+  "icon": "icons/the-maitland-mercury.png"
+ },
+ "The Manila Times": {
+  "checked": "2027-01-01",
+  "domain": "manilatimes.net",
+  "icon": "icons/the-manila-times.png"
+ },
+ "The Nation": {
+  "checked": "2027-01-01",
+  "domain": "nation.com.pk",
+  "icon": "icons/the-nation.png"
+ },
+ "The New Indian Express": {
+  "checked": "2027-01-01",
+  "domain": "newindianexpress.com",
+  "icon": "icons/the-new-indian-express.png"
+ },
+ "The News International": {
+  "checked": "2027-01-01",
+  "domain": "thenews.com.pk",
+  "icon": "icons/the-news-international.png"
+ },
+ "The News Pakistan": {
+  "checked": "2027-01-01",
+  "domain": "thenews.pk",
+  "icon": "icons/the-news-pakistan.png"
+ },
+ "The Northern Daily Leader": {
+  "checked": "2027-01-01",
+  "domain": "northerndailyleader.com.au",
+  "icon": "icons/the-northern-daily-leader.png"
+ },
+ "The Pioneer": {
+  "checked": "2027-01-01",
+  "domain": "dailypioneer.com",
+  "icon": "icons/the-pioneer.png"
+ },
+ "The Senior": {
+  "checked": "2027-01-01",
+  "domain": "thesenior.com.au",
+  "icon": "icons/the-senior.png"
+ },
+ "The Spec": {
+  "checked": "2027-01-01",
+  "domain": "thespec.com",
+  "icon": "icons/the-spec.png"
+ },
+ "The Times of India": {
+  "checked": "2027-01-01",
+  "domain": "timesofindia.indiatimes.com",
+  "icon": "icons/the-times-of-india.png"
+ },
+ "The Tribune": {
+  "checked": "2027-01-01",
+  "domain": "tribuneindia.com",
+  "icon": "icons/the-tribune.png"
+ },
+ "The Uttam Hindu": {
+  "checked": "2027-01-01",
+  "domain": "theuttamhindu.com",
+  "icon": "icons/the-uttam-hindu.png"
+ },
+ "The Week": {
+  "checked": "2027-01-01",
+  "domain": "theweek.in",
+  "icon": "icons/the-week.png"
+ },
+ "ThePrint": {
+  "checked": "2027-01-01",
+  "domain": "theprint.in",
+  "icon": "icons/theprint.png"
+ },
+ "Times Now": {
+  "checked": "2027-01-01",
+  "domain": "timesnownews.com",
+  "icon": "icons/times-now.png"
+ },
+ "Times of Islamabad": {
+  "checked": "2027-01-01",
+  "domain": "timesofislamabad.com",
+  "icon": "icons/times-of-islamabad.png"
+ },
+ "Toronto Star": {
+  "checked": "2027-01-01",
+  "domain": "thestar.com",
+  "icon": "icons/toronto-star.png"
+ },
+ "Tribal News Network": {
+  "checked": "2027-01-01",
+  "domain": "tnnenglish.com",
+  "icon": "icons/tribal-news-network.png"
+ },
+ "Tripura Chronicle": {
+  "checked": "2027-01-01",
+  "domain": "tripurachronicle.in",
+  "icon": "icons/tripura-chronicle.png"
+ },
+ "Türkiye Today": {
+  "checked": "2027-01-01",
+  "domain": "turkiyetoday.com",
+  "icon": "icons/turkiye-today.png"
+ },
+ "United News of Bangladesh": {
+  "checked": "2027-01-01",
+  "domain": "unb.com.bd",
+  "icon": "icons/united-news-of-bangladesh.png"
+ },
+ "UrduPoint": {
+  "checked": "2027-01-01",
+  "domain": "urdupoint.com",
+  "icon": "icons/urdupoint.png"
+ },
+ "VOCO News": {
+  "checked": "2027-01-01",
+  "domain": "news.vocofm.com",
+  "icon": "icons/voco-news.png"
+ },
+ "Vartha Bharati": {
+  "checked": "2027-01-01",
+  "domain": "english.varthabharati.in",
+  "icon": "icons/vartha-bharati.png"
+ },
+ "WION": {
+  "checked": "2027-01-01",
+  "domain": "wionews.com",
+  "icon": "icons/wion.png"
+ },
+ "WTAQ": {
+  "checked": "2027-01-01",
+  "domain": "wtaq.com",
+  "icon": "icons/wtaq.png"
+ },
+ "Washington Post": {
+  "checked": "2027-01-01",
+  "domain": "washingtonpost.com",
+  "icon": "icons/washington-post.png"
+ },
+ "Yahoo": {
+  "checked": "2027-01-01",
+  "domain": "yahoo.com",
+  "icon": "icons/yahoo.png"
+ },
+ "Yahoo News Canada": {
+  "checked": "2027-01-01",
+  "domain": "ca.news.yahoo.com",
+  "icon": "icons/yahoo-news-canada.png"
+ },
+ "Yahoo News Singapore": {
+  "checked": "2027-01-01",
+  "domain": "sg.news.yahoo.com",
+  "icon": "icons/yahoo-news-singapore.png"
+ },
+ "Yeni Safak English": {
+  "checked": "2027-01-01",
+  "domain": "en.yenisafak.com",
+  "icon": "icons/yeni-safak-english.png"
+ },
+ "Zoom News": {
+  "checked": "2027-01-01",
+  "domain": "zoomnews.in",
+  "icon": "icons/zoom-news.png"
+ },
+ "bdnews24.com": {
+  "checked": "2027-01-01",
+  "domain": "bdnews24.com",
+  "icon": "icons/bdnews24-com.png"
+ },
+ "blue News": {
+  "checked": "2027-01-01",
+  "domain": "bluewin.ch",
+  "icon": "icons/blue-news.png"
+ },
+ "news.sbs.co.kr": {
+  "checked": "2027-01-01",
+  "domain": "news.sbs.co.kr",
+  "icon": "icons/news-sbs-co-kr.png"
+ },
+ "sabahnews.net": {
+  "checked": "2027-01-01",
+  "domain": "sabahnews.net",
+  "icon": "icons/sabahnews-net.png"
+ },
+ "samaa tv": {
+  "checked": "2027-01-01",
+  "domain": "samaa.tv",
+  "icon": "icons/samaa-tv-f004d2.png"
+ },
+ "thekabultribune.com": {
+  "checked": "2027-01-01",
+  "domain": "thekabultribune.com",
+  "icon": "icons/thekabultribune-com.png"
+ },
+ "www.daily-sun.com": {
+  "checked": "2027-01-01",
+  "domain": "daily-sun.com",
+  "icon": "icons/www-daily-sun-com.png"
+ },
+ "İlke Haber Ajansı": {
+  "checked": "2027-01-01",
+  "domain": "ilkha.com",
+  "icon": "icons/ilke-haber-ajans.png"
+ },
+ "امید رادیو": {
+  "checked": "2027-01-01",
+  "domain": "omidradio.com",
+  "icon": "icons/omidradio-com.png"
+ },
+ "خبرگزاری اطلس": {
+  "checked": "2027-01-01",
+  "domain": "atlaspress.news",
+  "icon": "icons/atlaspress-news.png"
+ },
+ "خبرگزاری صدای افغان(آوا)": {
+  "checked": "2027-01-01",
+  "domain": "avapress.com",
+  "icon": "icons/avapress-com.png"
+ },
+ "صوت الإمارات": {
+  "checked": "2027-01-01",
+  "domain": "voiceofemirates.com",
+  "icon": "icons/voiceofemirates-com.png"
+ },
+ "وكالة سبأ": {
+  "checked": "2027-01-01",
+  "domain": "saba.ye",
+  "icon": "icons/saba-ye.png"
+ },
+ "দৈনিক প্রতিদিনের কাগজ": {
+  "checked": "2027-01-01",
+  "domain": "pkagoj.com",
+  "icon": "icons/pkagoj-com.png"
+ }
+}

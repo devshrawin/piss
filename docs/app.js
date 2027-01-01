@@ -1,11 +1,16 @@
-import { $, el, state, list, str, num, has, fmt, label, plural, place, ago, formatDate, formatTime, hashLink, hideTip, STALE_HOURS, BRANCHES } from './util.js';
+import { $, el, state, list, str, num, has, fmt, label, plural, place, ago, formatDate, formatTime, hashLink, dayLink, hideTip, STALE_HOURS, BRANCHES } from './util.js';
 import { renderCharts, renderDailyTable } from './charts.js';
 import { renderBreakdown } from './map.js';
 import { REGIONS } from './map-data.js';
-import { renderLog, openIncident, setupFilters, filterBy, headlineOf, statusTag } from './incidents.js';
+import { renderLog, openIncident, setupFilters, filterBy, headlineReport, statusTag } from './incidents.js';
 import { renderDesk } from './desk.js';
+import { article } from './article.js';
+import { openDay, closeDay, setupDayPicker } from './day.js';
 
-const selectDay = (day) => filterBy({ day });
+const selectDay = (day) => {
+  if (location.hash === `#day-${day}`) openDay(day);
+  else location.hash = `day-${day}`;
+};
 const selectProvince = (province) => filterBy({ province });
 
 const newestRun = (runs) => [...list(runs)].sort((a, b) => str(b.at).localeCompare(str(a.at)))[0];
@@ -54,8 +59,8 @@ function renderOverview(data) {
     el('span', { class: 'toll mono' }, has(i.toll) ? fmt(i.toll) : '\u2013'),
     el('div', {},
       el('div', { class: 'where' }, place(i), ' ', statusTag(i.status)),
-      el('div', { class: 'byline', text: `${formatDate(i.date)} \u00b7 ${label(BRANCHES, i.branch)}` }),
-      el('div', { class: 'headline', text: headlineOf(i) }),
+      el('div', { class: 'byline' }, dayLink(i.date, formatDate(i.date)), ` \u00b7 ${label(BRANCHES, i.branch)}`),
+      headlineReport(i) ? article(headlineReport(i)) : null,
       hashLink(i.id, 'View evidence', 'evidence'))))
     : [el('li', { class: 'muted', text: 'No incidents recorded yet.' })]));
 }
@@ -98,8 +103,9 @@ const measureBar = () => document.documentElement.style.setProperty('--bar-h', `
 function openFromHash() {
   let id;
   try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
-  if (!id) return;
+  if (!id) { if (state.data) closeDay(); return; }
   if (id.startsWith('inc-')) { if (state.data) openIncident(id); return; }
+  if (id.startsWith('day-')) { if (state.data) openDay(id.slice(4)); return; }
   if (id === 'log') id = 'incidents';
   document.getElementById(id)?.scrollIntoView();
 }
@@ -111,7 +117,8 @@ function render(data) {
   $('#content').hidden = false;
   renderStatus(data);
   renderOverview(data);
-  renderDailyTable(data, selectDay);
+  renderDailyTable(data);
+  setupDayPicker();
   renderBreakdown(data, selectProvince);
   setupFilters(REGIONS.map((r) => r.name));
   renderLog();

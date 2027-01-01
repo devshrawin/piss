@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-01",
+ "counted": 8,
+ "incident_ids": [
+  "inc-20261201-d3a3",
+  "inc-20261202-e733"
+ ],
+ "articles": [
+  {
+   "id": "r-30e458d126",
+   "title": "Security forces kill 16 terrorists in Balochistan operations, six ANF personnel martyred",
+   "publisher": "The Current",
+   "url": "https://thecurrent.pk/security-forces-kill-16-terrorists-in-balochistan-operations-six-anf-personnel-martyred/",
+   "via_google": false,
+   "published": "2026-12-01T08:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Counted: its figure of 6 is the toll of the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261202-e733",
+     "date": "2026-12-01"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-5d3d3405eb",
+   "title": "BLA Claims Over 22 Pakistani Soldiers Killed In 20 Operations Across Balochistan In One Week",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/bla-claims-over-22-pakistani-soldiers-killed-in-20-operations-across-balochistan-in-one-week-ws-l-10447576.html",
+   "via_google": false,
+   "published": "2026-12-01T08:00:00Z",
+   "kind": "claim",
+   "toll": 22,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-80c2bdac46",
+   "title": "Two cops martyred in attack on police station",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643236/two-cops-martyred-in-attack-on-police-station",
+   "via_google": false,
+   "published": "2026-12-01T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 1 Dec 2026 in Musakhel; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261201-d3a3",
+     "date": "2026-12-01"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-b01cae2e3b",
+   "title": "BLA claims 22 Pakistani personnel killed in 20 operations across Balochistan in one week",
+   "publisher": "Moneycontrol.com",
+   "url": "https://www.moneycontrol.com/world/bla-claims-22-pakistani-personnel-killed-in-20-operations-across-balochistan-in-one-week-article-14092796.html",
+   "via_google": false,
+   "published": "2026-12-01T08:00:00Z",
+   "kind": "claim",
+   "toll": 22,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c0b05e32aa",
+   "title": "Two cops martyred in Musakhel terror attack",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1589424/two-cops-martyred-in-musakhel-terror-attack/",
+   "via_google": false,
+   "published": "2026-12-01T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Counted: its figure of 2 is the toll of the incident on 1 Dec 2026 in Musakhel; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261201-d3a3",
+     "date": "2026-12-01"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-d4ab7c1fdf",
+   "title": "PTI Sindh leaders offer condolences to family of martyred Major Zubair Lodhi",
+   "publisher": "sabahnews.net",
+   "url": "https://sabahnews.net/english/news/pti-sindh-leaders-offer-condolences-to-family-of-martyred-major-zubair-lodhi/",
+   "via_google": false,
+   "published": "2026-12-01T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: funeral coverage with no matching incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-eea32e3291",
+   "title": "Baloch rebels claim 25 Pakistani troops killed in raids",
+   "publisher": "The Avenue Mail",
+   "url": "https://avenuemail.in/bla-blf-attacks-pakistani-forces-killed-balochistan/",
+   "via_google": false,
+   "published": "2026-12-01T08:00:00Z",
+   "kind": "claim",
+   "toll": 25,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-2897623cfd",
+   "title": "Over 22 Pakistani personnel killed in 20 operations across Balochistan, claims BLA",
+   "publisher": "Social News XYZ",
+   "url": "https://www.socialnews.xyz/2026/12/01/over-22-pakistani-personnel-killed-in-20-operations-across-balochistan-claims-bla/",
+   "via_google": false,
+   "published": "2026-12-01T18:57:30Z",
+   "kind": "claim",
+   "toll": 22,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border",
+   "publisher": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdXVESk9lMlAyTEJvUDQxLVI1TVZjN2Yzd2ZEdEFNcGo0NTA2Zjk1a0F3UXlOZW82bjhzdmJqUEI2Szc4SHA2WlVRZWZRVU8yQmlFY2NfRkltcVM3RzBhMHZPOEUzcXJTeFFydTk5YmNVczZYbHhWaExJYjZmandfOHhZT0s1S1lNblBtZWxqajVXbUF5RVRSSTFVaUVzY1JSTkxSWmZGdTM1WmxhS3BWdU54QXVrSEROa1llS29sVkQzLTBYZUV6ZW16bGh1aWR1OVE?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Attorneys release FaceTime video of teen shot by police",
+   "publisher": "Henry Herald",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdVdhS3lJZHdzY1hET0xqVHNHSFc3RHhlcXVaLUc5NDdEVkM4OEFSUkgyanBrZE5Db0NqZS1EMG56QVoyMVNLSTNJWnZ0UjdKdE1KeEZLRHJ6VUFBOHN5Q0ZnNi00REVvbV96OENtU01tN3BIYy02LXoxd29hNUxHWl9kLVJMbjdFV0FLOWs0OUh5aVpoVXQxYUl4d2tpR2I5Q1hJNU9pdDR6eHZUR05abHVLUUNqbC1jNFBZVGtGR0ZPLV81NjhRX1h0a0xtZDAyOHFXSQ?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Houthi missile kills 60 Yemeni troops on Saudi soil as attacks on kingdom grow",
+   "publisher": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkbDdJUUJmY1U5VTFDWjFpRzVtOWdPWXZPZVhKcnRCN2xHU0RGRUxYdDZsZVp1VVoyUnBFMmVTVzcwWUp0MnpET29hWXdYWXR4cjBMTUlZbWJkSXRp?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Operation Radd-ul-Fitna 3: Security Forces Kill Two Terrorists in Kalat IBO",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaXVmU05ZcGZHamE1TGhaY25RdTIxWVk5Y2ZCM0d2MWxXSUNLQnFsS3VhX0w4WHFELUVZX00tU1g4TnVFR2ZCVktOWmE0NE5Rb2JySkt6NVNrVWpaNzBxLW5hVFNxbFZqb0F0ekIxeWpxelhsZ0HSAXZBVV95cUxNTGl1ZlNOWXBmR2phNUxoWmNuUXUyMVlZOWNmQjNHdjFsV0lDS0JxbEt1YV9MOFhxRC1FWV9NLVNYOE51RUdmQlZLTlphNDROUW9ickpLejVTa1VqWjcwcS1uYVRTcWxWam9BdHpCMXlqcXpYbGdB?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Constable shoots dead his brother-in-law in Gujrat",
+   "publisher": "24NewsHD",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2pVakpEZFZZQ2tINlpoWXAwOXRwN0ZkY3UtX2diYzhSRlR4T0M0ZC1pWnp1TS12LWlZRmtGamVZLU9yWGQ2RVhSMmVFeXNRcUo4cnVWVTBzRF8zT2lZV1hiQVZrLWN6SFdrSkttVG4zZHZyUXM3Mkh4SnZjbDdlQU9LVFBiZw?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Reports: 30 Saudi soldiers killed in Yemeni missile strike on border military headquarters",
+   "publisher": "ABNA English",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ0puMDE5c2UxLTAyZV80WlNVeVZYUExXNWpkTnpvTXpEOWxOcjhtVldfWUtsWUVjc0piTFVUMWI4aG9OQVdVU2V5dU5FXzRLUXBZQVdNYjFxNXB0SFA1Ylk2aldoX0lrU2tGcXpqUGF2NThSbkxTRnRrZHo1SldIa3R4R0ZrM0Z1YUVla1ZKWTBrcWNERTRGQ0xmMA?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Houthi Missiles Kill 60 Saudi-Led Yemeni Troops Inside Saudi Arabia, Sources Say",
+   "publisher": "The SOFX Report",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUFFbjMwb3Q2bzNFZkt6MTNIMHJzeDAycXJxOU1sdzNvS3pCb1pVRjhYdFBKXzRLSlNRUVlJekVWekc1MXhqZW1WbkE1U1pQVU91RXlDN3FOWExkMGNGNnlNalNIcGR1SDJfeVVPY0x1RXNraWVSbWh0SC1QcDlIeDhhRktjT2NWbkNEdWpfaE5fc29MWDNFc3hkcEJjMHVLNzdr?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "60 Yemeni soldiers reportedly killed in Houthi attack on Saudi Arabia",
+   "publisher": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNG10Y05HTzNzVjZ6Qkc0WlJSR0I0SGpXdXlHbm1zazFfUS1pMDhhRHN6ZmNFeHB3M1dVeVdETDh0Y1ROUzcyVVVrMDAtQlI3N05lODFQWnNKWUFMUXJGVEYwdjdlWjU2ejVvWk9hakYxYUFfdzhhVDNtY0pFWmx3Z1FRZ09YeUQ2MkVBWmhDYjgya0g2c25Uc19rV0RrczhNUU1N?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
+   "publisher": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUEdoMjRHSVVfalJ5UUNlQjkzaE41Y0ZxemcyLWk1R3J3OGVMakpUQV9rYVpvTU5BSF9kUENXLVgweVNsMXYtLVNEbk9rdHh1U2JtbHJ0MlpXZDY4Y0NsTVN3SmYxYmdNZmFVekNnYTZlODVaS29RRDFabnhTMEFuLW1LU0dvaUR6RUIwUXRBQVdQM2lLYjM2N0ExZHVsbXJacEphRWs3bDg?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
+   "publisher": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTjItT3V2U2liRXlHa2ZEb3BhQ3pZakZoaTduSUlTbFBpMGMtZ2RQMnRSMWFoVThScVo0RnQyYzhmZzgtbzV5MmZFSzBEUVdxbUZhbWliczYzbUFKYkhlak9MOV9DLWRxdlBTaVdONkNSLU5Ib09pTHV5bkROTHdLdHBackItdUg4c3FYYmljWmMyVE9GMWJoS2t0d1BQUGdGUGtvRDJtaVozV0p6a1BVYTBYZ2VrTzUtX18tT0Z2bw?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border: Yemeni military sources",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaC1jdXppREpUbUsxSVdWVG1qTVJRZzNxSHh1SGZiY0M1bUhOQXFtb1lTUVlvM0QxWEVJRmlXOXhicGVjczBzWF9WMmJOM1NSLWJwRl9nVVh4WVlBTm9FRk5oYUZHaGx3dW1ZcTVFQnlaRTd0OWp6QXZYTXZhRnoxeXg3MUpKLXpESm4zMGItUV91NkRtUjNyeHlmY3JGNkZqWjNfaF9jZEtrUDZpSUxwaExZTk51dkVvVEUzZE8zR3p6Q3lU?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Out on a walk with his dog, DSP shot at by neighbour in Jind | Hindustan Times",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM3BiRzlhaWtwZUtUaDlZM2lnT0U1MFJPTkhNelJHLUJpU0JHODVPc0tNYVdwMTgzbjVSTGlITWxNcHV1TENwdUJ2UVlBMDVFOVA2eHV3QkVhTU5GQlZKZGZYb1d2c3lNRXlNREFkZDVlenJ3Zi1RVEpYLWY2SlNENEJJNlBOTmtGdzlKQWJsc04yWHlUVTRLdW9nTFpCeXhUaWNneHJTZHB5UGVnZHROQmdEZkdPeVpEUURnXzEyNmo0WHFxQ2d4SHZIUDN3amvSAdQBQVVfeXFMUDJ5bGRYV29NZ1pFVkxmNm9va2RyRm1ob1VGeTdZX0xXbFdoUDZMdGg4UXBsSzhibENwR3FWUjRGRkRVa0N4OGdsdWtLVVREUlZHa3gwQVhCTmIzdXBZM0VVLWY1cXpTSGNPd3NxWUhHR3c1bWJBSWQ2NDRRd3NxaVlnNnE4R2ppdTZpSzQyOWs4VjFBX2d5dFNaSjJNa2FZWXFTbnVMOWNQb0ctV2E2eWZzdUN2VWxQRHhWMi15YmZfOWZaUFNPUl91UF9adnYtQzVuMzE?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  }
+ ]
+}

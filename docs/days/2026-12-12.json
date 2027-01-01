@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-12",
+ "counted": 9,
+ "incident_ids": [
+  "inc-20261212-69c7",
+  "inc-20261212-b67d",
+  "inc-20261212-e824"
+ ],
+ "articles": [
+  {
+   "id": "r-0284fa616d",
+   "title": "Policeman Killed, Child Injured in Attack on Polio Team in Bajaur",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/policeman-martyred-child-injured-in-attack-o-2310167.html",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-e824",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-2227433d74",
+   "title": "Balochistan Unrest Deepens: 4 Pakistani Security Personnel Killed In Nushki IED Blast | Exclusive Details",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/balochistan-unrest-deepens-4-pakistani-security-personnel-killed-in-nushki-ied-blast-exclusive-details-ws-lrt-10464453.html",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Not yet counted: it belongs to the incident on 12 Dec 2026 in Nushki, which is pending. Awaiting a second separately worded report or a tier-1 publisher.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20261212-69c7",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-387b052003",
+   "title": "Pakistan polio drive hit by violence: Gunmen kill policeman guarding vaccination team",
+   "publisher": "Indiablooms",
+   "url": "https://www.indiablooms.com/world/pakistan-polio-drive-hit-by-violence-gunmen-kill-policeman-guarding-vaccination-team/details",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4ddf745e6b",
+   "title": "Policeman guarding polio team martyred in Bajaur firing attack",
+   "publisher": "ARY News",
+   "url": "https://arynews.tv/policeman-guarding-polio-team-martyred-in-bajaur-firing-attack",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-e824",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-61bb6c53b1",
+   "title": "Pakistan militants kill policeman guarding polio vaccination drive",
+   "publisher": "Yahoo",
+   "url": "https://www.yahoo.com/news/world/articles/pakistan-militants-kill-policeman-guarding-104837455.html",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-65a43d6025",
+   "title": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2050754",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-e824",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-6845e44fc7",
+   "title": "Cop protecting polio team gunned down in KP as final nationwide drive of 2026 begins",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/694800-policeman-guarding-polio-vaccination-team-martyred-in-kps-bajaur",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z",
+   "kind": "recap",
+   "toll": 1,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-6f51280521",
+   "title": "Pakistani cop guarding polio team killed as nationwide vaccination drive begins",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistani-cop-guarding-polio-team-killed-as-nationwide-vaccination-drive-begins-3009764",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-886ba82719",
+   "title": "Constable martyred, child injured in attack on polio team in K-P's Bajaur",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645203/constable-martyred-in-attack-on-polio-team-in-k-ps-bajaur",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-e824",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-a321757e7b",
+   "title": "Police constable martyred in attack on polio team in Bajaur",
+   "publisher": "Minute Mirror",
+   "url": "https://minutemirror.com.pk/police-constable-martyred-in-attack-on-polio-team-in-bajaur-672984/",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-e824",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-aa53f84fa4",
+   "title": "Two major attacks on Pakistani army in Balochistan, 9 soldiers reported killed",
+   "publisher": "Zoom News",
+   "url": "https://www.zoomnews.in/en/news-detail/two-major-attacks-on-pakistani-army-in-balochistan-9-soldiers-reported-killed.html",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-e40fb90b0f",
+   "title": "8 soldiers killed as militants ambush military convoy in Pakistan's Balochistan",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/8-soldiers-killed-as-militants-ambush-military-convoy-in-pakistans-balochistan/articleshow/136685711.cms",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 8,
+   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-b67d",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-6bf3aa8ade",
+   "title": "Constable martyred, child hurt in attack on polio security team in Bajaur",
+   "publisher": "24NewsHD",
+   "url": "https://www.24newshd.tv/12-Dec-2026/constable-martyred-child-hurt-attack-polio-security-team-bajaur",
+   "via_google": false,
+   "published": "2026-12-12T09:58:16Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261212-e824",
+     "date": "2026-12-12"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-562c6e297e",
+   "title": "Balochistan ambush kills at least 9 Pakistan soldiers",
+   "publisher": "NewsBytes",
+   "url": "https://www.newsbytesapp.com/news/world/pakistan-army-convoy-ambushed-in-balochistan/story",
+   "via_google": false,
+   "published": "2026-12-12T10:59:47Z",
+   "kind": "incident",
+   "toll": 9,
+   "why": "Held for review, not counted: slightly higher than an incident in this province; possibly the same one.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Taliban accused of killing 8-month pregnant policewoman, executing her in front of family - World Today News",
+   "publisher": "Bota Sot",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSjZvMms5NlBqdDlRQU9mVFJiRTlWaGZZR1dXZElYakpGUnAtZXJzVFU5TTlYUGpISXF6dXlBbnlPWG94aGxBRFRzM1BJWC1ONjZfdGZQdDlhakZUN0FFQWVuLXd3VnZIeVlZZzdpM3p2S2JuOEtnUldsQThZYWRXckYyVUpEc1NpNU1IMVNDb1NzczhnVm1SVFNPOXlnZjhPTnNZNWo5T3lpdXJ1MTlmMmktVnQ4MHM4RlRYMGlwMnowRnh1MWJ0MnZpd1pWb21aSlZ6X042Rmg?oc=5",
+   "published": "2026-12-12T00:55:19Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Army Convoy Ambushed In Lasbela, 9 Killed; CPEC Highway Bridge Destroyed",
+   "publisher": "Times Now",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTzBkTi1lUTJLUWpBZVlSMHl4YWNGYTE4SWQzTmFWYVJqUTV2YV9kUlpSUUtOUkFXUTN6Yzczck9OME01RF9tYW5vS2gxOW40NFo5SGx5RjFZQkZHRjdwT3lpbFEzTTEtT0dabU0xN1lTT1BSakJxVlpRMnQ2cXNjS0VLSGZ6OVc1bVJJZElyRGM2UjdpNE5xS3U3MFp5bVVoOENHSUxmUVh5S0hnZmtSWXZfOVhJd2pSZGpTdGpTN05lZFNhVTcwREJBYnAyVTZNaC040gHYAUFVX3lxTE42U0xDOTlmalptTDlCT2hkd3VMTE5Ld1ROdGV1Y2FSMkZMVlY5WGxTYU4wbXZMaUk3NXZfUzF1cnc0T1Zna21CWDlxM19jZmNkVVhsejZYT3VlN21lV3VKaDhWeklNQmtyaTJTWTl3WTczYVJjbkJfTzhqUWpEQzIxaGszSVd6UHVhUmpwVGdVSmxhQkZEOTMtRC1VeV9mOUEzeThkdWNGOXdvOUNLb3pVM2tKNXhBR0o0aWk5NHBhZDVxQUJOY0J6ZDJJZ01qOVBLVXNrXzlvYg?oc=5",
+   "published": "2026-12-12T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Balochistan: Security Forces Foil Convoy Attack in Uthal Lasbela: Six Terrorists Killed",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84eVBPUnI5VmMyOEpDRTZEeGpSdUF2YkVjZkEyVGExSGlVX1Yzal9jR3BtZ3ZGdW9zMTdaUTJDRndOYk5mM256emZ1ZkZiNG9jbDB5NlM0UU5wckpaTGMtZVFkelRrazVHODE1eGlMT0JwVnPSAXNBVV95cUxPOHlQT1JyOVZjMjhKQ0U2RHhqUnVBdmJFY2ZBMlRhMUhpVV9WM2pfY0dwbWd2RnVvczE3WlEyQ0Z3TmJOZjNuenpmdWZGYjRvY2wweTZTNFFOcHJKWkxjLWVRZHpUa2s1RzgxNXhpTE9CcFZz?oc=5",
+   "published": "2026-12-12T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "21-Year-Old Dawud Alston Killed by Attacker's Gunfire on His First Day of Mosque Security in the US",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVzNKVWNRNjRjbzFpZll0bXR1MS1lZS1VT3REV0tNSnVDendWeXZqVGc2WndIdS1MVVdiNTh1MHlDV1lXN1pXWjcycTJfb05UTlJzYzlvaXVHWWhPS2RSMWJmNUNGakNDRmdYOTZmYzBZRW9XZURDWnVIMWNRNWlaU3c5eUdWVjAwWWRycA?oc=5",
+   "published": "2026-12-12T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "KP Raises Compensation and Benefits for Police Personnel and Martyrs’ Families",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcGhCc3JUbG5Ob2tvR3F4bGczYUtHZDZvMlJWMjBKR0MtNHU4a3JvOUhGSlUtdTVyaUVsd3U4TWFLSjlma08ybWIxZzREaGUzc3Rfa3RyYkZ4bC1Rc2RoQ1VBbks1Q2RDMW1rN2RZREFZNm14Tkw4cHFEeWRPWmoyTHVIN19wY29rSzVqNFY5djJjT0JBU2NWME1IN28?oc=5",
+   "published": "2026-12-12T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Cop shot in head during dumper chase on Superhighway; Man kills wife, youth over 'honour'",
+   "publisher": "ARY News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakppRUNXXzVaSm5OMGI4NGMxRzAyMHFTQ0owRE55eDlwU3ZVcjNxMkx3UExiNndRWGxLN0pVdDVnUU8tM0luSWhPRkxBcW1SRVY0dnFxY2dBcTc2WWNJVk5FX05adHFGcWg5cUlKSVdrODhOMkNrZ25UVUtveURRQmVWLTlyTkdGZk9naldyU2dVMVlxVktqYzJKTTlsY2Z6b1ctUDA0WQ?oc=5",
+   "published": "2026-12-12T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security Guard Killed Protecting Polio Team In Pakistan",
+   "publisher": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0tuTWtvYzV4SDNmVl9Od1hmN2ZZMG43VnV3TzNZcDdROVdmMVlXeElxazlqdkpFSTFRRDhIbGZwV1A3TGh2MThDcDZnV3R1Ym1hVGVDSkZLb0lYamVsNFMtQmVvTHcwSWpCbGhJRUdieDd5djdXVGNfaXdIamE3M3FVdlFsQVo0amk3TDhyUjF1cDA3OGdVTnpBcUNPNlptNTZMaFVWUFdVODNxMUQ2TNIBswFBVV95cUxPMm1lVlBCaWx6QU9zX3JELXdpLS0wVEkyMS1CSzdEd09qMDR5bUQ2YVFINjdnb3A3ZDhBMHYzcm1RTG5UMEdNUnJUQUx3V2hkRmk0RWkzYlBMQW1BWjM3YnZMd1FIWDhvZXUzbXp4TzcxWTdocnJoVTFXNjdGYWYySEpTLVd4bm83cW1hN0JWTkJ3U0Fyc3h3eWJzY1FnTWxWMlhwdkRzR0ZCakdjMVp0TENBcw?oc=5",
+   "published": "2026-12-12T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Nine people, mostly soldiers, killed in Pakistan gun attack: security officials",
+   "publisher": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVm9RUTA3anVma2VtcHpJM2N5NkpSNkRWUlpjMm1KdTA3ZjM4UXhvVEVzRUY0TnR0MTZXM0xzaGNsTm9uVl9JbUhtb0hvQU8tUkNZVURWeTRFSFFUR0ZNZWM5MS1XeXhlbk94ZGs2UkZ1QkplNEQwcW1kcWJnTUtOdGh5dHhieElnSUdWSGpOX0lpb3daenFjT2t3TmNVYjNBQzdUNV9lOURMU0pLMHZkUEtNVWlZVHRfZTlFZnpPcXpydw?oc=5",
+   "published": "2026-12-12T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "KP raises compensation package for police martyrs",
+   "publisher": "Aaj English TV",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY00xZnF5VGJQNHVSQTdLYnN3cm9RSGhDemM5TjRvRFRYRTYwX1pNRjVZeDIxSUJkc0JURWplMVNaRXBGR3BmTzBCNlRHZFo3QW1ZYlktcGxDbExfUVBQckFIZmp6dlRDeVdRX295YjMwM3NDQmJXR1prNXBrRWJNa2NRVS1DUGpudkV2WlY5NDTSAVNBVV95cUxQZWItRUNDQ1MwS0Z6NEU2bnpoQXlxV1lLOWVMd25iZzlUWExRSUE2SUQzNEhES3JReVZ3bUgzckxTSmZlSFFlelN3dWprckg3SHdNVQ?oc=5",
+   "published": "2026-12-12T08:47:42Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "KP Governor approves major increase in Police Salaries, Martyrs package and educational scholarships",
+   "publisher": "Daily Ausaf",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMkVsZFYwVFdrMjhxMzFzbVppRFhCYXlKTmhxYXpWYmxzRk0zWDlzYTV3alRsZU9HOG1uODVERm5ReVRXTWxHMUhWQ3RTMVBkMDFGY0RWNGNRQWxDVjloNmlZS0Z1dHdhYk04ZWk5a2J5T1ZYdC0ycmVpd0JfRFBpLXJLYm5QeFQyU1pQYzZqV2dtZGQ4UzlUaEttdmt6OUhRbHBOZ2F5NUNYYXdQU3k0MDRJb3c2WnBPQWZ6cDh3cmp1NGFrU1V1QlJuc3hWT19D0gHWAUFVX3lxTE1qM3oxcS05dlRqQVZfNFdwdnJ6ZmVLdEFEN1ZFRFZWWUpUUGNxcTYzdlNHTDFidFlpbmdhUGJsRnFJLWpobV9TUWNxU1U5VmZ6eE1SdlJ3MDZ3R01hNEZkVDMtUnRGcWNFWUw0Mm5NWXNGT2JVMGpQTnZmSjIxR2VxQ2ZobU5ucDU1cHdkU3FaREljMFhsRnFSQVd0OVRjZ0I2R0hHTFhlQ1pUNHcwWk5vLW5kMk1UZWFyRjFXMHJ0WlBwUHFNQTY0cXdDS0dKVWFrVFk5NHc?oc=5",
+   "published": "2026-12-12T13:03:46Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ]
+}

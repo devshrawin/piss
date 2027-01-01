@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-05",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261205-0120"
+ ],
+ "articles": [
+  {
+   "id": "r-019e5f5e32",
+   "title": "Reko Diq Camp Attack: 950 Rescued, Five Killed Including a Soldier, Three Militants Dead",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/reko-diq-camp-attack-rescue-operation-2304777.html",
+   "via_google": false,
+   "published": "2026-12-05T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 5 Dec 2026 in Chagai; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261205-0120",
+     "date": "2026-12-05"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-0a3d48895a",
+   "title": "Four More Pakistani Soldiers Killed in Reko Diq Operation, BLF Issues Three-Hour Ultimatum",
+   "publisher": "Balochwarna News",
+   "url": "https://balochwarna.com/2026/12/four-more-pakistani-soldiers-killed-in-reko-diq-operation-blf-issues-three-hour-ultimatum/",
+   "via_google": false,
+   "published": "2026-12-05T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-33d69df6a8",
+   "title": "Reko Diq attack leaves soldier martyred, 8 workers killed as SSG eliminates 7 terrorists",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/693927-security-personnel-martyred-three-terrorists-killed-in-attack-on-reko-diq-project",
+   "via_google": false,
+   "published": "2026-12-05T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 5 Dec 2026 in Chagai; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261205-0120",
+     "date": "2026-12-05"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Man with replica gun shot by Toronto police in city’s northwest, watchdog says",
+   "publisher": "The Spec",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaE1GOTBkVTRrT3d2UnlLb3pDYVpERS1lZUJlYmJZajNBdmFhTnZXMnBnSWJoQ3M3RmdHRThWRVVaejR6WUF6bWdycHpmZ1ZOREZCU2laUHNqOE1JUjlXYTcxSUZfM3ltYnFUZ0xEeXN5NWZPU3d3NnRpc1ROYk5KSG1yNU1MLUNsWDZoLWEwRFpJRHpCTExOeVRpOXNTa2FnOEVrLXFlWlFJTTVlY2Flbmp1dUQ5SVlBbDZaLThVRTlTNml1SS1SRzJicEpQclVnamxmSGNXdDA1UEJqMmEtMEpweWY2cDFldWdhaGJ2c2huWFE?oc=5",
+   "published": "2026-12-05T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Seven BLA-Linked terrorists killed in security operation in Nokundi, Balochistan",
+   "publisher": "Pakistan Connect",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1ZTRDcUUwNnZKOXUzVVlsVHhYNm9PTl9nSmxxU3JZN2dMbHJHVHhGR0pDenU4cERGVFVJZGdFenpheWZKaU41c2U3N2Q4ZFVvaExvbFBKTWRKSmFMaHNBY1NuREhqLUo3TUNtR0N3dnZlQQ?oc=5",
+   "published": "2026-12-05T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Parolee Buck Caples dead after standoff with Texas sheriff's deputies that left 4 cops hurt | Hindustan Times",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQmVTazUxSms0RGNESDJjWXNqdHlyVFc3cmppSmkyN212UlVQR0E5M2puX2tlX19iNXljQXFMMmhfNmdJWmdBQVI3WTdxVjZmaVdidnhtdFI5OGo4LVdKSGQ4Y1hYOVJYQTM3N25zZ0ZqTFRnMVFwdFRlVFdPTlQ2Mml1aDF3VDJFa0h3YTdweDIxVFNTbzRROTM2aGhxUDdxX0o0MmkzSGxyX2R2bmYydlpOX2l5UHhJSXZJWWpUWVRWczBIT2c3MjZYLU9XdDR6c1BudnVOX2JnaWYtc1JGNFBfcXM4OU1qeTZBVGVFcV9LV0llYXN3eWt5emx5UVVHLWEtRVNqUdIBjAJBVV95cUxPYmR3bEdOZ19XQXJid2pGcWR1dlNvbzcydS03NDhRUVZyaWJVTFBXRWJHZktNcHBLd0F0X2d4cmtEMXBMZ1c0Y05XQUZUV1JpSXVvYmRHYUp2UktkRVhpWFZNRUVJX3h1UWdtU2haQmpCbUwtczZZendvZGd5YUoyY3pWQTY2b2JNeGx2WDJIZFlLVHh6SjlJRDBsOXVjRGt0ejI1SGdyYUlERkR6amM3ZGNJVmRrMXR1eVowcFZ0VUdFMEhvUEhXSkZLZUczdllLcmZ2NW1xTUZqaUo5MUU1TFREbFk3LXd2eHhmNEhNMVhWZW9Gbmw3ZlZrTEFLa1hWXzNmNmR4bVhBUXFy?oc=5",
+   "published": "2026-12-05T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Gilani Pays Tribute to Major Muhammad Akram on 55th Martyrdom Anniversary",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1lZX3dfZE1HS1Q2Z2JhNEZSLTNPV1N6bVZFMGtCMHRIeG5YOHI3RkJWa1A3NGpOTG5rZWJaZldDaEtucUZWSFZrZWNlYkU3VTlHdHJhN0Q3UmdLeFgtMHBKZ185ZW50ZFBVUnBHa0tyaW8yY1E4ZHBobGxaMDhBTWFKQWxkbVNTWTBhenR1bFk0QldSWHBOWVU3R1Y?oc=5",
+   "published": "2026-12-05T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "27 years after soldier’s martyrdom, 16 jat regiment performs kanyadaan at his daughter’s wedding in Rewar",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOV0xqbS1KaGZQNVVDaS1aSzRQR3lDS2pZMVF1Y0tjUE9HQ1hvUFJScjRhajNuR25aWllpY3hvNVFPcTlQbHFPV1RQNGpfOWtjS2MxUHg1SFdQTTB3U3VVbkFCcFJXVGRObW82NHlmTFR2TDdtZEh0T1QtWEgxaXJjYUpZQ2liSUtlVGlVRktnZi1xUEdieXU4UGlUc2FfODItZ2VuQlAtRHNTRDNmTEV6YW1aSjY2dUFKbC1HZC1QZ1hnODkxWTZoeTk3RW5zNVpBRm5JbHIwLVZ3YVFCODJJTzJMakRKc2FtcGN4Q1NwS25GNXhHci00bUZzWDNZenRsU05SSzNydy1DakQwNnhOSHJZbnRiNGw1dFFwT0xQSWs2Q2RSb0dRZEhvVlJENHpjWjBsdWRUZFVQV29odWxF0gHEAkFVX3lxTFBzc1Z1Q0FEbDZoMHAxT1ZHR2ItVVNiajBfSEkwS05XOUdqNXdJTEhfUklNOWhidUlJRlZ5c1NnTU9tTWNVYkdZUENUVWl4SWtpMWFzejhzQlFyMHA2Wllkd084THRYY2E4b0kxVkhmbWstaC1pXzlnZzBxRG5EenpCeVNqdkszSXY5R3VZQW5aTXluNnZGc09xN2g2WS1USG5ZMWtZTkEySE5ic1kxdlZMaFMyVEtZX09NUXJxNnE3Ull1MF9ucnlmZnpUTHlid1g2Q3pzLVlWUk14cXR3bEJXdVA2QTZjMjY0MklJMlNpVFFTYWRDdV80TUlaZC02TTE1dzRuM1FwbUhWTURFV1lpYlN6TE0tamFZVmJPM2tOZ1ZEbjdqSHVFYlRHTG85MXl6OHhpTkJ6R2FTOUZQLU9CbmphVw?oc=5",
+   "published": "2026-12-05T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  }
+ ]
+}

@@ -5,6 +5,7 @@ from itertools import groupby
 
 from .common import config, digest, norm_title, pkt_date
 from .extract import combine_branches, places
+from .links import is_google_news
 
 SIMILAR = 0.8  # token overlap above which two headlines are one syndicated source
 
@@ -164,15 +165,18 @@ def _sum_matches(toll, incidents):
     return len(incidents) > 1 and sum(i.toll for i in incidents) == toll
 
 
-def _adds_up(toll, incidents):
-    """The largest set of two or more incidents whose tolls add up to the combined figure."""
-    sums = {0: []}
+def _adds_up(toll, day, incidents):
+    """The largest set of two or more incidents whose tolls add up to the combined figure. Among equally large
+    sets, the one closest in date to the report (summed over its incidents), then the lowest ids."""
+    sums = {0: (0, 0, [], [])}  # total -> (-size, date distance, ids, incidents); the smallest tuple is preferred
     for inc in sorted(incidents, key=lambda i: i.id):
-        for total, parts in list(sums.items()):
+        for total, (size, distance, ids, parts) in list(sums.items()):
             n = total + inc.toll
-            if inc.toll and n <= toll and len(parts) + 1 > len(sums.get(n, [])):
-                sums[n] = [*parts, inc]
-    parts = sums.get(toll, [])
+            if inc.toll and n <= toll:
+                option = (size - 1, distance + _days(day, inc.date), [*ids, inc.id], [*parts, inc])
+                if n not in sums or option[:3] < sums[n][:3]:
+                    sums[n] = option
+    parts = sums[toll][3] if toll in sums else []
     return parts if len(parts) > 1 else None
 
 
@@ -206,6 +210,13 @@ def match(r, incidents):
         placed = [i for i in incidents if i.province == r["province"] and not (r.get("district") and i.district)]
         near = [i for i in placed if _days(r["date"], i.date) <= 1]
         equal = [i for i in placed if toll in i.figures and _near_enough(r, i)]
+        if toll == 1 and not r.get("district"):
+            # single deaths are common, so one in the same province is no proof of the same event
+            vague = [i for i in equal if not i.district
+                     and not any(_similar(r["title"], x["title"]) for x in i.reports)]
+            equal = [i for i in equal if i not in vague]
+            if vague and not equal:
+                return ("review", "single death with no district; could be a different event in this province")
         if equal:
             best = _closest(r, equal)
             return (("add", best, "province") if best
@@ -232,6 +243,12 @@ def match(r, incidents):
     return ("review", "no location, and the figure does not single out one incident")
 
 
+def _link(r):
+    """The publisher's own address when known, else the stored one."""
+    url = r.get("direct_url") or r["url"]
+    return {"url": url, "via_google": is_google_news(url)}
+
+
 def resolve(reports, overrides=()):
     start = str(config()["tracking_start"])
     problems, review, incidents = [], [], {}
@@ -244,7 +261,7 @@ def resolve(reports, overrides=()):
 
     def flag(r, kind, why, incident_id=None):
         review.append({"type": kind, "report_id": r["id"], "incident_id": incident_id, "title": r["title"],
-                       "publisher": r["publisher"], "url": r["url"], "published": r["published"], "why": why})
+                       "publisher": r["publisher"], **_link(r), "published": r["published"], "why": why})
 
     def seed(r, rule="seed"):
         inc = Incident(r, incidents, rule)
@@ -310,7 +327,7 @@ def resolve(reports, overrides=()):
                 and (not provinces or i.province in provinces) and _compatible(r, i)]
         parts = None
         if r["kind"] == "rollup" and places(r["title"])[1]:
-            parts = _adds_up(r["toll"], near)
+            parts = _adds_up(r["toll"], r["date"], near)
         elif _sum_matches(r["toll"], near):  # only a total that names its places justifies picking a subset
             parts = near
         # "18 killed in Noshki, 5 in KP": the headline figure is that of one listed incident
@@ -365,11 +382,13 @@ def resolve(reports, overrides=()):
         if inc["status"] != "excluded" and "disputed" in inc["flags"] and "manual" not in inc["flags"]:
             r = inc["reports"][0]
             review.append({"type": "disputed", "report_id": None, "incident_id": inc["id"], "title": r["title"],
-                           "publisher": r["publisher"], "url": r["url"], "published": r["published"],
+                           "publisher": r["publisher"], "url": r["url"], "via_google": r["via_google"],
+                           "published": r["published"],
                            "why": "sources disagree: %d to %d" % (inc["low"], inc["high"])})
     for o, why in problems:
         review.append({"type": "override_problem", "report_id": None, "incident_id": o.get("id"),
                        "title": f"{o['action']} {o.get('id')}", "publisher": "", "url": "",
+                       "via_google": False,
                        "published": str(o.get("at", "")), "why": why})
     review.sort(key=lambda x: (x["published"], x["report_id"] or x["incident_id"] or ""), reverse=True)
     return sorted(result.values(), key=lambda i: (i["date"], i["id"]), reverse=True), review
@@ -410,7 +429,7 @@ def _finish(inc):
             "province": inc.province,
             "branch": _label(r["branch"] for r in counted or inc.reports if r["kind"] != "rollup"),
             **d, "flags": flags, "history": history, "overrides": [],
-            "reports": [{"id": r["id"], "title": r["title"], "publisher": r["publisher"], "url": r["url"],
+            "reports": [{"id": r["id"], "title": r["title"], "publisher": r["publisher"], **_link(r),
                          "published": r["published"], "toll": r.get("toll"), "kind": r["kind"],
-                         "syndicated": r["id"] in copies, "group": groups.get(r["id"]), "rule": r["rule"]}
+                         "funeral": bool(r.get("funeral")), "syndicated": r["id"] in copies, "group": groups.get(r["id"]), "rule": r["rule"]}
                         for r in shown]}

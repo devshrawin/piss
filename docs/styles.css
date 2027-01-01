@@ -106,7 +106,8 @@ section { padding-block: 3rem; border-bottom: 1px solid var(--rule); min-width: 
 .recent .toll { font-size: 1.5rem; font-weight: 500; line-height: 1.2; text-align: right; }
 .where { font-weight: 600; line-height: 1.35; }
 .byline { color: var(--muted); font-size: .8rem; line-height: 1.5; }
-.recent .headline { font-size: .875rem; line-height: 1.45; margin-block: .2rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.recent .art { margin-block: .45rem .3rem; }
+.recent .art-title { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .evidence { font-size: .82rem; font-weight: 500; }
 
 .status { display: inline-block; font-size: .7rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; line-height: 1.5; padding: 0 .4rem; border: 1px solid var(--control); border-radius: 2px; color: var(--text); vertical-align: .1em; }
@@ -196,10 +197,13 @@ th { color: var(--muted); font-weight: 500; }
 .incidents { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
 .incidents > li { background: var(--card); border: 1px solid var(--border); border-top: 0; }
 .incidents > li.target { box-shadow: inset 3px 0 0 var(--accent); }
+.date-head { display: flex; align-items: baseline; gap: .6rem; background: none !important; border-width: 0 0 1px !important; padding: .9rem .25rem .3rem; }
+.date-head h3 { margin: 0; font-size: .9rem; }
+.date-head span { font-size: .72rem; color: var(--muted); }
 .incidents > li > details > summary {
   display: grid; list-style: none; padding: .9rem 1rem; gap: .15rem .75rem; font-weight: 400; align-items: baseline;
   grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas: "status id" "place toll" "when toll" "head head";
+  grid-template-areas: "status id" "place toll" "branch toll" "head head";
 }
 .incidents summary::-webkit-details-marker { display: none; }
 .incidents > li > details > summary:hover { background: var(--wash); }
@@ -209,8 +213,7 @@ th { color: var(--muted); font-weight: 500; }
 .flag { font-size: .72rem; color: var(--muted); border-bottom: 1px dashed var(--control); line-height: 1.4; }
 .c-id { grid-area: id; font-size: .75rem; color: var(--muted); justify-self: end; }
 .c-place { grid-area: place; font-weight: 600; line-height: 1.35; margin-top: .25rem; }
-.c-when { grid-area: when; display: flex; flex-wrap: wrap; gap: 0 .75rem; }
-.c-date, .c-branch { font-size: .82rem; color: var(--muted); }
+.c-branch { grid-area: branch; font-size: .82rem; color: var(--muted); }
 .c-toll { grid-area: toll; align-self: center; text-align: right; font-size: 1.6rem; font-weight: 500; line-height: 1.1; }
 .c-toll small { display: block; font: 400 .7rem var(--sans); color: var(--muted); }
 .c-head { grid-area: head; font-size: .875rem; color: var(--muted); line-height: 1.45; margin-top: .25rem; }
@@ -237,15 +240,54 @@ th { color: var(--muted); font-weight: 500; }
 .copies summary { font-size: .82rem; color: var(--accent); }
 .copies ul { list-style: none; margin: .5rem 0 0; padding: 0 0 0 .9rem; border-left: 2px solid var(--rule); }
 .copies ul li + li { margin-top: .6rem; }
-.history li, .audit li { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 1rem; padding-block: .45rem; border-top: 1px solid var(--border); }
+.history li { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 1rem; padding-block: .45rem; border-top: 1px solid var(--border); }
 .history time { font-size: .8rem; color: var(--muted); }
-.audit code { font-size: .78rem; }
-.audit small { color: var(--muted); }
+.history .art { margin-top: .45rem; }
+.audit > li { padding-block: .75rem; border-top: 1px solid var(--border); }
 .corrections li { padding-block: .35rem; }
 .record-foot { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; border-top: 1px solid var(--rule); padding-top: .9rem; }
 .record-foot code { color: var(--muted); margin-left: auto; }
 .copied:empty { display: none; }
 .permalink { flex: 1 1 100%; font-size: .8rem; }
+
+/* articles */
+.art { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 0 .6rem; align-items: start; min-width: 0; }
+.logo { display: block; width: 20px; height: 20px; margin-top: .05rem; border-radius: 3px; object-fit: contain; }
+img.logo { background: #fff; }
+.tile { border: 1px solid var(--control); background: var(--wash); color: var(--text); font: 600 .58rem/18px var(--sans); text-align: center; overflow: hidden; white-space: nowrap; }
+.art-body { min-width: 0; }
+.art-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .6rem; font-size: .8rem; line-height: 1.5; color: var(--muted); }
+.outlet { font-weight: 600; color: var(--text); min-width: 0; }
+.art-title { display: block; font-size: .9rem; line-height: 1.45; margin-top: .1rem; text-align: left; }
+.art-domain { font-size: .72rem; color: var(--muted); line-height: 1.5; }
+.art-decision { font-size: .8rem; line-height: 1.5; margin-top: .25rem; }
+.why-line { font-size: .85rem; }
+.show-all { margin-top: .5rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* day record */
+.day-picker { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin: -.5rem 0 1.25rem; font-size: .875rem; font-weight: 500; }
+.day-picker input { font-size: 1rem; }
+.day .label { margin: 0; }
+.day h2 { margin-top: .4rem; }
+#day-body { max-width: 56rem; }
+#day-body h3 { margin: 2rem 0 .6rem; padding-bottom: .35rem; border-bottom: 1px solid var(--rule); }
+.day-figure { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; margin-top: 1rem; }
+.day-figure p { margin: 0; }
+.day-figure .n { font-size: 4.5rem; font-weight: 500; line-height: 1; letter-spacing: -.04em; }
+.day-sentence { flex: 1 1 16rem; font-size: 1.05rem; }
+.why-zero { border-left: 3px solid var(--control); padding-left: .75rem; }
+.day-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-top: 1rem; }
+.day-actions .permalink { flex: 1 1 100%; }
+.day-incidents { margin: 0; }
+.day-incidents li { grid-template-columns: 3.75rem minmax(0, 1fr); }
+.day-incidents .toll small { display: block; font: 400 .65rem var(--sans); color: var(--muted); }
+.outcome h4 { margin-bottom: .1rem; }
+.outcome h4 .n { color: var(--muted); font-weight: 400; }
+.outcome p { margin: 0 0 .5rem; }
+.outcome .sources > li, .outcome .sources > li:first-child { border-top: 1px solid var(--border); padding-top: .75rem; }
+.stepper { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; margin-top: 1.75rem; }
+.button.disabled { display: inline-flex; align-items: center; cursor: default; color: var(--muted); border-style: dashed; background: none; }
 
 /* research desk */
 .counts { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); margin: 0 0 2.5rem; padding: 0; }
@@ -301,7 +343,6 @@ footer strong { color: var(--text); }
 }
 @media (min-width: 40rem) {
   .history li { grid-template-columns: 13rem minmax(0, 1fr); }
-  .audit li { grid-template-columns: 7.5rem minmax(0, 1fr); }
   .queue li { grid-template-columns: 8.5rem minmax(0, 1fr); }
   .queue .kind { padding-top: .2rem; }
   .counts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -312,13 +353,10 @@ footer strong { color: var(--text); }
   .overview { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 3.5rem; }
   .split { grid-template-columns: minmax(0, 1fr) minmax(0, 2.6fr); }
   .split.even { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
-  .columns, .incidents > li > details > summary { grid-template-columns: 7rem 11rem minmax(0, 1fr) 6.5rem 6.5rem 4.5rem; column-gap: 1rem; }
+  .columns, .incidents > li > details > summary { grid-template-columns: 7rem 11rem minmax(0, 1fr) 7.5rem 4.5rem; column-gap: 1rem; }
   .columns { display: grid; padding: .35rem 1rem; font-size: .7rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
   .columns span:last-child { text-align: right; }
-  .incidents > li > details > summary { grid-template-areas: "status id place date branch toll" "status id head head head toll"; align-items: start; }
-  .c-when { display: contents; }
-  .c-date { grid-area: date; }
-  .c-branch { grid-area: branch; }
+  .incidents > li > details > summary { grid-template-areas: "status id place branch toll" "status id head head toll"; align-items: start; }
   .c-id { justify-self: start; padding-top: .2rem; }
   .c-place { margin-top: 0; }
   .c-toll { align-self: start; }

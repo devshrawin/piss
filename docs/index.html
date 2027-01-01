@@ -90,7 +90,12 @@
           <button type="button" data-range="0">All</button>
         </div>
       </div>
-      <p class="deck">Dates are Pakistan time. Select a day to show its incidents. With a keyboard, focus a chart and use the arrow keys, then Enter.</p>
+      <p class="deck">Dates are Pakistan time. Select a day to open its record: the count, the incidents and every article. With a keyboard, focus a chart and use the arrow keys, then Enter.</p>
+      <div class="day-picker">
+        <label for="day-date">Open a day</label>
+        <input id="day-date" type="date">
+        <button type="button" id="day-open" class="button">Open day record</button>
+      </div>
       <div class="panel">
         <figure>
           <figcaption>Confirmed reported deaths per day</figcaption>
@@ -105,6 +110,15 @@
         <summary>Daily figures as a table</summary>
         <div id="daily-table" class="scroll" tabindex="0" role="region" aria-label="Daily figures"></div>
       </details>
+    </section>
+
+    <section id="day" class="day" aria-labelledby="h-day" hidden>
+      <div class="head">
+        <div><p class="label">Day record</p><h2 id="h-day" tabindex="-1"></h2></div>
+        <button type="button" id="day-close" class="button">Close day record</button>
+      </div>
+      <p id="day-status" class="sr-only" role="status"></p>
+      <div id="day-body"></div>
     </section>
 
     <section id="breakdown" aria-labelledby="h-break">
@@ -140,7 +154,7 @@
       </div>
       <div id="day-chip" class="chip" hidden><span></span><button type="button" class="button">Show all dates</button></div>
       <p id="count" class="muted small" aria-live="polite"></p>
-      <div id="columns" class="columns" aria-hidden="true"><span>Status</span><span>ID</span><span>Place</span><span>Date</span><span>Branch</span><span>Deaths</span></div>
+      <div id="columns" class="columns" aria-hidden="true"><span>Status</span><span>ID</span><span>Place</span><span>Branch</span><span>Deaths</span></div>
       <ol id="incident-list" class="incidents"></ol>
       <button type="button" id="more" class="button wide" hidden>Show more</button>
     </section>
@@ -177,6 +191,7 @@
 
     <section id="data" aria-labelledby="h-data">
       <h2 id="h-data">Data</h2>
+      <p class="muted small">Each day record also offers its own CSV of every article published that day.</p>
       <p class="downloads"><a class="button" href="incidents.csv" download>Incidents (CSV)</a> <a class="button" href="data.json" download>Full data (JSON)</a></p>
       <p class="muted small">Compiled by this project from news reporting. Headlines and linked articles belong to their publishers. If you reuse the data, say that it counts reported deaths and is not an official toll.</p>
     </section>
@@ -213,7 +228,7 @@
       <p>Reports are replayed sweep by sweep. A sweep only looks at what was known by then, so later reports never remove an earlier incident id. A report cannot join an event dated after the report was published. Police deaths are not merged with army or paramilitary deaths, unless district and figure match and the dates are at most a day apart.</p>
       <ol>
         <li>Same district, event dates within 2 days (5 if the figure is equal and at least 3): same incident, unless both dates are stated, differ by 2 days or more and the figures differ.</li>
-        <li>Location known only to province level on one side, dates within 1 day (2 days for an equal figure from a later report that names no district and no event date): same incident if the figure is equal, or it is the only candidate and the figure does not exceed it. A slightly higher figure goes to review. A figure equal to the sum of several incidents is treated as a combined total.</li>
+        <li>Location known only to province level on one side, dates within 1 day (2 days for an equal figure from a later report that names no district and no event date): same incident if the figure is equal, or it is the only candidate and the figure does not exceed it. A slightly higher figure goes to review. A figure equal to the sum of several incidents is treated as a combined total. A single death with no district named on either side goes to review.</li>
         <li>No location: matched only if the figure equals exactly one incident, or the sum of incidents. Otherwise it goes to review.</li>
         <li>Otherwise a new incident is created. If several incidents match equally well, the report goes to review.</li>
       </ol>
@@ -251,6 +266,7 @@
     <h2 id="h-about">About</h2>
     <p>PISS, the &ldquo;Pakistan Institute of Security Studies&rdquo;, is an independent, automated project. The name is a joke; the record is not. It is not a real institute, has no staff or researchers, and is not affiliated with or endorsed by any government, military or news organisation.</p>
     <p>A scheduled program reads news reports, applies the rules in the methodology and publishes the result. No person checks each figure before it appears. It can be late, incomplete or wrong, so check the linked sources before relying on any entry.</p>
+    <p>Outlet names and icons are shown only to identify sources. They belong to their owners and imply no endorsement of this project, or of them by it.</p>
     <p>The people counted here are real. Casualty figures are presented as plainly as possible.</p>
     <p><a data-repo-link="">Source code and data</a></p>
   </section>
@@ -260,6 +276,7 @@
   <div class="wrap">
     <p><strong>PISS</strong> &middot; Pakistan Institute of Security Studies. An independent, automated project. Not a real institute, and not affiliated with any government.</p>
     <p>Typefaces: IBM Plex Sans and IBM Plex Mono, &copy; IBM Corp., <a href="fonts/LICENSE-IBM-Plex.txt">SIL Open Font License 1.1</a>. Map geometry: Natural Earth (public domain).</p>
+    <p>Outlet names and icons identify sources, belong to their owners and imply no endorsement.</p>
   </div>
 </footer>
 <div id="tip" class="tip" role="status" hidden></div>

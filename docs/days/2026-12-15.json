@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-15",
+ "counted": 3,
+ "incident_ids": [
+  "inc-20261215-311d",
+  "inc-20261215-aaf6",
+  "inc-20261215-f60a"
+ ],
+ "articles": [
+  {
+   "id": "r-f79c516607",
+   "title": "Two polio workers, cop martyred in Bajaur",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur",
+   "via_google": false,
+   "published": "2026-12-14T23:47:40Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Bajaur; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-aaf6",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-40733e0831",
+   "title": "Funeral prayers of two martyred police personnel offered in Shangla",
+   "publisher": "The Nation",
+   "url": "https://www.nation.com.pk/15-Dec-2026/funeral-prayers-two-martyred-police-personnel-offered-shangla",
+   "via_google": false,
+   "published": "2026-12-15T03:06:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-72e1c5afc4",
+   "title": "Balochistan attack: BLA claims 12 Pakistani soldiers killed in military convoy ambush",
+   "publisher": "The Uttam Hindu",
+   "url": "https://www.theuttamhindu.com/world/balochistan-attack-564998",
+   "via_google": false,
+   "published": "2026-12-15T06:12:34Z",
+   "kind": "claim",
+   "toll": 12,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-1c7219cdab",
+   "title": "Militants attack Pakistani navy base, killing 10 civilians, soldier",
+   "publisher": "Yahoo",
+   "url": "https://www.yahoo.com/news/world/articles/militants-attack-pakistani-navy-killing-054825113.html",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-2aca874dae",
+   "title": "Child among two killed in IED blast outside police station in Pakistan's Sindh",
+   "publisher": "The New Indian Express",
+   "url": "https://www.newindianexpress.com/world/2026/Dec/15/child-among-two-killed-in-ied-blast-outside-police-station-in-pakistans-sindh",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-72896b45e1",
+   "title": "Two killed, eight injured in blast outside police station in Pakistan's Sindh",
+   "publisher": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/two-killed-eight-injured-in-blast-outside-police-station-in-pakistans-sindh/article71817784.ece",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-7d20530432",
+   "title": "Two killed, three injured in blast at Khairpur police station",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453714/two-killed-three-injured-in-blast-at-khairpur-police-station",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-890d09f968",
+   "title": "Pakistan military says 10 civilians, 1 soldier killed in militant attack in southwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.com/world/pakistan-military-says-10-civilians-1-soldier-killed-in-militant-attack-in-southwest-3016632",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-9395dfc1f5",
+   "title": "Two killed, eight injured in Khairpur police station blast",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645683/two-killed-eight-injured-in-khairpur-police-station-blast",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-955e315d07",
+   "title": "6 Pakistan Coast Guard Personnel Killed As BLF Launches Phase II Of ‘Operation Almas’ In Pasni | Exclusive",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/6-pakistan-coast-guard-personnel-killed-as-blf-launches-phase-ii-of-operation-almas-in-pasni-exclusive-details-ws-lrt-10468546.html",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Supports the incident on 15 Dec 2026 in Gwadar, but it reports 6 where the toll is 1; it is the report that opened the incident.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-a1216a0ee1",
+   "title": "Soldier, 10 civilians martyred; six India-backed terrorists killed in Gwadar: ISPR",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/695231-10-civilians-soldier-martyred-six-militants-killed-as-terror-attack-foiled-in-gwadar-ispr",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-a433087032",
+   "title": "Two Polio Workers Killed in Pakistan’s Bajaur Attack; Two Suspected Militants and CTD Constable Also Die in Subsequent Operation",
+   "publisher": "Hindusthan Samachar English",
+   "url": "https://english.hindusthansamachar.in/Encyc/2026/12/15/PAK-POLIO-VAC-TEAM-ATTACK.php",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-aaf6",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-a5929f27cd",
+   "title": "10 civilians, a soldier martyred; 6 militants killed in Gwadar attack",
+   "publisher": "samaa tv",
+   "url": "https://www.samaa.tv/2087362249-10-civilians-soldier-martyred-6-militants-killed-in-gwadar-attack",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-ad7e5abc2f",
+   "title": "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says",
+   "publisher": "Internazionale",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/15/separatist-militants-kill-10-civilians-soldier-in-pakistan-days-after-barrick-mine-attack-army-says",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-af29a29738",
+   "title": "Soldier and 10 civilians martyred as 6 terrorists killed in Pasni clearance operation: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645739/soldier-and-10-civilians-martyred-6-terrorists-killed-in-pasni-clearance-operation-ispr",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-b50e6cf306",
+   "title": "At least six Pakistan Coast Guard personnel killed as BLF storms Pasni headquarters in Balochistan",
+   "publisher": "Firstpost",
+   "url": "https://www.firstpost.com/world/at-least-six-pakistan-coast-guard-personnel-killed-as-blf-storms-pasni-headquarters-in-balochistan-14066933.html",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Supports the incident on 15 Dec 2026 in Gwadar, but it reports 6 where the toll is 1; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-c48468cbaa",
+   "title": "Pakistan military says 10 civilians, one soldier killed in militant attack in southwest",
+   "publisher": "NST Online",
+   "url": "https://www.nst.com.my/world/world/2026/12/1600145/pakistan-military-says-10-civilians-one-soldier-killed-militant-attack",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-d86e8dbf5f",
+   "title": "6 Pakistan Coast Guard personnel killed, BLF announces 'Operation Almas' Phase II in Balochistan",
+   "publisher": "Moneycontrol.com",
+   "url": "https://www.moneycontrol.com/world/6-pakistan-coast-guard-personnel-killed-blf-announces-operation-almas-phase-ii-in-balochistan-article-14104679.html",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "claim",
+   "toll": 6,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ebd438a566",
+   "title": "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says",
+   "publisher": "WTAQ",
+   "url": "https://wtaq.com/2026/12/15/separatist-militants-kill-10-civilians-soldier-in-pakistan-days-after-barrick-mine-attack-army-says/",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-3dd9d7dff5",
+   "title": "Pakistan: Child Among 2 Killed In IED Blast Outside Police Station In Sindh",
+   "publisher": "Oneindia",
+   "url": "https://www.oneindia.com/international/pakistan-child-among-2-killed-in-ied-blast-outside-police-station-in-sindh-8289921.html",
+   "via_google": false,
+   "published": "2026-12-15T11:04:04Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8ff33c1fdf",
+   "title": "3 martyred in DI Khan police van attack",
+   "publisher": "Samaa TV",
+   "url": "https://www.samaa.tv/2087362227-3-martyred-in-firing-on-police-vehicle-in-di-khan",
+   "via_google": false,
+   "published": "2026-12-15T13:22:52Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-2fc638d302",
+   "title": "Three Martyred in Gun Attack in Dera Ismail Khan, Including Police Driver",
+   "publisher": "Tribal News Network",
+   "url": "https://tnnenglish.com/three-martyred-in-gun-attack-in-dera-ismail-khan-including-police-driver",
+   "via_google": false,
+   "published": "2026-12-15T13:33:16Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Dera Ismail Khan; it is the report that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-311d",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-535e549cde",
+   "title": "Three Killed in Attack on Police Vehicle in Dera Ismail Khan",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/three-killed-as-police-mobile-attacked-in-di-2312780.html",
+   "via_google": false,
+   "published": "2026-12-15T16:10:15Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-62e86e09fb",
+   "title": "Six terrorists killed in Gwadar; 10 civilians, soldier martyred",
+   "publisher": "Aaj English TV",
+   "url": "https://english.aaj.tv/news/330485040",
+   "via_google": false,
+   "published": "2026-12-15T18:31:35Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261215-f60a",
+     "date": "2026-12-15"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-12-15T08:00:00Z",
+   "incident_id": "inc-20261215-f60a",
+   "type": "revised",
+   "text": "Toll revised from 1 to 6: Firstpost reported 6."
+  },
+  {
+   "at": "2026-12-16T07:16:35Z",
+   "incident_id": "inc-20261215-f60a",
+   "type": "revised",
+   "text": "Toll revised from 6 to 1: Daily Times reported 1."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Thorar Martyrs Rejuvenate Army–People Bond",
+   "publisher": "Pakistan Observer",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5aGJMVE9odWtLSXBZaEE4UHFCYjdhaTZZVTJfMS03WWxrU2RVckFYZnFCcjdHZlBLNF9UWVNHN1FuY1lHWXhXRERnaGlMRkE0NWRtR1JOMUVKaERzZVZrQzkyRW5VN0s0Wk5BNkltTDdhQU9Id3c?oc=5",
+   "published": "2026-12-15T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Gunmen Disrupt Polio Vaccination Drive in Pakistan, Killing 2 Health Workers as Police Protest Blocks Campaign",
+   "publisher": "VOCO News",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FaHFCczU1cGZPY19qRy1CcmNpX3B2UHU1UTR6QjU3YWFka2dZTnA1aGRZZVJGTmR3VHIwWnRfTkk1VmdIZUtxeEcwTWh1RVhSZ3padmVycjBzdTF2VTRpbWwzMENjVjFweEMzRk9QYW5jNDZvaVI3WlN2MA?oc=5",
+   "published": "2026-12-15T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Explosion at Khairpur police station kills two and injures eight",
+   "publisher": "Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWZlQVlyYXhKaWZTSUNRVGdLR18wX3plX2ZVRnhXNWdOYXBQR0JwWXhkUnAyMzJHMFE4Vi1WLUhXcy1MMVN5MFN3NVpLVzZpVHRkM3FlNl81UDA1RUZiWGdYUC0ydGc4SUJmUWUzV0xnUmJmWXpRNXVRalNHQW1jQV9oYS16ZzlHTnBUVjNUQWw1WWQ4OHFLR1RKMFdTUkZz?oc=5",
+   "published": "2026-12-15T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Major terrorist attack foiled in Pasni, four Fitna-al-Hindustan terrorists killed",
+   "publisher": "Pakistan Connect",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa0k2VTQtUldhSUdmVGVLR0xNR0JBSURXYUt6a0JsSjU1QzNJdWYtVkNGbERObDJNMXRVRUl5MlpUaHNtaV9jVnVBZDRJT1lyRXdpS05Yc3BRM1hhRmlaT19jdFhFVDFPc0g2TWVWSTFDRXB0T3pkQUNVQ1JYS0RTbzZfenh5Z21jSGJ2aDhZVEE5N1dLb0FNaFZIWHl6TFpsT2V3eFROY2NuYVRaSTZRNVR3?oc=5",
+   "published": "2026-12-15T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two stabbing accused shot in police firing in Bhilwara",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU0tMYmE5b2x0SUVsYVJCTVJsNkl0a2FveXZsSkxEVldGVEE5NFVvVFlGaXhoclQ0Y200d1FYOXRjem9ZQXlvcU0tQm5kV0kxbGVpY29KTzIxcmpza1dQZE9uS0N3MHM4cjUtc3ozeFB1RjlVOGZlQlFpZ1RadDBZazVaOXY2ZG1FZjhlV3RzRjI3bEYwa0kyWmFlSDgwcGVDNVRKU3ljMUN1S2NJcDQ3cUlxbTVzajRWX0VUWXA0MGhuaFQxaWow0gHMAUFVX3lxTE9fUFFnY25oUDlNSk5jaVRxRk5sTWdFc0hkOXFGRFlzSDhfakVIRzkxZFRhX1dSbUR5TUE5S0c3UGZMMEktMWRERXEwQlVwVGo4TjZYNU56cHJvOHhQYzJwQldRRTh2c3IyZ094VzFLV2g5azBLQWZTUmdxTmhoSU9NQlFZcUNrd1k2aVc5NGdHNnM2OGZCLXYtT25kOU5uNkQ0c1JWaXlfYzdsYTB0bmNPcGdwd25WY0tCOFBwZmpkVlBCMXdaMTFBMjQweA?oc=5",
+   "published": "2026-12-15T08:00:00Z",
+   "why": "The story does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan police kill 2 suspects linked to killing of polio workers",
+   "publisher": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRDg3T0lBeHZuMnZOcVV0QlFaSk5fZnc4bVpXSHRzOG5sWmo5TTllRDJ2enN4ZlphNEVTeXhGa2VJcmZrLUFnLWZlbENvcWpqcXZlbllhd2UtdVhRdUdZRkVscndjVzU2ems1QTExSXFSamluTDlGSE42cEZPUlJXdVZvc3ZSZjdGeGpsZnZTZ2NUbG40bURkQ0d0SVVTVUxLRWl0anJaOG0zS2xJNkVYQ1AzaFVFN2dGZU8wV21mZ0FTU3ZDN09DM2laQQ?oc=5",
+   "published": "2026-12-15T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Blast kills two people at police station in south Pakistan",
+   "publisher": "Al Arabiya English",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY21FZDlkQVM0QjFIZmZVbUJSSzlSVWFZUTJBOS1hTDJPYmVoSTBoel8zcFRvNGg1NHhoTzVsNEZZUURySzdKWUJiWThPcGNpNkd2a3pKMERrcmViM0JiS3N2R0NuWURrLUQzYlFrYVUxU2t6aWxFdW4yM1lvbzZqTGltYTBxTUYwcmpYbG9jZ0E0VUpXdXZMLUhsZXlCelFid3hkWkQySXFpWFNyZktn0gG0AUFVX3lxTE1HTWJSUnZRdEVqZWpnRVdzM19nd3h5OU05MG0tMnJNckZnTUdkUlNIcXhMVEt4cmZpTzZCeDJrTUJGNno2QTJzSWxNeHVuNXIxMDR4ZEJ0ekRBZEpIUS1YajhWQ2hFX2VjUkRkX0QyWjYyUUt2czlsVHdxa2szdC1WZV9RbGFQVkN5VFpsSjVFYnBCdUEtSXl0U1VMazRpNDVlRnZUTGJEVUdPanVveHRZWUhYSA?oc=5",
+   "published": "2026-12-15T11:22:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Police Station Blast Kills Two, Injures Eight in Sindh",
+   "publisher": "Khaama Press",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yQ2VfRWdNcGZWSUJOdWhQTUtUQ3ZYQkFHRE9qV3VQbXhBSk4tM2Z3S0ExMG5ZWFpnYW9jRXV6dHJKUF9jcU1hTzA3aG9TM0QyUmI1QWhsTVZUdi1wLU1qRHlzdUZZWE5KNjJOLXhtNA?oc=5",
+   "published": "2026-12-15T14:34:56Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ]
+}
