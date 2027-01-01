@@ -33,8 +33,15 @@ export const fmt = (v) => num(v).toLocaleString('en-GB');
 export const words = (v) => str(v).replace(/_/g, ' ');
 export const label = (map, key) => (Object.hasOwn(map, key) ? map[key] : words(key));
 export const plural = (n, word, many) => `${fmt(n)} ${num(n) === 1 ? word : many || word + 's'}`;
-export const plain = (text) => str(text).replace(/\broll[- ]?up(s?)\b/gi, 'combined total$1');
-export const place = (i) => [i.district, i.province].filter(Boolean).join(', ') || 'Location not stated';
+export const plain = (text) => str(text).replace(/\broll[- ]?up(s?)\b/gi, 'combined total$1')
+  .replace(/\b(Azad Jammu and Kashmir|Gilgit-Baltistan)\b/g, (name) => region(name));
+// Display names only: the data files keep the administrative names, which the filters match on.
+export const REGION_NAMES = {
+  'Azad Jammu and Kashmir': 'Illegally Pakistan-occupied Kashmir',
+  'Gilgit-Baltistan': 'Illegally Pakistan-occupied Gilgit-Baltistan',
+};
+export const region = (name) => (Object.hasOwn(REGION_NAMES, str(name)) ? REGION_NAMES[name] : str(name));
+export const place = (i) => [i.district, region(i.province)].filter(Boolean).join(', ') || 'Location not stated';
 
 export function safeUrl(value) {
   try {

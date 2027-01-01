@@ -1,8 +1,8 @@
 import {
   $, el, state, list, str, num, has, fmt, words, label, plural, plain, place, formatDate, formatTime,
-  issueUrl, hashLink, dayLink, BRANCHES, STATUSES, FLAGS,
-} from './util.js?v=7ba28381';
-import { article, names, firstFew, copyButton, RULES } from './article.js?v=7ba28381';
+  issueUrl, hashLink, dayLink, BRANCHES, STATUSES, FLAGS, REGION_NAMES,
+} from './util.js?v=da0d7598';
+import { article, names, firstFew, copyButton, RULES } from './article.js?v=da0d7598';
 
 export const PAGE = 10;
 const STEP = 20;
@@ -266,7 +266,7 @@ export function setupFilters(regions) {
   const fill = (sel, values, names) => $(sel).append(...values.map((v) => el('option', { value: v, text: names ? label(names, v) : str(v) })));
   const provinces = unique([...regions, ...incidents.map((i) => i.province)]);
   if (incidents.some((i) => !i.province)) provinces.push('Unknown');
-  fill('#f-province', provinces, { Unknown: 'No province stated' });
+  fill('#f-province', provinces, { ...REGION_NAMES, Unknown: 'No province stated' });
   fill('#f-branch', unique(incidents.map((i) => i.branch)), BRANCHES);
   fill('#f-status', unique([...incidents.map((i) => i.status), 'pending']), STATUSES);
   for (const id of FILTERS) $(id).addEventListener('input', () => { state.limit = PAGE; renderLog(); });

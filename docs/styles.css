@@ -193,8 +193,8 @@ th { color: var(--muted); font-weight: 500; }
 .ring-outer { stroke: var(--text); stroke-width: 6; }
 .ring-inner { stroke: var(--card); stroke-width: 2; }
 .maplabel { font: 500 17px var(--sans); pointer-events: none; fill: var(--on0); }
+.leader { stroke: var(--text); stroke-width: 1.5; pointer-events: none; }
 .maplabel .n { font: 500 22px var(--mono); }
-.maplabel .short { display: none; }
 .on-1 { fill: var(--on1); } .on-2 { fill: var(--on2); } .on-3 { fill: var(--on3); } .on-4 { fill: var(--on4); }
 .legend { display: flex; flex-wrap: wrap; gap: .25rem 1rem; list-style: none; padding: 0; margin: .75rem 0 .5rem; font: 400 .75rem var(--mono); color: var(--muted); }
 .legend li { display: flex; align-items: center; gap: .35rem; }
@@ -356,8 +356,6 @@ footer strong { color: var(--text); }
   .panel { padding: 1rem .85rem; }
   .maplabel { font-size: 24px; }
   .maplabel .n { font-size: 28px; }
-  .maplabel .long { display: none; }
-  .maplabel .short { display: inline; }
 }
 @media (max-width: 27rem) { .state { min-height: 4.2rem; } }
 @media (min-width: 40rem) {

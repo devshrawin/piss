@@ -109,5 +109,5 @@ The site is plain HTML, CSS and JavaScript with no build step, no CDN, no third-
 ## Third-party material
 
 - **IBM Plex Sans and IBM Plex Mono** (latin subsets, via [Fontsource](https://fontsource.org)), copyright IBM Corp., under the SIL Open Font License 1.1: [docs/fonts/LICENSE-IBM-Plex.txt](docs/fonts/LICENSE-IBM-Plex.txt).
-- **Map outlines** in `docs/map-data.js` are simplified from [Natural Earth](https://www.naturalearthdata.com) 1:10m admin-1 boundaries (public domain), with the former F.A.T.A. merged into Khyber Pakhtunkhwa. Boundaries are approximate and imply no position on disputed territory.
+- **Map outlines** in `docs/map-data.js` are simplified from [Natural Earth](https://www.naturalearthdata.com) 1:10m admin-1 boundaries (public domain), with the former F.A.T.A. merged into Khyber Pakhtunkhwa. Boundaries are approximate. The site labels Azad Jammu and Kashmir and Gilgit-Baltistan as illegally Pakistan-occupied, which is this project's own wording; the data files keep the administrative names.
 - Outlet names and icons identify sources, belong to their owners and imply no endorsement.

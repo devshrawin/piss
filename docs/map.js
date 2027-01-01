@@ -1,9 +1,8 @@
-import { $, el, svg, num, fmt, plural, label, BRANCHES, showTip, hideTip } from './util.js?v=7ba28381';
-import { VIEWBOX, REGIONS } from './map-data.js?v=7ba28381';
+import { $, el, svg, num, fmt, plural, label, region as named, BRANCHES, showTip, hideTip } from './util.js?v=da0d7598';
+import { VIEWBOX, REGIONS } from './map-data.js?v=da0d7598';
 
 // short names drawn on the larger regions; the others are named in the table beside the map
-const ON_MAP = { 'Balochistan': 'Balochistan', 'Punjab': 'Punjab', 'Sindh': 'Sindh', 'Khyber Pakhtunkhwa': 'KP', 'Gilgit-Baltistan': 'Gilgit-Baltistan' };
-const SHORT = { 'Gilgit-Baltistan': 'G-B' }; // used on narrow screens
+const ON_MAP = { 'Balochistan': 'Balochistan', 'Punjab': 'Punjab', 'Sindh': 'Sindh', 'Khyber Pakhtunkhwa': 'KP', 'Gilgit-Baltistan': 'PoGB', 'Azad Jammu and Kashmir': 'PoK' };
 const NO_PROVINCE = 'Unknown';
 
 function scale(max) {
@@ -31,7 +30,7 @@ export function renderBreakdown(data, selectProvince) {
   const describe = (name) => (known ? plural(values.get(name) || 0, 'death') : 'no data');
 
   // the list beside the map is the keyboard and screen reader route to the same figures and filters
-  const summary = [...REGIONS].map((r) => `${r.name} ${describe(r.name)}`).join('; ');
+  const summary = [...REGIONS].map((r) => `${named(r.name)} ${describe(r.name)}`).join('; ');
   const map = svg('svg', { viewBox: VIEWBOX, class: 'map', role: 'img', 'aria-label': `Map of corroborated reported deaths: ${summary}.` });
   const pattern = svg('pattern', { id: 'nodata', width: 8, height: 8, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' });
   pattern.append(svg('line', { class: 'hatch', x1: 0, y1: 0, x2: 0, y2: 8 }));
@@ -46,7 +45,7 @@ export function renderBreakdown(data, selectProvince) {
     const path = svg('path', {
       d: region.d, class: `region level-${level}`, 'data-region': region.name,
     });
-    const tipAt = (x, y) => { highlight(region.name, true); showTip(x, y, known ? fmt(values.get(region.name) || 0) : '\u2013', `${region.name}: ${known ? 'corroborated deaths' : 'no data'}`); };
+    const tipAt = (x, y) => { highlight(region.name, true); showTip(x, y, known ? fmt(values.get(region.name) || 0) : '\u2013', `${named(region.name)}: ${known ? 'corroborated deaths' : 'no data'}`); };
     const leave = () => { highlight(region.name, false); hideTip(); };
     path.addEventListener('pointermove', (e) => tipAt(e.clientX, e.clientY));
     path.addEventListener('pointerleave', leave);
@@ -59,11 +58,12 @@ export function renderBreakdown(data, selectProvince) {
   }
   for (const region of REGIONS) {
     if (!Object.hasOwn(ON_MAP, region.name)) continue;
-    const [x, y] = region.at;
-    const level = known ? steps.of(values.get(region.name) || 0) : 'x';
+    const beside = region.name === 'Azad Jammu and Kashmir'; // too narrow to hold a label, so it sits to the right
+    const [x, y] = beside ? [region.at[0] + 52, region.at[1] - 12] : region.at;
+    const level = beside ? 0 : known ? steps.of(values.get(region.name) || 0) : 'x';
+    if (beside) map.append(svg('line', { class: 'leader', x1: region.at[0] + 2, y1: y - 9, x2: x - 23, y2: y - 9 }));
     const text = svg('text', { x, y, 'text-anchor': 'middle', class: `maplabel on-${level}`, 'aria-hidden': 'true' });
-    const name = (cls, content) => svg('tspan', { x, y, dy: '-0.2em', class: cls }, content);
-    text.append(name('long', ON_MAP[region.name]), name('short', SHORT[region.name] || ON_MAP[region.name]),
+    text.append(svg('tspan', { x, y, dy: '-0.2em' }, ON_MAP[region.name]),
       svg('tspan', { x, y, dy: '0.9em', class: 'n' }, known ? fmt(values.get(region.name) || 0) : 'no data'));
     map.append(text);
   }
@@ -83,7 +83,7 @@ export function renderBreakdown(data, selectProvince) {
     el('span', { class: 'value', text: value === null ? 'no data' : fmt(value) }),
     el('span', { class: 'track', 'aria-hidden': 'true' }, fill)));
   };
-  const rows = all.map((name) => row(name, name, known ? values.get(name) || 0 : null));
+  const rows = all.map((name) => row(name, named(name), known ? values.get(name) || 0 : null));
   const incidents = Array.isArray(data.incidents) ? data.incidents : [];
   if (values.has(NO_PROVINCE) || incidents.some((i) => !i.province)) {
     rows.push(row(NO_PROVINCE, 'No province stated', values.get(NO_PROVINCE) || 0, 'not shown on the map'));
