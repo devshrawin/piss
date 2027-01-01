@@ -1,0 +1,149 @@
+{
+ "date": "2027-01-02",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [
+  {
+   "at": "2027-01-01T20:57:35Z",
+   "incident_id": "inc-20261201-d3a3",
+   "type": "manual",
+   "text": "Manual correction (set_date 2026-11-30): Daily Times (dated 1 December) says the two police personnel were killed on Monday, which was 30 November, before tracking began. https://dailytimes.com.pk/1589424/two-cops-martyred-in-musakhel-terror-attack/."
+  },
+  {
+   "at": "2027-01-01T20:57:36Z",
+   "incident_id": "inc-20261230-e40f",
+   "type": "manual",
+   "text": "Manual correction (set_report 6): HUM News English reports six policemen killed in Dera Ismail Khan and names six, in line with Dunya News reporting that the toll rose to six. https://www.humenglish.com/news/1001629/six-policemen-martyred-three-injured-in-separate-attacks-in-kps-dera-ismail-khan."
+  },
+  {
+   "at": "2027-01-01T20:57:37Z",
+   "incident_id": "inc-20261219-4c9e",
+   "type": "manual",
+   "text": "Manual correction (create 1, Bannu, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Rahimullah, Bannu. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:37Z",
+   "incident_id": "inc-20261219-c3af",
+   "type": "manual",
+   "text": "Manual correction (create 1, Bannu, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Rahimullah, Bannu. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:37Z",
+   "incident_id": "inc-20261219-f32b",
+   "type": "manual",
+   "text": "Manual correction (create 1, Bannu, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Rahimullah, Bannu. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:39Z",
+   "incident_id": "inc-20261219-f32b",
+   "type": "manual",
+   "text": "Manual correction (set_date 2026-12-18): The Express Tribune, published 19 December, says the officer was killed on Friday. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:40Z",
+   "incident_id": "inc-20261219-4c9e",
+   "type": "manual",
+   "text": "Manual correction (create 1, Orakzai, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Muhtaram Shah, Lower Orakzai. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:40Z",
+   "incident_id": "inc-20261219-c3af",
+   "type": "manual",
+   "text": "Manual correction (create 1, Orakzai, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Muhtaram Shah, Lower Orakzai. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:40Z",
+   "incident_id": "inc-20261219-f32b",
+   "type": "manual",
+   "text": "Manual correction (create 1, Orakzai, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Muhtaram Shah, Lower Orakzai. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:41Z",
+   "incident_id": "inc-20261219-c3af",
+   "type": "manual",
+   "text": "Manual correction (set_date 2026-12-18): The Express Tribune, published 19 December, says the officer was killed on Friday. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:42Z",
+   "incident_id": "inc-20261219-4c9e",
+   "type": "manual",
+   "text": "Manual correction (create 1, Peshawar, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is ASI Jan Khan, Peshawar. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:42Z",
+   "incident_id": "inc-20261219-c3af",
+   "type": "manual",
+   "text": "Manual correction (create 1, Peshawar, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is ASI Jan Khan, Peshawar. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:42Z",
+   "incident_id": "inc-20261219-f32b",
+   "type": "manual",
+   "text": "Manual correction (create 1, Peshawar, Khyber Pakhtunkhwa): The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is ASI Jan Khan, Peshawar. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:43Z",
+   "incident_id": "inc-20261219-4c9e",
+   "type": "manual",
+   "text": "Manual correction (set_date 2026-12-18): The Express Tribune, published 19 December, says the officer was killed on Friday. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts."
+  },
+  {
+   "at": "2027-01-01T20:57:45Z",
+   "incident_id": "inc-20261219-f32b",
+   "type": "manual",
+   "text": "Manual correction (assign_report inc-20261219-f32b): Daily Excelsior (PTI) names the same officer, Constable Rahimullah, killed at home in Bannu. https://www.dailyexcelsior.com/police-constable-shot-dead-inside-his-home-in-northwest-pakistan/."
+  },
+  {
+   "at": "2027-01-01T20:57:46Z",
+   "incident_id": "inc-20261215-4412",
+   "type": "manual",
+   "text": "Manual correction (create 1, Bajaur, Khyber Pakhtunkhwa): The Express Tribune reports CTD Constable Arif Khan killed in an operation in Khar on Monday 14 December, a separate death from the constable killed on 12 December. https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur."
+  },
+  {
+   "at": "2027-01-01T20:57:47Z",
+   "incident_id": "inc-20261215-4412",
+   "type": "manual",
+   "text": "Manual correction (set_date 2026-12-14): The operation in which CTD Constable Arif Khan was killed took place on Monday 14 December. https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur."
+  },
+  {
+   "at": "2027-01-01T20:57:49Z",
+   "incident_id": "inc-20261215-4412",
+   "type": "manual",
+   "text": "Manual correction (assign_report inc-20261215-4412): About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation."
+  },
+  {
+   "at": "2027-01-01T20:57:50Z",
+   "incident_id": "inc-20261215-4412",
+   "type": "manual",
+   "text": "Manual correction (assign_report inc-20261215-4412): About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation."
+  },
+  {
+   "at": "2027-01-01T20:57:51Z",
+   "incident_id": "inc-20261215-4412",
+   "type": "manual",
+   "text": "Manual correction (assign_report inc-20261215-4412): About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation."
+  },
+  {
+   "at": "2027-01-01T20:57:53Z",
+   "incident_id": "inc-20261215-4412",
+   "type": "manual",
+   "text": "Manual correction (assign_report inc-20261215-4412): About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation."
+  },
+  {
+   "at": "2027-01-01T20:57:54Z",
+   "incident_id": "inc-20261228-447f",
+   "type": "manual",
+   "text": "Manual correction (assign_report inc-20261228-447f): The same attack on the Shadi Khel checkpost in which Constable Basit was killed; Tribal News Network dates it 28 December. https://tnnenglish.com/armed-attack-on-police-checkpost-in-kohats-bilitang-one-cop-martyred-several-injured."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Pakistan's Army Reported Killing of 45 Militants, 23 Soldiers",
+   "publisher": "ABNA English",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUXdlLUEwNWJvdEpQQjI5Y2V5ZFJDaEw3eHRJci1LYWxsaUd3bktjNkJpUkhwMUYtaEpyZ2EyVlBQZzlDTHlaUmFQRmdiTEttbHdxV3lEWEk5TXFhZlhwUTlZN0YxUHZSNTExRTd5YjdqMHhBOTh5VjJvNXUyQ2xJVEo4WGt1SzFsSmEwVk9haDlIZ3lSdGIzcjAzaw?oc=5",
+   "published": "2027-01-01T19:08:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ]
+}

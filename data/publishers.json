@@ -794,6 +794,11 @@
   "domain": "thespec.com",
   "icon": "icons/the-spec.png"
  },
+ "The Sunday Guardian": {
+  "checked": "2027-01-02",
+  "domain": "sundayguardianlive.com",
+  "icon": "icons/the-sunday-guardian.png"
+ },
  "The Times of India": {
   "checked": "2027-01-01",
   "domain": "timesofindia.indiatimes.com",

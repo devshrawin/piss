@@ -4,6 +4,20 @@
  "incident_ids": [],
  "articles": [
   {
+   "id": "r-0e857882d3",
+   "title": "Pak Army killed the children in Peshawar school massacre, claims former TTP spokesman, Ehsanullah Ehsan",
+   "publisher": "The Sunday Guardian",
+   "url": "https://sundayguardianlive.com/editors-choice/pak-army-killed-the-children-in-peshawar-school-massacre-claims-former-ttp-spokesman-ehsanullah-ehsan-341510/",
+   "via_google": false,
+   "published": "2026-12-26T23:24:06Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
    "id": "r-e8514d6ac0",
    "title": "KP records 1,740 terrorism-related incidents in 2026, 549 police personnel and civilians killed",
    "publisher": "Business Recorder",
@@ -54,13 +68,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNelRHd01mMVpfR3ZEN2ozZW5waFp0OWdkbFRCUF9HQ3lheGE1VHhDemU5N19yMkpWUmNiYV9sM2pZX1hOTm8xWm4xSDNzM2szNXhkWjlPUURxdDlqaVhaQl9FSTlYd2U5S1dEWWx5Zk1HZ1QxVVowWEJFNkN2eERoVGV3WHlMalFwcXpac2V2SjROeXpKOEpvQWRJZGJPalRwUlFFZndURFVGLXM0UF9TNE9UNTUybnFz?oc=5",
    "published": "2026-12-26T19:33:58Z",
    "why": "The article does not appear to be about Pakistan."
-  },
-  {
-   "title": "Pak Army killed the children in Peshawar school massacre, claims former TTP spokesman, Ehsanullah Ehsan",
-   "publisher": "The Sunday Guardian",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWHR0Y0JiXy1fNi1jVFRLRm5DNFlLWTZWN1k4bmY3eVRIS2NtR1ZoZXhmTFZxdGEtWlN6QTl0aXVRNG5tQ3pNZmtZclMwdWtjX1h4ZFpiUUdSb1RUQktlbjYtMThjakh2UDZKaW5XOEtCeVNBVzMyc2QybXJaQ05KTGYyWVNTXzg4bDExYk9nb29EcW9MeEt4QkdRM2xQellZbkVwbU8zNGFDM3F5LW0xRVJuN3QzU2d5eVVMME4yVlZLaU9KNUtwQ3c2b1RKaXpSUXV2TjlOd0wyVmZ2WThvaEx5bDZBQlBTSnc00gHwAUFVX3lxTE8yeXRyWE9aT2dqMDEweEtHZU1sTHYwMkR1TG0zQnd4R3F5YS1CWXdGWDhndWhETXhKejR0VTRoakJpMXVnczhCbTBLMU1uZmxQV20tdWpMWGYwTnNJN2J3ZnpnTmJ6bmNDY2ItcVVMd3BKZW1yem92MDYtUTBjYnZPWWNCTUhzdVFYeldTNjVBaXg0QnU2UGR5RW9RazQ1bUFLcVVZY0gxQkg0bFJfczdJMXQ1YlJITnQ3TEZMeW52R0xXbFJDemdQNWhPZVVnTXo1ekxsY0dlTHhVU2Q4Z3ZfbHVQb2IyUDU2c2k2Y0pRcw?oc=5",
-   "published": "2026-12-26T23:24:06Z",
-   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
   },
   {
    "title": "Israel claims killing Hezbollah's military chief in closest strike to Beirut in months",

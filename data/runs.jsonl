@@ -6,3 +6,4 @@
 {"at": "2027-01-01T18:34:23Z", "failed_sources": [], "fetched": 860, "new_reports": 1, "ok": true}
 {"at": "2027-01-01T18:34:48Z", "failed_sources": [], "fetched": 860, "new_reports": 7, "ok": true}
 {"at": "2027-01-01T18:45:37Z", "failed_sources": [], "fetched": 849, "new_reports": 1, "ok": true}
+{"at": "2027-01-01T21:01:53Z", "failed_sources": ["Khaama Press: https://www.khaama.com/feed/ (ValueError)"], "fetched": 833, "new_reports": 4, "ok": true}

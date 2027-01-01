@@ -736,6 +736,10 @@
    "domain": "english.publictv.in",
    "icon": "icons/public-tv-english.png"
   },
+  "RT International": {
+   "domain": null,
+   "icon": null
+  },
   "Ratopati": {
    "domain": null,
    "icon": null
@@ -977,8 +981,8 @@
    "icon": null
   },
   "The Sunday Guardian": {
-   "domain": null,
-   "icon": null
+   "domain": "sundayguardianlive.com",
+   "icon": "icons/the-sunday-guardian.png"
   },
   "The Times of India": {
    "domain": "timesofindia.indiatimes.com",
@@ -1195,17 +1199,17 @@
  },
  "days": {
   "first": "2026-11-30",
-  "last": "2027-01-01"
+  "last": "2027-01-02"
  },
  "discard_log_since": "2026-12-01",
- "generated_at": "2027-01-01T20:57:55Z",
- "last_sweep_at": "2027-01-01T18:45:37Z",
+ "generated_at": "2027-01-01T21:01:53Z",
+ "last_sweep_at": "2027-01-01T21:01:53Z",
  "tracking_start": "2026-12-01",
  "repo": "devshrawin/piss",
  "totals": {
   "confirmed": 71,
   "today": 0,
-  "last_7d": 40,
+  "last_7d": 39,
   "last_30d": 64,
   "incidents": 23,
   "pending_deaths": 6,
@@ -1413,6 +1417,12 @@
   },
   {
    "date": "2027-01-01",
+   "deaths": 0,
+   "cumulative": 71,
+   "incidents": 0
+  },
+  {
+   "date": "2027-01-02",
    "deaths": 0,
    "cumulative": 71,
    "incidents": 0
@@ -8095,6 +8105,17 @@
  "review": [
   {
    "type": "ambiguous",
+   "report_id": "r-98d0ee23ee",
+   "incident_id": null,
+   "title": "Over 60 killed in clashes between security forces and militants in western Pakistan",
+   "publisher": "RT International",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54OTE2X0hicUg1eFVYQlBRV3VyQ1gyR2d2MkN3TjNFTWNfbGlrWnFfcDJmbXdzN281VElZOUxKNWdMQmdYa1R5N2ZOSklYMXhlbkxSeHBhN3Z2VmVXVkZCUGZ5eHl4Mk9rMzZqNHVoM2VDQ1otVUwwUdIBfkFVX3lxTE5ET0w1M1hUVjJPNVFVeE5qLU5SNGlEQWFpdDJQZk0zZW9fQW9venNFNkV1OGpGZ2g0dlQtYWRDbk1Nc1BNZnpmMFBQMHQ0WVg0d0JxZk1UMzRmMkFjVElYYl9qNlRQMnpGdDJqWFgxblhnU3cwSkktRkVzYk5Wdw?oc=5",
+   "via_google": true,
+   "published": "2027-01-01T16:52:46Z",
+   "why": "Deaths reported near security forces, but the victims are not identified."
+  },
+  {
+   "type": "ambiguous",
    "report_id": "r-6d1a8a1d56",
    "incident_id": null,
    "title": "Vehari Police Team Rewarded for Tracing Suspects in Constable’s Killing",
@@ -8436,6 +8457,17 @@
   },
   {
    "type": "claim",
+   "report_id": "r-0e857882d3",
+   "incident_id": null,
+   "title": "Pak Army killed the children in Peshawar school massacre, claims former TTP spokesman, Ehsanullah Ehsan",
+   "publisher": "The Sunday Guardian",
+   "url": "https://sundayguardianlive.com/editors-choice/pak-army-killed-the-children-in-peshawar-school-massacre-claims-former-ttp-spokesman-ehsanullah-ehsan-341510/",
+   "via_google": false,
+   "published": "2026-12-26T23:24:06Z",
+   "why": "Figure attributed to a militant group or foreign government."
+  },
+  {
+   "type": "claim",
    "report_id": "r-748701fbc0",
    "incident_id": null,
    "title": "BLA claims responsibility for 19 attacks across Balochistan, says 35 Pakistani personnel killed",
@@ -8619,6 +8651,17 @@
    "url": "https://www.socialnews.xyz/2026/12/18/over-100-pakistani-personnel-killed-in-gwadar-claims-balochistan-liberation-front/",
    "via_google": false,
    "published": "2026-12-18T11:45:42Z",
+   "why": "Figure attributed to a militant group or foreign government."
+  },
+  {
+   "type": "claim",
+   "report_id": "r-05a07cc54f",
+   "incident_id": null,
+   "title": "Pakistan's Gwadar dream wobbles as BLF claims 100-plus military deaths, China scales back",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistans-gwadar-dream-wobbles-as-blf-claims-100-plus-military-deaths-china-scales-back/articleshow/136851259.cms",
+   "via_google": false,
+   "published": "2026-12-18T08:00:00Z",
    "why": "Figure attributed to a militant group or foreign government."
   },
   {
@@ -9162,6 +9205,17 @@
   },
   {
    "type": "claim",
+   "report_id": "r-840791f97a",
+   "incident_id": null,
+   "title": "Three Taliban Personnel Killed In Pakistani Attack On Nimroz, Says Mujahid",
+   "publisher": "Afghanistan International",
+   "url": "https://www.afintl.com/en/202612082960",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "why": "Figure attributed to a militant group or foreign government."
+  },
+  {
+   "type": "claim",
    "report_id": "r-572b4b0d4c",
    "incident_id": null,
    "title": "Pakistan says air strikes in Afghanistan killed dozens of militants; Kabul official says three soldiers died",
@@ -9285,8 +9339,8 @@
  "ignored": {
   "recap": 7,
   "opinion": 3,
-  "claim": 37,
-  "ambiguous": 41
+  "claim": 40,
+  "ambiguous": 42
  },
  "runs": [
   {
@@ -9343,6 +9397,15 @@
    "failed_sources": [],
    "fetched": 849,
    "new_reports": 1,
+   "ok": true
+  },
+  {
+   "at": "2027-01-01T21:01:53Z",
+   "failed_sources": [
+    "Khaama Press: https://www.khaama.com/feed/ (ValueError)"
+   ],
+   "fetched": 833,
+   "new_reports": 4,
    "ok": true
   }
  ]

@@ -184,6 +184,20 @@
    "rule": "district"
   },
   {
+   "id": "r-840791f97a",
+   "title": "Three Taliban Personnel Killed In Pakistani Attack On Nimroz, Says Mujahid",
+   "publisher": "Afghanistan International",
+   "url": "https://www.afintl.com/en/202612082960",
+   "via_google": false,
+   "published": "2026-12-08T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
    "id": "r-abba7e65c1",
    "title": "Policeman killed after colleague’s pistol goes off accidentally in Karachi",
    "publisher": "Minute Mirror",
@@ -364,13 +378,6 @@
    "title": "Pakistan Carries Out Airstrikes In Afghanistan, Days After Balochistan Mine Attack, 3 Afghan Soldiers Killed",
    "publisher": "Times Now",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdXZQZHpoREVlXzZyV0xhM2Q5eEhrbDlpbHFlQzBlSFVQei1zazJ1V0VkRVhsNXc5VnhPQ1NIOUV6Nl83WVBEcEdDUGJtT1o2QTZHSkl4T1RVQUJzZU5ZMHRNbC13TnhBSWdlZVFnc1M0N3FxZE8tUV9Oa3lSeWx0dDJ1ZDFrTFBVUnQ3Wk11YUtVLUptRkVlM1o0dGctLXpXT3FaaUEzSThCM1c5d3p4MXAta3pZNTFkV1N5RmU3OFFTbEk2eW5vSlRkNk41Q29DODNKMWcyLUhnb29wN01IekNmRWZrM1ZmajhfLWFFajF4dTRsYnI40gH8AUFVX3lxTE91azlqTnozSUdEUV9UdWIwUktHOURNWU1DOEtuU1dZZXpYTWlSLUxPX2U1WmptcGM3TF9kVUgwcDZ4ZEJsT2lhR3l3ekltcUQ3N0dVZ3dqdXJDMFNpYWNWNldQWjRlc2VoYW9xdHBLenBtVnJDd1hIQnFaSE1MR2Nqb0Q2bEdVXzM0MWhEVE4xd19SYThrQ3JBQmh3NzVablBKZDlmd1d3TXBEMUZiSWM5b1FPNTEySW9Xc1RBVEgzM0pzRXNXeVVnU29NVlJnaGZKZzR4TEtPRXllVC0wcEVxeVk0a0MwR2VMLXJzdzM0RXdZdU5CV2pHV01DVQ?oc=5",
-   "published": "2026-12-08T08:00:00Z",
-   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
-  },
-  {
-   "title": "Three Taliban Personnel Killed In Pakistani Attack On Nimroz, Says Mujahid",
-   "publisher": "Afghanistan International",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IQWtMb1JlWWRSMWZlVXVjZGNTc3BXYjRLQURNb0NwbVAzbjhlRk5NbmJwYWdHaGdNZkwyeExtNThLMWswQ2EwdFkxSUlHTnc?oc=5",
    "published": "2026-12-08T08:00:00Z",
    "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
   },
