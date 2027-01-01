@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T18:06:40Z",
- "last_sweep_at": "2027-01-01T14:18:43Z",
+ "generated_at": "2027-01-01T18:07:07Z",
+ "last_sweep_at": "2027-01-01T18:07:07Z",
  "tracking_start": "2026-12-01",
  "repo": "devshrawin/piss",
  "totals": {
@@ -327,6 +327,18 @@
    "overrides": [],
    "reports": [
     {
+     "id": "r-031e78f9af",
+     "title": "Pakistan Security Crisis: 45 militants killed, 23 soldiers dead in clashes across Balochistan and Khyber Pakhtunkhwa",
+     "publisher": "Organiser",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNS3hqVmZaZjBuTU9XNE9IcG15OVhpVWZVSkJzbC02QWxRSGJ0NTA4MWFPbWhkZU1NQXpTbnpQSkswUGNZdG9WRlpKeERlV3dtQXdpd19KdGRUUnV0c24tYzgwQ1lmMjVZamtTU1JqVy1QdmxiX1FjZ3V4ekFFLXJBWEV5Z3lOSnQ3SkV5UDdZRV9DMmJuNno0RERSZE5SMmkwSVFZNEdTajY1S0ZnMHdSSmd6V3dLX0U0YmVmOUJ1X2lDRF9aTVZxdm1KZHY1WFJia1dwbE9MeFVvSEl2bG5SRFlGVlp6WC1jeGdlVklsODRRVzjSAfgBQVVfeXFMT1hPN0F2WTJWT3hUbE1hWTltblVrQ3kxdGItd1JWQmRpYWFGUFN0aXlaaU5hNzRZcFJ4TUZHODJGbVNEenBlX1EtUjFVMmRhZE5CZDBtRVlDX0RXS1dPdzJNNTUwbkRzYmJnU0hoUHFQWlNpVnB2a2otUXFaRGtHaVRCX1NjMlVGMFEtbzN3bEtHZG9KSjZrcTczTTAzU3BWVGstNlZ5NDRDa1NlME4tSjdyMXJCYktINTlVX0tKaDAyZDlVeUNDSWdjRUgycUpMakpqVzF1bllGQkJqVDVnTk5JNjlWX0dvOEFoTG53bjFFYVZoOWt2VTg?oc=5",
+     "published": "2027-01-01T15:14:46Z",
+     "toll": 23,
+     "kind": "rollup",
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
+    },
+    {
      "id": "r-052d077e22",
      "title": "Pakistan says 23 soldiers, 45 fighters killed in two border provinces",
      "publisher": "Al Jazeera",
@@ -464,6 +476,18 @@
      "publisher": "Free Press Journal",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLU1BTjJOSVJHN0RldE84X2JvWkVCWEQ1MXoyR3JhLXZUV1p5a3lxRTV1bW1SVU5nZEIxTml1UVhPaWtsaUtNdWhnR29xR09GQ2s4dU5mQkxBU0dvT1VWXzA3VDFxdnVENHFnMjZodS14RUhIcUxxQlIzTUFRd0ZEN24ydnEwYUQxUTZCWFMtN2RkdzNDVEVNcy1pc1FkOF9lMzVXSFBRcWtoWVFISjZVd29wdGhkMW5WclgtN0JMcWNhLVJSSkZUOdIBzgFBVV95cUxNNHBxNnM5U19RWUVmdWRkRGl5bmVPOFpUZDctVlpVZjVVME1mdHVXdkdQY3NaMTQzVlFrTTUwek5yMW4za0VmbENvV2wyOWo3UXZjYThKSVh1b1RsaVVxaENZRGJvSHhhak1sd1p0Vl9YUnZGbml6THpUY1JXVkluMXRyZFpNMDQ5ZF9BNXlmY1h6YXFYYVJsTDY2ZVE0ekxwRlNMRUEydzB5ODJXa3VVUGROSnE4dDdmVDFnS3NIVUhnRkNxUEtvd2VoaElKdw?oc=5",
      "published": "2027-01-01T04:09:32Z",
+     "toll": 23,
+     "kind": "rollup",
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
+    },
+    {
+     "id": "r-1c5a91a65d",
+     "title": "23 soldiers killed in two separate clashes in Pakistan",
+     "publisher": "KalingaTV",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVHBoLWJ4REotTGt4azNBZHhUSkJMVXlXV2U0TEZvbWFWc3A4bU44VzE1UFNZQUdyVERfbXFqS1VEVDE3NldRd1E0ektuS2ZsTXljdE5YTHhlZWpSc1N4eXR3WEk2OTBHWkVWeGNaZ1pEMmJaNjJtWVpNdkhUczZ6eEg5LWI0OTRuM0s0?oc=5",
+     "published": "2027-01-01T03:44:42Z",
      "toll": 23,
      "kind": "rollup",
      "syndicated": false,
@@ -615,6 +639,18 @@
      "rule": "combined_total"
     },
     {
+     "id": "r-4bc0c97219",
+     "title": "23 Pakistani soldiers killed in clashes in Balochistan, Khyber Pakhtunkhwa",
+     "publisher": "Dailyhunt",
+     "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOOGNkWTlNZjVwZUpUa05hS1ZmbnFHSGhhWVhGdUpKVDdKMEZBOWZ0M1NyZDNJWm1fSWs3emJRZjV1WWgxOUVhMnpjeFJEeVNzY2Z3eXJjM0J2UklMQXRDb2dnQkliQzdfSHRWWXJEalZMMHl5LWc2THdXeEtBRTVxVTRXUXdiVldEc051RTJZMzJ1SGl1c0dpX3lTRmxhSlZKZkVURlU3UXByUXYxWUtXWmx5ZWNGclBWWkZhaXBWUWlsX2xfMGNMYkdYRWFjWjRLaWtHbzFucHRtaDRXSU5YWTIzT0lWTFdfd2wxNVRXTHV2dk5LT2VTTTlvbi1UYlA0dGJGaW42LUhFZEFKV09sWHFzWXBlZE8wMXQ2SW43NDVHa0FMMEw1TzR5RmZsZFUzZEtCdkZoNzc4VVVNbGQyLVh2VktfaXREYTRsS0h4LTBET1lXbE9vNVRBOWJBUEdoeVdBbnVpa0ZtbjFw?oc=5",
+     "published": "2026-12-31T23:10:27Z",
+     "toll": 23,
+     "kind": "rollup",
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
+    },
+    {
      "id": "r-6cd37f882e",
      "title": "Security forces kill 22 terrorists in KP, five soldiers martyred",
      "publisher": "The Current",
@@ -625,6 +661,18 @@
      "syndicated": false,
      "group": 0,
      "rule": "province"
+    },
+    {
+     "id": "r-05520b5e52",
+     "title": "Pakistan Says 45 Fighters, 23 Soldiers Killed in Two Provinces: how 22 outlets framed it",
+     "publisher": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV3JhV2I0dC13THIwNVJXUnFfS0dmRFVldG5hc2k3Rjd4TTM2alNBWWktMEZjeWJ4NnZIMk1zNDN4RzAtRmowVjZncjloQjFOU1lVWGtfWmNXTFpVUFBxWTVMT2VjRk5hX2JkVlA3Y2dtRmtMd0o1RHZ2RTd6ZEJZQlIyaEo1VXJJMHk0TGFNVGxZWDV3N2F2NTJNWWVaSkZPNUxVN1E1V05CTGZqY2Q1RUk5QkVBR0FVd21kcnJxSUtxZmcwc2UtZkhrVGZYMUND?oc=5",
+     "published": "2026-12-31T22:21:46Z",
+     "toll": 23,
+     "kind": "rollup",
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-2b401f5ed3",
@@ -1167,12 +1215,12 @@
    "low": 18,
    "high": 18,
    "status": "confirmed",
-   "independent_sources": 28,
-   "basis": "18 killed: highest figure carried by 28 separately worded reports.",
+   "independent_sources": 30,
+   "basis": "18 killed: highest figure carried by 30 separately worded reports.",
    "figures": [
     {
      "toll": 18,
-     "sources": 28,
+     "sources": 30,
      "publishers": [
       "24NewsHD",
       "ARY News",
@@ -1191,13 +1239,16 @@
       "HUM News English",
       "Howl.Link",
       "Inner East Review",
+      "Lismore City News",
       "NDTV",
       "New Age BD",
       "Pakistan Today",
       "Pioneer Press",
       "PressTV",
       "SSBCrack",
+      "Sada Elbalad English",
       "Social News XYZ",
+      "South China Morning Post",
       "The Canberra Times",
       "The Current",
       "The Defense Post",
@@ -1212,6 +1263,7 @@
       "United News of Bangladesh",
       "UrduPoint",
       "Washington Post",
+      "Yahoo",
       "blue News",
       "samaa tv",
       "صوت الإمارات"
@@ -1231,6 +1283,18 @@
    "overrides": [],
    "reports": [
     {
+     "id": "r-031e78f9af",
+     "title": "Pakistan Security Crisis: 45 militants killed, 23 soldiers dead in clashes across Balochistan and Khyber Pakhtunkhwa",
+     "publisher": "Organiser",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNS3hqVmZaZjBuTU9XNE9IcG15OVhpVWZVSkJzbC02QWxRSGJ0NTA4MWFPbWhkZU1NQXpTbnpQSkswUGNZdG9WRlpKeERlV3dtQXdpd19KdGRUUnV0c24tYzgwQ1lmMjVZamtTU1JqVy1QdmxiX1FjZ3V4ekFFLXJBWEV5Z3lOSnQ3SkV5UDdZRV9DMmJuNno0RERSZE5SMmkwSVFZNEdTajY1S0ZnMHdSSmd6V3dLX0U0YmVmOUJ1X2lDRF9aTVZxdm1KZHY1WFJia1dwbE9MeFVvSEl2bG5SRFlGVlp6WC1jeGdlVklsODRRVzjSAfgBQVVfeXFMT1hPN0F2WTJWT3hUbE1hWTltblVrQ3kxdGItd1JWQmRpYWFGUFN0aXlaaU5hNzRZcFJ4TUZHODJGbVNEenBlX1EtUjFVMmRhZE5CZDBtRVlDX0RXS1dPdzJNNTUwbkRzYmJnU0hoUHFQWlNpVnB2a2otUXFaRGtHaVRCX1NjMlVGMFEtbzN3bEtHZG9KSjZrcTczTTAzU3BWVGstNlZ5NDRDa1NlME4tSjdyMXJCYktINTlVX0tKaDAyZDlVeUNDSWdjRUgycUpMakpqVzF1bllGQkJqVDVnTk5JNjlWX0dvOEFoTG53bjFFYVZoOWt2VTg?oc=5",
+     "published": "2027-01-01T15:14:46Z",
+     "toll": 23,
+     "kind": "rollup",
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
+    },
+    {
      "id": "r-251069129d",
      "title": "Aleem Khan pays tribute to 18 soldiers martyred in Noshki operation",
      "publisher": "Associated Press of Pakistan",
@@ -1239,7 +1303,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 28,
+     "group": 30,
      "rule": "district"
     },
     {
@@ -1279,6 +1343,18 @@
      "rule": "combined_total"
     },
     {
+     "id": "r-9c4b896b31",
+     "title": "Pakistan Clashes Leave 23 Militants, 18 Soldiers Dead",
+     "publisher": "Sada Elbalad English",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IamFnY2NHZHRTeExUYzM3VmZGa0hvUHdZTXZOQWhpQ2twNlo2Q2tQMmZMV3FWemhQN0Yxa1FJZ2dTR3o1bHhIMGNkZWd1dnZ0RFJlaWFjQXEwWTNrbnQtN096WkZRN0dJdnZnaWlKUC1JcE9GMDJKcQ?oc=5",
+     "published": "2027-01-01T10:27:30Z",
+     "toll": 18,
+     "kind": "incident",
+     "syndicated": false,
+     "group": 1,
+     "rule": "figure_only"
+    },
+    {
      "id": "r-b754383dd5",
      "title": "Pakistan says 23 soldiers killed in Balochistan and Khyber Pakhtunkhwa clashes",
      "publisher": "Revolution Radio",
@@ -1311,7 +1387,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 1,
+     "group": 2,
      "rule": "province"
     },
     {
@@ -1323,7 +1399,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 2,
+     "group": 3,
      "rule": "figure_only"
     },
     {
@@ -1347,7 +1423,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 3,
+     "group": 4,
      "rule": "province"
     },
     {
@@ -1383,7 +1459,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 4,
+     "group": 5,
      "rule": "province"
     },
     {
@@ -1419,7 +1495,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 5,
+     "group": 6,
      "rule": "district"
     },
     {
@@ -1455,7 +1531,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 6,
+     "group": 7,
      "rule": "province"
     },
     {
@@ -1467,7 +1543,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 7,
+     "group": 8,
      "rule": "figure_only"
     },
     {
@@ -1483,6 +1559,18 @@
      "rule": "combined_total"
     },
     {
+     "id": "r-1c5a91a65d",
+     "title": "23 soldiers killed in two separate clashes in Pakistan",
+     "publisher": "KalingaTV",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVHBoLWJ4REotTGt4azNBZHhUSkJMVXlXV2U0TEZvbWFWc3A4bU44VzE1UFNZQUdyVERfbXFqS1VEVDE3NldRd1E0ektuS2ZsTXljdE5YTHhlZWpSc1N4eXR3WEk2OTBHWkVWeGNaZ1pEMmJaNjJtWVpNdkhUczZ6eEg5LWI0OTRuM0s0?oc=5",
+     "published": "2027-01-01T03:44:42Z",
+     "toll": 23,
+     "kind": "rollup",
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
+    },
+    {
      "id": "r-771f388b0e",
      "title": "18 Pakistani Soldiers Killed in Drone Attack on Balochistan Security Post",
      "publisher": "SSBCrack",
@@ -1491,7 +1579,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 8,
+     "group": 9,
      "rule": "province"
     },
     {
@@ -1603,6 +1691,18 @@
      "rule": "combined_total"
     },
     {
+     "id": "r-44687f2452",
+     "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
+     "publisher": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkx3ampoQ0J0REpqeTk0M0hUUUZkUmU1RDZ5Wmx4UW4wWENxU2t6VnZjWkhpckJOY24yQ2s2ZEtaakRuZ3JVanMzdDE2Z0Zvd0tMQjhoMEduWHl4dVZodFJ0bXJGYk1ZUnFSWHJxTXBzbUFlX2JRbXBZSmxnVHpqT29Dd0lIa2xlamw0cWFNcmVWVFJaWG5DdDNpTk81MFRFZmtMb20yTXFDX3ZPZ0R0eWV0UGZ3T09EQXdXY0tnNkE1TGo3S0FN0gHHAUFVX3lxTE4yN214RTRiWElhMXhoVHVIUG53YV9qYkR3bjk4dzd2ekZldlJQYTRJWFl5STIweDF5cTFLcmxQYVBQYV94TnlNbkg4NFZsR0dyS0g5eDQ0aExJOHFwTXlmTVJOT0kwcU5lWWZUdmRrQ3JReHh5MWtEekt0WVRPanItcHBsZm10bTBwc2VSRjR5aVlZSkVULVBXbUNLQkF1U2hrV0tXQ2tqNUd0RGhQOEVqa0tZSHFQdmJFaF9maGFxZW1uZkR3Skk?oc=5",
+     "published": "2027-01-01T02:01:57Z",
+     "toll": 18,
+     "kind": "incident",
+     "syndicated": false,
+     "group": 10,
+     "rule": "figure_only"
+    },
+    {
      "id": "r-5cc1ddefec",
      "title": "Pakistan Army Claims 45 Militants, 23 Soldiers Killed in Counterterrorism Operations",
      "publisher": "Hindusthan Samachar English",
@@ -1623,7 +1723,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 9,
+     "group": 11,
      "rule": "figure_only"
     },
     {
@@ -1659,7 +1759,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 10,
+     "group": 12,
      "rule": "province"
     },
     {
@@ -1671,7 +1771,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 11,
+     "group": 13,
      "rule": "province"
     },
     {
@@ -1683,7 +1783,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 12,
+     "group": 14,
      "rule": "figure_only"
     },
     {
@@ -1695,8 +1795,20 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 9,
+     "group": 11,
      "rule": "figure_only"
+    },
+    {
+     "id": "r-4bc0c97219",
+     "title": "23 Pakistani soldiers killed in clashes in Balochistan, Khyber Pakhtunkhwa",
+     "publisher": "Dailyhunt",
+     "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOOGNkWTlNZjVwZUpUa05hS1ZmbnFHSGhhWVhGdUpKVDdKMEZBOWZ0M1NyZDNJWm1fSWs3emJRZjV1WWgxOUVhMnpjeFJEeVNzY2Z3eXJjM0J2UklMQXRDb2dnQkliQzdfSHRWWXJEalZMMHl5LWc2THdXeEtBRTVxVTRXUXdiVldEc051RTJZMzJ1SGl1c0dpX3lTRmxhSlZKZkVURlU3UXByUXYxWUtXWmx5ZWNGclBWWkZhaXBWUWlsX2xfMGNMYkdYRWFjWjRLaWtHbzFucHRtaDRXSU5YWTIzT0lWTFdfd2wxNVRXTHV2dk5LT2VTTTlvbi1UYlA0dGJGaW42LUhFZEFKV09sWHFzWXBlZE8wMXQ2SW43NDVHa0FMMEw1TzR5RmZsZFUzZEtCdkZoNzc4VVVNbGQyLVh2VktfaXREYTRsS0h4LTBET1lXbE9vNVRBOWJBUEdoeVdBbnVpa0ZtbjFw?oc=5",
+     "published": "2026-12-31T23:10:27Z",
+     "toll": 23,
+     "kind": "rollup",
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-114e3941b0",
@@ -1707,7 +1819,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 12,
+     "group": 14,
      "rule": "figure_only"
     },
     {
@@ -1719,7 +1831,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 13,
+     "group": 15,
      "rule": "province"
     },
     {
@@ -1731,8 +1843,20 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 12,
+     "group": 14,
      "rule": "figure_only"
+    },
+    {
+     "id": "r-05520b5e52",
+     "title": "Pakistan Says 45 Fighters, 23 Soldiers Killed in Two Provinces: how 22 outlets framed it",
+     "publisher": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV3JhV2I0dC13THIwNVJXUnFfS0dmRFVldG5hc2k3Rjd4TTM2alNBWWktMEZjeWJ4NnZIMk1zNDN4RzAtRmowVjZncjloQjFOU1lVWGtfWmNXTFpVUFBxWTVMT2VjRk5hX2JkVlA3Y2dtRmtMd0o1RHZ2RTd6ZEJZQlIyaEo1VXJJMHk0TGFNVGxZWDV3N2F2NTJNWWVaSkZPNUxVN1E1V05CTGZqY2Q1RUk5QkVBR0FVd21kcnJxSUtxZmcwc2UtZkhrVGZYMUND?oc=5",
+     "published": "2026-12-31T22:21:46Z",
+     "toll": 23,
+     "kind": "rollup",
+     "syndicated": false,
+     "group": null,
+     "rule": "combined_total"
     },
     {
      "id": "r-6af90e2035",
@@ -1743,7 +1867,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 14,
+     "group": 16,
      "rule": "district"
     },
     {
@@ -1755,7 +1879,19 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 12,
+     "group": 14,
+     "rule": "figure_only"
+    },
+    {
+     "id": "r-78369eb483",
+     "title": "At least 18 soldiers killed in attack in Pakistan",
+     "publisher": "Lismore City News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNam1tanJPMTF3LW8zemZEYUFvZzJ1cGZvVkNPbUF6dDVEWDItSWhZeU5Lb1BpMHI2R1RsTEZVc0xFMGRpVlh4THdLeURITmNqaExQVnRtTXZFU0tNYnFTUXNEU1JiR2dCb2hwRmVLdGZCNDJRNF9qTFRPSUNLVDdWMG5OeVNkSzJsV2ZwWGN3S0RKU3BwTmlldy1BZllOQWVE?oc=5",
+     "published": "2026-12-31T21:18:35Z",
+     "toll": 18,
+     "kind": "incident",
+     "syndicated": true,
+     "group": 14,
      "rule": "figure_only"
     },
     {
@@ -1767,7 +1903,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 12,
+     "group": 14,
      "rule": "figure_only"
     },
     {
@@ -1779,7 +1915,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 12,
+     "group": 14,
      "rule": "figure_only"
     },
     {
@@ -1807,6 +1943,18 @@
      "rule": "combined_total"
     },
     {
+     "id": "r-e1a69c25b4",
+     "title": "At least 18 soldiers killed in attack in south-western Pakistan",
+     "publisher": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaGxySGJib1Z1UjhFZG8tdFNNUEY2VkVfNVdJY19aekNObXRwenA3QW9NUHV2Y3pPYU8xQmNvLUlQY3hWVXl5M3k0WWs5QUtxQmstc3IxMzhGcXk0RVpmU1VDTUlXVUotTzFybGpPVFY4ck9RdjZPRVVBZFU0d0VnN1NCcDNYckszbHhXWUdvZUk3Zw?oc=5",
+     "published": "2026-12-31T20:33:30Z",
+     "toll": 18,
+     "kind": "incident",
+     "syndicated": true,
+     "group": 14,
+     "rule": "province"
+    },
+    {
      "id": "r-ee0190d05c",
      "title": "The Pakistani army announces the death of 18 soldiers and 23 militants in fierce clashes on the border with Afghanistan",
      "publisher": "صوت الإمارات",
@@ -1815,7 +1963,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 15,
+     "group": 17,
      "rule": "figure_only"
     },
     {
@@ -1827,7 +1975,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 29,
+     "group": 31,
      "rule": "district"
     },
     {
@@ -1839,7 +1987,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 12,
+     "group": 14,
      "rule": "figure_only"
     },
     {
@@ -1851,7 +1999,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 30,
+     "group": 32,
      "rule": "district"
     },
     {
@@ -1899,7 +2047,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 16,
+     "group": 18,
      "rule": "figure_only"
     },
     {
@@ -1923,7 +2071,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 9,
+     "group": 11,
      "rule": "figure_only"
     },
     {
@@ -1935,7 +2083,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 17,
+     "group": 19,
      "rule": "province"
     },
     {
@@ -1995,7 +2143,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 18,
+     "group": 20,
      "rule": "province"
     },
     {
@@ -2031,7 +2179,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 24,
+     "group": 26,
      "rule": "district"
     },
     {
@@ -2043,7 +2191,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 19,
+     "group": 21,
      "rule": "district"
     },
     {
@@ -2115,7 +2263,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 20,
+     "group": 22,
      "rule": "district"
     },
     {
@@ -2127,7 +2275,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 9,
+     "group": 11,
      "rule": "figure_only"
     },
     {
@@ -2139,7 +2287,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 21,
+     "group": 23,
      "rule": "district"
     },
     {
@@ -2151,7 +2299,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 22,
+     "group": 24,
      "rule": "district"
     },
     {
@@ -2175,7 +2323,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 23,
+     "group": 25,
      "rule": "district"
     },
     {
@@ -2187,7 +2335,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 24,
+     "group": 26,
      "rule": "district"
     },
     {
@@ -2199,7 +2347,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 25,
+     "group": 27,
      "rule": "district"
     },
     {
@@ -2211,7 +2359,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 27,
+     "group": 29,
      "rule": "district"
     },
     {
@@ -2223,7 +2371,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 26,
+     "group": 28,
      "rule": "district"
     },
     {
@@ -2235,7 +2383,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 27,
+     "group": 29,
      "rule": "district"
     },
     {
@@ -2247,7 +2395,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 24,
+     "group": 26,
      "rule": "district"
     },
     {
@@ -2259,7 +2407,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 24,
+     "group": 26,
      "rule": "seed"
     },
     {
@@ -2271,7 +2419,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": true,
-     "group": 9,
+     "group": 11,
      "rule": "figure_only"
     },
     {
@@ -2319,7 +2467,7 @@
      "toll": 18,
      "kind": "incident",
      "syndicated": false,
-     "group": 9,
+     "group": 11,
      "rule": "figure_only"
     }
    ]
@@ -2684,7 +2832,7 @@
      "toll": 5,
      "kind": "incident",
      "syndicated": false,
-     "group": 17,
+     "group": 33,
      "rule": "district"
     },
     {
@@ -2708,7 +2856,7 @@
      "toll": 5,
      "kind": "incident",
      "syndicated": false,
-     "group": 18,
+     "group": 17,
      "rule": "district"
     },
     {
@@ -2720,7 +2868,7 @@
      "toll": 5,
      "kind": "incident",
      "syndicated": false,
-     "group": 33,
+     "group": 34,
      "rule": "district"
     },
     {
@@ -2732,7 +2880,7 @@
      "toll": 5,
      "kind": "incident",
      "syndicated": false,
-     "group": 19,
+     "group": 18,
      "rule": "district"
     },
     {
@@ -2744,7 +2892,7 @@
      "toll": 4,
      "kind": "incident",
      "syndicated": false,
-     "group": 20,
+     "group": 19,
      "rule": "province"
     },
     {
@@ -2756,7 +2904,7 @@
      "toll": 5,
      "kind": "incident",
      "syndicated": false,
-     "group": 21,
+     "group": 20,
      "rule": "district"
     },
     {
@@ -2765,6 +2913,18 @@
      "publisher": "Abb Takk News",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUXpNZmI3VzAtVEc0VEJNT3dVcG94SnR3UEpqSFBNdHgtWTZSS0J1Ym9UN2d2cks5QUpqTl9feGNYN3VfcWNZRlJrVzNHbDYxTTZIWlduMVVySXZjZmRJd2lWUjJhS21WdF9LZGIyeGRvTmtfOVgzQTM5bmxiUmhxN2RHODBiRUhSMkU5Yg?oc=5",
      "published": "2026-12-30T12:22:28Z",
+     "toll": 5,
+     "kind": "incident",
+     "syndicated": false,
+     "group": 21,
+     "rule": "district"
+    },
+    {
+     "id": "r-dc55fbdd07",
+     "title": "6 terrorists killed, 5 police officials martyred in D.I. Khan",
+     "publisher": "samaa tv",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR1BBRks1YzZwMndKblp1QjMzTC1OTEZzQWpiYWc1Ty1YNDF3Q21lTUlQUHFERVpNc2RfMjlMc2MwLU0ySUx0cWFfZ0JoNkloZW8yeVdVamVHcXRjMUZEYnFlM0FoMGVVeTkxYzBfemxzbHRqVzBGUEtGbmV0Y0NxakZONTlfRUt3dHc?oc=5",
+     "published": "2026-12-30T12:18:22Z",
      "toll": 5,
      "kind": "incident",
      "syndicated": false,
@@ -2804,7 +2964,7 @@
      "toll": 5,
      "kind": "incident",
      "syndicated": false,
-     "group": 34,
+     "group": 35,
      "rule": "district"
     },
     {
@@ -2828,7 +2988,7 @@
      "toll": 5,
      "kind": "incident",
      "syndicated": false,
-     "group": 35,
+     "group": 36,
      "rule": "district"
     },
     {
@@ -2876,7 +3036,7 @@
      "toll": 4,
      "kind": "incident",
      "syndicated": false,
-     "group": 36,
+     "group": 37,
      "rule": "district"
     },
     {
@@ -2900,7 +3060,7 @@
      "toll": 5,
      "kind": "incident",
      "syndicated": false,
-     "group": 37,
+     "group": 38,
      "rule": "province"
     }
    ]
@@ -6393,6 +6553,13 @@
    "failed_sources": [],
    "fetched": 843,
    "new_reports": 2,
+   "ok": true
+  },
+  {
+   "at": "2027-01-01T18:07:07Z",
+   "failed_sources": [],
+   "fetched": 860,
+   "new_reports": 9,
    "ok": true
   }
  ]
