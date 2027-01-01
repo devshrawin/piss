@@ -2,11 +2,13 @@
 import csv
 import io
 import json
+import re
 from collections import Counter
 from datetime import date, timedelta
 
-from .common import config, iso, pkt_date, write_atomic
+from .common import config, iso, pkt_date, read_json, write_atomic
 from .days import day_records, write_days
+from .overrides import load
 from .resolve import resolve
 
 IGNORED_KINDS = ("recap", "opinion", "claim", "ambiguous")
@@ -66,9 +68,13 @@ def build(reports, overrides, runs, now, publishers=None, discarded=()):
     }
 
 
+# the same guard as the day CSV on the site: a spreadsheet must not read a cell as a formula
+_FORMULA = re.compile(r"^\s*[=+\-@\uff1d\uff0b\uff0d\uff20]|^[\t\r\n]")
+
+
 def _cell(value):
     text = "" if value is None else str(value)
-    return "'" + text if text[:1] in ("=", "+", "-", "@", "\t", "\r") else text
+    return "'" + text if _FORMULA.search(text) else text
 
 
 def to_csv(data):
@@ -84,6 +90,10 @@ def to_csv(data):
 
 
 def write(data, docs, records):
-    write_atomic(docs / "data.json", json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+    # a rebuild that changes nothing but the build time leaves the file alone, so nothing is committed
+    path = docs / "data.json"
+    old = read_json(path, None)
+    if not old or {**old, "generated_at": None} != {**json.loads(json.dumps(data)), "generated_at": None}:
+        write_atomic(path, json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     write_atomic(docs / "incidents.csv", to_csv(data))
     write_days(records, docs / "days")

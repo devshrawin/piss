@@ -41,7 +41,15 @@ def norm_title(title):
 
 def canonical_publisher(name):
     name = " ".join((name or "").split()).strip("|-: ")
-    return config()["publisher_aliases"].get(name.lower(), name)
+    alias = config()["publisher_aliases"].get(name.lower())
+    return alias or _known_names().get(name.replace(" ", "").lower(), name)
+
+
+@lru_cache
+def _known_names():
+    """One spelling per outlet: "samaa tv", "Samaa TV" and "24NewsHD" match the configured names."""
+    names = [*config()["publisher_aliases"].values(), *config()["tier1"], *config()["domestic_publishers"]]
+    return {n.replace(" ", "").lower(): n for n in names}
 
 
 def write_atomic(path, text):
