@@ -15,7 +15,7 @@
    "published": "2026-12-30T20:36:00Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -34,7 +34,7 @@
    "published": "2026-12-30T21:55:09Z",
    "kind": "incident",
    "toll": 4,
-   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the toll is 5; same province and matching dates.",
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the count is 6; same province and matching dates.",
    "outcome": "supports",
    "incidents": [
     {
@@ -53,7 +53,7 @@
    "published": "2026-12-30T22:53:50Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -67,8 +67,8 @@
    "published": "2026-12-30T23:10:51Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
-   "outcome": "counted",
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 5 where the count is 6; same district and matching dates.",
+   "outcome": "supports",
    "incidents": [
     {
      "id": "inc-20261230-e40f",
@@ -86,8 +86,8 @@
    "published": "2026-12-30T23:35:12Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
-   "outcome": "counted",
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 5 where the count is 6; same district and matching dates.",
+   "outcome": "supports",
    "incidents": [
     {
      "id": "inc-20261230-e40f",
@@ -105,8 +105,8 @@
    "published": "2026-12-30T23:54:56Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
-   "outcome": "counted",
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 5 where the count is 6; same district and matching dates.",
+   "outcome": "supports",
    "incidents": [
     {
      "id": "inc-20261230-e40f",
@@ -124,7 +124,7 @@
    "published": "2026-12-31T00:33:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: refers to an earlier killing.",
+   "why": "Held for review, not counted: Refers to an earlier killing.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -138,7 +138,7 @@
    "published": "2026-12-31T02:50:03Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -157,8 +157,8 @@
    "published": "2026-12-31T05:15:00Z",
    "kind": "incident",
    "toll": 6,
-   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 6 where the toll is 5; same district and matching dates.",
-   "outcome": "supports",
+   "why": "Used for the count: reports 6 deaths, matching the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
    "incidents": [
     {
      "id": "inc-20261230-e40f",
@@ -218,7 +218,7 @@
    "published": "2026-12-31T07:05:16Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -232,7 +232,7 @@
    "published": "2026-12-31T08:06:56Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: refers to an earlier killing.",
+   "why": "Held for review, not counted: Refers to an earlier killing.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -246,8 +246,8 @@
    "published": "2026-12-31T08:45:10Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
-   "outcome": "counted",
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 5 where the count is 6; same district and matching dates.",
+   "outcome": "supports",
    "incidents": [
     {
      "id": "inc-20261230-e40f",
@@ -265,7 +265,7 @@
    "published": "2026-12-31T08:46:00Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -284,8 +284,8 @@
    "published": "2026-12-31T08:50:04Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
-   "outcome": "counted",
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 5 where the count is 6; same district and matching dates.",
+   "outcome": "supports",
    "incidents": [
     {
      "id": "inc-20261230-e40f",
@@ -303,8 +303,8 @@
    "published": "2026-12-31T08:50:28Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
-   "outcome": "counted",
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 5 where the count is 6; same district and matching dates.",
+   "outcome": "supports",
    "incidents": [
     {
      "id": "inc-20261230-e40f",
@@ -322,7 +322,7 @@
    "published": "2026-12-31T08:51:16Z",
    "kind": "rollup",
    "toll": 5,
-   "why": "Held for review, not counted: combined figure that does not add up to the listed incidents.",
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -336,7 +336,7 @@
    "published": "2026-12-31T08:56:31Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -355,7 +355,7 @@
    "published": "2026-12-31T09:05:09Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -374,7 +374,7 @@
    "published": "2026-12-31T09:07:11Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -393,7 +393,7 @@
    "published": "2026-12-31T09:08:01Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -412,7 +412,7 @@
    "published": "2026-12-31T09:10:12Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -443,13 +443,13 @@
   {
    "id": "r-c0f9ddd1c4",
    "title": "Security forces kill 22 militants in 72 hours across KP; five soldiers martyred",
-   "publisher": "24NewsHD",
+   "publisher": "24 News HD",
    "url": "https://www.24newshd.tv/31-Dec-2026/security-forces-kill-22-militants-72-hours-across-kp-five-soldiers-martyred",
    "via_google": false,
    "published": "2026-12-31T09:14:00Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -468,7 +468,7 @@
    "published": "2026-12-31T09:14:13Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -487,7 +487,7 @@
    "published": "2026-12-31T09:18:52Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -506,7 +506,7 @@
    "published": "2026-12-31T09:23:37Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; it is the report that opened the incident.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
@@ -525,7 +525,7 @@
    "published": "2026-12-31T09:29:00Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -539,7 +539,7 @@
    "published": "2026-12-31T09:40:21Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -552,13 +552,13 @@
   {
    "id": "r-e9fd086a0e",
    "title": "22 militants killed, 5 soldiers martyred in KP operations",
-   "publisher": "samaa tv",
+   "publisher": "SAMAA TV",
    "url": "https://www.samaa.tv/2087363154-22-militants-killed-5-soldiers-martyred-in-kp-operations",
    "via_google": false,
    "published": "2026-12-31T09:44:44Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -577,7 +577,7 @@
    "published": "2026-12-31T09:58:32Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -591,7 +591,7 @@
    "published": "2026-12-31T10:08:37Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -605,7 +605,7 @@
    "published": "2026-12-31T10:11:24Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same district and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -624,7 +624,7 @@
    "published": "2026-12-31T10:23:53Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -643,7 +643,7 @@
    "published": "2026-12-31T10:24:15Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -662,7 +662,7 @@
    "published": "2026-12-31T10:28:45Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -681,7 +681,7 @@
    "published": "2026-12-31T10:34:24Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -700,7 +700,7 @@
    "published": "2026-12-31T10:57:40Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -719,7 +719,7 @@
    "published": "2026-12-31T11:11:43Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same district and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -738,7 +738,7 @@
    "published": "2026-12-31T11:20:22Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -757,7 +757,7 @@
    "published": "2026-12-31T11:21:45Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -770,13 +770,13 @@
   {
    "id": "r-19cd6cb4bc",
    "title": "22 terrorists killed, five soldiers martyred in 72-hour KP operations",
-   "publisher": "Bol News",
+   "publisher": "BOL News",
    "url": "https://bolnews.com/pakistan/22-terrorists-killed-five-soldiers-martyred-in-72-hour-kp-operations",
    "via_google": false,
    "published": "2026-12-31T11:58:59Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -809,7 +809,7 @@
    "published": "2026-12-31T13:09:06Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -828,7 +828,7 @@
    "published": "2026-12-31T14:09:35Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -842,7 +842,7 @@
    "published": "2026-12-31T14:29:44Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Held for review, not counted: funeral coverage with no matching incident.",
+   "why": "Held for review, not counted: Funeral coverage with no matching incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -864,13 +864,13 @@
   {
    "id": "r-7906d046b2",
    "title": "23 terrorists killed, 18 soldiers martyred in Noshki operations: ISPR",
-   "publisher": "24NewsHD",
+   "publisher": "24 News HD",
    "url": "https://www.24newshd.tv/31-Dec-2026/23-terrorists-killed-18-soldiers-martyred-noshki-operations-ispr",
    "via_google": false,
    "published": "2026-12-31T15:08:58Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; it is the report that opened the incident.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
@@ -889,7 +889,7 @@
    "published": "2026-12-31T15:16:41Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -903,7 +903,7 @@
    "published": "2026-12-31T15:31:31Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -922,7 +922,7 @@
    "published": "2026-12-31T15:33:56Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -941,7 +941,7 @@
    "published": "2026-12-31T15:40:54Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -960,7 +960,7 @@
    "published": "2026-12-31T15:40:58Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -979,7 +979,7 @@
    "published": "2026-12-31T15:44:29Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same district and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -998,7 +998,7 @@
    "published": "2026-12-31T15:44:29Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1017,7 +1017,7 @@
    "published": "2026-12-31T15:46:20Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1036,7 +1036,7 @@
    "published": "2026-12-31T15:51:16Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1049,13 +1049,13 @@
   {
    "id": "r-3811e21900",
    "title": "18 security personnel martyred; 23 militants killed in Noshki operation",
-   "publisher": "samaa tv",
+   "publisher": "SAMAA TV",
    "url": "https://www.samaa.tv/2087363182-18-security-personnel-martyred-23-militants-killed-in-noshki-operation-pakistan-news",
    "via_google": false,
    "published": "2026-12-31T15:58:06Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1074,7 +1074,7 @@
    "published": "2026-12-31T16:03:30Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -1111,7 +1111,7 @@
    "published": "2026-12-31T16:04:13Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1130,7 +1130,7 @@
    "published": "2026-12-31T16:19:22Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1149,7 +1149,7 @@
    "published": "2026-12-31T16:21:27Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1168,7 +1168,7 @@
    "published": "2026-12-31T16:21:27Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1187,7 +1187,7 @@
    "published": "2026-12-31T16:22:05Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1298,7 +1298,7 @@
    "published": "2026-12-31T16:43:24Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same district and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1363,7 +1363,7 @@
    "published": "2026-12-31T16:48:42Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1382,7 +1382,7 @@
    "published": "2026-12-31T16:55:11Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1401,7 +1401,7 @@
    "published": "2026-12-31T17:04:49Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1443,7 +1443,7 @@
    "published": "2026-12-31T17:13:38Z",
    "kind": "incident",
    "toll": 4,
-   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the toll is 5; no location is given, but the figure and date point to this incident only.",
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the count is 6; no location is given, but the figure and date point to this incident only.",
    "outcome": "supports",
    "incidents": [
     {
@@ -1485,7 +1485,7 @@
    "published": "2026-12-31T17:41:00Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1550,8 +1550,8 @@
    "published": "2026-12-31T17:49:30Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 30 Dec 2026 in Dera Ismail Khan; same district and matching dates.",
-   "outcome": "counted",
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 5 where the count is 6; same district and matching dates.",
+   "outcome": "supports",
    "incidents": [
     {
      "id": "inc-20261230-e40f",
@@ -1606,7 +1606,7 @@
    "published": "2026-12-31T18:02:01Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -1666,7 +1666,7 @@
    "published": "2026-12-31T18:19:56Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1685,7 +1685,7 @@
    "published": "2026-12-31T18:40:31Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1727,7 +1727,7 @@
    "published": "2026-12-31T18:56:06Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1738,21 +1738,28 @@
    "rule": "figure_only"
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "at": "2026-12-31T05:15:00Z",
+   "incident_id": "inc-20261230-e40f",
+   "type": "revised",
+   "text": "Count revised from 5 to 6: Dunya News reported 6."
+  }
+ ],
  "discarded": [
   {
    "title": "50 terrorists, 12 soldiers killed in Cameroon clashes",
    "publisher": "The Eastleigh Voice",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOG5jVDBMWllIM3hVS0dNNU1xY216TTZPbFVXSjdKeE40WVRVZUZvN0JkdU01blRGSWVWeFNiY3BpbmtrMkVoTFBQdUR1YjhHODNqMHJIb2daMTdBTldfUXdyTWtfbzZfc2hUOERuYlIxOE1YNVZZYk5iaXhJcngwd1JKSFdja3pzSVVwUVFtcXpOWXJ6eURqT2NwOA?oc=5",
    "published": "2026-12-30T19:46:12Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "12 soldiers killed in militant attack in northern Cameroon",
    "publisher": "Sharjah24",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LSXd1YUVVRnZoX3h6SGJIQzgwMTljNlNzNkk4SjcxTEpOcFVrYlQ1MnBCRVN2NEt3RXl2VVpPdVNYUG0tV1QxZnlJbG9NSDZjVUphamt1ODZhTm8?oc=5",
    "published": "2026-12-30T19:55:32Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Pakistan reports 4,813 militants killed in over 77,000 security operations during 2026",
@@ -1773,21 +1780,21 @@
    "publisher": "The Times of India",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOFJTUTJacHRsM2plaFN2S0hrdlNZM214ZnU1Z2J0Sy1FLUhFa05rdk1aTkJsRUJlTjNmRHpUZzIzdDJHaTZZbmtiNHdXVGF6LV9UZ1p4cUhiR041WDBsX2Z5aXdRYWhxRHRDanBZaGFpUHNObkZrZTBGRU9NSmZiRXIxUTR4UFlvcUVWMkV5UDEtU1hOSHR3TjY0UVRZM3I4N1RweHpqWXVpNHNnangzWjcwS0NIcGtWZ3VBZzEwSjVqTVRZMGhaOUhjMkd3WHFtbDZpR2hNNXNvWlNTblRqaVln0gHnAUFVX3lxTFBDT3BEUE5KbzVaQlYwLTV4LTdrOHYwTGZXeFpCcFV1X2lyU3BHQ0xTdmR5Y1NJcHdhS0tkUFZCUEVyYnliYlVBSmN0N25lWU9iejE2NlNTMHFvSElfR0xocFBfaUxxMEdlTE1PR29paFBiajlNb1RkbjZRVHd3aGVzZDBIdTFBT1llcTBYQlZzVWQ4akcyZ0t1My1JZ2hSMzRaWjYxZGh6cndNUmhlT0FxaEVrR3VaYnBlUGlJc2ZuY3RqNjRFN3RVRXZiNUxuM3J4NVZDbXc0LXVxclNGQnBRczZ6dkZhdw?oc=5",
    "published": "2026-12-31T00:27:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Man shot by officer after hatchet attack on Main Street dies, police say",
    "publisher": "KWQC",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQME83aDJrOUxFWW14VDZNR0tlcHBlT0UycmJxR1NCRHdjOEx0cml3Y3d2SkVPSEJWZ3JGa0xiUWV2UUUwVkJWbFdXaGZtZWpWYjR4SEtPY2FaaTZOM250WUhhV184MmZoUnlTNGJvRnhkR2RIR3ZTTExmQ3FjX0M4X3BnSktwcWJWTXhOSENFa2x0OUJ4UWxUYUF4RGZ1VFItRGZTWko0YXdxRU0?oc=5",
    "published": "2026-12-31T00:49:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "1 killed, 4 wounded in 4 police encounters",
    "publisher": "The Nation",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT0JNZG44ODJSbVQyS1BkLVNDVlgzSzZlWllWMEhSZjNuWkowWmRYaUVtLUd6bnFGekNEbUQtT1hOTWdUM1ZIWXNmTlhOYUNndm9vSkJPU2VQTkNYcGh4bFY1SzNNRUFDZFdkUkh1ejFGREdGd21qRzhzbl9YUzEyUV9B?oc=5",
    "published": "2026-12-31T01:23:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Record number of terrorists killed in security ops in 2026: ISPR",
@@ -1798,7 +1805,7 @@
   },
   {
    "title": "Major security operation in Khuzdar leaves 11 militants dead, three hostages freed",
-   "publisher": "24NewsHD",
+   "publisher": "24 News HD",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORS12UXJsSWIwX3U0b0ZqR1NNUTlVRVdmOF9OWVNNSndfYWpDdjhXN3RrM2hSZDc1ZUNPNmV5OEQ0YWJzMEpPRmpQN2lEZWp3Z1p3N1kwQm4zam10YmFET1VJZS1MT3lJQ1diNk9MZ0drRk5fRDJPWGFIWEZCUlZGYWdfN1BILVBVbVBRVEhJMUhKZjRWaXQ5ZU9qNkZGVjU0ZjBmR1RVR1dncVEtMGVicUQ4NVo?oc=5",
    "published": "2026-12-31T04:34:00Z",
    "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
@@ -1836,7 +1843,7 @@
    "publisher": "PressTV",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTJjSVhSa0lSdEtzN2ZIRk4xVDF5S2hQYWFaOVN6aDN2UXdqT0t3bmNpVWNoa2lBelhEWDlRaHZXRjEyTDVxY3FvcmFRWHRnR3RKb1k4MFpDWV9EVmJkamVpbnFVU29fXy1VVExSRGRBUXlLNkJnX0lqV1VrRWZfTTkxRkEwUThzY3dPRi16eHRsN0QxSEwwXzFjMkFqTEtfVjFjLTROQzg0WVNMZ3M5dWR5dndHaTlwalpvRA?oc=5",
    "published": "2026-12-31T05:57:43Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Baloch Voice for Justice condemns attacks on school, accuses Pakistan military’s death squads",
@@ -1889,7 +1896,7 @@
   },
   {
    "title": "Police foil attack in DI Khan, recover Afghan Taliban intelligence letter from killed militant",
-   "publisher": "24NewsHD",
+   "publisher": "24 News HD",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTjJ0YWNFb2RYR3o2Qmt0RkFxcENYekZGN2MydTlsUFhsb3o1ejRLSUxReGVxX19iekF6UE1tcFM5OW5JdGQ1QzluYUJUV0xSSmFQTzd6NlZhaWpnLXR4V1VfdU1ndzRFWWdTS3BsVWhqQ2hMbC1ZdC11eVJ3eHhzcklIczE3N1Z4cTJFaVBEWXdPazB3Z2tDNDRYOTZWT25oNGJkaF9wUlItVXlCRmlfYXVsMTFfU3NzYXZ5R2Vn?oc=5",
    "published": "2026-12-31T06:57:00Z",
    "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
@@ -1906,14 +1913,14 @@
    "publisher": "LEADERSHIP Newspapers",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1NQLVRsdklFX01nTk5Nb1JhLU5vTENGYWl4SVE5cGZ1QVJhU2xoSkF5cjZQWHZFbFljZGZYd1hpMTlacHphNXdadzdGNjBqRXhNRzJJdXRGMm13YWk5b2xJamJ2TktlZmxVVEc5SE5HWlV3V1VDUjBUNEpOQ0ZuVDBoT05KcFd1anY2RA?oc=5",
    "published": "2026-12-31T07:41:03Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Security forces kill 22 FAK terrorists including wanted ringleader",
    "publisher": "Pakistan Connect",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cc3J1b3oxSVh6WnFWaTF4X2hqUjRMUk9yd25CZ0ZqblFKTDA4bE5tQkItN2RvZ3czWVpDalBuOTBvc3hWYnhtYTBidjJxbTFWZ3N2d3BsX2lvSVhQOE5RNTlRbFlPa1l3MFQ1R1ZVMUo0eFhaanBGTGJ3?oc=5",
    "published": "2026-12-31T09:06:45Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Shehbaz Sharif Commends Forces After 22 Terrorists Killed in KP Operations",
@@ -1927,7 +1934,7 @@
    "publisher": "Наша Ніва",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fVE8xYXI4X2NpblhJRTdxcmF2WS1QclQtcmZzX3hYNXNNd0c0QW1MTnJ1Z2FNSDVTdkQxNTQyY05wRDU5MFHSAUtBVV95cUxPckV4UlRDV2pyZGk5RDNMdVNhQzNPUXlEVl9FRnBjenh5ekFJYW9ZelRucUYtR2FvX0IxREtNVnN4aEN0bjd5Z2Y3T0k?oc=5",
    "published": "2026-12-31T09:14:11Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Zardari Pays Tribute to Forces After 22 Militants Killed in KP Operations",
@@ -1962,21 +1969,21 @@
    "publisher": "ABC News - Breaking News, Latest News and Videos",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdnB4QzFtUGZGWEo3N2ZwdWFFWjBTVmVxSF9UcDdsWUtpQmZjWEhCYnYtM2t0bUtSMzdFUWx2TU1GX1VVQVdUT2Y1ZFNPU29raDVqYWV3NzFmVGs5UG9qU0JoWklza2IwcV96OElsZFBIVlVuWTA5dTNkNUhfRGx0YTdHOEEyOFhidFpENXBtaVBlQy1ubVdpVWE0cTNvbnI2QjlBb9IBqgFBVV95cUxQNWxTVXZ5ZTJRMTdjbUJCS0lCQTBKT2Rod2JrWUZKbEYtUl9JUlhVSGJkTndRX1RBN09CTTlSdE15eXVNZG80REhRLXFlc1JHV2I5ZUtzTTZJUGlENTZHcllkN2dsUUdmaUU5WndSTC1IQUVDM2g5TWd0SzFDeUkzbUZTcTRiZF9DVWNVYjgxNEViUTJULTlIbVcyQUM2ZTV2WHk4X0hGbFB5UQ?oc=5",
    "published": "2026-12-31T12:25:23Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Police Confirm Bandits Killed Officer Enoch Richard In Ndela, Karim Lamido",
    "publisher": "LEADERSHIP Newspapers",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1oyN2ktSVJxYUhxdFBxSkFCeTVsQzV2QW55emhnX1YtTnczT3NUaS1JOEpDTG5qRE15NnRTMEZGWVBsZk40blZOMnR6MVBzU1oyNkNSTXBSUE85RlhqQ1liTFlnMlZvRkFjS2ZDOUYxRkFKS1J3TWVFRHE4eUw4VXV1Q0VHM3Ewbm4yclEtNThncFJ6ZzRac2JjcWQ?oc=5",
    "published": "2026-12-31T13:06:10Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Police identify mastermind behind contract killing of Constable Sharene Taylor",
    "publisher": "IRIE FM",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmFhLUQxUVBaY3Y4VU9ZSHB1MG12bFJpZkFoQmxDYXhXcjZ6TEZIbkx0SEktUkFUOHh6UHBORDNJNTVrdGlpdW1kT1BFYldJVVF6NzY2N2FGZmxDdHd5emh4WUVpNWI3VVpnQU1rclBhTTJmc2c2TDYtc21xYm8xWFVjR0lMMmh0SG1oMF90S0lEdGJiZWdVd2V0SVkzZlU?oc=5",
    "published": "2026-12-31T13:44:07Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Sukkur Range Police report 40 deaths in encounters, 966 arrests in 2026",
@@ -1997,7 +2004,7 @@
    "publisher": "The Intercept",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0sxU3hMZ21iV0czMHlIWkVJWENrc2ZOVG1zeWNSTExjWUR5elZ2NW1nYUVzSFZSTEhrQklVTkN0VGtCTnFSeGFlY0pxVndlRFhteTRJMGFPandYRDQtSHRybHVUbldidzhuUF9qTVBqRFB1TVQxYlNyVklDYlZKNXhMZXVBLW44?oc=5",
    "published": "2026-12-31T17:02:08Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "68 killed in counterterrorism operations, clashes in Pakistan: Army",

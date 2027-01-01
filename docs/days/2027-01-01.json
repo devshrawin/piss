@@ -1,9 +1,7 @@
 {
  "date": "2027-01-01",
  "counted": 0,
- "incident_ids": [
-  "inc-20270101-9a4d"
- ],
+ "incident_ids": [],
  "articles": [
   {
    "id": "r-3be6768a62",
@@ -97,7 +95,7 @@
    "published": "2026-12-31T19:50:12Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -116,7 +114,7 @@
    "published": "2026-12-31T20:13:00Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -135,7 +133,7 @@
    "published": "2026-12-31T20:25:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: refers to an earlier killing.",
+   "why": "Held for review, not counted: Refers to an earlier killing.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -149,7 +147,7 @@
    "published": "2026-12-31T20:25:11Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -182,7 +180,7 @@
    "published": "2026-12-31T20:31:36Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -201,7 +199,7 @@
    "published": "2026-12-31T20:33:30Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -266,7 +264,7 @@
    "published": "2026-12-31T20:59:39Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -285,7 +283,7 @@
    "published": "2026-12-31T21:09:37Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -304,7 +302,7 @@
    "published": "2026-12-31T21:17:18Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -323,7 +321,7 @@
    "published": "2026-12-31T21:18:35Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -342,7 +340,7 @@
    "published": "2026-12-31T21:21:41Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -361,7 +359,7 @@
    "published": "2026-12-31T22:09:20Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -403,7 +401,7 @@
    "published": "2026-12-31T22:30:33Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -422,7 +420,7 @@
    "published": "2026-12-31T22:41:41Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -441,7 +439,7 @@
    "published": "2026-12-31T23:03:06Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 31 Dec 2026 in South Waziristan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -460,7 +458,7 @@
    "published": "2026-12-31T23:09:20Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -502,7 +500,7 @@
    "published": "2026-12-31T23:22:32Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -521,7 +519,7 @@
    "published": "2026-12-31T23:35:38Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -540,7 +538,7 @@
    "published": "2026-12-31T23:40:47Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -559,7 +557,7 @@
    "published": "2027-01-01T00:28:10Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -624,7 +622,7 @@
    "published": "2027-01-01T01:45:14Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -689,7 +687,7 @@
    "published": "2027-01-01T02:01:57Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -915,7 +913,7 @@
    "published": "2027-01-01T03:40:13Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1003,7 +1001,7 @@
    "published": "2027-01-01T04:10:44Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1022,7 +1020,7 @@
    "published": "2027-01-01T04:20:02Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1087,7 +1085,7 @@
    "published": "2027-01-01T04:39:52Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1129,7 +1127,7 @@
    "published": "2027-01-01T05:15:27Z",
    "kind": "incident",
    "toll": 23,
-   "why": "Held for review, not counted: combined figure that does not add up to the listed incidents.",
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -1143,7 +1141,7 @@
    "published": "2027-01-01T05:37:51Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -1194,7 +1192,7 @@
    "published": "2027-01-01T06:02:19Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1259,7 +1257,7 @@
    "published": "2027-01-01T06:50:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -1273,7 +1271,7 @@
    "published": "2027-01-01T06:56:00Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1315,7 +1313,7 @@
    "published": "2027-01-01T07:21:34Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1334,7 +1332,7 @@
    "published": "2027-01-01T07:25:00Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1376,15 +1374,15 @@
    "published": "2027-01-01T08:43:29Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Not yet counted: it belongs to the incident on 1 Jan 2027 in Kohat, which is pending. Awaiting a second separately worded report or a tier-1 publisher.",
-   "outcome": "pending",
+   "why": "Used for the count: reports 1 death, matching the incident on 28 Dec 2026 in Kohat; placed by manual correction.",
+   "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20270101-9a4d",
-     "date": "2027-01-01"
+     "id": "inc-20261228-447f",
+     "date": "2026-12-28"
     }
    ],
-   "rule": "seed"
+   "rule": "manual"
   },
   {
    "id": "r-b754383dd5",
@@ -1418,7 +1416,7 @@
    "published": "2027-01-01T10:10:17Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: refers to an earlier killing.",
+   "why": "Held for review, not counted: Refers to an earlier killing.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -1432,7 +1430,7 @@
    "published": "2027-01-01T10:27:30Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1497,7 +1495,7 @@
    "published": "2027-01-01T11:43:11Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1516,7 +1514,7 @@
    "published": "2027-01-01T13:07:50Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1558,7 +1556,7 @@
    "published": "2027-01-01T17:27:41Z",
    "kind": "incident",
    "toll": 18,
-   "why": "Counted: its figure of 18 is the toll of the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -1583,7 +1581,7 @@
    "publisher": "KGAN",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0U5TmNtNXVKcllnOUVBUkFkRFhYTlZhSDZqdmNWRkpmTkJlUUpka2gxbzg1d29jejA3S3V4aXJhaGVSOGtzZnhNSmF3TWp6TTRGeVdQNmZaQmQybjdwQlNkZTh5S0N3d3lTdWwyNFlEd0diVlhnRy0zS3lDbTcweWZVVlQtWDhxSGNuS2h0R21XcE1YcjlZbnNoQXdnVVBQNWhGSjBuZw?oc=5",
    "published": "2026-12-31T22:42:35Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Security forces kill two terrorists in Balochistan operation: state media",
@@ -1597,21 +1595,21 @@
    "publisher": "ABC News - Breaking News, Latest News and Videos",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRm9MSXhoQlNLRXdkYjBuYVhrMW04SU5MNVZmWTR0WjlIbGoxSzA1Z2Z3V3NDY2lqaDRhamplTU1NaXlyUXRnb0dhWGYwcmxHcjlfNGozMmdfNjJQeGtveHZVUDJqamJuVmRVM2ZxaVNicHZ3ZzJIdnpRSUxJUG4tZExVa3huekFFb2ZVYWxFOElZY1ZNbldR0gGcAUFVX3lxTE1LVkUtWHFVZTNsVzBJblc4ZWsyTjVlUVU3NF8zN3NiSG93cjRMUXNWejZtZnVwdVNhcGJRQk9LS3d2bVVTRUNRMTRBYjFsWWJIbmRkbmVGdmtWN3J3MjRwZmRoNHAxM3I2Yk9jZGNkYmFYazBKRU5lNmhTZDllZFZGMXBwa25meU5RR3d3NjRWYV9fTzVpSzRhaWtCVg?oc=5",
    "published": "2027-01-01T01:20:17Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Gurez avalanches: Army deploys 10-member rescue team as death toll rises to 47; 13 more bodies recovered i",
    "publisher": "The Economic Times",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQLWJvcmUzMllhNkFnY2ozOFpLR1VXUW5KUlQwcWRpb3VXZktmT1dmdHlZSGtTTnBTMC1NZzhWOGVoUERfam5ZRkhiSkxlTmZRVm9YcEpCR1NoN25VNlM4SEVKcUJYQ0lSS1JHVzdwTzg0OEVzYVRRQ1Y3VlhraW9DVmxrTVJCekpfM2tDZlUyVlU4dmdybzVxWXd6WXpPc1NWMF9rMU10TFQ3WldLMlU3cTVsdHNZMnM2QVJ2ZTR4RlN3dGVuSWRVRDl6bzJ6eEpvNFZ0ZmU0M19yZUhwSFp0TEIzN0cybWJuQ2tkSVRoSnhpckJYUWNsTDRVYmpERlXSAYQCQVVfeXFMUG1idXVBdWNpRGNfUVlBb0daMEpZUkpYMS1hWElIWXJBQW96cTBvUDU5WWdyTXh4LWEzOWNMUWY1WGhaY2dqbUpROVZSWXhSWXYzN1VqVGVqbm50ZnRQeHV2RWUyeWFhN3JkLXBGcllCWDVUX2pHV1NrR3VOSmpnb3RJeHNjb0tOSE1MUWYtQWNYajNqak9PRU1DUWVMZ1VDR0dYWk1Vby1UdGk0MndnVG5TVHBVVTBRczF4RXBwMXpEUVVqWUZpYkpsRzdCSDJPdDZhS08wbTV1b0NScU9pWFhJNGkwLURWcXR4SFE0SUhZNGJHeUxwb1JGMjBncGR1bmFXR0Y?oc=5",
    "published": "2027-01-01T05:31:23Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "'Situation Really Bad': Eight Indian Army Teams Reach Avalanche-Hit Gurez Village As Death Toll Rises To 30",
    "publisher": "News18",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQk90cmY1eWE1R1RpdXRzUGxya3ZCUjdac0dKNi11YnF5dVBJNVN2M1otZkRuTDZrdzdmRWN2S0RtVndPUG9RTG1MaGNVT2h4SmxOZUtnSzZteHZTX1ZyT0FlcnRxOFR6QzBmaHYteXBvWHktWFJ5dENabDdTTlR0NmtRaTZNWEIwTzhxMUh6UDJIOEhybzhRcEltVVhEY2c0Sm9kclRJak13bmJkbVJRUm1ndk5uZ29DZnZxZEVfRDdaTFd0ejZMalc0d9IB0AFBVV95cUxNQXdOdVV5ZkYzbmR0Z1lmaVlDSmtpWXNTR1NaS0d0YnoxVWg3MXk5T01nM3dqX2ZYWnhPeGNISUY5OVA3RlI2dUdpR2trakNac2gzc2JXb0NBS2xOc3VJWVQ5MV9ZaEJSd1pPZnlKU3RfbjIwNlI0VHhDM1BZclRWZjY1X0NlOXlMX0hTT3laczJJeExRVDl4OWlqTW9iZDVqSTZBcmQ4aUZScTR4MDZ4RWxBR1pfdFRCU1JsRFlSLXpXNko2eWNfcmNjT0hHbmxa?oc=5",
    "published": "2027-01-01T05:58:05Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Bannu Police Report 88 Militants Killed, 5,311 Illegal Weapons Seized in 2026",
@@ -1625,7 +1623,7 @@
    "publisher": "immigration-analytics.com",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT182TGdYempZSUJUTjBHU0lLbEdNN2pnZXE1eWxLRl9MMEc5MndJTHBlLUs1VldNWkNaYUdFVWhsMkdlMGFYVzYzVnBqbEMzUlFJWUpDWGlsV0lhTGZaLVA2ZTdvcHQ2Nk5veFJoQk1YS0VSUXNmdUFYSENvQWdlcXVvandnVkhzTjRlMmVkWVNzejRGS2hN?oc=5",
    "published": "2027-01-01T06:53:10Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Two Terrorists Killed in Security Forces Operation in Kachhi, Balochistan",
@@ -1639,14 +1637,14 @@
    "publisher": "Jammu Links News",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbnlMTUZrZldnM0tITDJMM2tPTTlFZkRuS2F5OUZJdnBkYmNsX0xpcUhVa0VmbWVndVdid1NCM3hYUjZzSTI5UTVrUGJDLUFKaElkODBNeTF5WmtWOXFuNUVJTWxNenpOajJWX2NfWkdyaFRJaUJtWXBPT0ItYlEtQXhndENNVXd4TnhXSmQxQUNLWDUtQ3JwX20ydlRSMENqXzBGdEJTQ2stS2N5NFpubl9rUTg0bkVkY3lJb0lSUEN2MEZ3anVCTGhFVlI?oc=5",
    "published": "2027-01-01T10:22:17Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Murder Accused Hacked To Death In Front Of Cops In Maharashtra's Nanded",
    "publisher": "NDTV",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMW5obHJaajY2S05meDF3RnZZU1l0ZXFsLTdOZjJxTmR6cTd0NXAtWEZ1LWs3X3ZMTTdfb3lwMWdMRldwaF9NNWdTT3dvRUhBZk1QTW5rdVNzVU0zWS1ESXA1MkVYRmNBbGJHTFBHRXFFb3Y5LTBvRjFLY3ZiSFMzSWUxdG1kR19rTHVWejMybl9QN0hadGZfb0RpR1RvT3pra3VFRU1oZEp4cG1LY0RSSkJ1ZHNtUkNZRGfSAcIBQVVfeXFMUDFaczFTMU44WVc3QUZHNS1QdmI0MU1sSkk3T01hYVY5Ti1tdUZVbVhsZnMzQnJZNVJBTFRkM0Zod3ZLZU93TjdaQmFzZ1c5cWRuaG9vSFRVbWNab05LRDNkUUYtU3Y1X0RJenN5WHZSREw1SVFXQi1iQzZFV2hNMmcwVlR6SUFfQnhvZ2JTcWRuNGJBT1hjRVh1clZDdWdTWVR2WEdLdmw2VjJoVzZ0Mk5mTnV4dkFJVzRYS2dNUzJQR0E?oc=5",
    "published": "2027-01-01T11:18:36Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Governor visits Police Lines, LRH, pays tribute to martyred police, inquires after injured personnel",
@@ -1674,7 +1672,7 @@
    "publisher": "Nairobi Leo",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHpPMWtqOG5qRjZSWDZqODZOdEZ2SWtXTDBGaFdLYkN2UnVZMjNsM3h0dDA1OFpoT3QyNzMybjlXZGk1Q3Azczh1YW9VT0JDUEd4V1lzNlNnaFF4c0dhRGpsNFB6Y0ZRMVo0VVR1LVlQUHJYOVRhbkk2bnNJb2NPcnhiXzdZRUY3bDlXSUNyVmNndVZ0UkxHQVVMSVZhdzlGeGc?oc=5",
    "published": "2027-01-01T13:39:08Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   }
  ]
 }

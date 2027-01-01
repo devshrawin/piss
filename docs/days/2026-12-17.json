@@ -12,11 +12,11 @@
    "published": "2026-12-17T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -31,11 +31,11 @@
    "published": "2026-12-17T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -50,11 +50,11 @@
    "published": "2026-12-17T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -69,11 +69,11 @@
    "published": "2026-12-17T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -88,15 +88,10 @@
    "published": "2026-12-17T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Not yet counted: it belongs to the incident on 18 Dec 2026 in Khyber Pakhtunkhwa, which is pending. Awaiting a second separately worded report or a tier-1 publisher.",
-   "outcome": "pending",
-   "incidents": [
-    {
-     "id": "inc-20261218-4626",
-     "date": "2026-12-18"
-    }
-   ],
-   "rule": "province"
+   "why": "Held for review, not counted: Funeral coverage with no matching incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
   }
  ],
  "changes": [],
@@ -113,14 +108,14 @@
    "publisher": "The Times of India",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb2xvUFRlNXNsRjJqSzItdGwtbXNzeE05WHdHX09VODl3MzhPNk1JNEowclN2RlRfWk5tX3ktTU1lRUJwUjFtcTdmY1VrdmJHUDFRRE1PblV2Yll2Y1ZsME1BaG5HcE95OGZpemhuZEk0aHBLeV9rV3RpNkNId2tZX2FpVjFad2lITDVpRUdjS2FKN2czdWh0SHhmRVVHN0E1NWE5OFQ0b1hoS0VxOWtQNG5la1hfVUdlWVdid00yM2s4N1RTTUI5ZGpmaGl3eWR0akd2QWIzbzB2SVnSAeABQVVfeXFMTXVBeHQzeGRCbC1mbVdjZ3BRZl9DTkIyWXNKMU9iS0pmd1JWazU5V3ZVMDhJekJiSjBKeWhzZWU0THo1U1VMcFU2ZHdYal8tWFhBMWp3emN4V0loX1RMWElQMVRlUmhva2hobVhBS2t6d1MyYnFHbjVMN3QzNHVkVDlDMWpFamlUNTRJaUZqQkZmeG9BN1RXNXE1Q0N6TDRHU2l0Z1d2eWYzVUUxV3QxbEVhb1JxSkJVR3NNOGtPS1ZVWi1hYnRUOFRZN2NxNEVwYWtsY3VzZW9fZ0FQNWIwenI?oc=5",
    "published": "2026-12-17T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Japanese police arrest 5 men over alleged assault of army lieutenant who later died",
    "publisher": "巴士的報",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT2pKYzV4MGsycXZJcXRBVjZYYm9NWkg4QjZQUFZIX2xjQWNTdzZWVGM0anVPdDVPOHRCNldnUnExUUxFc284ZjBEMUlhSWE2NUsyY1FPTGxxU3FpcUh3b1lCM2hwRnZnY3Ytd2tlajlMQ0hSSnZ4ZHppTUpHX0xROUFvdU5mdDczOWNLMjBtVm4zcG5VNjlvbU9RSFhjUktRc2hoUW94VFFkYklWaEdQUC1Xcmxmd0o3NlhSZkZvQkhGTWR6eThDUWF3NUsxbGh4SnVudVp3YWJLR1FZTlRz?oc=5",
    "published": "2026-12-17T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "BSF kills armed Pakistani intruder in Punjab under Operation Cutting Edge amid heightened security alert",
@@ -176,7 +171,7 @@
    "publisher": "News18",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFJwYXk2Z2g5WDRYTFk3UlFTUHhvTHQ5aUFZWnZnZkVibEZYYTBvQktyNTdHeFBkN2lZWDV4aXkzem45X0VTS0VMOGhNU2kyTGFPOXJKdnhpczcyYzNCby1jMmxfUUxBbGNBRXFjV0JIYW5VMjVja3IzR1lOOGM3RW55bzhzMWRLS19ReUVCZjFGamQ4VmxDc28wS0FhWmV5S2hJZ1BjOUhxS1ZOc3Z3dHMzVWdFY1ZzZmk1Zi1iNVR1TXBwTWxCb0RUODDSAdIBQVVfeXFMUEM1NGxrUFlmTHduQWhUOUFVRkZsUC1FMy0wMjlLTmQ4WE8zM0FMaXoxTE5WUXRQMG5UczFDY0pfNGxyS3d5UDZ4ZlIybkpxbnB6aDZzd1JwMTN3S1BsMDdsRnN0MUlKSTlnTkl2YU5WX2ZETEo3bTdNMVpUM2tqRHVwUHFaWUpqaG1ickhvaVE3RFpEb2RBQ0dISjQ0QUJMbkdUNlhqTU93NGRjb3NrcHU4cWVHOFhEUWhSMFVmakE1aXo4N3IwakRCVlpQM0NHSFlR?oc=5",
    "published": "2026-12-17T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   }
  ]
 }

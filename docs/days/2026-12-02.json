@@ -14,11 +14,11 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "incident",
    "toll": 6,
-   "why": "Counted: its figure of 6 is the toll of the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
+   "why": "Used for the count: reports 6 deaths, matching the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261202-e733",
+     "id": "inc-20261201-590b",
      "date": "2026-12-01"
     }
    ],
@@ -33,15 +33,15 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "incident",
    "toll": 6,
-   "why": "Counted: its figure of 6 is the toll of the incident on 1 Dec 2026 in Washuk; it is the report that opened the incident.",
+   "why": "Used for the count: reports 6 deaths, matching the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261202-e733",
+     "id": "inc-20261201-590b",
      "date": "2026-12-01"
     }
    ],
-   "rule": "seed"
+   "rule": "province"
   },
   {
    "id": "r-2abd6b57d5",
@@ -52,7 +52,7 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 2 Dec 2026 in Bagh; it is the report that opened the incident.",
+   "why": "Used for the count: reports 1 death, matching the incident on 2 Dec 2026 in Bagh; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
@@ -71,7 +71,7 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 2 Dec 2026 in Bagh; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 2 Dec 2026 in Bagh; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -90,11 +90,11 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "incident",
    "toll": 6,
-   "why": "Counted: its figure of 6 is the toll of the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
+   "why": "Used for the count: reports 6 deaths, matching the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261202-e733",
+     "id": "inc-20261201-590b",
      "date": "2026-12-01"
     }
    ],
@@ -109,7 +109,7 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -123,7 +123,7 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 2 Dec 2026 in Bagh; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 2 Dec 2026 in Bagh; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -142,11 +142,11 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "incident",
    "toll": 6,
-   "why": "Counted: its figure of 6 is the toll of the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
+   "why": "Used for the count: reports 6 deaths, matching the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261202-e733",
+     "id": "inc-20261201-590b",
      "date": "2026-12-01"
     }
    ],
@@ -161,11 +161,11 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "incident",
    "toll": 6,
-   "why": "Counted: its figure of 6 is the toll of the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
+   "why": "Used for the count: reports 6 deaths, matching the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261202-e733",
+     "id": "inc-20261201-590b",
      "date": "2026-12-01"
     }
    ],
@@ -180,11 +180,11 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "incident",
    "toll": 6,
-   "why": "Counted: its figure of 6 is the toll of the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
+   "why": "Used for the count: reports 6 deaths, matching the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261202-e733",
+     "id": "inc-20261201-590b",
      "date": "2026-12-01"
     }
    ],
@@ -199,11 +199,11 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "incident",
    "toll": 6,
-   "why": "Counted: its figure of 6 is the toll of the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
+   "why": "Used for the count: reports 6 deaths, matching the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261202-e733",
+     "id": "inc-20261201-590b",
      "date": "2026-12-01"
     }
    ],
@@ -218,11 +218,11 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "incident",
    "toll": 6,
-   "why": "Counted: its figure of 6 is the toll of the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
+   "why": "Used for the count: reports 6 deaths, matching the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261202-e733",
+     "id": "inc-20261201-590b",
      "date": "2026-12-01"
     }
    ],
@@ -237,15 +237,15 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "rollup",
    "toll": 8,
-   "why": "A combined total of 8, linked to the incident on 1 Dec 2026 in Musakhel and the incident on 1 Dec 2026 in Washuk; it adds no deaths of its own.",
+   "why": "A combined total of 8, linked to the incident on 30 Nov 2026 in Musakhel and the incident on 1 Dec 2026 in Washuk; it adds no deaths of its own.",
    "outcome": "combined",
    "incidents": [
     {
      "id": "inc-20261201-d3a3",
-     "date": "2026-12-01"
+     "date": "2026-11-30"
     },
     {
-     "id": "inc-20261202-e733",
+     "id": "inc-20261201-590b",
      "date": "2026-12-01"
     }
    ],
@@ -260,11 +260,11 @@
    "published": "2026-12-02T08:00:00Z",
    "kind": "incident",
    "toll": 6,
-   "why": "Counted: its figure of 6 is the toll of the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
+   "why": "Used for the count: reports 6 deaths, matching the incident on 1 Dec 2026 in Washuk; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261202-e733",
+     "id": "inc-20261201-590b",
      "date": "2026-12-01"
     }
    ],
@@ -279,11 +279,11 @@
    "published": "2026-12-02T09:35:03Z",
    "kind": "incident",
    "toll": 6,
-   "why": "Counted: its figure of 6 is the toll of the incident on 1 Dec 2026 in Washuk; same district and matching dates.",
+   "why": "Used for the count: reports 6 deaths, matching the incident on 1 Dec 2026 in Washuk; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261202-e733",
+     "id": "inc-20261201-590b",
      "date": "2026-12-01"
     }
    ],
@@ -298,7 +298,7 @@
    "published": "2026-12-02T12:07:04Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 2 Dec 2026 in Bagh; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 2 Dec 2026 in Bagh; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -317,7 +317,7 @@
    "published": "2026-12-02T13:56:53Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -330,70 +330,70 @@
    "publisher": "Malay Mail",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNek1oLVUxVHZieDJLbmVLUmkyQVR2d2ZGdGhQQ3lFeUNmLVhPUnQ4cUtHZmpPTEQ0MVJ2RDI1bE5EVGMxaEpvbktBZUoyWG5VSFlFaWdmTHl2YVYtT1JQaW1yb0UxY3lXbVhQZ3lFTUNSV3c3QWVZSnhLYlFGU0xyUEd6RmJIZEdjWnBjQ3VmX2Q2c1hVTW1aYXNjS1piTTRhSU9lSFQtMEVHMnpacW9zaHJRRFg1Z2VOLTFpbmJxa2lNcmhmcXh2MkxoY3RLaFluWWhn0gHYAUFVX3lxTE9JNG9kbUdMMlktRHJhS0txVlRLQnlyUmJFNkJXOUNSNFB6R2pvVlNQdkF0ZElrazJYdVZpZDZfU016Y2Q5V1RzaWpfaTNtQUpuSHVQZlRJQ0E2NnZNQVFYYnJqbnZTRlZFNDlTM2ZsQWRYU0tHRUhhZzBtMEVrd1dXUnA2MmlqTDJTQjZ0eF9rRUQwWHB3QllKUXVGb05mS1J5M2hpNGVyYkJxcmlCSXFraU5PbG1EZkZmMm1zUzRHc0p1WjRxc0dPRXFROHV6ek9xZV9lM0NOVQ?oc=5",
    "published": "2026-12-02T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "New Jersey shooting: Police officer, 2 children killed in domestic violence rampage; suspect shot dead",
    "publisher": "The Times of India",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaVdzNVhuSW45d3RpUGgwSHZtZVIteUxaODRzYzM4VHlLTllJVHBLZDQ0dFcyRVRIVWpMejFMc1ZEeEg5NHZqYlF6TlpkVHFHX3Y4WENWMjlxa3MtanJEWVJmMjE1TlJnaUI5UWdybHpfb0FRLXE5Qk5mYzk5amJSQ0Ria2NxY1VYUVRXc1l6OXNya1Jfa1RQRUJXTDBjMndDX0xsRTN3czlfWTU3S2xJbDl4b1o4SDl4T1l0dEFhWVAwM1ByVzRqR2h4MkFwdmdHdWJja2daZjlnQm42WERfZzVIQnZBYnhDWXo2Wk5DckpEYWQ5MXNNTHhqd0NxU2vSAYQCQVVfeXFMTTF0QnNyaHkwUjBLUUstX2FqblRVWE1ZMDM1X2JmZzhBNEFkbWl6aDVXQjFzNFB1NkNvRHE3Z0lJS2RpX0tyWXFuVHExaUkteG1CREtydjJFU0Rld3NZWU9rUlB3Vl9zLXhrRjIzN3hnZHVwQ1l0c0JJeUkwOFp1M21telZORG9KdnlCRHlYeHZVdXdNMTdhZmVkZ2xub1ptbXVySk1QTGNWc2EtTjRRcTk4Y205eHAxQVFlMTlCTFBBSDZPcFhGcGNzeURBZEJSY3JTdC1wUjVtUk5UX2dlS0ZqLUlxekppZGRNTkkwTEJsdjZFcWxXRW5nSUxFX1hsWVpTckY?oc=5",
    "published": "2026-12-02T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Death toll from missile attack on Yemeni troops in Saudi Arabia rises to 31: military source",
    "publisher": "Xinhua",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yVWJyNV9pZUNYbkxueFlKZjlIWUlMUUFMcVJTWElLSTdrUE5FOXBJZlB6dkpIYmRCckxkX01hRU8wZkpFUjlDV19VOW01akZSdUxzbDFCamVwX3dSZ19rc2NCVzJaM3Fqd0ppZlVmUWRacFlyNjJ2OE1ITXg?oc=5",
    "published": "2026-12-02T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Hero father NJ cop killed in early morning rampage that saw two kids shot dead",
    "publisher": "Yahoo",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM2dHX2R2bW9fSXVWckxVMnhLV0EzOFBjVkEzLTNLbS1QT1VqcVE0dEtIdWFMZF8yN2VOWjc1YUEzejBCczU0dTQ1dTNzendvX3hmNzQ0OEh5SlM0Uy0xTTJvdzNtRHUybXI2SlFZS0w1cl95V256dXhDS3ZXMUh0bE41bi0?oc=5",
    "published": "2026-12-02T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "New Jersey man kills his daughter, stepson and a police officer, then dies in a gunfight",
    "publisher": "The Killeen Daily Herald",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNEd0Ukx0TDc4SER5cjdRdDBCX0hLZ0szaFJ1ZnBza1dic2czcW1LcHVSWjF3RTg0QmN3dXhNdDR3c1RtYmU4WGRVRVVxbUNrd1h5dVQyTG1mYXJFSzVCSzBSaHQ4TTJUY1IyMXRqaHlkUXlvX1hvX05HLTNLZ2dxVlVJeW9vSFdOYkE4SUJoeG1sQ3dJV0N2VzdDZm50MGhXMU1vSmdPRkNicklWLUlqQncwY3BGdld6Y3MyaE1ONGpad2E5MlloR2VoVHJwNmgzQmVwVm1fYmZBT0FnalF5c2NlUEFqMWUtVWZURWJiMTROM2VoUW10OFowdnVzdUZBOVRfaA?oc=5",
    "published": "2026-12-02T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "New Jersey police officer fatally shot in Barnegat after confronting suspect who may have killed 2 kids: report",
    "publisher": "Yahoo",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd1lSSTdnRmNyZE9QOG5WMEV1WmotQ2NsQmtQRXJ6UEJQTEZWa0xQMkxHMnFqRW9CU3hyZm9mR1FxSDZrRnBjV01Vc3AtZTlYLUFjLTdGQkhONTBEOG5wZnI2RUFzQ3dJcUxQTkhfM1IwdktYVjZGbTRXdklBdC03aklOd0pOZU5DZWpkWXlB?oc=5",
    "published": "2026-12-02T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Two children and police officer killed by man in New Jersey",
    "publisher": "Yahoo",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX05xZlZSTkRJdUR6RFVOYWJrOHJDTUFLVWhudURrbVZvczVTZU9BN0o4QkFfU29TRG5UUDFNVjd5V3JBRVpwTXBjRDE3X0NWNnBhM1NIam9Pa0R6QnRlV3hYU2xuZGRfN1hPeTR5S1JUZUNXOExtUFprYXIwWXJCSWFGTVVZLUFTNVZESklmQ2JVQQ?oc=5",
    "published": "2026-12-02T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Waynesboro police investigate after man found dead near Main Street",
    "publisher": "Yahoo",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOGVsVTc5N2JVTG1QTnIzck16alpOd2FPRnpEYWtKVWJFaU5XSGZidkthU2tpZkRaX1Ntc1lTQ3hEYzhiN2o3TWxib3V0dGRNZjVDUkFwNzNlWnIyenBuMmtyRTRsRWhuMzhzOEpwdkhHVTlZVTkzczAxSzZiRXlMM1dvZkh1c3plNUtvWnF2bERlQVA4?oc=5",
    "published": "2026-12-02T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "New Jersey: Two children and police officer shot dead as gunman killed in shootout",
    "publisher": "GB News",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUdlXzZPSk5VMURJTUoyQnZLLWdVSnduNjIzSGRVdzdmSjJ3NFlxX0tLU0dpeTNjYzgxOUFCeVc2Rm01TmVZVURmVmJ5LTBuOFVIdW90bFhzdE9SX3o4cEdsVGdoY1hwb3RyN1lhUkFNTHBrMEtvbnotQ3RzYWJiSDNZc01jZXFXSk9VZlpQcmN2MmVlV0M3Z3ZtN2hYRGI1TlpuMg?oc=5",
    "published": "2026-12-02T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Barnegat police officer killed in overnight shooting: Here's what we know",
    "publisher": "Geo News",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2htdkFoUlc0akxwaTY2R3VlNDhENF9saWF5U1NDX0V2blhvaUpqUDI1YXpoU3FYMkprVEg1WGxZbmttNmNiWjQ5LThIVzBQV0c2TDRFbFA2S2RaYUowbGxGSnNTZElndGFYYzdoaHB1SHJIVXpkME8xZ2Y5VVFyTFBZb0twNDlONlVGWDFzWWswZ29lekhqX01ub3VXUnVsZDBsNE1TYw?oc=5",
    "published": "2026-12-02T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Security forces kill 16 terrorists in Balochistan operations: ISPR",
@@ -442,7 +442,7 @@
    "publisher": "ETV Bharat",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUZ0QllLQ2g0X1ZXSF9RYWVYLWZxQlZrUXlubEVPTXZhRllBVm9ZSFBzdHFMYVJ6eHJsWDE3RjdSZk9wTXhsdDJwaWhGZ0xEdWdqZGNJYTFXc3J5V0d5bnd2MzBpTjQxSnpfb2JUeklZcXJIMFlHNFRVaW5LMWN0TzU2T28tZ0NRTC1JTjNrZUs2RzlJdllLS2RwNHNyVFU0X0xhWWZ1ZE1OX1B0cHNfNTJkb2JnNWNZa2JGQ1JKY3VBMWNhNFNLNWp30gHPAUFVX3lxTE5mYjZfcnlmVTViOTc1dTFpTmpkSVA2SkszU3R6ZlBfS250RGlXOERKcXlFdUw1OTNzclZZdE94TnI3NGdvbUlhRXo5a21aaVVxbVVtdFdQTzRNLTl1WW9Lb2VVaGJaclBJc1lVbWRhdFBFSWZlQzlaTGU3aGlhcFRSS0E2dlA0Tk5ZRlVJQUZ0UWpFZmZxY1BiUmVkWUJheGFlMDRVcWV3Y3I1N0RodV9QeGZ0Tk1qczM1TFVVaXA4UVhxNkc1cjBvT3RjOFI3SQ?oc=5",
    "published": "2026-12-02T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "16 terrorists killed in security operations in Pakistan's Balochistan | World News",
@@ -456,7 +456,7 @@
    "publisher": "TRT World",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PWkVBTXFNei15OGJ2bmI3bzRFNHNZbmFGNVRRSjlCdGYxbUduQkpMZDR6S1pFN0xKaDd6bTVUSVBRU2FYT2tzY045RjN1X213bUlvY2lZajE?oc=5",
    "published": "2026-12-02T10:35:54Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   }
  ]
 }

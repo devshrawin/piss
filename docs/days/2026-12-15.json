@@ -1,10 +1,9 @@
 {
  "date": "2026-12-15",
- "counted": 3,
+ "counted": 2,
  "incident_ids": [
   "inc-20261215-311d",
-  "inc-20261215-aaf6",
-  "inc-20261215-f60a"
+  "inc-20261215-b9f7"
  ],
  "articles": [
   {
@@ -16,15 +15,15 @@
    "published": "2026-12-14T23:47:40Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Bajaur; it is the report that opened the incident.",
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Dec 2026 in Bajaur; placed by manual correction.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-aaf6",
-     "date": "2026-12-15"
+     "id": "inc-20261215-4412",
+     "date": "2026-12-14"
     }
    ],
-   "rule": "seed"
+   "rule": "manual"
   },
   {
    "id": "r-40733e0831",
@@ -35,7 +34,7 @@
    "published": "2026-12-15T03:06:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -63,11 +62,11 @@
    "published": "2026-12-15T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -82,7 +81,7 @@
    "published": "2026-12-15T08:00:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -96,7 +95,7 @@
    "published": "2026-12-15T08:00:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -110,7 +109,7 @@
    "published": "2026-12-15T08:00:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -124,11 +123,11 @@
    "published": "2026-12-15T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -143,7 +142,7 @@
    "published": "2026-12-15T08:00:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -155,17 +154,12 @@
    "url": "https://www.news18.com/world/6-pakistan-coast-guard-personnel-killed-as-blf-launches-phase-ii-of-operation-almas-in-pasni-exclusive-details-ws-lrt-10468546.html",
    "via_google": false,
    "published": "2026-12-15T08:00:00Z",
-   "kind": "incident",
+   "kind": "claim",
    "toll": 6,
-   "why": "Supports the incident on 15 Dec 2026 in Gwadar, but it reports 6 where the toll is 1; it is the report that opened the incident.",
-   "outcome": "supports",
-   "incidents": [
-    {
-     "id": "inc-20261215-f60a",
-     "date": "2026-12-15"
-    }
-   ],
-   "rule": "seed"
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
   },
   {
    "id": "r-a1216a0ee1",
@@ -176,15 +170,15 @@
    "published": "2026-12-15T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
-   "rule": "district"
+   "rule": "seed"
   },
   {
    "id": "r-a433087032",
@@ -195,30 +189,30 @@
    "published": "2026-12-15T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Bajaur; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Dec 2026 in Bajaur; placed by manual correction.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-aaf6",
-     "date": "2026-12-15"
+     "id": "inc-20261215-4412",
+     "date": "2026-12-14"
     }
    ],
-   "rule": "district"
+   "rule": "manual"
   },
   {
    "id": "r-a5929f27cd",
    "title": "10 civilians, a soldier martyred; 6 militants killed in Gwadar attack",
-   "publisher": "samaa tv",
+   "publisher": "SAMAA TV",
    "url": "https://www.samaa.tv/2087362249-10-civilians-soldier-martyred-6-militants-killed-in-gwadar-attack",
    "via_google": false,
    "published": "2026-12-15T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -233,11 +227,11 @@
    "published": "2026-12-15T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -252,11 +246,11 @@
    "published": "2026-12-15T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -269,17 +263,12 @@
    "url": "https://www.firstpost.com/world/at-least-six-pakistan-coast-guard-personnel-killed-as-blf-storms-pasni-headquarters-in-balochistan-14066933.html",
    "via_google": false,
    "published": "2026-12-15T08:00:00Z",
-   "kind": "incident",
+   "kind": "claim",
    "toll": 6,
-   "why": "Supports the incident on 15 Dec 2026 in Gwadar, but it reports 6 where the toll is 1; same district and matching dates.",
-   "outcome": "supports",
-   "incidents": [
-    {
-     "id": "inc-20261215-f60a",
-     "date": "2026-12-15"
-    }
-   ],
-   "rule": "district"
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
   },
   {
    "id": "r-c48468cbaa",
@@ -290,11 +279,11 @@
    "published": "2026-12-15T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -323,11 +312,11 @@
    "published": "2026-12-15T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
@@ -342,7 +331,7 @@
    "published": "2026-12-15T11:04:04Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -350,13 +339,13 @@
   {
    "id": "r-8ff33c1fdf",
    "title": "3 martyred in DI Khan police van attack",
-   "publisher": "Samaa TV",
+   "publisher": "SAMAA TV",
    "url": "https://www.samaa.tv/2087362227-3-martyred-in-firing-on-police-vehicle-in-di-khan",
    "via_google": false,
    "published": "2026-12-15T13:22:52Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -370,7 +359,7 @@
    "published": "2026-12-15T13:33:16Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Dera Ismail Khan; it is the report that opened the incident.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Dera Ismail Khan; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
@@ -389,7 +378,7 @@
    "published": "2026-12-15T16:10:15Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: deaths reported near security forces, but the victims are not identified.",
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -403,38 +392,25 @@
    "published": "2026-12-15T18:31:35Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Dec 2026 in Gwadar; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
-     "id": "inc-20261215-f60a",
+     "id": "inc-20261215-b9f7",
      "date": "2026-12-15"
     }
    ],
    "rule": "district"
   }
  ],
- "changes": [
-  {
-   "at": "2026-12-15T08:00:00Z",
-   "incident_id": "inc-20261215-f60a",
-   "type": "revised",
-   "text": "Toll revised from 1 to 6: Firstpost reported 6."
-  },
-  {
-   "at": "2026-12-16T07:16:35Z",
-   "incident_id": "inc-20261215-f60a",
-   "type": "revised",
-   "text": "Toll revised from 6 to 1: Daily Times reported 1."
-  }
- ],
+ "changes": [],
  "discarded": [
   {
    "title": "Thorar Martyrs Rejuvenate Army–People Bond",
    "publisher": "Pakistan Observer",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5aGJMVE9odWtLSXBZaEE4UHFCYjdhaTZZVTJfMS03WWxrU2RVckFYZnFCcjdHZlBLNF9UWVNHN1FuY1lHWXhXRERnaGlMRkE0NWRtR1JOMUVKaERzZVZrQzkyRW5VN0s0Wk5BNkltTDdhQU9Id3c?oc=5",
    "published": "2026-12-15T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Gunmen Disrupt Polio Vaccination Drive in Pakistan, Killing 2 Health Workers as Police Protest Blocks Campaign",
@@ -462,7 +438,7 @@
    "publisher": "The Times of India",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU0tMYmE5b2x0SUVsYVJCTVJsNkl0a2FveXZsSkxEVldGVEE5NFVvVFlGaXhoclQ0Y200d1FYOXRjem9ZQXlvcU0tQm5kV0kxbGVpY29KTzIxcmpza1dQZE9uS0N3MHM4cjUtc3ozeFB1RjlVOGZlQlFpZ1RadDBZazVaOXY2ZG1FZjhlV3RzRjI3bEYwa0kyWmFlSDgwcGVDNVRKU3ljMUN1S2NJcDQ3cUlxbTVzajRWX0VUWXA0MGhuaFQxaWow0gHMAUFVX3lxTE9fUFFnY25oUDlNSk5jaVRxRk5sTWdFc0hkOXFGRFlzSDhfakVIRzkxZFRhX1dSbUR5TUE5S0c3UGZMMEktMWRERXEwQlVwVGo4TjZYNU56cHJvOHhQYzJwQldRRTh2c3IyZ094VzFLV2g5azBLQWZTUmdxTmhoSU9NQlFZcUNrd1k2aVc5NGdHNnM2OGZCLXYtT25kOU5uNkQ0c1JWaXlfYzdsYTB0bmNPcGdwd25WY0tCOFBwZmpkVlBCMXdaMTFBMjQweA?oc=5",
    "published": "2026-12-15T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Pakistan police kill 2 suspects linked to killing of polio workers",

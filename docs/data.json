@@ -4,10 +4,6 @@
    "domain": "24newshd.tv",
    "icon": "icons/24-news-hd.png"
   },
-  "24NewsHD": {
-   "domain": "24newshd.tv",
-   "icon": "icons/24newshd.png"
-  },
   "3News": {
    "domain": null,
    "icon": null
@@ -128,6 +124,10 @@
    "domain": "azernews.az",
    "icon": "icons/azernews.png"
   },
+  "BOL News": {
+   "domain": "bolnews.com",
+   "icon": "icons/bol-news.png"
+  },
   "Balochistan Pulse": {
    "domain": "balochistanpulse.com",
    "icon": "icons/balochistan-pulse.png"
@@ -163,10 +163,6 @@
   "Blue Mountains Gazette": {
    "domain": "bluemountainsgazette.com.au",
    "icon": "icons/blue-mountains-gazette.png"
-  },
-  "Bol News": {
-   "domain": "bolnews.com",
-   "icon": "icons/bol-news.png"
   },
   "Borneo Bulletin": {
    "domain": "borneobulletin.com.bn",
@@ -764,6 +760,10 @@
    "domain": "revolutionradio.com",
    "icon": "icons/revolution-radio.png"
   },
+  "SAMAA TV": {
+   "domain": "samaa.tv",
+   "icon": "icons/samaa-tv.png"
+  },
   "SMH.com.au": {
    "domain": null,
    "icon": null
@@ -783,10 +783,6 @@
   "Sada Elbalad English": {
    "domain": "see.news",
    "icon": "icons/sada-elbalad-english.png"
-  },
-  "Samaa TV": {
-   "domain": "samaa.tv",
-   "icon": "icons/samaa-tv.png"
   },
   "Sharjah24": {
    "domain": "sharjah24.ae",
@@ -1128,10 +1124,6 @@
    "domain": "sabahnews.net",
    "icon": "icons/sabahnews-net.png"
   },
-  "samaa tv": {
-   "domain": "samaa.tv",
-   "icon": "icons/samaa-tv-f004d2.png"
-  },
   "seMissourian": {
    "domain": null,
    "icon": null
@@ -1202,283 +1194,231 @@
   }
  },
  "days": {
-  "first": "2026-12-01",
+  "first": "2026-11-30",
   "last": "2027-01-01"
  },
  "discard_log_since": "2026-12-01",
- "generated_at": "2027-01-01T18:45:37Z",
+ "generated_at": "2027-01-01T20:57:55Z",
  "last_sweep_at": "2027-01-01T18:45:37Z",
  "tracking_start": "2026-12-01",
  "repo": "devshrawin/piss",
  "totals": {
-  "confirmed": 69,
+  "confirmed": 71,
   "today": 0,
-  "last_7d": 39,
-  "last_30d": 60,
-  "incidents": 21,
-  "pending_deaths": 7,
-  "pending_incidents": 4,
-  "low": 67,
-  "high": 75
+  "last_7d": 40,
+  "last_30d": 64,
+  "incidents": 23,
+  "pending_deaths": 6,
+  "pending_incidents": 3,
+  "low": 68,
+  "high": 71
  },
  "by_branch": {
   "military": 37,
   "paramilitary": 6,
-  "police": 21,
+  "police": 23,
   "unspecified": 5
  },
  "by_province": {
   "Azad Jammu and Kashmir": 1,
-  "Balochistan": 38,
-  "Khyber Pakhtunkhwa": 30
+  "Balochistan": 36,
+  "Khyber Pakhtunkhwa": 34
  },
  "daily": [
   {
    "date": "2026-12-01",
-   "deaths": 8,
-   "cumulative": 8,
-   "incidents": 2
+   "deaths": 6,
+   "cumulative": 6,
+   "incidents": 1
   },
   {
    "date": "2026-12-02",
    "deaths": 1,
-   "cumulative": 9,
+   "cumulative": 7,
    "incidents": 1
   },
   {
    "date": "2026-12-03",
    "deaths": 0,
-   "cumulative": 9,
+   "cumulative": 7,
    "incidents": 0
   },
   {
    "date": "2026-12-04",
    "deaths": 0,
-   "cumulative": 9,
+   "cumulative": 7,
    "incidents": 0
   },
   {
    "date": "2026-12-05",
    "deaths": 1,
-   "cumulative": 10,
+   "cumulative": 8,
    "incidents": 1
   },
   {
    "date": "2026-12-06",
    "deaths": 4,
-   "cumulative": 14,
+   "cumulative": 12,
    "incidents": 1
   },
   {
    "date": "2026-12-07",
    "deaths": 0,
-   "cumulative": 14,
+   "cumulative": 12,
    "incidents": 0
   },
   {
    "date": "2026-12-08",
    "deaths": 0,
-   "cumulative": 14,
+   "cumulative": 12,
    "incidents": 0
   },
   {
    "date": "2026-12-09",
    "deaths": 0,
-   "cumulative": 14,
+   "cumulative": 12,
    "incidents": 0
   },
   {
    "date": "2026-12-10",
    "deaths": 1,
-   "cumulative": 15,
+   "cumulative": 13,
    "incidents": 1
   },
   {
    "date": "2026-12-11",
    "deaths": 0,
-   "cumulative": 15,
+   "cumulative": 13,
    "incidents": 0
   },
   {
    "date": "2026-12-12",
    "deaths": 9,
-   "cumulative": 24,
+   "cumulative": 22,
    "incidents": 2
   },
   {
    "date": "2026-12-13",
    "deaths": 2,
-   "cumulative": 26,
+   "cumulative": 24,
    "incidents": 1
   },
   {
    "date": "2026-12-14",
-   "deaths": 0,
-   "cumulative": 26,
-   "incidents": 0
+   "deaths": 1,
+   "cumulative": 25,
+   "incidents": 1
   },
   {
    "date": "2026-12-15",
-   "deaths": 3,
-   "cumulative": 29,
-   "incidents": 3
+   "deaths": 2,
+   "cumulative": 27,
+   "incidents": 2
   },
   {
    "date": "2026-12-16",
    "deaths": 0,
-   "cumulative": 29,
+   "cumulative": 27,
    "incidents": 0
   },
   {
    "date": "2026-12-17",
    "deaths": 0,
-   "cumulative": 29,
+   "cumulative": 27,
    "incidents": 0
   },
   {
    "date": "2026-12-18",
-   "deaths": 0,
-   "cumulative": 29,
-   "incidents": 0
+   "deaths": 3,
+   "cumulative": 30,
+   "incidents": 3
   },
   {
    "date": "2026-12-19",
    "deaths": 0,
-   "cumulative": 29,
+   "cumulative": 30,
    "incidents": 0
   },
   {
    "date": "2026-12-20",
    "deaths": 0,
-   "cumulative": 29,
+   "cumulative": 30,
    "incidents": 0
   },
   {
    "date": "2026-12-21",
    "deaths": 0,
-   "cumulative": 29,
+   "cumulative": 30,
    "incidents": 0
   },
   {
    "date": "2026-12-22",
    "deaths": 0,
-   "cumulative": 29,
+   "cumulative": 30,
    "incidents": 0
   },
   {
    "date": "2026-12-23",
    "deaths": 1,
-   "cumulative": 30,
+   "cumulative": 31,
    "incidents": 1
   },
   {
    "date": "2026-12-24",
    "deaths": 0,
-   "cumulative": 30,
+   "cumulative": 31,
    "incidents": 0
   },
   {
    "date": "2026-12-25",
    "deaths": 0,
-   "cumulative": 30,
+   "cumulative": 31,
    "incidents": 0
   },
   {
    "date": "2026-12-26",
    "deaths": 1,
-   "cumulative": 31,
+   "cumulative": 32,
    "incidents": 1
   },
   {
    "date": "2026-12-27",
    "deaths": 0,
-   "cumulative": 31,
+   "cumulative": 32,
    "incidents": 0
   },
   {
    "date": "2026-12-28",
    "deaths": 3,
-   "cumulative": 34,
+   "cumulative": 35,
    "incidents": 2
   },
   {
    "date": "2026-12-29",
    "deaths": 5,
-   "cumulative": 39,
+   "cumulative": 40,
    "incidents": 1
   },
   {
    "date": "2026-12-30",
-   "deaths": 7,
-   "cumulative": 46,
+   "deaths": 8,
+   "cumulative": 48,
    "incidents": 2
   },
   {
    "date": "2026-12-31",
    "deaths": 23,
-   "cumulative": 69,
+   "cumulative": 71,
    "incidents": 2
   },
   {
    "date": "2027-01-01",
    "deaths": 0,
-   "cumulative": 69,
+   "cumulative": 71,
    "incidents": 0
   }
  ],
  "incidents": [
-  {
-   "id": "inc-20270101-9a4d",
-   "date": "2027-01-01",
-   "date_basis": "published",
-   "district": "Kohat",
-   "province": "Khyber Pakhtunkhwa",
-   "branch": "police",
-   "toll": 1,
-   "low": 1,
-   "high": 1,
-   "status": "pending",
-   "independent_sources": 1,
-   "basis": "Awaiting a second separately worded report or a tier-1 publisher.",
-   "figures": [
-    {
-     "toll": 1,
-     "sources": 1,
-     "publishers": [
-      "Tribal News Network"
-     ]
-    }
-   ],
-   "flags": [
-    "single_source"
-   ],
-   "history": [
-    {
-     "at": "2027-01-01T08:43:29Z",
-     "from": null,
-     "to": 1,
-     "report_id": "r-10cf6dcd1f",
-     "why": "Tribal News Network reported 1"
-    }
-   ],
-   "overrides": [],
-   "reports": [
-    {
-     "id": "r-10cf6dcd1f",
-     "title": "Armed Attack on Police Checkpost in Kohat’s Bilitang, One Cop Martyred, Several Injured",
-     "publisher": "Tribal News Network",
-     "url": "https://tnnenglish.com/armed-attack-on-police-checkpost-in-kohats-bilitang-one-cop-martyred-several-injured",
-     "via_google": false,
-     "published": "2027-01-01T08:43:29Z",
-     "toll": 1,
-     "kind": "incident",
-     "funeral": false,
-     "syndicated": false,
-     "group": 0,
-     "rule": "seed"
-    }
-   ]
-  },
   {
    "id": "inc-20261231-e793",
    "date": "2026-12-31",
@@ -1491,19 +1431,19 @@
    "high": 5,
    "status": "confirmed",
    "independent_sources": 18,
-   "basis": "5 killed: highest figure carried by 18 separately worded reports.",
+   "basis": "5 deaths: the highest figure carried by 18 separately worded articles.",
    "figures": [
     {
      "toll": 5,
      "sources": 18,
      "publishers": [
-      "24NewsHD",
+      "24 News HD",
       "ARY News",
       "Aaj English TV",
       "Aik News",
       "Associated Press of Pakistan",
+      "BOL News",
       "Balochistan Pulse",
-      "Bol News",
       "Business Upturn",
       "Daily Ausaf",
       "Daily Pakistan",
@@ -1514,12 +1454,12 @@
       "Minute Mirror",
       "Pakistan Observer",
       "Pakistan Today",
+      "SAMAA TV",
       "SUCH TV",
       "The Current",
       "The Express Tribune",
       "The Nation",
       "UrduPoint",
-      "samaa tv",
       "وكالة سبأ"
      ]
     }
@@ -2309,7 +2249,7 @@
     {
      "id": "r-19cd6cb4bc",
      "title": "22 terrorists killed, five soldiers martyred in 72-hour KP operations",
-     "publisher": "Bol News",
+     "publisher": "BOL News",
      "url": "https://bolnews.com/pakistan/22-terrorists-killed-five-soldiers-martyred-in-72-hour-kp-operations",
      "via_google": false,
      "published": "2026-12-31T11:58:59Z",
@@ -2449,7 +2389,7 @@
     {
      "id": "r-e9fd086a0e",
      "title": "22 militants killed, 5 soldiers martyred in KP operations",
-     "publisher": "samaa tv",
+     "publisher": "SAMAA TV",
      "url": "https://www.samaa.tv/2087363154-22-militants-killed-5-soldiers-martyred-in-kp-operations",
      "via_google": false,
      "published": "2026-12-31T09:44:44Z",
@@ -2519,7 +2459,7 @@
     {
      "id": "r-c0f9ddd1c4",
      "title": "Security forces kill 22 militants in 72 hours across KP; five soldiers martyred",
-     "publisher": "24NewsHD",
+     "publisher": "24 News HD",
      "url": "https://www.24newshd.tv/31-Dec-2026/security-forces-kill-22-militants-72-hours-across-kp-five-soldiers-martyred",
      "via_google": false,
      "published": "2026-12-31T09:14:00Z",
@@ -2656,13 +2596,13 @@
    "high": 18,
    "status": "confirmed",
    "independent_sources": 32,
-   "basis": "18 killed: highest figure carried by 32 separately worded reports.",
+   "basis": "18 deaths: the highest figure carried by 32 separately worded articles.",
    "figures": [
     {
      "toll": 18,
      "sources": 32,
      "publishers": [
-      "24NewsHD",
+      "24 News HD",
       "ARY News",
       "Aaj English TV",
       "Al Arabiya English",
@@ -2688,6 +2628,7 @@
       "Pakistan Today",
       "Pioneer Press",
       "PressTV",
+      "SAMAA TV",
       "SSBCrack",
       "Sada Elbalad English",
       "Social News XYZ",
@@ -2708,7 +2649,6 @@
       "Washington Post",
       "Yahoo",
       "blue News",
-      "samaa tv",
       "صوت الإمارات"
      ]
     }
@@ -4016,7 +3956,7 @@
     {
      "id": "r-3811e21900",
      "title": "18 security personnel martyred; 23 militants killed in Noshki operation",
-     "publisher": "samaa tv",
+     "publisher": "SAMAA TV",
      "url": "https://www.samaa.tv/2087363182-18-security-personnel-martyred-23-militants-killed-in-noshki-operation-pakistan-news",
      "via_google": false,
      "published": "2026-12-31T15:58:06Z",
@@ -4128,7 +4068,7 @@
     {
      "id": "r-7906d046b2",
      "title": "23 terrorists killed, 18 soldiers martyred in Noshki operations: ISPR",
-     "publisher": "24NewsHD",
+     "publisher": "24 News HD",
      "url": "https://www.24newshd.tv/31-Dec-2026/23-terrorists-killed-18-soldiers-martyred-noshki-operations-ispr",
      "via_google": false,
      "published": "2026-12-31T15:08:58Z",
@@ -4218,30 +4158,32 @@
    "district": "Dera Ismail Khan",
    "province": "Khyber Pakhtunkhwa",
    "branch": "police",
-   "toll": 5,
+   "toll": 6,
    "low": 4,
    "high": 6,
    "status": "confirmed",
-   "independent_sources": 32,
-   "basis": "5 killed: highest figure carried by 20 separately worded reports; lower or uncorroborated figures are shown as the range.",
+   "independent_sources": 33,
+   "basis": "6 deaths: the later, higher figure carried by 2 separately worded articles; lower or uncorroborated figures are shown as the range.",
    "figures": [
     {
      "toll": 6,
-     "sources": 1,
+     "sources": 2,
      "publishers": [
-      "Dunya News"
+      "Dunya News",
+      "HUM News English"
      ]
     },
     {
      "toll": 5,
-     "sources": 20,
+     "sources": 21,
      "publishers": [
       "ARY News",
       "Abb Takk News",
       "Amu TV",
-      "Bol News",
+      "BOL News",
       "Business Recorder",
       "Daily Times",
+      "Dawn",
       "Dialogue Pakistan",
       "Geo News",
       "Howl.Link",
@@ -4249,21 +4191,20 @@
       "KabulNow",
       "MM News",
       "NDTV Profit",
+      "SAMAA TV",
       "The Current",
       "The Express Tribune",
       "The Week",
       "Times of Islamabad",
       "UrduPoint",
-      "sabahnews.net",
-      "samaa tv"
+      "sabahnews.net"
      ]
     },
     {
      "toll": 4,
-     "sources": 11,
+     "sources": 10,
      "publishers": [
       "Balochistan Pulse",
-      "Dawn",
       "Demócrata",
       "Gulf News",
       "Khmer Times",
@@ -4277,7 +4218,8 @@
     }
    ],
    "flags": [
-    "disputed"
+    "disputed",
+    "manual"
    ],
    "history": [
     {
@@ -4286,9 +4228,23 @@
      "to": 5,
      "report_id": "r-d5afbcbcb5",
      "why": "Business Recorder reported 5"
+    },
+    {
+     "at": "2026-12-31T05:15:00Z",
+     "from": 5,
+     "to": 6,
+     "report_id": "r-670973ce41",
+     "why": "Dunya News reported 6"
     }
    ],
-   "overrides": [],
+   "overrides": [
+    {
+     "action": "set_report",
+     "value": 6,
+     "reason": "HUM News English reports six policemen killed in Dera Ismail Khan and names six, in line with Dunya News reporting that the toll rose to six. https://www.humenglish.com/news/1001629/six-policemen-martyred-three-injured-in-separate-attacks-in-kps-dera-ismail-khan",
+     "at": "2027-01-01T20:57:36Z"
+    }
+   ],
    "reports": [
     {
      "id": "r-22a8f0be5d",
@@ -4329,7 +4285,7 @@
      "kind": "incident",
      "funeral": true,
      "syndicated": false,
-     "group": 32,
+     "group": 33,
      "rule": "district"
     },
     {
@@ -4357,7 +4313,7 @@
      "kind": "incident",
      "funeral": true,
      "syndicated": false,
-     "group": 33,
+     "group": 34,
      "rule": "district"
     },
     {
@@ -4455,7 +4411,7 @@
      "kind": "incident",
      "funeral": true,
      "syndicated": false,
-     "group": 34,
+     "group": 35,
      "rule": "district"
     },
     {
@@ -4517,7 +4473,7 @@
     {
      "id": "r-4a75c1b51f",
      "title": "Five cops killed in twin attacks on police vehicles in Dera Ismail Khan",
-     "publisher": "Bol News",
+     "publisher": "BOL News",
      "url": "https://bolnews.com/pakistan/five-cops-killed-in-twin-attacks-on-police-vehicles-in-dera-ismail-khan",
      "via_google": false,
      "published": "2026-12-30T14:30:21Z",
@@ -4539,7 +4495,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 35,
+     "group": 36,
      "rule": "district"
     },
     {
@@ -4581,7 +4537,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 36,
+     "group": 37,
      "rule": "district"
     },
     {
@@ -4629,7 +4585,7 @@
     {
      "id": "r-92fa1edb7c",
      "title": "6 terrorists killed, 5 policemen martyred in D.I. Khan attacks",
-     "publisher": "samaa tv",
+     "publisher": "SAMAA TV",
      "url": "https://www.samaa.tv/2087363106-6-terrorists-killed-5-policemen-martyred-in-d-i-khan-attacks",
      "via_google": false,
      "published": "2026-12-30T13:13:43Z",
@@ -4637,7 +4593,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 37,
+     "group": 19,
      "rule": "district"
     },
     {
@@ -4665,7 +4621,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 19,
+     "group": 20,
      "rule": "district"
     },
     {
@@ -4693,7 +4649,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 20,
+     "group": 21,
      "rule": "district"
     },
     {
@@ -4707,7 +4663,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 21,
+     "group": 22,
      "rule": "province"
     },
     {
@@ -4721,7 +4677,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 22,
+     "group": 23,
      "rule": "district"
     },
     {
@@ -4735,7 +4691,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 23,
+     "group": 24,
      "rule": "province"
     },
     {
@@ -4749,13 +4705,13 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 24,
+     "group": 25,
      "rule": "district"
     },
     {
      "id": "r-dc55fbdd07",
      "title": "6 terrorists killed, 5 police officials martyred in D.I. Khan",
-     "publisher": "samaa tv",
+     "publisher": "SAMAA TV",
      "url": "https://www.samaa.tv/2087363106-three-policemen-martyred-in-d-i-khan-firing-attack",
      "via_google": false,
      "published": "2026-12-30T12:18:22Z",
@@ -4763,7 +4719,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 25,
+     "group": 39,
      "rule": "district"
     },
     {
@@ -4805,7 +4761,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 39,
+     "group": 40,
      "rule": "district"
     },
     {
@@ -4819,7 +4775,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 27,
+     "group": 41,
      "rule": "district"
     },
     {
@@ -4833,7 +4789,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 40,
+     "group": 27,
      "rule": "district"
     },
     {
@@ -4903,7 +4859,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 41,
+     "group": 42,
      "rule": "district"
     },
     {
@@ -4921,6 +4877,20 @@
      "rule": "seed"
     },
     {
+     "id": "r-a02fd3f425",
+     "title": "Six policemen martyred, three injured in separate attacks in KP's Dera Ismail Khan",
+     "publisher": "HUM News English",
+     "url": "https://www.humenglish.com/news/1001629/six-policemen-martyred-three-injured-in-separate-attacks-in-kps-dera-ismail-khan",
+     "via_google": false,
+     "published": "2026-12-30T11:12:20Z",
+     "toll": 6,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": false,
+     "group": 32,
+     "rule": "district"
+    },
+    {
      "id": "r-d5afbcbcb5",
      "title": "Militants martyr five security personnel in KP",
      "publisher": "Business Recorder",
@@ -4931,7 +4901,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 42,
+     "group": 43,
      "rule": "province"
     }
    ]
@@ -4948,13 +4918,13 @@
    "high": 2,
    "status": "confirmed",
    "independent_sources": 2,
-   "basis": "2 killed: highest figure carried by 2 separately worded reports.",
+   "basis": "2 deaths: the highest figure carried by 2 separately worded articles.",
    "figures": [
     {
      "toll": 2,
      "sources": 2,
      "publishers": [
-      "Bol News",
+      "BOL News",
       "thekabultribune.com"
      ]
     }
@@ -4974,7 +4944,7 @@
     {
      "id": "r-336077e90a",
      "title": "2 Policemen Martyred in KP Polio Campaign Attack",
-     "publisher": "Bol News",
+     "publisher": "BOL News",
      "url": "https://bolnews.com/health/two-policemen-martyred-in-attack-on-anti-polio-campaign-in-kp",
      "via_google": false,
      "published": "2026-12-30T12:17:12Z",
@@ -5013,7 +4983,7 @@
    "high": 5,
    "status": "confirmed",
    "independent_sources": 2,
-   "basis": "5 killed: highest figure carried by 2 separately worded reports.",
+   "basis": "5 deaths: the highest figure carried by 2 separately worded articles.",
    "figures": [
     {
      "toll": 5,
@@ -5092,20 +5062,23 @@
    "low": 1,
    "high": 1,
    "status": "confirmed",
-   "independent_sources": 3,
-   "basis": "1 killed: highest figure carried by 3 separately worded reports.",
+   "independent_sources": 4,
+   "basis": "1 death: the highest figure carried by 4 separately worded articles.",
    "figures": [
     {
      "toll": 1,
-     "sources": 3,
+     "sources": 4,
      "publishers": [
       "Business Recorder",
       "Organiser",
+      "Tribal News Network",
       "UrduPoint"
      ]
     }
    ],
-   "flags": [],
+   "flags": [
+    "manual"
+   ],
    "history": [
     {
      "at": "2026-12-28T08:48:26Z",
@@ -5115,8 +5088,43 @@
      "why": "UrduPoint reported 1"
     }
    ],
-   "overrides": [],
+   "overrides": [
+    {
+     "action": "assign_report",
+     "value": "inc-20261228-447f",
+     "reason": "The same attack on the Shadi Khel checkpost in which Constable Basit was killed; Tribal News Network dates it 28 December. https://tnnenglish.com/armed-attack-on-police-checkpost-in-kohats-bilitang-one-cop-martyred-several-injured",
+     "at": "2027-01-01T20:57:54Z"
+    }
+   ],
    "reports": [
+    {
+     "id": "r-10cf6dcd1f",
+     "title": "Armed Attack on Police Checkpost in Kohat’s Bilitang, One Cop Martyred, Several Injured",
+     "publisher": "Tribal News Network",
+     "url": "https://tnnenglish.com/armed-attack-on-police-checkpost-in-kohats-bilitang-one-cop-martyred-several-injured",
+     "via_google": false,
+     "published": "2027-01-01T08:43:29Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": false,
+     "group": 0,
+     "rule": "manual"
+    },
+    {
+     "id": "r-e07f06484c",
+     "title": "Kohat DPO visits family of police official killed confronting terrorists",
+     "publisher": "UrduPoint",
+     "url": "https://www.urdupoint.com/en/pakistan/dpo-kohat-visits-family-of-martyred-police-of-2323006.html",
+     "via_google": false,
+     "published": "2026-12-30T10:32:01Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": true,
+     "syndicated": false,
+     "group": 4,
+     "rule": "district"
+    },
     {
      "id": "r-418cba9edb",
      "title": "Pakistan: Policeman killed, 4 abducted by TTP men after attack on check post in Kohat district of Khyber Pakhtunkhwa",
@@ -5128,7 +5136,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 0,
+     "group": 1,
      "rule": "district"
     },
     {
@@ -5142,7 +5150,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 1,
+     "group": 2,
      "rule": "district"
     },
     {
@@ -5156,7 +5164,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 2,
+     "group": 3,
      "rule": "district"
     },
     {
@@ -5170,7 +5178,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 3,
+     "group": 5,
      "rule": "seed"
     }
    ]
@@ -5187,7 +5195,7 @@
    "high": 2,
    "status": "confirmed",
    "independent_sources": 1,
-   "basis": "2 killed: highest figure from a tier-1 publisher.",
+   "basis": "2 deaths: the highest figure reported by a major outlet.",
    "figures": [
     {
      "toll": 2,
@@ -5239,7 +5247,7 @@
    "high": 1,
    "status": "confirmed",
    "independent_sources": 2,
-   "basis": "1 killed: highest figure carried by 2 separately worded reports.",
+   "basis": "1 death: the highest figure carried by 2 separately worded articles.",
    "figures": [
     {
      "toll": 1,
@@ -5304,7 +5312,7 @@
    "high": 1,
    "status": "confirmed",
    "independent_sources": 1,
-   "basis": "1 killed: highest figure from a tier-1 publisher.",
+   "basis": "1 death: the highest figure reported by a major outlet.",
    "figures": [
     {
      "toll": 1,
@@ -5345,8 +5353,8 @@
    ]
   },
   {
-   "id": "inc-20261218-4626",
-   "date": "2026-12-18",
+   "id": "inc-20261219-bfb0",
+   "date": "2026-12-19",
    "date_basis": "published",
    "district": null,
    "province": "Khyber Pakhtunkhwa",
@@ -5356,13 +5364,13 @@
    "high": 1,
    "status": "pending",
    "independent_sources": 1,
-   "basis": "Awaiting a second separately worded report or a tier-1 publisher.",
+   "basis": "Awaiting a second separately worded article or a report from a major outlet.",
    "figures": [
     {
      "toll": 1,
      "sources": 1,
      "publishers": [
-      "Daily Excelsior"
+      "The Week"
      ]
     }
    ],
@@ -5371,11 +5379,11 @@
    ],
    "history": [
     {
-     "at": "2026-12-18T08:00:00Z",
+     "at": "2026-12-19T08:00:00Z",
      "from": null,
      "to": 1,
-     "report_id": "r-f237499a7b",
-     "why": "Daily Excelsior reported 1"
+     "report_id": "r-9b945b9494",
+     "why": "The Week reported 1"
     }
    ],
    "overrides": [],
@@ -5395,6 +5403,104 @@
      "rule": "province"
     },
     {
+     "id": "r-9b945b9494",
+     "title": "Police officer killed 2 injured in attack in northwest Pakistan",
+     "publisher": "The Week",
+     "url": "https://www.theweek.in/wire-updates/international/2026/12/19/police-officer-killed-2-injured-in-attack-in-northwest-pakistan0.html",
+     "via_google": false,
+     "published": "2026-12-19T08:00:00Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": false,
+     "group": 0,
+     "rule": "seed"
+    }
+   ]
+  },
+  {
+   "id": "inc-20261219-f32b",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "district": "Bannu",
+   "province": "Khyber Pakhtunkhwa",
+   "branch": "police",
+   "toll": 1,
+   "low": 1,
+   "high": 1,
+   "status": "confirmed",
+   "independent_sources": 2,
+   "basis": "1 death: the highest figure carried by 2 separately worded articles.",
+   "figures": [
+    {
+     "toll": 1,
+     "sources": 2,
+     "publishers": [
+      "Daily Excelsior",
+      "The Express Tribune"
+     ]
+    }
+   ],
+   "flags": [
+    "manual"
+   ],
+   "history": [
+    {
+     "at": "2026-12-18T08:00:00Z",
+     "from": null,
+     "to": 1,
+     "report_id": "r-f237499a7b",
+     "why": "Daily Excelsior reported 1"
+    }
+   ],
+   "overrides": [
+    {
+     "action": "create",
+     "value": "1, Bannu, Khyber Pakhtunkhwa",
+     "reason": "The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Rahimullah, Bannu. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "at": "2027-01-01T20:57:37Z"
+    },
+    {
+     "action": "set_date",
+     "value": "2026-12-18",
+     "reason": "The Express Tribune, published 19 December, says the officer was killed on Friday. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "at": "2027-01-01T20:57:39Z"
+    },
+    {
+     "action": "create",
+     "value": "1, Orakzai, Khyber Pakhtunkhwa",
+     "reason": "The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Muhtaram Shah, Lower Orakzai. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "at": "2027-01-01T20:57:40Z"
+    },
+    {
+     "action": "create",
+     "value": "1, Peshawar, Khyber Pakhtunkhwa",
+     "reason": "The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is ASI Jan Khan, Peshawar. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "at": "2027-01-01T20:57:42Z"
+    },
+    {
+     "action": "assign_report",
+     "value": "inc-20261219-f32b",
+     "reason": "Daily Excelsior (PTI) names the same officer, Constable Rahimullah, killed at home in Bannu. https://www.dailyexcelsior.com/police-constable-shot-dead-inside-his-home-in-northwest-pakistan/",
+     "at": "2027-01-01T20:57:45Z"
+    }
+   ],
+   "reports": [
+    {
+     "id": "r-d623853021",
+     "title": "Three police officers killed across districts",
+     "publisher": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "via_google": false,
+     "published": "2026-12-19T08:00:00Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": false,
+     "group": 0,
+     "rule": "manual"
+    },
+    {
      "id": "r-f237499a7b",
      "title": "Police constable shot dead inside his home in northwest Pakistan",
      "publisher": "Daily Excelsior",
@@ -5405,27 +5511,169 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 0,
-     "rule": "seed"
-    },
-    {
-     "id": "r-d91171f901",
-     "title": "Kohat DPO assures continued support to family of martyred ASI",
-     "publisher": "UrduPoint",
-     "url": "https://www.urdupoint.com/en/pakistan/dpo-kohat-visits-family-of-martyred-asi-assu-2314329.html",
-     "via_google": false,
-     "published": "2026-12-17T08:00:00Z",
-     "toll": 1,
-     "kind": "incident",
-     "funeral": true,
-     "syndicated": false,
-     "group": 2,
-     "rule": "province"
+     "group": 1,
+     "rule": "manual"
     }
    ]
   },
   {
-   "id": "inc-20261215-f60a",
+   "id": "inc-20261219-c3af",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "district": "Orakzai",
+   "province": "Khyber Pakhtunkhwa",
+   "branch": "police",
+   "toll": 1,
+   "low": 1,
+   "high": 1,
+   "status": "confirmed",
+   "independent_sources": 1,
+   "basis": "1 death: the highest figure reported by a major outlet.",
+   "figures": [
+    {
+     "toll": 1,
+     "sources": 1,
+     "publishers": [
+      "The Express Tribune"
+     ]
+    }
+   ],
+   "flags": [
+    "single_source",
+    "manual"
+   ],
+   "history": [
+    {
+     "at": "2026-12-19T08:00:00Z",
+     "from": null,
+     "to": 1,
+     "report_id": "r-d623853021",
+     "why": "The Express Tribune reported 1"
+    }
+   ],
+   "overrides": [
+    {
+     "action": "create",
+     "value": "1, Bannu, Khyber Pakhtunkhwa",
+     "reason": "The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Rahimullah, Bannu. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "at": "2027-01-01T20:57:37Z"
+    },
+    {
+     "action": "create",
+     "value": "1, Orakzai, Khyber Pakhtunkhwa",
+     "reason": "The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Muhtaram Shah, Lower Orakzai. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "at": "2027-01-01T20:57:40Z"
+    },
+    {
+     "action": "set_date",
+     "value": "2026-12-18",
+     "reason": "The Express Tribune, published 19 December, says the officer was killed on Friday. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "at": "2027-01-01T20:57:41Z"
+    },
+    {
+     "action": "create",
+     "value": "1, Peshawar, Khyber Pakhtunkhwa",
+     "reason": "The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is ASI Jan Khan, Peshawar. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "at": "2027-01-01T20:57:42Z"
+    }
+   ],
+   "reports": [
+    {
+     "id": "r-d623853021",
+     "title": "Three police officers killed across districts",
+     "publisher": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "via_google": false,
+     "published": "2026-12-19T08:00:00Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": false,
+     "group": 0,
+     "rule": "manual"
+    }
+   ]
+  },
+  {
+   "id": "inc-20261219-4c9e",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "district": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "branch": "police",
+   "toll": 1,
+   "low": 1,
+   "high": 1,
+   "status": "confirmed",
+   "independent_sources": 1,
+   "basis": "1 death: the highest figure reported by a major outlet.",
+   "figures": [
+    {
+     "toll": 1,
+     "sources": 1,
+     "publishers": [
+      "The Express Tribune"
+     ]
+    }
+   ],
+   "flags": [
+    "single_source",
+    "manual"
+   ],
+   "history": [
+    {
+     "at": "2026-12-19T08:00:00Z",
+     "from": null,
+     "to": 1,
+     "report_id": "r-d623853021",
+     "why": "The Express Tribune reported 1"
+    }
+   ],
+   "overrides": [
+    {
+     "action": "create",
+     "value": "1, Bannu, Khyber Pakhtunkhwa",
+     "reason": "The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Rahimullah, Bannu. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "at": "2027-01-01T20:57:37Z"
+    },
+    {
+     "action": "create",
+     "value": "1, Orakzai, Khyber Pakhtunkhwa",
+     "reason": "The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Muhtaram Shah, Lower Orakzai. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "at": "2027-01-01T20:57:40Z"
+    },
+    {
+     "action": "create",
+     "value": "1, Peshawar, Khyber Pakhtunkhwa",
+     "reason": "The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is ASI Jan Khan, Peshawar. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "at": "2027-01-01T20:57:42Z"
+    },
+    {
+     "action": "set_date",
+     "value": "2026-12-18",
+     "reason": "The Express Tribune, published 19 December, says the officer was killed on Friday. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "at": "2027-01-01T20:57:43Z"
+    }
+   ],
+   "reports": [
+    {
+     "id": "r-d623853021",
+     "title": "Three police officers killed across districts",
+     "publisher": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+     "via_google": false,
+     "published": "2026-12-19T08:00:00Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": false,
+     "group": 0,
+     "rule": "manual"
+    }
+   ]
+  },
+  {
+   "id": "inc-20261215-b9f7",
    "date": "2026-12-15",
    "date_basis": "published",
    "district": "Gwadar",
@@ -5433,22 +5681,14 @@
    "branch": "military",
    "toll": 1,
    "low": 1,
-   "high": 6,
+   "high": 1,
    "status": "confirmed",
-   "independent_sources": 27,
-   "basis": "1 killed: highest figure carried by 25 separately worded reports; lower or uncorroborated figures are shown as the range.",
+   "independent_sources": 26,
+   "basis": "1 death: the highest figure carried by 26 separately worded articles.",
    "figures": [
     {
-     "toll": 6,
-     "sources": 2,
-     "publishers": [
-      "Firstpost",
-      "News18"
-     ]
-    },
-    {
      "toll": 1,
-     "sources": 25,
+     "sources": 26,
      "publishers": [
       "ANI News",
       "Aaj English TV",
@@ -5463,6 +5703,7 @@
       "DW",
       "Daily News Egypt",
       "Daily Times",
+      "Elko Daily Free Press",
       "Galaxy Television",
       "Geo News",
       "Gulf News",
@@ -5473,6 +5714,8 @@
       "NDTV",
       "NST Online",
       "Peoples Gazette Nigeria",
+      "Reuters",
+      "SAMAA TV",
       "TRT World",
       "The Economic Times",
       "The Express Tribune",
@@ -5480,14 +5723,11 @@
       "UrduPoint",
       "WTAQ",
       "Yahoo",
-      "bdnews24.com",
-      "samaa tv"
+      "bdnews24.com"
      ]
     }
    ],
-   "flags": [
-    "disputed"
-   ],
+   "flags": [],
    "history": [
     {
      "at": "2026-12-15T08:00:00Z",
@@ -5495,20 +5735,6 @@
      "to": 1,
      "report_id": "r-1c7219cdab",
      "why": "Yahoo reported 1"
-    },
-    {
-     "at": "2026-12-15T08:00:00Z",
-     "from": 1,
-     "to": 6,
-     "report_id": "r-b50e6cf306",
-     "why": "Firstpost reported 6"
-    },
-    {
-     "at": "2026-12-16T07:16:35Z",
-     "from": 6,
-     "to": 1,
-     "report_id": "r-986fe2838b",
-     "why": "Daily Times reported 1"
     }
    ],
    "overrides": [],
@@ -5720,7 +5946,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 27,
+     "group": 26,
      "rule": "district"
     },
     {
@@ -5748,7 +5974,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": true,
-     "group": 22,
+     "group": 23,
      "rule": "district"
     },
     {
@@ -5794,6 +6020,20 @@
      "rule": "figure_only"
     },
     {
+     "id": "r-2f453cd9b7",
+     "title": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month",
+     "publisher": "Internazionale",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/16/militants-kill-10-civilians-soldier-in-pakistan-after-barrick-mine-attack-this-month",
+     "via_google": false,
+     "published": "2026-12-16T08:00:00Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": true,
+     "group": 15,
+     "rule": "figure_only"
+    },
+    {
      "id": "r-234127b542",
      "title": "Ten civilians, soldier martyred in Pasni terrorist attack",
      "publisher": "The Express Tribune",
@@ -5804,7 +6044,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 15,
+     "group": 16,
      "rule": "district"
     },
     {
@@ -5818,8 +6058,36 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 16,
+     "group": 17,
      "rule": "province"
+    },
+    {
+     "id": "r-20aa0db823",
+     "title": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month",
+     "publisher": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/militants-kill-10-civilians-soldier-pakistan-after-barrick-mine-attack-this-2026-12-16/",
+     "via_google": false,
+     "published": "2026-12-16T08:00:00Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": true,
+     "group": 15,
+     "rule": "figure_only"
+    },
+    {
+     "id": "r-01fd0a13a0",
+     "title": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month",
+     "publisher": "Elko Daily Free Press",
+     "url": "https://elkodaily.com/news/local/business/mining/article_982e1690-4a00-4d1b-9024-08373dd43d5f.html",
+     "via_google": false,
+     "published": "2026-12-16T08:00:00Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": false,
+     "group": 15,
+     "rule": "figure_only"
     },
     {
      "id": "r-00da400285",
@@ -5832,7 +6100,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 17,
+     "group": 18,
      "rule": "province"
     },
     {
@@ -5846,7 +6114,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 18,
+     "group": 19,
      "rule": "province"
     },
     {
@@ -5874,7 +6142,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 19,
+     "group": 20,
      "rule": "district"
     },
     {
@@ -5888,7 +6156,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 20,
+     "group": 21,
      "rule": "district"
     },
     {
@@ -5902,7 +6170,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 21,
+     "group": 22,
      "rule": "province"
     },
     {
@@ -5916,7 +6184,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 22,
+     "group": 23,
      "rule": "district"
     },
     {
@@ -5929,7 +6197,7 @@
      "toll": 1,
      "kind": "incident",
      "funeral": false,
-     "syndicated": true,
+     "syndicated": false,
      "group": 6,
      "rule": "figure_only"
     },
@@ -5948,20 +6216,6 @@
      "rule": "figure_only"
     },
     {
-     "id": "r-b50e6cf306",
-     "title": "At least six Pakistan Coast Guard personnel killed as BLF storms Pasni headquarters in Balochistan",
-     "publisher": "Firstpost",
-     "url": "https://www.firstpost.com/world/at-least-six-pakistan-coast-guard-personnel-killed-as-blf-storms-pasni-headquarters-in-balochistan-14066933.html",
-     "via_google": false,
-     "published": "2026-12-15T08:00:00Z",
-     "toll": 6,
-     "kind": "incident",
-     "funeral": false,
-     "syndicated": false,
-     "group": 23,
-     "rule": "district"
-    },
-    {
      "id": "r-af29a29738",
      "title": "Soldier and 10 civilians martyred as 6 terrorists killed in Pasni clearance operation: ISPR",
      "publisher": "The Express Tribune",
@@ -5972,7 +6226,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 28,
+     "group": 27,
      "rule": "district"
     },
     {
@@ -5985,14 +6239,14 @@
      "toll": 1,
      "kind": "incident",
      "funeral": false,
-     "syndicated": false,
+     "syndicated": true,
      "group": 6,
      "rule": "figure_only"
     },
     {
      "id": "r-a5929f27cd",
      "title": "10 civilians, a soldier martyred; 6 militants killed in Gwadar attack",
-     "publisher": "samaa tv",
+     "publisher": "SAMAA TV",
      "url": "https://www.samaa.tv/2087362249-10-civilians-soldier-martyred-6-militants-killed-in-gwadar-attack",
      "via_google": false,
      "published": "2026-12-15T08:00:00Z",
@@ -6015,20 +6269,6 @@
      "funeral": false,
      "syndicated": false,
      "group": 25,
-     "rule": "district"
-    },
-    {
-     "id": "r-955e315d07",
-     "title": "6 Pakistan Coast Guard Personnel Killed As BLF Launches Phase II Of ‘Operation Almas’ In Pasni | Exclusive",
-     "publisher": "News18",
-     "url": "https://www.news18.com/world/6-pakistan-coast-guard-personnel-killed-as-blf-launches-phase-ii-of-operation-almas-in-pasni-exclusive-details-ws-lrt-10468546.html",
-     "via_google": false,
-     "published": "2026-12-15T08:00:00Z",
-     "toll": 6,
-     "kind": "incident",
-     "funeral": false,
-     "syndicated": false,
-     "group": 26,
      "rule": "seed"
     },
     {
@@ -6062,71 +6302,6 @@
    ]
   },
   {
-   "id": "inc-20261215-aaf6",
-   "date": "2026-12-15",
-   "date_basis": "published",
-   "district": "Bajaur",
-   "province": "Khyber Pakhtunkhwa",
-   "branch": "police",
-   "toll": 1,
-   "low": 1,
-   "high": 1,
-   "status": "confirmed",
-   "independent_sources": 2,
-   "basis": "1 killed: highest figure carried by 2 separately worded reports.",
-   "figures": [
-    {
-     "toll": 1,
-     "sources": 2,
-     "publishers": [
-      "Hindusthan Samachar English",
-      "The Express Tribune"
-     ]
-    }
-   ],
-   "flags": [],
-   "history": [
-    {
-     "at": "2026-12-14T23:47:40Z",
-     "from": null,
-     "to": 1,
-     "report_id": "r-f79c516607",
-     "why": "The Express Tribune reported 1"
-    }
-   ],
-   "overrides": [],
-   "reports": [
-    {
-     "id": "r-a433087032",
-     "title": "Two Polio Workers Killed in Pakistan’s Bajaur Attack; Two Suspected Militants and CTD Constable Also Die in Subsequent Operation",
-     "publisher": "Hindusthan Samachar English",
-     "url": "https://english.hindusthansamachar.in/Encyc/2026/12/15/PAK-POLIO-VAC-TEAM-ATTACK.php",
-     "via_google": false,
-     "published": "2026-12-15T08:00:00Z",
-     "toll": 1,
-     "kind": "incident",
-     "funeral": false,
-     "syndicated": false,
-     "group": 0,
-     "rule": "district"
-    },
-    {
-     "id": "r-f79c516607",
-     "title": "Two polio workers, cop martyred in Bajaur",
-     "publisher": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur",
-     "via_google": false,
-     "published": "2026-12-14T23:47:40Z",
-     "toll": 1,
-     "kind": "incident",
-     "funeral": false,
-     "syndicated": false,
-     "group": 1,
-     "rule": "seed"
-    }
-   ]
-  },
-  {
    "id": "inc-20261215-311d",
    "date": "2026-12-15",
    "date_basis": "published",
@@ -6138,7 +6313,7 @@
    "high": 1,
    "status": "confirmed",
    "independent_sources": 2,
-   "basis": "1 killed: highest figure carried by 2 separately worded reports.",
+   "basis": "1 death: the highest figure carried by 2 separately worded articles.",
    "figures": [
     {
      "toll": 1,
@@ -6192,6 +6367,154 @@
    ]
   },
   {
+   "id": "inc-20261215-4412",
+   "date": "2026-12-14",
+   "date_basis": "stated",
+   "district": "Bajaur",
+   "province": "Khyber Pakhtunkhwa",
+   "branch": "police",
+   "toll": 1,
+   "low": 1,
+   "high": 1,
+   "status": "confirmed",
+   "independent_sources": 4,
+   "basis": "1 death: the highest figure carried by 4 separately worded articles.",
+   "figures": [
+    {
+     "toll": 1,
+     "sources": 4,
+     "publishers": [
+      "ARY News",
+      "Aaj English TV",
+      "Hindusthan Samachar English",
+      "The Express Tribune"
+     ]
+    }
+   ],
+   "flags": [
+    "manual"
+   ],
+   "history": [
+    {
+     "at": "2026-12-14T08:00:00Z",
+     "from": null,
+     "to": 1,
+     "report_id": "r-39b95e257f",
+     "why": "The Express Tribune reported 1"
+    }
+   ],
+   "overrides": [
+    {
+     "action": "create",
+     "value": "1, Bajaur, Khyber Pakhtunkhwa",
+     "reason": "The Express Tribune reports CTD Constable Arif Khan killed in an operation in Khar on Monday 14 December, a separate death from the constable killed on 12 December. https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur",
+     "at": "2027-01-01T20:57:46Z"
+    },
+    {
+     "action": "set_date",
+     "value": "2026-12-14",
+     "reason": "The operation in which CTD Constable Arif Khan was killed took place on Monday 14 December. https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur",
+     "at": "2027-01-01T20:57:47Z"
+    },
+    {
+     "action": "assign_report",
+     "value": "inc-20261215-4412",
+     "reason": "About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation",
+     "at": "2027-01-01T20:57:49Z"
+    },
+    {
+     "action": "assign_report",
+     "value": "inc-20261215-4412",
+     "reason": "About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation",
+     "at": "2027-01-01T20:57:50Z"
+    },
+    {
+     "action": "assign_report",
+     "value": "inc-20261215-4412",
+     "reason": "About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation",
+     "at": "2027-01-01T20:57:51Z"
+    },
+    {
+     "action": "assign_report",
+     "value": "inc-20261215-4412",
+     "reason": "About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation",
+     "at": "2027-01-01T20:57:53Z"
+    }
+   ],
+   "reports": [
+    {
+     "id": "r-a433087032",
+     "title": "Two Polio Workers Killed in Pakistan’s Bajaur Attack; Two Suspected Militants and CTD Constable Also Die in Subsequent Operation",
+     "publisher": "Hindusthan Samachar English",
+     "url": "https://english.hindusthansamachar.in/Encyc/2026/12/15/PAK-POLIO-VAC-TEAM-ATTACK.php",
+     "via_google": false,
+     "published": "2026-12-15T08:00:00Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": false,
+     "group": 0,
+     "rule": "manual"
+    },
+    {
+     "id": "r-f79c516607",
+     "title": "Two polio workers, cop martyred in Bajaur",
+     "publisher": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur",
+     "via_google": false,
+     "published": "2026-12-14T23:47:40Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": false,
+     "group": 1,
+     "rule": "manual"
+    },
+    {
+     "id": "r-813fbbe1f4",
+     "title": "Two suspects in polio team attack killed, cop martyred in Bajaur operation",
+     "publisher": "ARY News",
+     "url": "https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation",
+     "via_google": false,
+     "published": "2026-12-14T08:00:00Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": false,
+     "group": 2,
+     "rule": "manual"
+    },
+    {
+     "id": "r-65e88350cf",
+     "title": "Three terrorists killed in Bajaur, Tank operations; CTD official martyred",
+     "publisher": "Aaj English TV",
+     "url": "https://english.aaj.tv/news/330484823/three-terrorists-killed-in-bajaur-tank-operations-ctd-official-martyred",
+     "via_google": false,
+     "published": "2026-12-14T08:00:00Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": false,
+     "group": 3,
+     "rule": "manual"
+    },
+    {
+     "id": "r-39b95e257f",
+     "title": "Three terrorists killed, cop martyred in K-P operations following killing of polio workers",
+     "publisher": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2645526/two-polio-workers-killed-in-attack-on-vaccination-team-in-k-ps-bajaur",
+     "via_google": false,
+     "published": "2026-12-14T08:00:00Z",
+     "toll": 1,
+     "kind": "incident",
+     "funeral": false,
+     "syndicated": false,
+     "group": 4,
+     "rule": "manual"
+    }
+   ]
+  },
+  {
    "id": "inc-20261213-be40",
    "date": "2026-12-13",
    "date_basis": "published",
@@ -6203,7 +6526,7 @@
    "high": 2,
    "status": "confirmed",
    "independent_sources": 9,
-   "basis": "2 killed: highest figure carried by 9 separately worded reports.",
+   "basis": "2 deaths: the highest figure carried by 9 separately worded articles.",
    "figures": [
     {
      "toll": 2,
@@ -6215,8 +6538,8 @@
       "Indiablooms",
       "Pakistan Today",
       "Rediff.com",
+      "SAMAA TV",
       "The Express Tribune",
-      "samaa tv",
       "امید رادیو"
      ]
     }
@@ -6320,7 +6643,7 @@
     {
      "id": "r-4e45504e43",
      "title": "Two policemen martyred in Shangla attack during polio campaign",
-     "publisher": "samaa tv",
+     "publisher": "SAMAA TV",
      "url": "https://www.samaa.tv/2087362101-two-policemen-martyred-in-shangla-attack-during-polio-campaign-pakistan-news",
      "via_google": false,
      "published": "2026-12-13T08:00:00Z",
@@ -6373,13 +6696,13 @@
    "high": 1,
    "status": "confirmed",
    "independent_sources": 9,
-   "basis": "1 killed: highest figure carried by 9 separately worded reports.",
+   "basis": "1 death: the highest figure carried by 9 separately worded articles.",
    "figures": [
     {
      "toll": 1,
      "sources": 9,
      "publishers": [
-      "24NewsHD",
+      "24 News HD",
       "ARY News",
       "Business Recorder",
       "Daily Times",
@@ -6404,20 +6727,6 @@
    "overrides": [],
    "reports": [
     {
-     "id": "r-813fbbe1f4",
-     "title": "Two suspects in polio team attack killed, cop martyred in Bajaur operation",
-     "publisher": "ARY News",
-     "url": "https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation",
-     "via_google": false,
-     "published": "2026-12-14T08:00:00Z",
-     "toll": 1,
-     "kind": "incident",
-     "funeral": false,
-     "syndicated": false,
-     "group": 0,
-     "rule": "district"
-    },
-    {
      "id": "r-8c3d11bd00",
      "title": "Cop martyred in attack on polio team in Bajaur",
      "publisher": "Business Recorder",
@@ -6428,7 +6737,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 1,
+     "group": 0,
      "rule": "district"
     },
     {
@@ -6442,7 +6751,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 2,
+     "group": 1,
      "rule": "district"
     },
     {
@@ -6456,7 +6765,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 3,
+     "group": 2,
      "rule": "district"
     },
     {
@@ -6470,13 +6779,13 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 4,
+     "group": 3,
      "rule": "province"
     },
     {
      "id": "r-6bf3aa8ade",
      "title": "Constable martyred, child hurt in attack on polio security team in Bajaur",
-     "publisher": "24NewsHD",
+     "publisher": "24 News HD",
      "url": "https://www.24newshd.tv/12-Dec-2026/constable-martyred-child-hurt-attack-polio-security-team-bajaur",
      "via_google": false,
      "published": "2026-12-12T09:58:16Z",
@@ -6484,7 +6793,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 5,
+     "group": 4,
      "rule": "district"
     },
     {
@@ -6498,7 +6807,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 6,
+     "group": 5,
      "rule": "district"
     },
     {
@@ -6526,7 +6835,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 7,
+     "group": 6,
      "rule": "district"
     },
     {
@@ -6540,7 +6849,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 10,
+     "group": 7,
      "rule": "district"
     },
     {
@@ -6571,7 +6880,7 @@
    "high": 8,
    "status": "confirmed",
    "independent_sources": 8,
-   "basis": "8 killed: highest figure carried by 8 separately worded reports.",
+   "basis": "8 deaths: the highest figure carried by 8 separately worded articles.",
    "figures": [
     {
      "toll": 8,
@@ -6726,7 +7035,7 @@
    "high": 4,
    "status": "pending",
    "independent_sources": 1,
-   "basis": "Awaiting a second separately worded report or a tier-1 publisher.",
+   "basis": "Awaiting a second separately worded article or a report from a major outlet.",
    "figures": [
     {
      "toll": 4,
@@ -6778,7 +7087,7 @@
    "high": 1,
    "status": "pending",
    "independent_sources": 1,
-   "basis": "Awaiting a second separately worded report or a tier-1 publisher.",
+   "basis": "Awaiting a second separately worded article or a report from a major outlet.",
    "figures": [
     {
      "toll": 1,
@@ -6830,7 +7139,7 @@
    "high": 1,
    "status": "confirmed",
    "independent_sources": 6,
-   "basis": "1 killed: highest figure carried by 6 separately worded reports.",
+   "basis": "1 death: the highest figure carried by 6 separately worded articles.",
    "figures": [
     {
      "toll": 1,
@@ -6944,7 +7253,7 @@
    ]
   },
   {
-   "id": "inc-20261207-40f1",
+   "id": "inc-20261206-2d9a",
    "date": "2026-12-06",
    "date_basis": "published",
    "district": "Kurram",
@@ -6955,7 +7264,7 @@
    "high": 4,
    "status": "confirmed",
    "independent_sources": 10,
-   "basis": "4 killed: highest figure carried by 8 separately worded reports; lower or uncorroborated figures are shown as the range.",
+   "basis": "4 deaths: the highest figure carried by 8 separately worded articles; lower or uncorroborated figures are shown as the range.",
    "figures": [
     {
      "toll": 4,
@@ -6963,7 +7272,7 @@
      "publishers": [
       "24 News HD",
       "Aik News",
-      "Bol News",
+      "BOL News",
       "Business Recorder",
       "Daily Ausaf",
       "Daily Times",
@@ -6992,11 +7301,11 @@
    ],
    "history": [
     {
-     "at": "2026-12-07T08:00:00Z",
+     "at": "2026-12-06T16:48:46Z",
      "from": null,
      "to": 3,
-     "report_id": "r-cdae7c75e5",
-     "why": "Tribal News Network reported 3"
+     "report_id": "r-8fd41fd11b",
+     "why": "OrissaPOST reported 3"
     },
     {
      "at": "2026-12-08T08:00:00Z",
@@ -7023,6 +7332,20 @@
      "rule": "province"
     },
     {
+     "id": "r-5dcc2a4d5c",
+     "title": "Azerbaijan's Defence Minister offers condolences to Pakistan over deaths of four soldiers",
+     "publisher": "AzerNews",
+     "url": "https://www.azernews.az/nation/268903.html",
+     "via_google": false,
+     "published": "2026-12-09T08:00:00Z",
+     "toll": 4,
+     "kind": "incident",
+     "funeral": true,
+     "syndicated": false,
+     "group": 10,
+     "rule": "figure_only"
+    },
+    {
      "id": "r-ae8f9ee3e0",
      "title": "Pakistan: Four soldiers killed in deadly border encounter, 11 TTP militants killed in Kurram",
      "publisher": "Organiser",
@@ -7039,7 +7362,7 @@
     {
      "id": "r-72c84689dd",
      "title": "11 militants killed, four soldiers martyred in Kurram operation",
-     "publisher": "Bol News",
+     "publisher": "BOL News",
      "url": "https://www.bolnews.com/pakistan/11-militants-killed-four-soldiers-martyred-in-kurram-operation",
      "via_google": false,
      "published": "2026-12-08T21:13:43Z",
@@ -7230,7 +7553,7 @@
      "funeral": false,
      "syndicated": false,
      "group": 8,
-     "rule": "seed"
+     "rule": "district"
     },
     {
      "id": "r-8fd41fd11b",
@@ -7244,7 +7567,7 @@
      "funeral": false,
      "syndicated": false,
      "group": 9,
-     "rule": "district"
+     "rule": "seed"
     }
    ]
   },
@@ -7260,7 +7583,7 @@
    "high": 1,
    "status": "confirmed",
    "independent_sources": 3,
-   "basis": "1 killed: highest figure carried by 3 separately worded reports.",
+   "basis": "1 death: the highest figure carried by 3 separately worded articles.",
    "figures": [
     {
      "toll": 1,
@@ -7340,7 +7663,7 @@
    "high": 1,
    "status": "confirmed",
    "independent_sources": 6,
-   "basis": "1 killed: highest figure carried by 6 separately worded reports.",
+   "basis": "1 death: the highest figure carried by 6 separately worded articles.",
    "figures": [
     {
      "toll": 1,
@@ -7454,7 +7777,7 @@
    ]
   },
   {
-   "id": "inc-20261202-e733",
+   "id": "inc-20261201-590b",
    "date": "2026-12-01",
    "date_basis": "published",
    "district": "Washuk",
@@ -7465,7 +7788,7 @@
    "high": 6,
    "status": "confirmed",
    "independent_sources": 10,
-   "basis": "6 killed: highest figure carried by 10 separately worded reports.",
+   "basis": "6 deaths: the highest figure carried by 10 separately worded articles.",
    "figures": [
     {
      "toll": 6,
@@ -7535,7 +7858,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 10,
+     "group": 2,
      "rule": "province"
     },
     {
@@ -7563,7 +7886,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 2,
+     "group": 3,
      "rule": "province"
     },
     {
@@ -7577,7 +7900,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 3,
+     "group": 4,
      "rule": "province"
     },
     {
@@ -7591,7 +7914,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 4,
+     "group": 5,
      "rule": "province"
     },
     {
@@ -7605,7 +7928,7 @@
      "kind": "incident",
      "funeral": true,
      "syndicated": false,
-     "group": 11,
+     "group": 10,
      "rule": "province"
     },
     {
@@ -7619,7 +7942,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 5,
+     "group": 6,
      "rule": "province"
     },
     {
@@ -7633,7 +7956,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 6,
+     "group": 7,
      "rule": "province"
     },
     {
@@ -7647,8 +7970,8 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 7,
-     "rule": "seed"
+     "group": 8,
+     "rule": "province"
     },
     {
      "id": "r-00b6f6e730",
@@ -7661,7 +7984,7 @@
      "kind": "incident",
      "funeral": false,
      "syndicated": false,
-     "group": 8,
+     "group": 11,
      "rule": "province"
     },
     {
@@ -7676,23 +7999,23 @@
      "funeral": false,
      "syndicated": false,
      "group": 9,
-     "rule": "province"
+     "rule": "seed"
     }
    ]
   },
   {
    "id": "inc-20261201-d3a3",
-   "date": "2026-12-01",
-   "date_basis": "published",
+   "date": "2026-11-30",
+   "date_basis": "stated",
    "district": "Musakhel",
    "province": "Balochistan",
    "branch": "police",
    "toll": 2,
    "low": 2,
    "high": 2,
-   "status": "confirmed",
+   "status": "excluded",
    "independent_sources": 2,
-   "basis": "2 killed: highest figure carried by 2 separately worded reports.",
+   "basis": "Not counted: the event is dated before tracking began, by manual correction.",
    "figures": [
     {
      "toll": 2,
@@ -7703,7 +8026,9 @@
      ]
     }
    ],
-   "flags": [],
+   "flags": [
+    "manual"
+   ],
    "history": [
     {
      "at": "2026-12-01T08:00:00Z",
@@ -7713,7 +8038,14 @@
      "why": "The Express Tribune reported 2"
     }
    ],
-   "overrides": [],
+   "overrides": [
+    {
+     "action": "set_date",
+     "value": "2026-11-30",
+     "reason": "Daily Times (dated 1 December) says the two police personnel were killed on Monday, which was 30 November, before tracking began. https://dailytimes.com.pk/1589424/two-cops-martyred-in-musakhel-terror-attack/",
+     "at": "2027-01-01T20:57:35Z"
+    }
+   ],
    "reports": [
     {
      "id": "r-d2fe5444a0",
@@ -7770,7 +8102,7 @@
    "url": "https://www.urdupoint.com/en/pakistan/police-personnel-rewarded-for-tracing-constab-2324695.html",
    "via_google": false,
    "published": "2027-01-01T10:10:17Z",
-   "why": "refers to an earlier killing"
+   "why": "Refers to an earlier killing."
   },
   {
    "type": "ambiguous",
@@ -7781,7 +8113,7 @@
    "url": "https://www.modernghana.com/videonews/dw/1/780704",
    "via_google": false,
    "published": "2027-01-01T06:50:00Z",
-   "why": "number of security personnel killed is not stated"
+   "why": "Number of security personnel killed is not stated."
   },
   {
    "type": "ambiguous",
@@ -7792,7 +8124,7 @@
    "url": "https://www.dawn.com/news/2055201/2-killed-24-injured-by-aerial-firing-during-new-years-eve-in-karachi",
    "via_google": false,
    "published": "2027-01-01T05:37:51Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "unmatched",
@@ -7803,7 +8135,7 @@
    "url": "https://www.bhaskarenglish.in/international/news/balochistan-khyber-pakhtunkhwa-military-clashes-baloch-fighters-140162552.html",
    "via_google": false,
    "published": "2027-01-01T05:15:27Z",
-   "why": "combined figure that does not add up to the listed incidents"
+   "why": "Combined figure that does not add up to the listed incidents."
   },
   {
    "type": "ambiguous",
@@ -7814,7 +8146,7 @@
    "url": "https://www.nation.com.pk/01-Jan-2027/ceremony-held-honour-police-team-tracing-accused-involved-murder-constable",
    "via_google": false,
    "published": "2026-12-31T20:25:00Z",
-   "why": "refers to an earlier killing"
+   "why": "Refers to an earlier killing."
   },
   {
    "type": "unmatched",
@@ -7825,18 +8157,7 @@
    "url": "https://today.thefinancialexpress.com.bd/world/pakistan-says-five-soldiers-22-militants-killed-in-clashes-1798732838",
    "via_google": false,
    "published": "2026-12-31T18:02:01Z",
-   "why": "no location, and the figure does not single out one incident"
-  },
-  {
-   "type": "disputed",
-   "report_id": null,
-   "incident_id": "inc-20261230-e40f",
-   "title": "Five policemen martyred in terrorist attack during DI Khan operation",
-   "publisher": "The Current",
-   "url": "https://thecurrent.pk/five-policemen-martyred-in-terrorist-attack-during-di-khan-operation/",
-   "via_google": false,
-   "published": "2026-12-31T17:49:30Z",
-   "why": "sources disagree: 4 to 6"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "unmatched",
@@ -7847,7 +8168,7 @@
    "url": "https://kabulnow.com/2026/12/pakistan-army-says-22-militants-five-soldiers-killed-in-operations-near-afghanistan-border/",
    "via_google": false,
    "published": "2026-12-31T16:03:30Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "unmatched",
@@ -7858,7 +8179,7 @@
    "url": "https://www.democrata.es/en/international/pakistan-records-at-least-five-soldiers-killed-in-operations-in-the-northwest-of-the-country/",
    "via_google": false,
    "published": "2026-12-31T15:16:41Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "unmatched",
@@ -7869,7 +8190,7 @@
    "url": "https://www.app.com.pk/national/sherry-rehman-pays-tribute-to-5-soldiers-martyred-in-north-waziristan/",
    "via_google": false,
    "published": "2026-12-31T14:29:44Z",
-   "why": "funeral coverage with no matching incident"
+   "why": "Funeral coverage with no matching incident."
   },
   {
    "type": "unmatched",
@@ -7880,7 +8201,7 @@
    "url": "https://antigua.news/2026/12/31/pakistan-raids-five-soldiers-22-militants-khyber-pakhtunkhwa",
    "via_google": false,
    "published": "2026-12-31T14:09:35Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "claim",
@@ -7891,7 +8212,7 @@
    "url": "https://www.socialnews.xyz/2026/12/31/blf-claims-killing-16-pakistani-personnel-in-seven-attacks-across-balochistan/",
    "via_google": false,
    "published": "2026-12-31T12:28:31Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "unmatched",
@@ -7902,7 +8223,7 @@
    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/pakistan-says-5-soldiers-22-militants-killed-in-clashes",
    "via_google": false,
    "published": "2026-12-31T10:08:37Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "unmatched",
@@ -7913,7 +8234,7 @@
    "url": "https://english.aawsat.com/world/5358796-pakistan-says-five-soldiers-22-militants-killed-clashes",
    "via_google": false,
    "published": "2026-12-31T09:58:32Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "unmatched",
@@ -7924,7 +8245,7 @@
    "url": "https://english.alarabiya.net/News/world/2026/12/31/pakistan-says-five-soldiers-22-militants-killed-in-clashes",
    "via_google": false,
    "published": "2026-12-31T09:29:00Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "ambiguous",
@@ -7935,7 +8256,7 @@
    "url": "https://www.urdupoint.com/en/pakistan/gangster-killed-in-exchange-of-fire-2323707.html",
    "via_google": false,
    "published": "2026-12-31T09:10:12Z",
-   "why": "number of security personnel killed is not stated"
+   "why": "Number of security personnel killed is not stated."
   },
   {
    "type": "unmatched",
@@ -7946,7 +8267,7 @@
    "url": "https://www.humenglish.com/news/1001695/33-terrorists-killed-five-soldiers-martyred-during-multiple-ibos-in-kp-balochistan",
    "via_google": false,
    "published": "2026-12-31T08:51:16Z",
-   "why": "combined figure that does not add up to the listed incidents"
+   "why": "Combined figure that does not add up to the listed incidents."
   },
   {
    "type": "ambiguous",
@@ -7957,7 +8278,7 @@
    "url": "https://www.urdupoint.com/en/pakistan/two-suspects-in-constables-killing-die-in-2323659.html",
    "via_google": false,
    "published": "2026-12-31T08:06:56Z",
-   "why": "refers to an earlier killing"
+   "why": "Refers to an earlier killing."
   },
   {
    "type": "unmatched",
@@ -7968,7 +8289,7 @@
    "url": "https://www.arabnews.pk/pakistan/pakistan-says-5-soldiers-22-militants-killed-in-counterterror-operations-across-northwest-3011562",
    "via_google": false,
    "published": "2026-12-31T07:05:16Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "ambiguous",
@@ -7979,7 +8300,7 @@
    "url": "https://dunyanews.tv/amp/english/991106.php",
    "via_google": false,
    "published": "2026-12-31T00:33:00Z",
-   "why": "refers to an earlier killing"
+   "why": "Refers to an earlier killing."
   },
   {
    "type": "ambiguous",
@@ -7990,7 +8311,7 @@
    "url": "https://dailytimes.com.pk/1604322/funeral-prayers-of-five-martyred-police-personnel-offered-in-dikhan/",
    "via_google": false,
    "published": "2026-12-30T22:53:50Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "unmatched",
@@ -8001,7 +8322,7 @@
    "url": "https://pkagoj.com/en/articles/640996",
    "via_google": false,
    "published": "2026-12-30T17:29:00Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "ambiguous",
@@ -8012,7 +8333,7 @@
    "url": "https://www.aa.com.tr/en/asia-pacific/5-killed-in-attack-on-pakistan-police-vehicle/4175914",
    "via_google": false,
    "published": "2026-12-30T13:51:38Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "ambiguous",
@@ -8023,7 +8344,7 @@
    "url": "https://aa.com.tr/en/asia-pacific/4-killed-in-attack-on-pakistan-police-vehicle/4175914",
    "via_google": false,
    "published": "2026-12-30T13:48:27Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "unmatched",
@@ -8034,29 +8355,7 @@
    "url": "https://t.co/q0OGJbAh0i",
    "via_google": false,
    "published": "2026-12-30T13:00:00Z",
-   "why": "combined figure that does not add up to the listed incidents"
-  },
-  {
-   "type": "unmatched",
-   "report_id": "r-a02fd3f425",
-   "incident_id": null,
-   "title": "Six policemen martyred, three injured in separate attacks in KP's Dera Ismail Khan",
-   "publisher": "HUM News English",
-   "url": "https://www.humenglish.com/news/1001629/six-policemen-martyred-three-injured-in-separate-attacks-in-kps-dera-ismail-khan",
-   "via_google": false,
-   "published": "2026-12-30T11:12:20Z",
-   "why": "combined figure that does not add up to the listed incidents"
-  },
-  {
-   "type": "unmatched",
-   "report_id": "r-e07f06484c",
-   "incident_id": null,
-   "title": "Kohat DPO visits family of police official killed confronting terrorists",
-   "publisher": "UrduPoint",
-   "url": "https://www.urdupoint.com/en/pakistan/dpo-kohat-visits-family-of-martyred-police-of-2323006.html",
-   "via_google": false,
-   "published": "2026-12-30T10:32:01Z",
-   "why": "funeral coverage with no matching incident"
+   "why": "Combined figure that does not add up to the listed incidents."
   },
   {
    "type": "unmatched",
@@ -8067,7 +8366,7 @@
    "url": "https://sharjah24.ae/en/Articles/2026/12/29/Ma4",
    "via_google": false,
    "published": "2026-12-29T22:46:18Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "ambiguous",
@@ -8078,7 +8377,7 @@
    "url": "https://timesofislamabad.com/30-12-2026/security-personnel-martyred-in-tank-as-heavy-weapons-attack-checkpoint/",
    "via_google": false,
    "published": "2026-12-29T20:54:17Z",
-   "why": "number of security personnel killed is not stated"
+   "why": "Number of security personnel killed is not stated."
   },
   {
    "type": "unmatched",
@@ -8089,7 +8388,7 @@
    "url": "https://omidradio.com/en/2026/12/29/four-pakistani-soldiers-killed-in-attack-on-security-post/",
    "via_google": false,
    "published": "2026-12-29T08:47:18Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "ambiguous",
@@ -8100,7 +8399,7 @@
    "url": "https://tribune.com.pk/story/2647813/police-personnel-martyred-several-injured-in-terrorist-attack-on-kohat-checkpost",
    "via_google": false,
    "published": "2026-12-28T08:57:08Z",
-   "why": "number of security personnel killed is not stated"
+   "why": "Number of security personnel killed is not stated."
   },
   {
    "type": "unmatched",
@@ -8111,7 +8410,7 @@
    "url": "https://www.arabnews.pk/pakistan/three-cops-killed-three-injured-in-separate-attacks-in-pakistans-western-provinces-3011251",
    "via_google": false,
    "published": "2026-12-28T05:07:34Z",
-   "why": "combined figure that does not add up to the listed incidents"
+   "why": "Combined figure that does not add up to the listed incidents."
   },
   {
    "type": "ambiguous",
@@ -8122,7 +8421,7 @@
    "url": "https://www.pakistantoday.com.pk/2026/12/28/kp-police-deaths-in-terror-attacks-surge-60pc-to-254-in-2026",
    "via_google": false,
    "published": "2026-12-27T19:42:05Z",
-   "why": "implausible figure"
+   "why": "The figure is unusually high and needs review."
   },
   {
    "type": "unmatched",
@@ -8133,7 +8432,7 @@
    "url": "https://www.nacionale.com/en/articles/at-least-15-killed-suicide-attack-pakistan-12-soldiers",
    "via_google": false,
    "published": "2026-12-27T10:50:10Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "claim",
@@ -8144,7 +8443,7 @@
    "url": "https://www.cityairnews.com/content/bla-claims-responsibility-for-19-attacks-across-balochistan-says-35-pakistani-personnel-killed",
    "via_google": false,
    "published": "2026-12-26T16:04:42Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8155,7 +8454,7 @@
    "url": "https://tripurachronicle.in/world-news/bla-claims-responsibility-for-19-attacks-across-balochistan-says-35-pakistani-personnel-killed/",
    "via_google": false,
    "published": "2026-12-26T12:18:06Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "unmatched",
@@ -8166,7 +8465,7 @@
    "url": "https://www.thehansindia.com/news/international/police-constable-woman-killed-in-separate-attacks-in-northwest-pakistan-1156076",
    "via_google": false,
    "published": "2026-12-26T10:49:38Z",
-   "why": "combined figure that does not add up to the listed incidents"
+   "why": "Combined figure that does not add up to the listed incidents."
   },
   {
    "type": "unmatched",
@@ -8177,7 +8476,7 @@
    "url": "https://www.theweek.in/wire-updates/international/2026/12/26/police-constable-woman-killed-in-separate-attacks-in-northwest-pakistan.html",
    "via_google": false,
    "published": "2026-12-26T10:45:09Z",
-   "why": "combined figure that does not add up to the listed incidents"
+   "why": "Combined figure that does not add up to the listed incidents."
   },
   {
    "type": "claim",
@@ -8188,7 +8487,7 @@
    "url": "https://www.bizzbuzz.news/international/bla-claims-responsibility-for-19-attacks-across-balochistan-says-35-pakistani-personnel-killed-1422368",
    "via_google": false,
    "published": "2026-12-26T09:09:26Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8199,7 +8498,7 @@
    "url": "https://www.thehansindia.com/news/international/bla-claims-responsibility-for-19-attacks-across-balochistan-says-35-pakistani-personnel-killed-1155976",
    "via_google": false,
    "published": "2026-12-26T05:38:03Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8210,7 +8509,7 @@
    "url": "https://avenuemail.in/35-pakistani-personnel-killed-in-19-coordinated-bla-attacks/",
    "via_google": false,
    "published": "2026-12-26T05:22:21Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8221,7 +8520,7 @@
    "url": "https://www.socialnews.xyz/2026/12/25/bla-claims-responsibility-for-19-attacks-across-balochistan-says-35-pakistani-personnel-killed/",
    "via_google": false,
    "published": "2026-12-26T04:24:02Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "ambiguous",
@@ -8232,7 +8531,7 @@
    "url": "https://www.newsbreak.com/the-independent-517119/5088833585155-at-least-1-4-killed-in-bombing-in-northwest-pakistan-police-say",
    "via_google": false,
    "published": "2026-12-24T20:47:21Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "ambiguous",
@@ -8243,7 +8542,7 @@
    "url": "https://sg.news.yahoo.com/least-1-4-killed-bombing-092100535.html",
    "via_google": false,
    "published": "2026-12-24T09:21:00Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "ambiguous",
@@ -8254,7 +8553,7 @@
    "url": "https://www.aol.com/articles/least-1-4-killed-bombing-092100000.html",
    "via_google": false,
    "published": "2026-12-24T09:21:00Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "unmatched",
@@ -8265,7 +8564,7 @@
    "url": "https://en.yenisafak.com/world/four-pakistani-troops-killed-in-cross-border-terrorist-attack-3571627",
    "via_google": false,
    "published": "2026-12-24T08:54:09Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "claim",
@@ -8276,7 +8575,7 @@
    "url": "https://www.pratidintime.com/world/afghanistan-retaliatory-airstrike-north-waziristan-pakistan-12943706",
    "via_google": false,
    "published": "2026-12-24T08:43:21Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "ambiguous",
@@ -8287,7 +8586,7 @@
    "url": "https://globalnews.ca/video/12206157/at-least-27-killed-in-bombing-in-northwest-pakistan-at-funeral-police-say",
    "via_google": false,
    "published": "2026-12-24T08:00:00Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "claim",
@@ -8298,7 +8597,7 @@
    "url": "https://m.economictimes.com/news/defence/afghanistan-kills-60-pakistani-intelligence-personnel-in-airstrike-a-day-after-pakistans-attack/articleshow/137003662.cms",
    "via_google": false,
    "published": "2026-12-24T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "ambiguous",
@@ -8309,29 +8608,7 @@
    "url": "https://www.daily-sun.com/index.php/pakistan/916453/at-least-13-people-killed-in-bombing-in-northwest-pakistan-police-say",
    "via_google": false,
    "published": "2026-12-24T07:38:55Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
-  },
-  {
-   "type": "unmatched",
-   "report_id": "r-d623853021",
-   "incident_id": null,
-   "title": "Three police officers killed across districts",
-   "publisher": "The Express Tribune",
-   "url": "https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
-   "via_google": false,
-   "published": "2026-12-19T08:00:00Z",
-   "why": "combined figure that does not add up to the listed incidents"
-  },
-  {
-   "type": "unmatched",
-   "report_id": "r-9b945b9494",
-   "incident_id": null,
-   "title": "Police officer killed 2 injured in attack in northwest Pakistan",
-   "publisher": "The Week",
-   "url": "https://www.theweek.in/wire-updates/international/2026/12/19/police-officer-killed-2-injured-in-attack-in-northwest-pakistan0.html",
-   "via_google": false,
-   "published": "2026-12-19T08:00:00Z",
-   "why": "single death with no district; could be a different event in this province"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "claim",
@@ -8342,18 +8619,18 @@
    "url": "https://www.socialnews.xyz/2026/12/18/over-100-pakistani-personnel-killed-in-gwadar-claims-balochistan-liberation-front/",
    "via_google": false,
    "published": "2026-12-18T11:45:42Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
-   "type": "disputed",
-   "report_id": null,
-   "incident_id": "inc-20261215-f60a",
-   "title": "10 civilians, soldier martyred in Pasni",
-   "publisher": "Business Recorder",
-   "url": "https://www.brecorder.com/news/40453997/10-civilians-soldier-martyred-in-pasni",
+   "type": "unmatched",
+   "report_id": "r-d91171f901",
+   "incident_id": null,
+   "title": "Kohat DPO assures continued support to family of martyred ASI",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/dpo-kohat-visits-family-of-martyred-asi-assu-2314329.html",
    "via_google": false,
    "published": "2026-12-17T08:00:00Z",
-   "why": "sources disagree: 1 to 6"
+   "why": "Funeral coverage with no matching incident."
   },
   {
    "type": "unmatched",
@@ -8364,7 +8641,7 @@
    "url": "https://www.nation.com.pk/16-Dec-2026/pm-pays-tribute-four-soldiers-martyred-kurram-operation",
    "via_google": false,
    "published": "2026-12-16T08:19:11Z",
-   "why": "funeral coverage with no matching incident"
+   "why": "Funeral coverage with no matching incident."
   },
   {
    "type": "claim",
@@ -8375,7 +8652,7 @@
    "url": "https://ommcomnews.com/world-news/53-pakistani-personnel-killed-in-second-phase-of-op-almas-in-balochistan-says-blf/",
    "via_google": false,
    "published": "2026-12-16T08:08:48Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8386,7 +8663,7 @@
    "url": "https://www.news18.com/world/balochistan-on-edge-blf-claims-11-pakistan-coast-guards-personnel-killed-in-coordinated-attacks-ws-l-10469440.html",
    "via_google": false,
    "published": "2026-12-16T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8397,7 +8674,7 @@
    "url": "https://www.moneycontrol.com/world/pakistan-s-balochistan-crisis-deepens-blf-claims-11-security-personnel-killed-in-attacks-on-coast-guards-navy-bases-article-14105273.html",
    "via_google": false,
    "published": "2026-12-16T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "ambiguous",
@@ -8408,7 +8685,7 @@
    "url": "https://www.dawn.com/news/2051485",
    "via_google": false,
    "published": "2026-12-16T08:00:00Z",
-   "why": "the story does not say which Dera"
+   "why": "The article says only \"Dera\", which could be several places."
   },
   {
    "type": "claim",
@@ -8419,7 +8696,7 @@
    "url": "https://www.indiatoday.in/world/story/blf-claims-46-pakistani-personnel-killed-in-second-phase-of-operation-almas-in-pasni-3062131-2026-12-16",
    "via_google": false,
    "published": "2026-12-16T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8430,7 +8707,7 @@
    "url": "https://www.ndtv.com/world-news/baloch-separatists-say-they-killed-46-pakistani-troops-days-after-reko-diq-bombing-12470505",
    "via_google": false,
    "published": "2026-12-16T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8441,7 +8718,7 @@
    "url": "https://www.opindia.com/news-updates/balochistan-blf-says-its-fighters-killed-46-pakistani-soldiers-in-pasni/",
    "via_google": false,
    "published": "2026-12-16T06:22:23Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8452,7 +8729,7 @@
    "url": "https://english.dainikjagranmpcg.com/top-stories/-pakistan-blf-claims-46-soldiers-killed-in-balochistan-attacks/article-51651",
    "via_google": false,
    "published": "2026-12-16T04:56:04Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8463,7 +8740,7 @@
    "url": "https://www.bhaskarenglish.in/international/news/balochistan-blf-attacks-naval-bases-pasni-gunfights-latest-updates-140000743.html",
    "via_google": false,
    "published": "2026-12-16T01:33:18Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "ambiguous",
@@ -8474,7 +8751,7 @@
    "url": "https://www.pakistantoday.com.pk/2026/12/16/11-killed-in-pasni-militant-attack-as-security-forces-eliminate-six-assailants",
    "via_google": false,
    "published": "2026-12-15T19:06:16Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "ambiguous",
@@ -8485,18 +8762,18 @@
    "url": "https://www.urdupoint.com/en/pakistan/three-killed-as-police-mobile-attacked-in-di-2312780.html",
    "via_google": false,
    "published": "2026-12-15T16:10:15Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "ambiguous",
    "report_id": "r-8ff33c1fdf",
    "incident_id": null,
    "title": "3 martyred in DI Khan police van attack",
-   "publisher": "Samaa TV",
+   "publisher": "SAMAA TV",
    "url": "https://www.samaa.tv/2087362227-3-martyred-in-firing-on-police-vehicle-in-di-khan",
    "via_google": false,
    "published": "2026-12-15T13:22:52Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "ambiguous",
@@ -8507,7 +8784,7 @@
    "url": "https://www.oneindia.com/international/pakistan-child-among-2-killed-in-ied-blast-outside-police-station-in-sindh-8289921.html",
    "via_google": false,
    "published": "2026-12-15T11:04:04Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "claim",
@@ -8518,7 +8795,29 @@
    "url": "https://www.moneycontrol.com/world/6-pakistan-coast-guard-personnel-killed-blf-announces-operation-almas-phase-ii-in-balochistan-article-14104679.html",
    "via_google": false,
    "published": "2026-12-15T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
+  },
+  {
+   "type": "claim",
+   "report_id": "r-b50e6cf306",
+   "incident_id": null,
+   "title": "At least six Pakistan Coast Guard personnel killed as BLF storms Pasni headquarters in Balochistan",
+   "publisher": "Firstpost",
+   "url": "https://www.firstpost.com/world/at-least-six-pakistan-coast-guard-personnel-killed-as-blf-storms-pasni-headquarters-in-balochistan-14066933.html",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "why": "Figure attributed to a militant group or foreign government."
+  },
+  {
+   "type": "claim",
+   "report_id": "r-955e315d07",
+   "incident_id": null,
+   "title": "6 Pakistan Coast Guard Personnel Killed As BLF Launches Phase II Of ‘Operation Almas’ In Pasni | Exclusive",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/6-pakistan-coast-guard-personnel-killed-as-blf-launches-phase-ii-of-operation-almas-in-pasni-exclusive-details-ws-lrt-10468546.html",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z",
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "ambiguous",
@@ -8529,7 +8828,7 @@
    "url": "https://tribune.com.pk/story/2645683/two-killed-eight-injured-in-khairpur-police-station-blast",
    "via_google": false,
    "published": "2026-12-15T08:00:00Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "ambiguous",
@@ -8540,7 +8839,7 @@
    "url": "https://www.brecorder.com/news/40453714/two-killed-three-injured-in-blast-at-khairpur-police-station",
    "via_google": false,
    "published": "2026-12-15T08:00:00Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "ambiguous",
@@ -8551,7 +8850,7 @@
    "url": "https://www.thehindu.com/news/international/two-killed-eight-injured-in-blast-outside-police-station-in-pakistans-sindh/article71817784.ece",
    "via_google": false,
    "published": "2026-12-15T08:00:00Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "ambiguous",
@@ -8562,7 +8861,7 @@
    "url": "https://www.newindianexpress.com/world/2026/Dec/15/child-among-two-killed-in-ied-blast-outside-police-station-in-pakistans-sindh",
    "via_google": false,
    "published": "2026-12-15T08:00:00Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "claim",
@@ -8573,7 +8872,7 @@
    "url": "https://www.theuttamhindu.com/world/balochistan-attack-564998",
    "via_google": false,
    "published": "2026-12-15T06:12:34Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "ambiguous",
@@ -8584,7 +8883,7 @@
    "url": "https://www.nation.com.pk/15-Dec-2026/funeral-prayers-two-martyred-police-personnel-offered-shangla",
    "via_google": false,
    "published": "2026-12-15T03:06:00Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "unmatched",
@@ -8595,18 +8894,7 @@
    "url": "https://www.manilatimes.net/2026/12/14/world/asia-oceania/gunmen-kill-nine-soldiers-in-pakistan/2489135",
    "via_google": false,
    "published": "2026-12-14T08:00:00Z",
-   "why": "no location, and the figure does not single out one incident"
-  },
-  {
-   "type": "unmatched",
-   "report_id": "r-65e88350cf",
-   "incident_id": null,
-   "title": "Three terrorists killed in Bajaur, Tank operations; CTD official martyred",
-   "publisher": "Aaj English TV",
-   "url": "https://english.aaj.tv/news/330484823/three-terrorists-killed-in-bajaur-tank-operations-ctd-official-martyred",
-   "via_google": false,
-   "published": "2026-12-14T08:00:00Z",
-   "why": "matches more than one incident in this province"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "ambiguous",
@@ -8617,18 +8905,7 @@
    "url": "https://www.urdupoint.com/en/pakistan/cpo-rawalpindi-takes-notice-of-double-murder-2311212.html",
    "via_google": false,
    "published": "2026-12-14T08:00:00Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
-  },
-  {
-   "type": "unmatched",
-   "report_id": "r-39b95e257f",
-   "incident_id": null,
-   "title": "Three terrorists killed, cop martyred in K-P operations following killing of polio workers",
-   "publisher": "The Express Tribune",
-   "url": "https://tribune.com.pk/story/2645526/two-polio-workers-killed-in-attack-on-vaccination-team-in-k-ps-bajaur",
-   "via_google": false,
-   "published": "2026-12-14T08:00:00Z",
-   "why": "matches more than one incident in this province"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "ambiguous",
@@ -8639,7 +8916,7 @@
    "url": "https://www.app.com.pk/domestic/samar-bilour-mourns-martyrdom-of-cops-in-shangla-attack/",
    "via_google": false,
    "published": "2026-12-13T17:34:31Z",
-   "why": "number of security personnel killed is not stated"
+   "why": "Number of security personnel killed is not stated."
   },
   {
    "type": "ambiguous",
@@ -8650,7 +8927,7 @@
    "url": "https://www.avapress.com/en/news/372790/attack-on-pakistani-military-convoy-in-balochistan-soldiers-were-_killed",
    "via_google": false,
    "published": "2026-12-13T08:00:00Z",
-   "why": "number of security personnel killed is not stated"
+   "why": "Number of security personnel killed is not stated."
   },
   {
    "type": "unmatched",
@@ -8661,7 +8938,7 @@
    "url": "https://www.newsbytesapp.com/news/world/pakistan-army-convoy-ambushed-in-balochistan/story",
    "via_google": false,
    "published": "2026-12-12T10:59:47Z",
-   "why": "slightly higher than an incident in this province; possibly the same one"
+   "why": "Slightly higher than an incident in this province; possibly the same one."
   },
   {
    "type": "ambiguous",
@@ -8672,7 +8949,7 @@
    "url": "https://www.zoomnews.in/en/news-detail/two-major-attacks-on-pakistani-army-in-balochistan-9-soldiers-reported-killed.html",
    "via_google": false,
    "published": "2026-12-12T08:00:00Z",
-   "why": "number of security personnel killed is not stated"
+   "why": "Number of security personnel killed is not stated."
   },
   {
    "type": "unmatched",
@@ -8683,7 +8960,7 @@
    "url": "https://www.arabnews.pk/pakistan/pakistani-cop-guarding-polio-team-killed-as-nationwide-vaccination-drive-begins-3009764",
    "via_google": false,
    "published": "2026-12-12T08:00:00Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "unmatched",
@@ -8694,7 +8971,7 @@
    "url": "https://www.yahoo.com/news/world/articles/pakistan-militants-kill-policeman-guarding-104837455.html",
    "via_google": false,
    "published": "2026-12-12T08:00:00Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "unmatched",
@@ -8705,7 +8982,7 @@
    "url": "https://www.indiablooms.com/world/pakistan-polio-drive-hit-by-violence-gunmen-kill-policeman-guarding-vaccination-team/details",
    "via_google": false,
    "published": "2026-12-12T08:00:00Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "unmatched",
@@ -8716,7 +8993,7 @@
    "url": "https://www.app.com.pk/national/muqam-visits-family-of-reko-diq-terror-attacks-martyred-soldier-in-swat-announces-govt-job-for-his-brother/",
    "via_google": false,
    "published": "2026-12-11T08:00:00Z",
-   "why": "combined figure that does not add up to the listed incidents"
+   "why": "Combined figure that does not add up to the listed incidents."
   },
   {
    "type": "unmatched",
@@ -8727,7 +9004,7 @@
    "url": "https://tribune.com.pk/story/2645033/cop-martyred-in-terror-attack-on-check-post",
    "via_google": false,
    "published": "2026-12-11T08:00:00Z",
-   "why": "no location, and the figure does not single out one incident"
+   "why": "No location, and the figure does not single out one incident."
   },
   {
    "type": "claim",
@@ -8738,7 +9015,7 @@
    "url": "https://omidradio.com/en/2026/12/10/bla-claims-20-pakistani-soldiers-killed-in-nine-days-of-attacks/",
    "via_google": false,
    "published": "2026-12-10T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8749,7 +9026,7 @@
    "url": "https://www.morungexpress.com/over-23-pakistani-personnel-killed-in-20-attacks-across-balochistan-says-bla",
    "via_google": false,
    "published": "2026-12-10T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8760,7 +9037,7 @@
    "url": "https://www.oneindia.com/international/afghanistan-claims-retaliatory-strikes-on-pakistans-balochistan-says-24-military-personnel-killed-8283665.html",
    "via_google": false,
    "published": "2026-12-09T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8771,7 +9048,7 @@
    "url": "https://www.indiatoday.in/world/story/afghanistan-says-it-launched-retaliatory-airstrikes-in-pakistan-killing-or-wounding-24-personnel-3057286-2026-12-09",
    "via_google": false,
    "published": "2026-12-09T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "ambiguous",
@@ -8782,7 +9059,7 @@
    "url": "https://www.news18.com/world/ttps-major-assault-in-khyber-pakhtoonkhwa-10-police-personnel-abducted-2-killed-exclusive-ws-klrt-10459779.html",
    "via_google": false,
    "published": "2026-12-09T08:00:00Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "claim",
@@ -8793,7 +9070,7 @@
    "url": "https://www.dnaindia.com/world/report-afghanistan-attacks-pakistan-army-isi-bases-in-balochistan-kills-24-soldiers-3225267",
    "via_google": false,
    "published": "2026-12-09T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8804,7 +9081,7 @@
    "url": "https://www.dynamitenews.com/international/afghanistan-launches-retaliatory-airstrikes-on-pakistans-balochistan-claims-24-personnel-killed-or-injured",
    "via_google": false,
    "published": "2026-12-09T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "ambiguous",
@@ -8815,18 +9092,7 @@
    "url": "https://www.dawn.com/news/2050004",
    "via_google": false,
    "published": "2026-12-09T08:00:00Z",
-   "why": "death may not be in the line of duty"
-  },
-  {
-   "type": "unmatched",
-   "report_id": "r-5dcc2a4d5c",
-   "incident_id": null,
-   "title": "Azerbaijan's Defence Minister offers condolences to Pakistan over deaths of four soldiers",
-   "publisher": "AzerNews",
-   "url": "https://www.azernews.az/nation/268903.html",
-   "via_google": false,
-   "published": "2026-12-09T08:00:00Z",
-   "why": "funeral coverage with no matching incident"
+   "why": "Death may not be in the line of duty."
   },
   {
    "type": "claim",
@@ -8837,7 +9103,7 @@
    "url": "https://www.etvbharat.com/en/international/afghanistan-launches-airstrikes-on-pakistan-says-several-intelligence-and-military-officers-killed-or-wounded-enn26120901815",
    "via_google": false,
    "published": "2026-12-09T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8848,7 +9114,7 @@
    "url": "https://en.haberler.com/retaliatory-attack-from-afghanistan-on-pakistan-24-2353405/",
    "via_google": false,
    "published": "2026-12-09T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8859,18 +9125,18 @@
    "url": "https://news.vocofm.com/en/%E4%BA%9E%E6%B4%B2%E6%96%B0%E8%81%9E/217289/",
    "via_google": false,
    "published": "2026-12-09T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "disputed",
    "report_id": null,
-   "incident_id": "inc-20261207-40f1",
+   "incident_id": "inc-20261206-2d9a",
    "title": "Four soldiers martyred, 11 terrorists killed in KP operation: ISPR",
    "publisher": "The Nation",
    "url": "https://www.nation.com.pk/09-Dec-2026/four-soldiers-martyred-11-terrorists-killed-kp-operation-ispr",
    "via_google": false,
    "published": "2026-12-09T08:00:00Z",
-   "why": "sources disagree: 3 to 4"
+   "why": "Articles give different figures: 3 to 4."
   },
   {
    "type": "ambiguous",
@@ -8881,7 +9147,7 @@
    "url": "https://www.dawn.com/news/2049746",
    "via_google": false,
    "published": "2026-12-08T08:00:00Z",
-   "why": "death may not be in the line of duty"
+   "why": "Death may not be in the line of duty."
   },
   {
    "type": "ambiguous",
@@ -8892,7 +9158,7 @@
    "url": "https://minutemirror.com.pk/policeman-killed-after-colleagues-pistol-goes-off-accidentally-in-karachi-671438/",
    "via_google": false,
    "published": "2026-12-08T08:00:00Z",
-   "why": "death may not be in the line of duty"
+   "why": "Death may not be in the line of duty."
   },
   {
    "type": "claim",
@@ -8903,7 +9169,7 @@
    "url": "https://theinsightinternational.com/pakistan-air-strikes-afghanistan-nimroz-zaranj-reko-diq-taliban-three-soldiers-december-8/",
    "via_google": false,
    "published": "2026-12-08T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "ambiguous",
@@ -8914,7 +9180,7 @@
    "url": "https://www.urdupoint.com/en/pakistan/police-officials-civilian-killed-in-firing-i-2307092.html",
    "via_google": false,
    "published": "2026-12-08T08:00:00Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "claim",
@@ -8925,7 +9191,7 @@
    "url": "https://news.abplive.com/news/world/reko-diq-attack-blf-claims-over-97-pakistani-personnel-killed-blames-army-for-foreign-deaths-1879242",
    "via_google": false,
    "published": "2026-12-07T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "ambiguous",
@@ -8936,7 +9202,7 @@
    "url": "https://balochwarna.com/2026/12/four-more-pakistani-soldiers-killed-in-reko-diq-operation-blf-issues-three-hour-ultimatum/",
    "via_google": false,
    "published": "2026-12-05T08:00:00Z",
-   "why": "number of security personnel killed is not stated"
+   "why": "Number of security personnel killed is not stated."
   },
   {
    "type": "ambiguous",
@@ -8947,7 +9213,7 @@
    "url": "https://thepakistanconnect.com/ajk-pm-vows-justice-after-fc-personnel/",
    "via_google": false,
    "published": "2026-12-02T13:56:53Z",
-   "why": "number of security personnel killed is not stated"
+   "why": "Number of security personnel killed is not stated."
   },
   {
    "type": "ambiguous",
@@ -8958,7 +9224,7 @@
    "url": "https://www.app.com.pk/national/naqvi-condemns-attack-on-anf-team-pays-tribute-to-six-martyred-personnel/",
    "via_google": false,
    "published": "2026-12-02T08:00:00Z",
-   "why": "deaths reported near security forces, but the victims are not identified"
+   "why": "Deaths reported near security forces, but the victims are not identified."
   },
   {
    "type": "claim",
@@ -8969,7 +9235,7 @@
    "url": "https://www.socialnews.xyz/2026/12/01/over-22-pakistani-personnel-killed-in-20-operations-across-balochistan-claims-bla/",
    "via_google": false,
    "published": "2026-12-01T18:57:30Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -8980,7 +9246,7 @@
    "url": "https://avenuemail.in/bla-blf-attacks-pakistani-forces-killed-balochistan/",
    "via_google": false,
    "published": "2026-12-01T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "unmatched",
@@ -8991,7 +9257,7 @@
    "url": "https://sabahnews.net/english/news/pti-sindh-leaders-offer-condolences-to-family-of-martyred-major-zubair-lodhi/",
    "via_google": false,
    "published": "2026-12-01T08:00:00Z",
-   "why": "funeral coverage with no matching incident"
+   "why": "Funeral coverage with no matching incident."
   },
   {
    "type": "claim",
@@ -9002,7 +9268,7 @@
    "url": "https://www.moneycontrol.com/world/bla-claims-22-pakistani-personnel-killed-in-20-operations-across-balochistan-in-one-week-article-14092796.html",
    "via_google": false,
    "published": "2026-12-01T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   },
   {
    "type": "claim",
@@ -9013,13 +9279,13 @@
    "url": "https://www.news18.com/world/bla-claims-over-22-pakistani-soldiers-killed-in-20-operations-across-balochistan-in-one-week-ws-l-10447576.html",
    "via_google": false,
    "published": "2026-12-01T08:00:00Z",
-   "why": "figure attributed to a militant group or foreign government"
+   "why": "Figure attributed to a militant group or foreign government."
   }
  ],
  "ignored": {
-  "recap": 10,
+  "recap": 7,
   "opinion": 3,
-  "claim": 35,
+  "claim": 37,
   "ambiguous": 41
  },
  "runs": [

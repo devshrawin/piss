@@ -14,7 +14,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 12 Dec 2026 in Bajaur; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -33,7 +33,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 8,
-   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 8 deaths, matching the incident on 12 Dec 2026 in Balochistan; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -52,7 +52,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 2,
-   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; same province and matching dates.",
+   "why": "Used for the count: reports 2 deaths, matching the incident on 13 Dec 2026 in Shangla; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -71,7 +71,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 8,
-   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
+   "why": "Used for the count: reports 8 deaths, matching the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -90,7 +90,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 2,
-   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; it is the report that opened the incident.",
+   "why": "Used for the count: reports 2 deaths, matching the incident on 13 Dec 2026 in Shangla; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
@@ -103,13 +103,13 @@
   {
    "id": "r-4e45504e43",
    "title": "Two policemen martyred in Shangla attack during polio campaign",
-   "publisher": "samaa tv",
+   "publisher": "SAMAA TV",
    "url": "https://www.samaa.tv/2087362101-two-policemen-martyred-in-shangla-attack-during-polio-campaign-pakistan-news",
    "via_google": false,
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 2,
-   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; same district and matching dates.",
+   "why": "Used for the count: reports 2 deaths, matching the incident on 13 Dec 2026 in Shangla; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -128,7 +128,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -142,7 +142,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -161,7 +161,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 2,
-   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; same district and matching dates.",
+   "why": "Used for the count: reports 2 deaths, matching the incident on 13 Dec 2026 in Shangla; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -180,7 +180,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 2,
-   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 2 deaths, matching the incident on 13 Dec 2026 in Shangla; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -199,7 +199,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 2,
-   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; same district and matching dates.",
+   "why": "Used for the count: reports 2 deaths, matching the incident on 13 Dec 2026 in Shangla; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -218,7 +218,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -237,7 +237,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 12 Dec 2026 in Bajaur; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -256,7 +256,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 2,
-   "why": "Counted: its figure of 2 is the toll of the incident on 13 Dec 2026 in Shangla; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 2 deaths, matching the incident on 13 Dec 2026 in Shangla; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -275,7 +275,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 8,
-   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
+   "why": "Used for the count: reports 8 deaths, matching the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -294,7 +294,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 8,
-   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
+   "why": "Used for the count: reports 8 deaths, matching the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -313,7 +313,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 8,
-   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
+   "why": "Used for the count: reports 8 deaths, matching the incident on 12 Dec 2026 in Balochistan; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -332,7 +332,7 @@
    "published": "2026-12-13T08:00:00Z",
    "kind": "incident",
    "toll": 8,
-   "why": "Counted: its figure of 8 is the toll of the incident on 12 Dec 2026 in Balochistan; no location is given, but the figure and date point to this incident only.",
+   "why": "Used for the count: reports 8 deaths, matching the incident on 12 Dec 2026 in Balochistan; no location is given, but the figure and date point to this incident only.",
    "outcome": "counted",
    "incidents": [
     {
@@ -351,7 +351,7 @@
    "published": "2026-12-13T17:34:31Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -364,7 +364,7 @@
    "publisher": "The Hawk",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTGs3Q3IwS1VoajNjU3VLc3ptWXZrTFYwWnV1b0s5UUVjY2VuV01KUFBHU2dwUVNiOHByV3JBQXpNZlJLNjlSaWdic043eW9lWUItc0FuNVBJMTFsX0ZRREpKZDlRTEpSY0hUN3o5aHZMT3NwR2hWQ0xqZ2o1cHQxSEdwRUFTbHU2SHROeHgxcGoxS1ZSSjZhbDJhd2t5VU83T0ZnMDdpcDFEUHA4cHhKaGh6LTQtdzA?oc=5",
    "published": "2026-12-13T06:31:32Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "2 Karachi cops arrested, 3 questioned over junk dealer's killing, allegedly for refusing to pay extortion",
@@ -378,7 +378,7 @@
    "publisher": "Sharjah24",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZ25CX0lzQWZlXzMzczNmMGZaSUFBeWZXbjRsTXJOT3dCR0VKZGZYVGxJZ0VKV2xzc3hNdEFDd1ZjNUk1a0lvTTRMMUFjMkhnOW5qQldkMEYxRkE?oc=5",
    "published": "2026-12-13T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Security forces kill 17 terrorists, including five key commanders, in Tank and Waziristan",
@@ -392,21 +392,21 @@
    "publisher": "Envanter Medya",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmMl9wdDRoc2U0TndWUkp1S3AwV01hLS1mNThaZ0kzZ0h1cFl2cFB4cmlfdEEtZDZmakZmazNfYTRHeDdSR081WWhNRHNsa2Z2bXJMa3FXWXZOR3psTThRYTI3VXdQQ0Zjd3VlY2xfNUR6YjZyNFJwV1dfd00?oc=5",
    "published": "2026-12-13T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Nigerian troops free 98 kidnapped people in north-west, kill commander Abba Salma",
    "publisher": "3News",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUnVFcDZ2a2UwVmdiVFAwZnp2Ym9LZ2J4bjRNdUpUOE9GWWZlYzU3OHctVVE5MGRHejI2allDOUlUN3dCUFZZb2YwTFJwUEVOTFNMNThRMDUwSFI4Mk1hZXh6UHlSb09vaDRQMndFcUxzdE1nc1NKQ3ExQ2ZqbVdSSA?oc=5",
    "published": "2026-12-13T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Six soldiers killed in drone attack in Colombia amid wave of violence",
    "publisher": "Yahoo",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY2xsVWtmQVZ3WTVEMUVqeG1JZnB3UXVkdjE3dnE1SnFJdlRYMWtzNjBGSGZ2UGkxY2xEMUFzRV9BZFVJc1kxY2oxenRjeFozNTNkTkJiWW9KbUlhdHNNNWRvd3FYeFI3T1VKZ3pGa0NFTHF5dXBFcldLQzlnY05IbXFJUWg5TF9LdXB4U3kycEU4Ukk?oc=5",
    "published": "2026-12-13T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Security forces eliminate six terrorists in KP, key commander among dead",
@@ -420,7 +420,7 @@
    "publisher": "The Times of India",
    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNLXpzRF9pWDR3Q0RVaDB4cGdfWkxrWGRIYjUwZHJ4X1RSZDQ1bnFuT3RZUXotU1g0THZFdFpsVDRxSnE5WW5rOUhFT1FPRW0zRzVMTjY1OU54RkhEcEdiYzl2Q0Q0ZUlGNU5rZ0hLeF9GbER5bXR5STJiS2lMdlJQWlMyZS1JalpDYTk0Wl9tbkZKVTRDVjdMNXotOVJWX2o5MXhRcThTcGJyVF9tV1c3My0xQUpVSFM4dDdIRUhNUUpwUHlyMjFVVzJSZnRhWXotNnprV3RGdENPclhxb2k4QWVOZ1NxaEFtQlpyY2cyRGt6cnlrZzk1RmdyeEN5SWhTcVVvNlNtNzNaOUV0Y1NMVU9xVG10ZUxIaEw40gGgAkFVX3lxTFBhczlQYWRqS1QzSTIwZ2Z2T19kRlhTQTlDdzU1am8zS1RpVGxQdnd3T00tWF9XcEdfZHpDdmJkNjR5TGN2VlhBdlAyRTltaUJnY3NKcGtFREpSUEhZanBUNlFqSm94NHlybldtRUhnZ0ZHV1pBc3hscjlNay1VU3JFSE9Rc2U5b09CTWlJaERnSmxZX2NaYUc3QnhxQmJGNGV4STVWWWpVRzJUbTFzZUROell4TW16WUI2LU5NMW8waW5vUFlTaEw3d2ViamNYQWhPVkVsTzVOUElnSGJRR2s3WjFoakxYaEljdWFzUlZpaFVFNHVUWFI0NGRwVUd3ZTlId2UyNy1YUmtuQW1TTGtIMmlJaVpFVUVDUS1IUENycg?oc=5",
    "published": "2026-12-13T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Boy Killed in Lahore Shooting While Friends Record TikTok Video, Police Say",
@@ -431,10 +431,10 @@
   },
   {
    "title": "Six soldiers killed in attack with explosive-laden drones in Colombia: army",
-   "publisher": "24NewsHD",
+   "publisher": "24 News HD",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXpUTmdoVXN3ejg5Y1NMSWEzZFcxbFdKUE1GaTdFbFpNWjdub3RlZWl6OVo0LVZ3QS04WEpPbDMyNy1fbGI2c0tmNHg0TDNwSlVMcXdiekgweXFBWVNEYzhsSE8tWnJoLXE0V3FjWFUxVGhhRjBqV1ZLVnloVlJkYWRYOXY0TDctMHdnWS1PRHNUUHhyWEg1OWZYbkQ4RnVX?oc=5",
    "published": "2026-12-13T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Karachi scrap dealer shot dead as police face extortion allegations",
@@ -448,14 +448,14 @@
    "publisher": "Pakistan Today",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORGcxWG0tbGxKSExFSENfdnRCT3BSa3QzaUZGclVzRmdlZklWRDlnWVF4RldPWFlIR0JvZ2xVX09TX1NPMjNDblNxYWFLRXdIN3dLVGFGZlpKWTUwVFdhUF9BU3cxOEJqSVlqOXEwVThrZmo0QVNNSURRb254T1ZyajlrUHZVZk1vSGl4bFdVdVZEZ0lBN18yNmRNQjlNVnZ1bVRsSWF3?oc=5",
    "published": "2026-12-13T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Two policemen arrested over scrap dealer’s killing in Karach",
    "publisher": "Pakistan Today",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSlhJcldrQ1NNMFZib2FQVTV5UjQ2MDMxOGlTaHRJRXdRSHZWS1ZpRGk3UkxuLWM4VlJSOHBJOVpnTTFVX3V0aFBDcTVlM3JObEZWTWFrR0JDU3JCNHl4WDF5blpZenRhOEd2anNJYloyZFJzLUVPY3phRG9tc1Zra0xqTHBidzhSd1prMzg0X3liTngtblVtRnhXQ1ZraWVhaGRfN2FFNA?oc=5",
    "published": "2026-12-13T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Militants force passengers off bus, kill nine in Pakistan's Balochistan",
@@ -476,7 +476,7 @@
    "publisher": "Tribal News Network",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaXlObEg5bFhDYklIWEFJaXVkdkwydVpWdkJ5VU0tOGZOMlB5SWptMnFVTnlFd2dsTWlYUk9jbEs3Y25xNDlScHZMbllXMHozSWpOZXdtVmdHMG5jRlZvQ3BEcDVWUHFxa0RtR2tldWRzX2dFVk1oZTU3b1F5SlpVVFE3TUYwczI1MkxnYmZYc2JnRjRaTGRCVTRsbVU0YU9WcDVj?oc=5",
    "published": "2026-12-13T13:26:32Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   }
  ]
 }

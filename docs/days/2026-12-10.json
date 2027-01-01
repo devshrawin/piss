@@ -14,7 +14,7 @@
    "published": "2026-12-10T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 10 Dec 2026 in Lakki Marwat; it is the report that opened the incident.",
+   "why": "Used for the count: reports 1 death, matching the incident on 10 Dec 2026 in Lakki Marwat; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
@@ -47,7 +47,7 @@
    "published": "2026-12-10T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 10 Dec 2026 in Lakki Marwat; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 10 Dec 2026 in Lakki Marwat; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -66,7 +66,7 @@
    "published": "2026-12-10T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 10 Dec 2026 in Lakki Marwat; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 10 Dec 2026 in Lakki Marwat; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -85,7 +85,7 @@
    "published": "2026-12-10T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 10 Dec 2026 in Lakki Marwat; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 10 Dec 2026 in Lakki Marwat; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -104,7 +104,7 @@
    "published": "2026-12-10T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 10 Dec 2026 in Lakki Marwat; same province and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 10 Dec 2026 in Lakki Marwat; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -137,7 +137,7 @@
    "published": "2026-12-10T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 10 Dec 2026 in Lakki Marwat; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 10 Dec 2026 in Lakki Marwat; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -176,14 +176,14 @@
    "publisher": "وكالة سبأ",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWd3NnYTkxRWFXeFFBMmJMeEIxc1VOUERLcmVkajZxS1VPdFZIYlNXaWFiQVpPQ194TnV0UkxQRUdXdzRiYy1RdU9OUnFMM2s?oc=5",
    "published": "2026-12-10T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Cop’s Killing: SIA Searches 14 Locations In South Kashmir",
    "publisher": "Kashmir Observer",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3Rzb0xuMDhyaGxma1oxTWZUVGhySWxtU0l2YnBTaEswakoyODBZZF9wQkRJZ3pOSzZITXZLaEt1M1lvbzJYZEloclN6NnRaaml1NUNMNkpNV3hKMW9Ya3p2S0VvOVFxTHI5TGxTQVhZQl9ZaUdkWk9UMXIyLUxqWVRnUll6QzV4MXpmcUdHOTBoQU1VUUFXUDNB?oc=5",
    "published": "2026-12-10T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "‘Loved his country’: Heartbreaking tribute from daughter of Australian soldier killed at Pakistan mine",

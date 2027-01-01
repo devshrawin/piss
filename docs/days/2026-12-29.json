@@ -14,7 +14,7 @@
    "published": "2026-12-29T00:12:12Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 28 Dec 2026 in Kohat; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 28 Dec 2026 in Kohat; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -33,7 +33,7 @@
    "published": "2026-12-29T04:06:41Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 28 Dec 2026 in Kohat; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 28 Dec 2026 in Kohat; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -66,7 +66,7 @@
    "published": "2026-12-29T08:47:18Z",
    "kind": "incident",
    "toll": 4,
-   "why": "Held for review, not counted: no location, and the figure does not single out one incident.",
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -80,7 +80,7 @@
    "published": "2026-12-29T13:41:51Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 29 Dec 2026 in Khyber Pakhtunkhwa; it is the report that opened the incident.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 29 Dec 2026 in Khyber Pakhtunkhwa; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
@@ -99,7 +99,7 @@
    "published": "2026-12-29T14:52:48Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 29 Dec 2026 in Khyber Pakhtunkhwa; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 29 Dec 2026 in Khyber Pakhtunkhwa; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -118,7 +118,7 @@
    "published": "2026-12-29T17:05:45Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Counted: its figure of 5 is the toll of the incident on 29 Dec 2026 in Khyber Pakhtunkhwa; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 29 Dec 2026 in Khyber Pakhtunkhwa; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -136,77 +136,77 @@
    "publisher": "The Kashmir Horizon",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0F4WjFZTXZCRUFaTS1zRk5iUS1oT3pnSnQzUDg4elhlcXdBcXdaWFNqRXQxajNpem5COUdHNWNqZ2RHWFEtYWstSmFIdnc2a09TYjlnOXg4Rmt0RGdPekRvWGoyLTVFaUpTVDBTLTF4bnFwdVI2OVJtRUpXMW5rUkFuZlRVb3Jhb29QOWZ2M3F0Rlp5UG5meS1QQ3J2M2hvejV4c2pUc0NmeFk?oc=5",
    "published": "2026-12-28T19:54:11Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
    "publisher": "New Age BD",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUkE0RGxTRUtiZ3RPWktKWFlUeVZqNjVNVjA2LVBOay1WWkY4UjhuRjROWDV5d2NxX2Q0MDFla2k0VGplSlo3UTJDd2JJZThtMkdkVzlZVUw4QjFCZ0puWEgwWmNzaE1RTkZub054TzRwb2ZQcEE3WFJKdXRGYnp4QllwS2E1NUNXMWJxU2lPWC1RbW9UTVliU0JMS1NTRFZjM1R0NmpDMmptdWFf?oc=5",
    "published": "2026-12-29T04:57:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Four soldiers killed as avalanche hits army post in Jammu’s Kupwara - INDIA - GENERAL",
    "publisher": "Kerala Kaumudi",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnIxNXk4VTZsUk96ek1RbWYyVzZGY0pPb3BuQm9tdzFmYlpGYy1iaDlrTS1XanZndGFhMUZ3dmkwYzYzQmZ6TVlkLVRjeUkwWlp1Vm5LRFU4NlhGdzhWYVhzV0RsRV84SEc0MUVmT1F0a1dEdzhWbnl0MnRoTmppQ2VTblh1Q2lhN3ctNXNnb0w2RGJXdEpVWFRxdFh4NGJGMl92eWd3NmI5NWxoRkxSNF9NV0g4WFg1bkdZdW1Sajhfb3hVY1V0YlNB?oc=5",
    "published": "2026-12-29T06:17:51Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Avalanches Kill Four Indian Soldiers In IIOJK; 800 People Stranded In Sonamarg",
    "publisher": "WE News English",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOFp1emtOYmFRQ2hxTksxN0RURE5XWHJEQlhCNTRWcmNiaVN5ellZcUFOa24zU0gxSFZQcVd5Y0tsdWRGVGxaZXVKU1dVU1dEWWotN3FLTTRMTUhzZzFWdUppeDZ2Rk0tbHczcDZzSUV5SU05RW15NzJuX0JSNHg2RGcyc093eUYySnVWWGs5SVVfcmVJNkEzZmUzVVlBakZNb1hqYmpxZw?oc=5",
    "published": "2026-12-29T06:35:15Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Four Indian soldiers killed in Kashmir avalanche, around 800 people stranded in Sonamarg",
    "publisher": "Dunya News",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiTHVRZ1ZhcXAtU1Vabi1ZZnJZc0VBWEVjVUVVakF4WHpVX0NJNjc3SG5pUW9VN0JOaE9oMlVLZ2lra0pWZy1Ia1NSck9BNnlx0gFWQVVfeXFMTS0wRldwY2stZ0ZPX1BfMXU5LURNX3IyMmxkNGNvTVJxYXpEOFJUc05ZejM3VEhjenlWRk1KaW4zLWFiTjNmM01ReWxMY2lfNlp2TTIyakE?oc=5",
    "published": "2026-12-29T06:40:44Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "US and Iraq attack Islamic State, 7 American troops injured. 15 killed - World Today News",
    "publisher": "Bota Sot",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOXpYRDBwNmU2YkpGTGlzM1BYZjhTQlhZdUJzM0duNHZXeFh6aGJUbG9PbTlUbUgwdGZhOS1XdWJGbHJOeTVwZ0Y5RndUVGVVRFhfcUUzSWFUUjF0MUIyc09xQTItcjhDMHBwRHBpQ015aWNpUFB6UjljcmRqeVdsNmhkWFVVdWRGTVgtZGh1TlVpS3M5SjJHcnZoaHhSZ29ZOHpoX0hNRzFPTHg1R1ZXdWxHUUpWX1A4czJjTVFtMXhhdWM?oc=5",
    "published": "2026-12-29T08:04:05Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Four Indian Army Soldiers Reportedly Killed in Massive IIOJK Avalanche",
    "publisher": "Times of Islamabad",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHo3eW42MEhpMG9HY0Y5WXRtdTRPUGl3R19Fd2RlN3hzS09WdVdpNktlbzM5X1gzdEh3R0xDM3FGOVFKQTFzbnM0V1h2UHRzU21JYW9XZWFaNkVzWWgwSHZXOU11QTZCQzh2bktfT2tqUGVsaGs2UkZ2V0Y3RXIyOXZuZi03MmhUT3BBVURpanR1RjdUejZWSUxfdGlkaFBhekNEZWZhSkdTQ1lNcEkwbw?oc=5",
    "published": "2026-12-29T08:04:23Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Kabul Training Camp Attack: Three Taliban Personnel Killed",
    "publisher": "Times of Islamabad",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMnVjakZlYXJJNlhKUmJFRmVrdGxNdzdObWdReU1VenJKdFk5aE5ES2Y3U1hhNUprUDk2NzZQMlNZSFdSbXZZSWt6dHl6SFpMZEN2c1hNUFlrUmVRT1NOREZKZm1BZm1HUUYtcnVVMi02RERrSm56bnZkUVpoeW9fcUxZaVpWTkNkZjRHQlpodlpzeXptVi1zVG5LaXdjTGs?oc=5",
    "published": "2026-12-29T08:57:18Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Cameroon says 12 soldiers killed in ambush by Islamist militants in Lake Chad region",
    "publisher": "iNFOnews.ca",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX01ldXRVclVsTUFLMld1RW10MncxUnBTdjFySUJUYVk0dlZ3NEktMEVjejBmaHJILVJQVXZrVVR0YnRiYmhScnRaekE1Q0NVZjFnYzZYZkdPRWJ6U3B6NjRVdjQ0M0ZIdVh2OE1ta2lXem1FeGlwc2ZBRHkxZFlLS1FESllYOXJmMjhPMkFISWZNR1VrYTBkTklwMmNZeFRMS2JtM3NXM1BsY3JkZ00wMHhHWW1rUGtHb1E?oc=5",
    "published": "2026-12-29T15:16:12Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Woman Fatally Shot by Oregon Cop Asked If He Had a Gun Before Shooting",
    "publisher": "Yahoo",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSWJLTWNoY2dPbW5NOXFLSVlXYk9SdFNCT1lpam1Hd1YtUnVzLWNPQlphTkRnMnZLSUZHRVZEQnB4Wjk2OElEdVZMZ3VtaHhlUnFHOURERUEwX2xYZVVfUEUydGJ1ak9sUjlpcHJYWUlSeHlqVU1DNWlJVFlUZ25Ob0JQZGpMTzZlcUJV?oc=5",
    "published": "2026-12-29T15:58:10Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Yemeni army says at least 260 Houthi fighters killed in Taiz",
    "publisher": "Pakistan Today",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjM5OVd2U25qSmY5X0d1bXNYelNKdGNpcjczRHJ3VUN6Z3RKcUp5RmYyYjE1M3BYOXUxeUVSUGpncTFiY0pkSVlvUnBUWUFlUXZsbm1SVlhmY1ppVnRaemVqbHpjcGJ3bjg3Zi1TcHo4c3FMRUp0bGJ5aVNHeF8tckhMMF9acmtrUlVrRi15ZDhGd3NxNndoVGhKWWdvWmhRSWFsUjRJbw?oc=5",
    "published": "2026-12-29T18:39:01Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   }
  ]
 }

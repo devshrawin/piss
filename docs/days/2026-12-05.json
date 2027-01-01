@@ -14,7 +14,7 @@
    "published": "2026-12-05T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 5 Dec 2026 in Chagai; it is the report that opened the incident.",
+   "why": "Used for the count: reports 1 death, matching the incident on 5 Dec 2026 in Chagai; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
@@ -33,7 +33,7 @@
    "published": "2026-12-05T08:00:00Z",
    "kind": "ambiguous",
    "toll": null,
-   "why": "Held for review, not counted: number of security personnel killed is not stated.",
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -47,7 +47,7 @@
    "published": "2026-12-05T08:00:00Z",
    "kind": "incident",
    "toll": 1,
-   "why": "Counted: its figure of 1 is the toll of the incident on 5 Dec 2026 in Chagai; same district and matching dates.",
+   "why": "Used for the count: reports 1 death, matching the incident on 5 Dec 2026 in Chagai; same district and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -65,7 +65,7 @@
    "publisher": "The Spec",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaE1GOTBkVTRrT3d2UnlLb3pDYVpERS1lZUJlYmJZajNBdmFhTnZXMnBnSWJoQ3M3RmdHRThWRVVaejR6WUF6bWdycHpmZ1ZOREZCU2laUHNqOE1JUjlXYTcxSUZfM3ltYnFUZ0xEeXN5NWZPU3d3NnRpc1ROYk5KSG1yNU1MLUNsWDZoLWEwRFpJRHpCTExOeVRpOXNTa2FnOEVrLXFlWlFJTTVlY2Flbmp1dUQ5SVlBbDZaLThVRTlTNml1SS1SRzJicEpQclVnamxmSGNXdDA1UEJqMmEtMEpweWY2cDFldWdhaGJ2c2huWFE?oc=5",
    "published": "2026-12-05T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Seven BLA-Linked terrorists killed in security operation in Nokundi, Balochistan",
@@ -79,21 +79,21 @@
    "publisher": "Hindustan Times",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQmVTazUxSms0RGNESDJjWXNqdHlyVFc3cmppSmkyN212UlVQR0E5M2puX2tlX19iNXljQXFMMmhfNmdJWmdBQVI3WTdxVjZmaVdidnhtdFI5OGo4LVdKSGQ4Y1hYOVJYQTM3N25zZ0ZqTFRnMVFwdFRlVFdPTlQ2Mml1aDF3VDJFa0h3YTdweDIxVFNTbzRROTM2aGhxUDdxX0o0MmkzSGxyX2R2bmYydlpOX2l5UHhJSXZJWWpUWVRWczBIT2c3MjZYLU9XdDR6c1BudnVOX2JnaWYtc1JGNFBfcXM4OU1qeTZBVGVFcV9LV0llYXN3eWt5emx5UVVHLWEtRVNqUdIBjAJBVV95cUxPYmR3bEdOZ19XQXJid2pGcWR1dlNvbzcydS03NDhRUVZyaWJVTFBXRWJHZktNcHBLd0F0X2d4cmtEMXBMZ1c0Y05XQUZUV1JpSXVvYmRHYUp2UktkRVhpWFZNRUVJX3h1UWdtU2haQmpCbUwtczZZendvZGd5YUoyY3pWQTY2b2JNeGx2WDJIZFlLVHh6SjlJRDBsOXVjRGt0ejI1SGdyYUlERkR6amM3ZGNJVmRrMXR1eVowcFZ0VUdFMEhvUEhXSkZLZUczdllLcmZ2NW1xTUZqaUo5MUU1TFREbFk3LXd2eHhmNEhNMVhWZW9Gbmw3ZlZrTEFLa1hWXzNmNmR4bVhBUXFy?oc=5",
    "published": "2026-12-05T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "Gilani Pays Tribute to Major Muhammad Akram on 55th Martyrdom Anniversary",
    "publisher": "UrduPoint",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1lZX3dfZE1HS1Q2Z2JhNEZSLTNPV1N6bVZFMGtCMHRIeG5YOHI3RkJWa1A3NGpOTG5rZWJaZldDaEtucUZWSFZrZWNlYkU3VTlHdHJhN0Q3UmdLeFgtMHBKZ185ZW50ZFBVUnBHa0tyaW8yY1E4ZHBobGxaMDhBTWFKQWxkbVNTWTBhenR1bFk0QldSWHBOWVU3R1Y?oc=5",
    "published": "2026-12-05T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   },
   {
    "title": "27 years after soldier’s martyrdom, 16 jat regiment performs kanyadaan at his daughter’s wedding in Rewar",
    "publisher": "The Times of India",
    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOV0xqbS1KaGZQNVVDaS1aSzRQR3lDS2pZMVF1Y0tjUE9HQ1hvUFJScjRhajNuR25aWllpY3hvNVFPcTlQbHFPV1RQNGpfOWtjS2MxUHg1SFdQTTB3U3VVbkFCcFJXVGRObW82NHlmTFR2TDdtZEh0T1QtWEgxaXJjYUpZQ2liSUtlVGlVRktnZi1xUEdieXU4UGlUc2FfODItZ2VuQlAtRHNTRDNmTEV6YW1aSjY2dUFKbC1HZC1QZ1hnODkxWTZoeTk3RW5zNVpBRm5JbHIwLVZ3YVFCODJJTzJMakRKc2FtcGN4Q1NwS25GNXhHci00bUZzWDNZenRsU05SSzNydy1DakQwNnhOSHJZbnRiNGw1dFFwT0xQSWs2Q2RSb0dRZEhvVlJENHpjWjBsdWRUZFVQV29odWxF0gHEAkFVX3lxTFBzc1Z1Q0FEbDZoMHAxT1ZHR2ItVVNiajBfSEkwS05XOUdqNXdJTEhfUklNOWhidUlJRlZ5c1NnTU9tTWNVYkdZUENUVWl4SWtpMWFzejhzQlFyMHA2Wllkd084THRYY2E4b0kxVkhmbWstaC1pXzlnZzBxRG5EenpCeVNqdkszSXY5R3VZQW5aTXluNnZGc09xN2g2WS1USG5ZMWtZTkEySE5ic1kxdlZMaFMyVEtZX09NUXJxNnE3Ull1MF9ucnlmZnpUTHlid1g2Q3pzLVlWUk14cXR3bEJXdVA2QTZjMjY0MklJMlNpVFFTYWRDdV80TUlaZC02TTE1dzRuM1FwbUhWTURFV1lpYlN6TE0tamFZVmJPM2tOZ1ZEbjdqSHVFYlRHTG85MXl6OHhpTkJ6R2FTOUZQLU9CbmphVw?oc=5",
    "published": "2026-12-05T08:00:00Z",
-   "why": "The story does not appear to be about Pakistan."
+   "why": "The article does not appear to be about Pakistan."
   }
  ]
 }

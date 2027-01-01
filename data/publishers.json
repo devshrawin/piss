@@ -4,11 +4,6 @@
   "domain": "24newshd.tv",
   "icon": "icons/24-news-hd.png"
  },
- "24NewsHD": {
-  "checked": "2027-01-01",
-  "domain": "24newshd.tv",
-  "icon": "icons/24newshd.png"
- },
  "ABNA English": {
   "checked": "2027-01-01",
   "domain": "en.abna24.com",
@@ -114,6 +109,11 @@
   "domain": "azernews.az",
   "icon": "icons/azernews.png"
  },
+ "BOL News": {
+  "checked": "2027-01-01",
+  "domain": "bolnews.com",
+  "icon": "icons/bol-news.png"
+ },
  "Balochistan Pulse": {
   "checked": "2027-01-01",
   "domain": "balochistanpulse.com",
@@ -148,11 +148,6 @@
   "checked": "2027-01-01",
   "domain": "bluemountainsgazette.com.au",
   "icon": "icons/blue-mountains-gazette.png"
- },
- "Bol News": {
-  "checked": "2027-01-01",
-  "domain": "bolnews.com",
-  "icon": "icons/bol-news.png"
  },
  "Borneo Bulletin": {
   "checked": "2027-01-01",
@@ -634,6 +629,11 @@
   "domain": "revolutionradio.com",
   "icon": "icons/revolution-radio.png"
  },
+ "SAMAA TV": {
+  "checked": "2027-01-01",
+  "domain": "samaa.tv",
+  "icon": "icons/samaa-tv.png"
+ },
  "SSBCrack": {
   "checked": "2027-01-01",
   "domain": "news.ssbcrack.com",
@@ -648,11 +648,6 @@
   "checked": "2027-01-01",
   "domain": "see.news",
   "icon": "icons/sada-elbalad-english.png"
- },
- "Samaa TV": {
-  "checked": "2027-01-01",
-  "domain": "samaa.tv",
-  "icon": "icons/samaa-tv.png"
  },
  "Sharjah24": {
   "checked": "2027-01-01",
@@ -933,11 +928,6 @@
   "checked": "2027-01-01",
   "domain": "sabahnews.net",
   "icon": "icons/sabahnews-net.png"
- },
- "samaa tv": {
-  "checked": "2027-01-01",
-  "domain": "samaa.tv",
-  "icon": "icons/samaa-tv-f004d2.png"
  },
  "thekabultribune.com": {
   "checked": "2027-01-01",
