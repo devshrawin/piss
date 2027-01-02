@@ -5,7 +5,7 @@
 "last":"2027-01-02"
 },
 "discard_log_since":"2026-01-02",
-"generated_at":"2027-01-02T05:04:13Z",
+"generated_at":"2027-01-02T05:07:04Z",
 "last_sweep_at":"2027-01-01T21:01:53Z",
 "tracking_start":"2026-01-01",
 "complete_from":"2026-12-01",
@@ -410,10 +410,10 @@
 {"date":"2027-01-02","deaths":0,"cumulative":71,"incidents":0}
 ],
 "ignored":{
-"recap":27,
+"recap":28,
 "opinion":9,
-"claim":160,
-"ambiguous":220
+"claim":165,
+"ambiguous":218
 },
 "runs":[
 {"at":"2027-01-01T14:18:09Z","failed_sources":[],"fetched":3835,"new_reports":397,"ok":true},
@@ -432,10 +432,10 @@
 "2027"
 ],
 "review_counts":{
-"ambiguous":220,
-"claim":160,
+"ambiguous":218,
+"claim":165,
 "disputed":16,
-"unmatched":138
+"unmatched":135
 },
 "publishers":{
 "BOL News":"icons/bol-news.png",
@@ -463,14 +463,14 @@
 "inc-20270101-9a4d":"inc-20261228-447f"
 },
 "incidents":[
-{"id":"inc-20261231-e793","date":"2026-12-31","district":"South Waziristan","province":"Khyber Pakhtunkhwa","branch":"military","toll":5,"low":5,"high":5,"status":"confirmed","flags":[],"headline":"Security forces kill 22 terrorists in KP, five soldiers martyred","articles":79},
-{"id":"inc-20261231-669c","date":"2026-12-31","district":"Nushki","province":"Balochistan","branch":"military","toll":18,"low":18,"high":18,"status":"confirmed","flags":[],"headline":"Militant Group Kills 18 Pakistani Soldiers in Balochistan Amid Surge in Violence","articles":106},
+{"id":"inc-20261231-e793","date":"2026-12-31","district":"South Waziristan","province":"Khyber Pakhtunkhwa","branch":"military","toll":5,"low":5,"high":5,"status":"confirmed","flags":[],"headline":"Security forces kill 22 terrorists in KP, five soldiers martyred","articles":78},
+{"id":"inc-20261231-669c","date":"2026-12-31","district":"Nushki","province":"Balochistan","branch":"military","toll":18,"low":18,"high":18,"status":"confirmed","flags":[],"headline":"Militant Group Kills 18 Pakistani Soldiers in Balochistan Amid Surge in Violence","articles":103},
 {"id":"inc-20261230-e40f","date":"2026-12-30","district":"Dera Ismail Khan","province":"Khyber Pakhtunkhwa","branch":"police","toll":6,"low":4,"high":6,"status":"confirmed","flags":["disputed","manual"],"headline":"Death toll from DI Khan police mobile attack rises to six","articles":47},
 {"id":"inc-20261230-7813","date":"2026-12-30","district":"Mohmand","province":"Khyber Pakhtunkhwa","branch":"police","toll":2,"low":2,"high":2,"status":"confirmed","flags":[],"headline":"2 Policemen Martyred in KP Polio Campaign Attack","articles":2},
 {"id":"inc-20261229-410e","date":"2026-12-29","district":"Tank","province":"Khyber Pakhtunkhwa","branch":"unspecified","toll":5,"low":5,"high":5,"status":"confirmed","flags":["manual"],"headline":"Five Pakistani Security Personnel Killed in TTP Attack in Khyber Pakhtunkhwa, Say Sources","articles":3},
 {"id":"inc-20261228-447f","date":"2026-12-28","district":"Kohat","province":"Khyber Pakhtunkhwa","branch":"police","toll":1,"low":1,"high":1,"status":"confirmed","flags":["manual"],"headline":"Armed Attack on Police Checkpost in Kohat’s Bilitang, One Cop Martyred, Several Injured","articles":6},
 {"id":"inc-20261228-2d30","date":"2026-12-28","district":"Jhal Magsi","province":"Balochistan","branch":"police","toll":2,"low":2,"high":2,"status":"confirmed","flags":["single_source"],"headline":"Two constables martyred in Jhal Magsi post attack","articles":1},
-{"id":"inc-20261226-ebf0","date":"2026-12-26","district":"Orakzai","province":"Khyber Pakhtunkhwa","branch":"police","toll":1,"low":1,"high":1,"status":"confirmed","flags":[],"headline":"Orakzai Police Official Martyred After Succumbing to Injuries in Drone Attack","articles":2},
+{"id":"inc-20261226-ebf0","date":"2026-12-26","district":"Orakzai","province":"Khyber Pakhtunkhwa","branch":"police","toll":1,"low":1,"high":1,"status":"confirmed","flags":[],"headline":"Orakzai Police Official Martyred After Succumbing to Injuries in Drone Attack","articles":4},
 {"id":"inc-20261223-82f0","date":"2026-12-23","district":"Nowshera","province":"Khyber Pakhtunkhwa","branch":"police","toll":1,"low":1,"high":1,"status":"confirmed","flags":["single_source"],"headline":"Nowshera traffic cop martyred, 2 assailants killed","articles":1},
 {"id":"inc-20261219-bfb0","date":"2026-12-19","district":null,"province":"Khyber Pakhtunkhwa","branch":"police","toll":1,"low":1,"high":1,"status":"pending","flags":["single_source"],"headline":"Police officer killed 2 injured in attack in northwest Pakistan","articles":2},
 {"id":"inc-20261219-f32b","date":"2026-12-18","district":"Bannu","province":"Khyber Pakhtunkhwa","branch":"police","toll":1,"low":1,"high":1,"status":"confirmed","flags":["manual"],"headline":"Three police officers killed across districts","articles":2},

@@ -34,7 +34,7 @@
    "via_google": false,
    "published": "2026-12-31T19:00:00Z",
    "kind": "recap",
-   "toll": null,
+   "toll": 11,
    "why": "Not counted: historical, periodic or statistical round-up.",
    "outcome": "ignored",
    "incidents": [],
@@ -842,21 +842,12 @@
    "url": "https://www.theweek.in/news/world/2027/01/01/pakistan-23-soldiers-killed-in-clashes-with-baloch-liberation-army-pak-taliban.html",
    "via_google": false,
    "published": "2027-01-01T02:30:41Z",
-   "kind": "incident",
+   "kind": "claim",
    "toll": 23,
-   "why": "A combined total of 23, linked to the incident on 31 Dec 2026 in Nushki and the incident on 31 Dec 2026 in South Waziristan; it adds no deaths of its own.",
-   "outcome": "combined",
-   "incidents": [
-    {
-     "id": "inc-20261231-669c",
-     "date": "2026-12-31"
-    },
-    {
-     "id": "inc-20261231-e793",
-     "date": "2026-12-31"
-    }
-   ],
-   "rule": "combined_total"
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
   },
   {
    "id": "r-34a140b4b9",
@@ -999,17 +990,12 @@
    "url": "https://www.ndtv.com/world-news/18-pak-army-troops-killed-in-clashes-with-baloch-rebels-near-afghan-border-12536389",
    "via_google": false,
    "published": "2027-01-01T04:10:44Z",
-   "kind": "incident",
+   "kind": "claim",
    "toll": 18,
-   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
-   "outcome": "counted",
-   "incidents": [
-    {
-     "id": "inc-20261231-669c",
-     "date": "2026-12-31"
-    }
-   ],
-   "rule": "figure_only"
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
   },
   {
    "id": "r-3b19b6bd09",
@@ -1125,10 +1111,10 @@
    "url": "https://www.bhaskarenglish.in/international/news/balochistan-khyber-pakhtunkhwa-military-clashes-baloch-fighters-140162552.html",
    "via_google": false,
    "published": "2027-01-01T05:15:27Z",
-   "kind": "incident",
+   "kind": "claim",
    "toll": 23,
-   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
-   "outcome": "held",
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
    "incidents": [],
    "rule": null
   },
@@ -1311,17 +1297,12 @@
    "url": "https://eastleighvoice.co.ke/world/439902/dozens-including-18-soldiers-killed-in-pakistan-as-baloch-rebels-target-army-post",
    "via_google": false,
    "published": "2027-01-01T07:21:34Z",
-   "kind": "incident",
+   "kind": "claim",
    "toll": 18,
-   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
-   "outcome": "counted",
-   "incidents": [
-    {
-     "id": "inc-20261231-669c",
-     "date": "2026-12-31"
-    }
-   ],
-   "rule": "figure_only"
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
   },
   {
    "id": "r-91b6f8a8bb",

@@ -31,10 +31,10 @@
    "url": "https://balochwarna.com/2026/12/four-more-pakistani-soldiers-killed-in-reko-diq-operation-blf-issues-three-hour-ultimatum/",
    "via_google": false,
    "published": "2026-12-05T08:00:00Z",
-   "kind": "ambiguous",
+   "kind": "claim",
    "toll": null,
-   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
-   "outcome": "held",
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
    "incidents": [],
    "rule": null
   },

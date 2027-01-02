@@ -9,10 +9,10 @@
 "low":1,
 "high":1,
 "status":"confirmed",
-"independent_sources":2,
-"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"independent_sources":3,
+"basis":"1 death: the highest figure carried by 3 separately worded articles.",
 "figures":[
-{"toll":1,"sources":2,"publishers":["Arab News","Tribal News Network"]}
+{"toll":1,"sources":3,"publishers":["Arab News","The Hans India","The Week","Tribal News Network"]}
 ],
 "flags":[],
 "history":[
@@ -21,10 +21,14 @@
 "overrides":[],
 "reports":[
 {"id":"r-ddfbed0e76","title":"Orakzai Police Official Martyred After Succumbing to Injuries in Drone Attack","publisher":"Tribal News Network","url":"https://tnnenglish.com/orakzai-police-official-martyred-after-succumbing-to-injuries-in-drone-attack","via_google":false,"published":"2026-12-26T18:19:18Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"},
-{"id":"r-70efb0f0a4","title":"Militant drone attack kills cop, injures two laborers in northwest Pakistan— police","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/militant-drone-attack-kills-cop-injures-two-laborers-in-northwest-pakistan-police-3011102","via_google":false,"published":"2026-12-26T08:49:41Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"}
+{"id":"r-81bada94ae","title":"Police constable, woman killed in separate attacks in northwest Pakistan","publisher":"The Hans India","url":"https://www.thehansindia.com/news/international/police-constable-woman-killed-in-separate-attacks-in-northwest-pakistan-1156076","via_google":false,"published":"2026-12-26T10:49:38Z","toll":1,"kind":"incident","funeral":false,"syndicated":true,"group":1,"rule":"province"},
+{"id":"r-eda5c75773","title":"Police constable woman killed in separate attacks in northwest Pakistan","publisher":"The Week","url":"https://www.theweek.in/wire-updates/international/2026/12/26/police-constable-woman-killed-in-separate-attacks-in-northwest-pakistan.html","via_google":false,"published":"2026-12-26T10:45:09Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-70efb0f0a4","title":"Militant drone attack kills cop, injures two laborers in northwest Pakistan— police","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/militant-drone-attack-kills-cop-injures-two-laborers-in-northwest-pakistan-police-3011102","via_google":false,"published":"2026-12-26T08:49:41Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"}
 ],
 "publishers":{
 "Arab News":"icons/arab-news.png",
+"The Hans India":"icons/the-hans-india.png",
+"The Week":"icons/the-week.png",
 "Tribal News Network":"icons/tribal-news-network.png"
 }
 }

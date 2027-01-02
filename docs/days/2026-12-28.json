@@ -13,10 +13,10 @@
    "url": "https://www.pakistantoday.com.pk/2026/12/28/kp-police-deaths-in-terror-attacks-surge-60pc-to-254-in-2026",
    "via_google": false,
    "published": "2026-12-27T19:42:05Z",
-   "kind": "ambiguous",
+   "kind": "recap",
    "toll": 254,
-   "why": "Held for review, not counted: The figure is unusually high and needs review.",
-   "outcome": "held",
+   "why": "Not counted: a running total of a long operation or campaign, not one event.",
+   "outcome": "ignored",
    "incidents": [],
    "rule": null
   },

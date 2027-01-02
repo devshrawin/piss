@@ -26,9 +26,9 @@
    "url": "https://www.app.com.pk/national/muqam-visits-family-of-reko-diq-terror-attacks-martyred-soldier-in-swat-announces-govt-job-for-his-brother/",
    "via_google": false,
    "published": "2026-12-11T08:00:00Z",
-   "kind": "rollup",
+   "kind": "incident",
    "toll": 1,
-   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "why": "Held for review, not counted: Funeral coverage with no matching incident.",
    "outcome": "held",
    "incidents": [],
    "rule": null

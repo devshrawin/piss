@@ -87,12 +87,17 @@
    "url": "https://www.theweek.in/wire-updates/international/2026/12/26/police-constable-woman-killed-in-separate-attacks-in-northwest-pakistan.html",
    "via_google": false,
    "published": "2026-12-26T10:45:09Z",
-   "kind": "rollup",
+   "kind": "incident",
    "toll": 1,
-   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
-   "outcome": "held",
-   "incidents": [],
-   "rule": null
+   "why": "Used for the count: reports 1 death, matching the incident on 26 Dec 2026 in Orakzai; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261226-ebf0",
+     "date": "2026-12-26"
+    }
+   ],
+   "rule": "province"
   },
   {
    "id": "r-81bada94ae",
@@ -101,12 +106,17 @@
    "url": "https://www.thehansindia.com/news/international/police-constable-woman-killed-in-separate-attacks-in-northwest-pakistan-1156076",
    "via_google": false,
    "published": "2026-12-26T10:49:38Z",
-   "kind": "rollup",
+   "kind": "incident",
    "toll": 1,
-   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
-   "outcome": "held",
-   "incidents": [],
-   "rule": null
+   "why": "Used for the count: reports 1 death, matching the incident on 26 Dec 2026 in Orakzai; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261226-ebf0",
+     "date": "2026-12-26"
+    }
+   ],
+   "rule": "province"
   },
   {
    "id": "r-14d9c1c5ab",

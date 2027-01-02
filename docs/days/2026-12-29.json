@@ -52,7 +52,7 @@
    "published": "2026-12-29T07:55:55Z",
    "kind": "recap",
    "toll": null,
-   "why": "Not counted: historical, periodic or statistical round-up.",
+   "why": "Not counted: a running total of a long operation or campaign, not one event.",
    "outcome": "ignored",
    "incidents": [],
    "rule": null
