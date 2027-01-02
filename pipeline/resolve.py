@@ -330,6 +330,9 @@ def match(r, incidents):
                 continue
             if r["date_basis"] == i.date_basis == "stated" and gap >= 2 and toll not in i.figures:
                 continue
+            # "11 soldiers killed" a day after "SHO martyred" in the district is a new attack, not a rising toll
+            if gap and n > i.last and toll >= 5 and toll >= 4 * i.top and i.top and not _RISE.search(_wording(r)):
+                continue
             same.append(i)
         if not same and toll == 1:
             same = [i for i in here if i.top == 1 and 0 < n - i.first <= 7 and _same_dead(r, i)]
@@ -501,6 +504,15 @@ def resolve(reports, entries=()):
             return False
         return True
 
+    # figures that an article gives as the total of several days ("42 killed in Balochistan this week")
+    period_totals = [(r["date"], r["toll"], r.get("province")) for r in live
+                     if r["kind"] == "recap" and (r.get("toll") or 0) >= 10]
+
+    def a_period_total(r):
+        return not r.get("district") and any(
+            r["toll"] == toll and _days(r["date"], day) <= 2 and (not r.get("province") or r["province"] == province)
+            for day, toll, province in period_totals)
+
     # one publication day at a time, looking only at what had been published by then
     for _, batch in groupby(live, key=lambda r: pkt_date(r["published"])):
         batch = list(batch)
@@ -529,6 +541,8 @@ def resolve(reports, entries=()):
                 flag(r, r["kind"], r["why"])
             elif r.get("date_doubt") and not r.get("corrected"):
                 flag(r, "ambiguous", r["date_doubt"])
+            elif r["kind"] == "incident" and a_period_total(r):
+                flag(r, "unmatched", "the same figure is reported elsewhere as a total of several days")
             elif r["kind"] == "rollup" or (r["kind"] == "incident" and not r.get("district") and any(
                     r["toll"] == toll and _days(r["date"], day) <= 1 for day, toll in totals)):
                 rollups.append(r)

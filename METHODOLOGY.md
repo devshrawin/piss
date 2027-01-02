@@ -48,7 +48,10 @@ Figures attributed only to militant groups or foreign governments never enter th
 
 ### Other reading rules
 
-- A retired or former member, an accident (ravine or gorge crash, being hit by a vehicle, avalanche), a shooting by a colleague, or a death in a private dispute or robbery with no sign of duty is `ambiguous`.
+- A figure is also a claim when a Baloch or militant group is said to claim it, when an Afghan ministry is the source, when an Afghan or separatist outlet reports border or battle losses without a Pakistani source, or when a toll of 15 or more stands beside a group's name with neither a Pakistani official source nor a major or Pakistani outlet.
+- A total covering several days ("this week", "in recent attacks") or a long operation (150 or more dead in all) is a round-up, and the same figure repeated elsewhere without a district is held for review.
+- A figure that mixes security personnel and civilians is `ambiguous`.
+- A retired or former member, an accident (aircraft or helicopter crash, ravine or gorge crash, being hit by a vehicle, avalanche), a shooting by a colleague, or a death in a private dispute or robbery with no sign of duty is `ambiguous`.
 - A place name shared with somewhere abroad (Poonch, Hyderabad, Punjab, Mirpur, Khar, Tank, Dasht, Bagh, Kotli) does not by itself show that a story is about Pakistan.
 - "Northwest Pakistan" is read as Khyber Pakhtunkhwa and "southwest Pakistan" as Balochistan. "Dera" alone could mean several places, so the article is held for review.
 - Where the dead were buried is not where they died. A weekday naming a coming event is not the date of the death.
@@ -64,6 +67,12 @@ An incident covers a **span** of dates: those its articles state, up to three da
 2. **District named on one side only**, same province, within 1 day (2 days for an equal figure in an article that states no date): same incident if the figure is equal, or if it is the only candidate and the figure does not exceed it. An article naming a district never joins an incident without one if its figure is smaller. A slightly higher figure for a province-only incident (by 1, or up to a quarter) goes to review. A single death with no district on either side goes to review unless the headlines are near-identical.
 3. **No location**: matched only when the figure equals exactly one incident within a day, or the sum of the incidents within a day (`rollup`). Otherwise it goes to review.
 4. Otherwise a new incident is created.
+
+**Two single deaths are not assumed to be one.** Where a single death would join another in the same district: if both name victims and no name agrees, they are separate incidents; if they differ in post or rank, one is a soldier and the other a policeman, or the article speaks of "another" officer, the article goes to review.
+
+**A later large attack is not a rising toll.** A figure of five or more, at least four times the district's incident and dated after it, starts a new incident unless the article says the toll rose.
+
+**A large event reported with and without its district is counted once.** For tolls of five or more, an incident without a district joins one in the same province and force whose date is within a day (two for an equal figure) and whose figure is within a third.
 
 **Smaller later events are never absorbed.** A figure that no article gave for the incident, lower than its count and dated after its span, goes to review as a possibly separate event. So does a single death with no district next to an incident of three or more.
 
@@ -102,6 +111,14 @@ An incident with no corroborated figure is **pending**: listed, but not counted.
 
 The correction command checks an entry against the data it would produce before writing it. An entry that cannot be applied (hand-edited mistakes, unknown ID) is skipped, listed on the site as "Correction not applied", and fails `python -m pipeline.cli check`.
 
+## Article dates
+
+Google News sometimes lists an old story under a new date. Once the publisher's link is known, the date in the article's address and the publication date stated by the page (meta tags or structured data) are compared with the listed date, where the page is openly readable. If the article is older by more than three days, its own date is used; if address and page disagree by more than that, the article goes to review. Later dates are treated as edits. A page that refuses the request is not retried. At most 60 pages are checked per update.
+
+## Backfilled period
+
+Tracking starts on 1 January 2026. January to November 2026 was collected afterwards, in January 2027, from Google News searches limited to past date windows (four days, then single days for the searches that gained from it); direct feeds do not reach back. It is marked as a backfill in `data/runs.jsonl` and does not count as an update. Coverage of past dates is thinner than of current news: a search for a past window returns only part of what was published, many articles are known by headline alone, and links to publishers were looked up for the articles that incidents rest on, not for all. Monthly counts for this period are therefore more likely to be short than those collected as events happened.
+
 ## Updates
 
 An update is **failed** if fewer than `min_items` items come back or most Google News searches fail: the previous data is kept. It is **degraded** if more than a third of sources fail or far fewer articles than usual arrive: new data is published. Either is recorded with a reason, does not move the "last update" time, and ends in an error. The next update reaches back to the last successful one, up to 30 days.
@@ -124,15 +141,16 @@ Google News hides the publisher's address behind its own link. Each update looks
 
 ## Discarded log
 
-Fetched articles that are not stored, although the headline has both a death word and a security-force word, are appended to `data/discarded.jsonl` with the reason, once per address. Copies of an already stored article are not logged. Headlines rejected as not about Pakistan are never promoted from the log. Each update re-reads the logged headlines with the current rules; any that can now be read becomes a report and leaves the log. The log covers what updates and backfills have fetched; rejections before it was kept are only there if a backfill fetched them again.
+Fetched articles that are not stored, although the headline has both a death word and a security-force word, are appended to `data/discarded.jsonl` with the reason, once per address. Copies of an already stored article are not logged. Headlines rejected as not about Pakistan are never promoted from the log. Each update re-reads the logged headlines with the current rules; any that can now be read becomes a report and leaves the log. At most 40 entries are kept for each publication day, keeping first those a better rule could still read. The log covers what updates and backfills have fetched; rejections before it was kept are only there if a backfill fetched them again.
 
 ## Known limits
 
 - English-language reporting only. Delays, press restrictions and under-reporting are likely; the number is a **count of reported deaths, not an official count**.
+- A death reported by one outlet only, unless that outlet is major, is pending and not counted.
 - Much reporting relies on statements by ISPR (the military's media wing) that cannot be independently verified.
 - Extraction is rule-based and will misread some wording. Unclear cases are held back, which may cause undercounting.
-- Two separate attacks in one district within two days may be merged until corrected.
+- Two separate attacks in one district within two days may be merged until corrected, especially when headlines give no names.
 - One event reported under two districts by several outlets each may be counted twice until corrected.
 - A story re-dated by Google News long after the event cannot always be recognised.
-- An incident's ID can change if an earlier article about it is found later; corrections follow it, but old links to it will not.
+- An incident's ID can change if an earlier article about it is found later. Corrections follow it, and `data/id_aliases.json` maps each retired ID to the incident that now holds most of its articles.
 - Google News supplies headlines only for many publishers, so those articles carry less location and date detail.

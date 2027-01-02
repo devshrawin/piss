@@ -443,3 +443,15 @@ def test_more_backfill_headlines(title, publisher, kind):
 
 def test_the_government_is_not_a_district():
     assert read("270 Taliban, 12 Pak soldiers killed as Islamabad declares open war on Kabul", "Reuters")["district"] is None
+
+
+def test_a_large_attack_after_a_single_death_in_the_district_is_a_new_event():
+    found = incidents([report(1, 1, district="Bajaur"), report(2, 11, district="Bajaur", day=11, publisher="AP")])
+    assert sorted(i["toll"] for i in found) == [1, 11]
+
+
+def test_a_figure_given_elsewhere_as_a_total_of_several_days_is_not_an_event():
+    week = report(1, 38, district=None, kind="recap", why="round-up")
+    again = report(2, 38, district=None, publisher="Anadolu", day=11)
+    found, review = resolve([week, again])
+    assert not found and "several days" in review[0]["why"]
