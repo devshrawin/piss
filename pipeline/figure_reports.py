@@ -433,13 +433,30 @@ def verdict(problem, value, reading, inc):
     return unsure if not reading["district"] else yes if reading["district"] == district else no
 
 
-def read_source(url, state, hosts, now, get=None, decode=None):
+def passage(problem, value, text):
+    """The sentence of the page that bears most on the reported value, for a maintainer to read."""
+    from .extract import clean, sentences
+    terms = []
+    if value and problem == "place":
+        terms = [value.split(",")[0]]
+    elif value and problem in ("number", "missing"):
+        terms = [value.split(",")[0]]
+    deaths = re.compile(r"\b(?:kill\w*|martyr\w*|dead|died|deaths?|slain)\b", re.I)
+    found = []
+    for sentence in sentences(clean(text)[:20_000]):
+        score = 2 * any(re.search(rf"\b{re.escape(t)}\b", sentence, re.I) for t in terms) + bool(deaths.search(sentence))
+        if score:
+            found.append((-score, len(found), sentence))
+    return min(found)[2][:280] if found else None
+
+
+def read_source(url, state, hosts, now, get=None, decode=None, problem=None, value=None):
     """What one link leads to. status: "stored", "opened" or "manual" (not opened; check by hand)."""
     from . import links
     from .common import config
     from .extract import classify
     out = {"url": url[:500], "status": "manual", "note": "", "publisher": None, "major": False, "published": None,
-           "stored": None, "reading": None, "article": None}
+           "stored": None, "reading": None, "article": None, "passage": None}
 
     def stored(address):
         bare = _bare(address)
@@ -452,6 +469,17 @@ def read_source(url, state, hosts, now, get=None, decode=None):
                    major=r["publisher"] in config()["tier1"], reading=_reading(r),
                    article={"url": link, "title": r["title"], "publisher": r["publisher"],
                             "published": r["published"], "body": r.get("excerpt", "")})
+        # Only a headline and an excerpt are stored, so the page itself is read again for this check.
+        try:
+            final, body = open_page(link, hosts, get)
+            _, text, _ = read_page(body, r["publisher"], now)
+            full = classify(r["title"], text, r["published"], r["publisher"])
+        except Exception as e:
+            out["note"] = "only the stored headline and excerpt were read; the page could not be opened" + (
+                f" ({e})" if isinstance(e, ValueError) else "")
+            return out
+        out["reading"] = _reading(full) or out["reading"]
+        out["passage"] = passage(problem, value, text)
         return out
 
     try:
@@ -479,6 +507,7 @@ def read_source(url, state, hosts, now, get=None, decode=None):
         if not title or not published:
             out["note"] = "the page gives no readable headline or publication date"
             return out
+        out["passage"] = passage(problem, value, text)
         claim = classify(title, text, published, publisher)
         if claim:
             again = classify(title, claim["excerpt"], published, publisher)
@@ -717,7 +746,7 @@ def check_report(issue, root=None, now=None, get=None, decode=None):
 
     hosts = host_publishers(state["reports"])
     for url in urls[:MAX_LINKS]:
-        s = read_source(url, state, hosts, now, get, decode)
+        s = read_source(url, state, hosts, now, get, decode, problem, result["value"])
         s["verdict"] = verdict(problem, result["value"], s["reading"], inc) if problem else "can't tell"
         result["sources"].append(s)
 
@@ -798,12 +827,17 @@ def render(result):
         if r:
             lines.append(f"   - The rules read: kind {code(r.get('kind'), 20)}, deaths {code(r.get('toll'), 10)}, "
                          f"date {code(r.get('date'), 10)}, place {code(where, 80)}, branch {code(r.get('branch'), 20)}")
+        if s.get("passage"):
+            lines.append(f"   - From the page: {code(s['passage'], 280)}")
         if s.get("note"):
             lines.append(f"   - Note: {code(s['note'], 150)}")
         if s["verdict"] in ("supports", "contradicts"):
             lines.append(f"   - This article **{s['verdict']}** the reported value.")
         else:
             lines.append("   - The rules **can't tell** whether this article supports the reported value.")
+            named = (result["value"] or "").split(",")[0]
+            if problem == "place" and named and re.search(rf"\b{re.escape(named)}\b", s.get("passage") or "", re.I):
+                lines.append("   - It does mention the reported place. Read the sentence above to judge.")
     if not result["sources"]:
         lines.append("No source link was found.")
     lines += [f"- {code(n)}" for n in result["notes"][:5]]

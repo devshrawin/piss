@@ -634,3 +634,22 @@ def test_the_marker_survives_the_largest_report(project):
     result["sources"] = [{**result["sources"][0], "article": article}] * 5
     text = fr.render(result)
     assert len(text) < 60_000 and len(fr.marker_of({"user": {"login": fr.BOT}, "body": text})["sources"]) == 5
+
+
+def test_a_stored_article_is_read_again_and_its_sentence_quoted(project):
+    url = "https://www.dawn.com/news/1"
+    body = page("Two soldiers martyred in Bannu attack",
+                text="Two soldiers were martyred on Thursday. The attack took place in Lakki @Marwat near Bannu city.")
+    result = check(form(incident(project, "Bannu")["id"], "place is wrong", "Bannu, Khyber Pakhtunkhwa", url),
+                   {url: body})
+    source = result["sources"][0]
+    assert source["status"] == "stored" and "near Bannu city" in source["passage"]
+    text = fr.render(result)
+    assert "From the page: `" in text and "near Bannu city" in text
+
+
+def test_a_stored_article_whose_page_is_blocked_still_counts(project):
+    result = check(form(incident(project, "Bannu")["id"], sources="https://www.dawn.com/news/1"), {})
+    source = result["sources"][0]
+    assert source["status"] == "stored" and source["reading"] and source["passage"] is None
+    assert "only the stored headline and excerpt" in source["note"]
