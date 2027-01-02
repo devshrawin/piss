@@ -1,11 +1,11 @@
-import { $, el, state, list, str, num, has, fmt, label, plural, place, ago, formatDate, formatTime, hashLink, dayLink, hideTip, STALE_HOURS, BRANCHES } from './util.js?v=f6ee5a92';
-import { renderCharts, renderDailyTable } from './charts.js?v=f6ee5a92';
-import { renderBreakdown } from './map.js?v=f6ee5a92';
-import { REGIONS } from './map-data.js?v=f6ee5a92';
-import { renderLog, openIncident, setupFilters, filterBy, headlineReport, statusTag } from './incidents.js?v=f6ee5a92';
-import { renderDesk } from './desk.js?v=f6ee5a92';
-import { article } from './article.js?v=f6ee5a92';
-import { openDay, closeDay, closeUnavailableDay, setupDayPicker } from './day.js?v=f6ee5a92';
+import { $, el, state, list, str, num, has, fmt, label, plural, place, ago, formatDate, formatTime, hashLink, dayLink, hideTip, addIcons, fetchJson, STALE_HOURS, BRANCHES } from './util.js?v=fe25d059';
+import { renderCharts, renderDailyTable } from './charts.js?v=fe25d059';
+import { renderBreakdown } from './map.js?v=fe25d059';
+import { REGIONS } from './map-data.js?v=fe25d059';
+import { renderLog, openIncident, setupFilters, filterBy, statusTag } from './incidents.js?v=fe25d059';
+import { renderDesk, loadDesk } from './desk.js?v=fe25d059';
+import { article } from './article.js?v=fe25d059';
+import { openDay, closeDay, closeUnavailableDay, setupDayPicker } from './day.js?v=fe25d059';
 
 const selectDay = (day) => {
   if (location.hash === `#day-${day}`) openDay(day);
@@ -62,7 +62,7 @@ function renderOverview(data) {
     el('div', {},
       el('div', { class: 'where' }, place(i), ' ', statusTag(i.status)),
       el('div', { class: 'byline' }, dayLink(i.date, formatDate(i.date)), ` \u00b7 ${label(BRANCHES, i.branch)}`),
-      headlineReport(i) ? article(headlineReport(i)) : null,
+      data.recent?.[i.id] ? article(data.recent[i.id]) : null,
       hashLink(i.id, 'View evidence', 'evidence'))))
     : [el('li', { class: 'muted', text: 'No incidents recorded yet.' })]));
 }
@@ -72,6 +72,12 @@ function setRepoLinks() {
     a.href = `https://github.com/${state.repo}${a.dataset.repoLink ? `/${a.dataset.repoLink}` : ''}`;
     a.rel = 'noopener noreferrer';
   }
+}
+
+function renderDownloads(data) {
+  $('#downloads-years').replaceChildren(...[...list(data.years)].reverse().filter((y) => /^\d{4}$/.test(y)).flatMap((y) => [
+    el('a', { class: 'button', href: `download/piss-${y}.json`, download: true, text: `Everything for ${y} (JSON)` }),
+    el('a', { class: 'button', href: `download/incidents-${y}.csv`, download: true, text: `Incidents of ${y} (CSV)` })]));
 }
 
 /* ---------- sticky navigation ---------- */
@@ -102,21 +108,37 @@ const measureBar = () => document.documentElement.style.setProperty('--bar-h', `
 
 /* ---------- start ---------- */
 
-function openFromHash() {
+async function openFromHash() {
   let id;
   try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
   if (!id) { if (state.data) closeDay(); return; }
-  if (id.startsWith('inc-')) { if (state.data) { closeUnavailableDay(); openIncident(id); } return; }
+  if (id.startsWith('inc-')) {
+    if (!state.data) return;
+    const aliases = state.data.aliases || {};
+    if (Object.hasOwn(aliases, id)) { // an earlier id of an incident that is still on record
+      id = str(aliases[id]);
+      history.replaceState(null, '', `#${encodeURIComponent(id)}`);
+    }
+    closeUnavailableDay();
+    openIncident(id);
+    return;
+  }
   if (id.startsWith('day-')) { if (state.data) openDay(id.slice(4)); return; }
   if (id === 'log') id = 'incidents';
   const target = document.getElementById(id);
   // a day panel saying "not available" belongs to the link that caused it; an unknown link closes any day
   if (!target) closeDay(); else closeUnavailableDay();
   target?.scrollIntoView();
+  // sections from the review queue on move once it has loaded
+  if (target && state.data && ($('#research') === target || $('#research').compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING)) {
+    await loadDesk();
+    if (decodeURIComponent(location.hash.slice(1)) === id) target.scrollIntoView();
+  }
 }
 
 function render(data) {
   state.data = data;
+  addIcons(data.publishers);
   if (/^[A-Za-z0-9-]+\/[A-Za-z0-9._-]+$/.test(str(data.repo))) state.repo = data.repo;
   setRepoLinks();
   $('#loading').hidden = true;
@@ -129,15 +151,14 @@ function render(data) {
   setupFilters(REGIONS.map((r) => r.name));
   renderLog();
   renderDesk(data);
+  renderDownloads(data);
   renderCharts(selectDay);
 }
 
 async function load() {
   setRepoLinks();
   try {
-    const response = await fetch('data.json', { cache: 'no-cache' });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const data = await response.json();
+    const data = await fetchJson('data.json');
     if (!data || typeof data !== 'object' || !data.totals) throw new Error('unexpected format');
     render(data);
   } catch (error) {

@@ -1,28 +1,21 @@
 import {
   $, el, state, list, str, num, has, fmt, words, label, plural, plain, place, formatDate, formatTime,
-  issueUrl, hashLink, dayLink, BRANCHES, STATUSES, FLAGS, REGION_NAMES,
-} from './util.js?v=f6ee5a92';
-import { article, names, firstFew, copyButton, RULES } from './article.js?v=f6ee5a92';
+  hashLink, dayLink, addIcons, fetchJson, reportButton, reportNote, issueLink, BRANCHES, STATUSES, FLAGS, REGION_NAMES,
+} from './util.js?v=fe25d059';
+import { article, names, firstFew, copyButton, RULES } from './article.js?v=fe25d059';
 
 export const PAGE = 10;
 const STEP = 20;
 const FILTERS = ['#f-q', '#f-province', '#f-branch', '#f-status'];
 const KINDS = { incident: 'incident article', rollup: 'combined total', claim: 'attributed claim', recap: 'recap', opinion: 'opinion', ambiguous: 'unclear' };
 const rows = new Map(); // id -> <li>, so that open records survive filtering
+const records = new Map(); // id -> promise of records/<id>.json
+let searchText = null; // id -> headlines, outlets and article ids; loaded when somebody searches
+let searchState = '';
 
 function sortedIncidents() {
   return [...list(state.data.incidents)].sort((a, b) => str(b.date).localeCompare(str(a.date)) || str(b.id).localeCompare(str(a.id)));
 }
-
-// newest report that states this incident's own figure; combined totals and follow-ups only as a fallback.
-// Funeral coverage is passed over whenever there is anything else to show.
-export function headlineReport(i) {
-  const reports = list(i.reports);
-  const plainOnes = reports.filter((r) => !r.funeral);
-  const pool = plainOnes.length ? plainOnes : reports;
-  return pool.find((r) => r.kind === 'incident' && r.toll === i.toll) || pool[0];
-}
-export const headlineOf = (i) => str(headlineReport(i)?.title);
 
 export const statusTag = (status) => el('span', {
   class: `status ${Object.hasOwn(STATUSES, status) ? status : ''}`, text: label(STATUSES, status) });
@@ -38,9 +31,22 @@ function matching() {
     if (branch && i.branch !== branch) return false;
     if (status && i.status !== status) return false;
     if (!q) return true;
-    return [i.id, i.date, formatDate(i.date), place(i), i.basis, ...list(i.reports).flatMap((r) => [r.title, r.publisher, r.id])]
+    return [i.id, i.date, formatDate(i.date), place(i), i.headline, searchText?.[i.id]]
       .join('\n').toLowerCase().includes(q);
   });
+}
+
+async function loadSearch() {
+  if (searchText || searchState === 'loading') return;
+  searchState = 'loading';
+  try {
+    searchText = await fetchJson('search.json');
+    searchState = '';
+  } catch (error) {
+    console.warn('The search index could not be loaded:', error);
+    searchState = 'failed';
+  }
+  renderLog();
 }
 
 function resetFilters() {
@@ -149,7 +155,7 @@ function auditPanel(i) {
   return [
     el('h4', { text: 'Manual corrections' }),
     overrides.length
-      ? el('ul', { class: 'corrections' }, overrides.map((o) => el('li', { text: `${overrideText(o)}${o.at ? ` (${formatTime(o.at)})` : ''}` })))
+      ? el('ul', { class: 'corrections' }, overrides.map((o) => el('li', {}, `${overrideText(o)}${o.at ? ` (${formatTime(o.at)})` : ''}`, issueLink(o))))
       : el('p', { class: 'muted small', text: 'None. This record was assembled automatically.' }),
     el('h4', { text: `Why each article is attached (${fmt(list(i.reports).length)})` }),
     firstFew(list(i.reports).map((r) => el('li', {}, article(r, [
@@ -184,12 +190,41 @@ function tabs(id, panels) {
 
 function record(i) {
   const id = str(i.id);
-  return el('div', { class: 'record' },
+  return [
     tabs(id, [['Summary', summaryPanel(i)], ['Sources', sourcesPanel(i)], ['History', historyPanel(i)], ['Audit', auditPanel(i)]]),
     el('div', { class: 'record-foot' },
-      copyButton(id, 'incident'),
-      el('a', { class: 'standalone', href: issueUrl(i), rel: 'noopener noreferrer', text: 'Report an error' }),
-      el('code', { text: id })));
+      el('a', { class: 'button permanent', href: `incident/${encodeURIComponent(id)}/`, text: 'Permanent link' }),
+      copyButton(`incident/${encodeURIComponent(id)}/`, 'incident'),
+      reportButton(id, `incident/${encodeURIComponent(id)}/`),
+      el('code', { text: id })),
+    reportNote(),
+  ].flat(Infinity);
+}
+
+function loadRecord(id) {
+  if (!records.has(id)) {
+    records.set(id, fetchJson(`records/${encodeURIComponent(id)}.json`).then((full) => {
+      if (!full || full.id !== id || !Array.isArray(full.reports)) throw new Error('unexpected format');
+      addIcons(full.publishers);
+      return full;
+    }).catch((error) => { records.delete(id); throw error; }));
+  }
+  return records.get(id);
+}
+
+async function fillRecord(box, id) {
+  box.setAttribute('aria-busy', 'true');
+  box.replaceChildren(el('p', { class: 'muted record-wait', role: 'status', text: 'Loading the evidence record\u2026' }));
+  try {
+    box.replaceChildren(...record(await loadRecord(id)));
+  } catch (error) {
+    console.warn('The evidence record could not be loaded:', error);
+    box.replaceChildren(el('div', { class: 'banner error' },
+      el('span', { text: 'The evidence record could not be loaded. Check your connection and try again. ' }),
+      el('button', { type: 'button', class: 'button', text: 'Try again', onclick: () => fillRecord(box, id) }),
+      ' ', el('a', { href: `incident/${encodeURIComponent(id)}/`, text: 'Open the permanent page' })));
+  }
+  box.removeAttribute('aria-busy');
 }
 
 /* ---------- list ---------- */
@@ -203,9 +238,14 @@ function row(i) {
       el('span', { class: 'c-place', text: place(i) }),
       el('span', { class: 'c-branch', text: label(BRANCHES, i.branch) }),
       el('span', { class: 'c-toll mono' }, fmt(i.toll), el('small', { text: i.status === 'confirmed' ? 'killed' : 'not counted' })),
-      el('span', { class: 'c-head', text: headlineOf(i) }),
+      el('span', { class: 'c-head', text: str(i.headline) }),
       el('span', { class: 'c-cue' }, el('span', { class: 'closed', text: 'View evidence' }), el('span', { class: 'opened', text: 'Hide evidence' }))));
-  const build = () => { if (!details.querySelector('.record')) details.append(record(i)); };
+  const build = () => {
+    if (details.querySelector('.record')) return;
+    const box = el('div', { class: 'record' });
+    details.append(box);
+    fillRecord(box, id);
+  };
   details.addEventListener('toggle', () => { if (details.open) build(); });
   const li = el('li', { id }, details);
   li.build = () => { build(); details.open = true; };
@@ -216,6 +256,8 @@ function row(i) {
 export function renderLog() {
   const found = matching();
   const total = list(state.data.incidents).length;
+  const searching = Boolean($('#f-q').value.trim());
+  if (searching && !searchText && !searchState) loadSearch();
   // rows are grouped under their date, which links to the day record
   const items = [];
   let date;
@@ -230,6 +272,10 @@ export function renderLog() {
   $('#count').textContent = !total ? 'No incidents have been recorded yet.'
     : !found.length ? 'No incidents match these filters.'
       : `Showing ${fmt(Math.min(found.length, state.limit))} of ${plural(found.length, 'incident')}.`;
+  if (searching && searchState) {
+    $('#count').textContent += searchState === 'loading' ? ' Searching headlines and outlets\u2026'
+      : ' Headlines and outlets could not be searched; only place, date and ID were.';
+  }
   $('#more').hidden = found.length <= state.limit;
   $('#clear').hidden = Boolean(found.length) || !total;
   $('#columns').hidden = !found.length;

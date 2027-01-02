@@ -1,14 +1,17 @@
-import { $, el, state, list, str, num, has, fmt, label, words, plural, plain, formatTime, formatDate, hashLink, dayLink, place } from './util.js?v=f6ee5a92';
-import { filterBy, overrideText } from './incidents.js?v=f6ee5a92';
-import { article } from './article.js?v=f6ee5a92';
+import { $, el, state, list, str, num, has, fmt, label, words, plural, plain, formatTime, formatDate, hashLink, dayLink, place, addIcons, issueLink, fetchJson } from './util.js?v=fe25d059';
+import { filterBy, overrideText } from './incidents.js?v=fe25d059';
+import { article } from './article.js?v=fe25d059';
 
 const PAGE = 5;
 const STEP = 20;
 const FEED = 4;
 const TYPES = { claim: 'Attributed claim', ambiguous: 'Unclear', unmatched: 'Unmatched', disputed: 'Figures differ', override_problem: 'Correction not applied' };
 const view = { review: PAGE, changes: PAGE };
+let desk = null; // review.json, loaded as the section comes near
+let loading = null;
 
-function showReview(types) {
+async function showReview(types) {
+  await loadDesk();
   $('#review-type').value = types;
   view.review = PAGE;
   renderQueue();
@@ -17,8 +20,7 @@ function showReview(types) {
 }
 
 function renderCounts(data) {
-  const review = list(data.review);
-  const of = (...types) => review.filter((r) => types.includes(r.type)).length;
+  const of = (...types) => types.reduce((sum, t) => sum + num(data.review_counts?.[t]), 0);
   const ignored = data.ignored || {};
   const counts = [
     ['Pending incidents', num(data.totals.pending_incidents), 'Awaiting corroboration; not in the total', () => filterBy({ status: 'pending' })],
@@ -60,7 +62,8 @@ function renderRuns(data) {
 function renderQueue() {
   const type = $('#review-type').value;
   const wanted = type === 'unclear' ? ['ambiguous', 'unmatched'] : type ? [type] : null;
-  const all = list(state.data.review);
+  if (!desk) return;
+  const all = list(desk.review);
   const items = wanted ? all.filter((r) => wanted.includes(r.type)) : all;
   $('#review-count').textContent = !all.length ? '' : `Showing ${fmt(Math.min(items.length, view.review))} of ${plural(items.length, 'item')}.`;
   $('#review-list').replaceChildren(...(items.length ? items.slice(0, view.review).map((r) => el('li', {},
@@ -76,41 +79,55 @@ function renderQueue() {
   $('#review-more').hidden = items.length <= view.review;
 }
 
-function changes(data) {
-  const found = [];
-  const seen = new Set();
-  for (const i of list(data.incidents)) {
-    for (const h of list(i.history)) {
-      if (has(h.from)) found.push({ at: h.at, i, text: `Count revised from ${fmt(h.from)} to ${fmt(h.to)}. ${plain(h.why)}`, kind: 'Revised' });
-    }
-    for (const o of list(i.overrides)) {
-      const key = JSON.stringify([o.action, o.id, o.value, o.reason, o.at]);
-      if (!seen.has(key)) { seen.add(key); found.push({ at: o.at, i, text: overrideText(o), kind: 'Manual' }); }
-    }
-  }
-  return found.sort((a, b) => str(b.at).localeCompare(str(a.at)));
-}
-
 function renderChanges() {
-  const items = changes(state.data);
-  $('#changes').replaceChildren(...(items.length ? items.slice(0, view.changes).map((c) => el('li', {},
-    el('span', { class: 'kind', text: c.kind }),
-    el('div', {}, el('div', { text: c.text }),
-      el('div', { class: 'byline' }, c.at ? `${formatTime(c.at)} \u00b7 ` : '', `${place(c.i)}, `, dayLink(c.i.date, formatDate(c.i.date), 'standalone'), ' \u00b7 ', hashLink(c.i.id, 'View incident', 'standalone')))))
+  if (!desk) return;
+  const byId = new Map(list(state.data.incidents).map((i) => [i.id, i]));
+  const items = list(desk.changes).filter((c) => byId.has(c.incident_id));
+  const text = (c) => (c.kind === 'Manual' ? overrideText(c) : `Count revised from ${fmt(c.from)} to ${fmt(c.to)}. ${plain(c.why)}`);
+  $('#changes').replaceChildren(...(items.length ? items.slice(0, view.changes).map((c) => {
+    const i = byId.get(c.incident_id);
+    return el('li', {},
+      el('span', { class: 'kind', text: c.kind }),
+      el('div', {}, el('div', {}, text(c), issueLink(c)),
+        el('div', { class: 'byline' }, c.at ? `${formatTime(c.at)} \u00b7 ` : '', `${place(i)}, `, dayLink(i.date, formatDate(i.date), 'standalone'), ' \u00b7 ', hashLink(i.id, 'View incident', 'standalone'))));
+  })
     : [el('li', { class: 'empty', text: 'No counts have been revised or corrected.' })]));
   $('#changes-more').hidden = items.length <= view.changes;
+}
+
+/** Fetch the review queue and revisions once; a failure leaves a way to try again. */
+export function loadDesk() {
+  if (desk) return Promise.resolve();
+  loading ||= fetchJson('review.json').then((file) => {
+    desk = file;
+    addIcons(file.publishers);
+    const present = [...new Set(list(desk.review).map((r) => str(r.type)))].sort();
+    $('#review-type').append(
+      el('option', { value: 'unclear', text: 'Unclear or unmatched' }),
+      ...present.map((t) => el('option', { value: t, text: label(TYPES, t) || words(t) })));
+    renderQueue();
+    renderChanges();
+  }).catch((error) => {
+    console.warn('The review queue could not be loaded:', error);
+    loading = null;
+    for (const id of ['#review-list', '#changes']) {
+      $(id).replaceChildren(el('li', { class: 'empty' }, 'Could not be loaded. ',
+        el('button', { type: 'button', class: 'button', text: 'Try again', onclick: loadDesk })));
+    }
+  });
+  return loading;
 }
 
 export function renderDesk(data) {
   renderCounts(data);
   renderRuns(data);
-  const present = [...new Set(list(data.review).map((r) => str(r.type)))].sort();
-  $('#review-type').append(
-    el('option', { value: 'unclear', text: 'Unclear or unmatched' }),
-    ...present.map((t) => el('option', { value: t, text: label(TYPES, t) || words(t) })));
+  for (const id of ['#review-list', '#changes']) $(id).replaceChildren(el('li', { class: 'empty', text: 'Loading\u2026' }));
   $('#review-type').addEventListener('change', () => { view.review = PAGE; renderQueue(); });
   $('#review-more').addEventListener('click', () => { view.review += STEP; renderQueue(); });
   $('#changes-more').addEventListener('click', () => { view.changes += STEP; renderChanges(); });
-  renderQueue();
-  renderChanges();
+  const near = new IntersectionObserver((entries) => {
+    if (entries.some((e) => e.isIntersecting)) { near.disconnect(); loadDesk(); }
+  }, { rootMargin: '600px 0px' });
+  near.observe($('#research'));
+  window.addEventListener('beforeprint', loadDesk);
 }

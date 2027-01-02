@@ -74,7 +74,7 @@ def _day(value):
 
 
 def _changes(incidents, overrides):
-    """[(day made, day of the incident, entry)]."""
+    """[(day made, day of the incident, entry)]. An entry from a public report carries its issue number."""
     out = []
     for i in incidents:
         for h in i["history"]:
@@ -86,13 +86,38 @@ def _changes(incidents, overrides):
             value = "" if o["value"] is None else f" {o['value']}"
             entry = {"at": str(o["at"] or ""), "incident_id": i["id"], "type": "manual",
                      "text": sentence(f"manual correction ({o['action']}{value}): {o['reason']}")}
+            if o.get("issue"):
+                entry["issue"] = o["issue"]
             out.append((_day(o["at"]), i["date"], entry))
     for o in overrides:  # a rejected report belongs to no incident
         if o["action"] == "reject_report":
             entry = {"at": str(o.get("at") or ""), "incident_id": None, "type": "manual",
                      "text": sentence(f"manual correction: article {o['id']} was rejected: {o.get('reason')}")}
+            if isinstance(o.get("issue"), int) and o["issue"] > 0:
+                entry["issue"] = o["issue"]
             out.append((_day(o.get("at")), None, entry))
     return sorted(out, key=lambda c: (c[2]["at"], str(c[2]["incident_id"]), c[2]["text"]))
+
+
+def headline_report(incident):
+    """The article that stands for an incident: newest stating its own figure, funeral coverage passed over.
+    The same rule as headlineReport() in docs/incidents.js."""
+    reports = incident["reports"]
+    pool = [r for r in reports if not r.get("funeral")] or reports
+    return next((r for r in pool if r.get("kind") == "incident" and r.get("toll") == incident["toll"]),
+                pool[0] if pool else None)
+
+
+def lead(incident):
+    """The fields needed to show the headline article."""
+    r = headline_report(incident)
+    return r and {k: r.get(k) for k in ("title", "publisher", "url", "via_google", "published")}
+
+
+def icons_for(register, articles):
+    """{publisher: icon path} for the outlets of these articles that have an icon."""
+    return {n: register[n]["icon"] for n in sorted({a["publisher"] for a in articles if a})
+            if register.get(n, {}).get("icon")}
 
 
 def day_records(data, reports, overrides=(), discarded=()):
@@ -131,6 +156,13 @@ def day_records(data, reports, overrides=(), discarded=()):
         record = records.get(pkt_date(d["published"]).isoformat())
         if record:
             record["discarded"].append({k: d[k] for k in ("title", "publisher", "url", "published", "why")})
+
+    # what a day view needs beyond the light index: each incident's headline article and the outlet icons
+    by_id = {i["id"]: i for i in data["incidents"]}
+    for record in records.values():
+        record["leads"] = {k: lead(by_id[k]) for k in record["incident_ids"]}
+        record["publishers"] = icons_for(data.get("publishers", {}), [
+            *record["articles"], *record["discarded"], *record["leads"].values()])
 
     listed = [a["id"] for record in records.values() for a in record["articles"]]
     assert sorted(listed) == sorted(stored) and len(set(listed)) == len(listed), "a report is not in exactly one day"

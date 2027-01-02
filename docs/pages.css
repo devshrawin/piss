@@ -1,0 +1,69 @@
+/* Additions to styles.css for the generated pages (day, incident, reports, embed). */
+.static .wordmark { display: block; cursor: pointer; }
+.static .wordmark img { display: block; height: 1.55rem; width: auto; }
+.static nav.bar a[aria-current] { color: var(--text); border-bottom-color: var(--accent); }
+.page { padding-bottom: 3rem; max-width: 74rem; }
+.page > * { max-width: 56rem; }
+.page > .crumbs { max-width: none; }
+.page h1 { font-size: clamp(1.6rem, 1.15rem + 2vw, 2.4rem); margin: .25rem 0 .75rem; }
+.page h2 { font-size: 1.3rem; margin: 2.25rem 0 .75rem; padding-bottom: .35rem; border-bottom: 1px solid var(--rule); }
+.page h3 { margin: 1.5rem 0 .5rem; }
+.page > .kicker { margin: 1.25rem 0 0; }
+.crumbs ol { display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: .8rem 0 0; font-size: .8rem; color: var(--muted); }
+.crumbs li + li::before { content: "/"; padding: 0 .5rem; color: var(--control); }
+.crumbs a { display: inline-block; min-height: 24px; line-height: 24px; }
+.crumbs span { line-height: 24px; }
+.todate { display: inline-block; font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border: 1px dashed var(--control); padding: 0 .5rem; vertical-align: middle; }
+.notice { color: var(--muted); }
+.tags { display: flex; flex-wrap: wrap; gap: .25rem .75rem; align-items: center; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem .75rem; margin-top: 1rem; }
+.page .actions .button { text-align: center; }
+.page .day-figure { margin: .5rem 0 .75rem; }
+.page .day-figure .day-sentence { min-width: 0; }
+.page .recent { margin-top: 0; }
+.page .recent li:first-child { border-top: 0; }
+.page .recent .art-title { display: block; overflow: visible; }
+.page .pending-box { margin-top: .75rem; }
+.page figure { margin-top: 1.5rem; }
+.spark { display: block; width: 100%; height: auto; }
+.spark text { fill: var(--muted); font: 400 11px var(--mono); }
+.spark text.mark { fill: var(--text); font-weight: 500; }
+.spark .grid { stroke: var(--border); }
+.spark .axis { stroke: var(--control); }
+.spark .bar { fill: var(--accent); }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 2rem; }
+.page th[scope="row"] { color: var(--text); font-weight: 500; }
+.page td, .page thead th:not(:first-child) { text-align: right; }
+.page th small { display: block; color: var(--muted); font-weight: 400; }
+.scroll-x { overflow-x: auto; }
+.plain { list-style: none; margin: 0; padding: 0; }
+.plain li { padding-block: .5rem; border-top: 1px solid var(--border); }
+.plain li:first-child { border-top: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin: 0; padding: 0; }
+.chips a { display: inline-block; font-size: .8rem; padding: .3rem .6rem; border: 1px solid var(--border); border-radius: 3px; background: var(--card); text-decoration: none; }
+.chips a:hover { border-color: var(--accent); }
+.cite { background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--accent); padding: .75rem 1rem; font-size: .92rem; user-select: all; }
+.page .history li time { padding-top: .1rem; }
+
+/* embed page */
+.page .embed-item { border: 0; padding: 0; max-width: none; }
+.preview iframe { display: block; max-width: 100%; border: 1px dashed var(--control); }
+.snippet { background: var(--card); border: 1px solid var(--border); padding: .75rem 1rem; white-space: pre-wrap; font-size: .8rem; user-select: all; margin: .25rem 0 .75rem; }
+
+@media (min-width: 40rem) { .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 27rem) {
+  .page .recent li, .page .day-incidents li { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
+  .page .recent .toll { text-align: left; }
+  .page .day-incidents .toll small { display: inline; margin-left: .4rem; }
+  .page table { font-size: .8rem; }
+  .page th, .page td { padding-inline: .3rem; }
+}
+@media print {
+  .static .crumbs, .static .stepper, .static .actions { display: none; }
+  .page > * { max-width: none; }
+  .page .art, .page li, figure, table { break-inside: avoid; }
+  .page li:has(ul, ol) { break-inside: auto; }
+  .cite { border-color: var(--rule); }
+}
+/* the chart is scaled down on a phone, so its lettering is drawn larger */
+@media (max-width: 40rem) { .spark text { font-size: 18px; } }

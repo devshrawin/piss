@@ -1,5 +1,5 @@
 // The one way an article is shown, wherever it is listed.
-import { el, state, str, fmt, plural, formatTime, safeUrl } from './util.js?v=f6ee5a92';
+import { el, state, str, fmt, plural, formatTime, safeUrl, pageUrl } from './util.js?v=fe25d059';
 
 export const FIRST = 5;
 export const RULES = {
@@ -41,8 +41,7 @@ function isWordmark(img) {
 
 function logo(publisher) {
   const tile = () => el('span', { class: 'logo tile', 'aria-hidden': 'true', text: initials(publisher) });
-  const all = state.data?.publishers;
-  const icon = all && Object.hasOwn(all, publisher) ? str(all[publisher]?.icon) : '';
+  const icon = Object.hasOwn(state.icons, publisher) ? str(state.icons[publisher]) : '';
   if (!ICON_PATH.test(icon)) return tile();
   const img = el('img', { class: 'logo', alt: '', width: 20, height: 20, loading: 'lazy', decoding: 'async', src: icon });
   img.addEventListener('error', () => img.replaceWith(tile()));
@@ -92,8 +91,8 @@ export function firstFew(items, what, cls = 'sources', tag = 'ul') {
   return [ul, more];
 }
 
-export function copyButton(hash, what) {
-  const url = `${location.href.split('#')[0]}#${encodeURIComponent(hash)}`;
+export function copyButton(path, what) {
+  const url = pageUrl(path);
   const said = el('span', { class: 'copied small', role: 'status' });
   const field = el('input', { class: 'permalink mono', readonly: true, value: url, 'aria-label': `Permanent link to this ${what}`, hidden: true });
   const button = el('button', { type: 'button', class: 'button copy', text: 'Copy link', onclick: async () => {

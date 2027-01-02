@@ -216,7 +216,8 @@ def test_sweep_logs_discards_once_and_survives_link_and_icon_failures(project, m
     assert cli.sweep(args, now) == 0 and cli.sweep(args, now) == 0
     assert len((project / "data/discarded.jsonl").read_text().splitlines()) == 1
     data = json.loads((project / "docs/data.json").read_text())
-    assert data["incidents"][0]["reports"][0]["via_google"] is True
+    full = json.loads((project / f"docs/records/{data['incidents'][0]['id']}.json").read_text())
+    assert full["reports"][0]["via_google"] is True
     day = json.loads((project / "docs/days/2026-12-10.json").read_text())
     assert (day["counted"], len(day["articles"]), len(day["discarded"])) == (data["totals"]["confirmed"], 1, 1)
 
