@@ -25,11 +25,11 @@
 <link rel="preload" href="fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=f6ee5a92">
-<noscript><link rel="stylesheet" href="noscript.css?v=f6ee5a92"></noscript>
-<script type="module" src="app.js?v=f6ee5a92"></script>
+<link rel="stylesheet" href="styles.css?v=fe25d059">
+<noscript><link rel="stylesheet" href="noscript.css?v=fe25d059"></noscript>
+<script type="module" src="app.js?v=fe25d059"></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Dataset","name":"Pakistan Security Forces Casualty Monitor","description":"Reported deaths among Pakistan’s security forces, compiled automatically from news reports, with links to the sources. An independent, automated research project. Not an official institute, and not affiliated with any government or institution. Only deaths are counted.","url":"https://devshrawin.github.io/piss/","inLanguage":"en","isAccessibleForFree":true,"temporalCoverage":"2026-12-01/..","spatialCoverage":{"@type":"Place","name":"Pakistan"},"measurementTechnique":"Rule-based extraction from English-language news reports","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://devshrawin.github.io/piss/incidents.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://devshrawin.github.io/piss/data.json"}]}
+{"@context":"https://schema.org","@type":"Dataset","name":"Pakistan Security Forces Casualty Monitor","description":"Reported deaths among Pakistan’s security forces, compiled automatically from news reports, with links to the sources. An independent, automated research project. Not an official institute, and not affiliated with any government or institution. Only deaths are counted.","url":"https://devshrawin.github.io/piss/","inLanguage":"en","isAccessibleForFree":true,"temporalCoverage":"2026-12-01/..","spatialCoverage":{"@type":"Place","name":"Pakistan"},"measurementTechnique":"Rule-based extraction from English-language news reports","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://devshrawin.github.io/piss/incidents.csv"}]}
 </script>
 </head>
 <body>
@@ -65,6 +65,7 @@
       <li><a href="#breakdown">Breakdown</a></li>
       <li><a href="#incidents">Incidents</a></li>
       <li><a href="#research">Review &amp; updates</a></li>
+      <li><a href="reports/">Reports</a></li>
       <li><a href="#methodology">Methodology</a></li>
       <li><a href="#about">About</a></li>
     </ul>
@@ -73,7 +74,7 @@
 </nav>
 
 <main id="main" class="wrap" tabindex="-1">
-  <noscript><p class="banner">This page needs JavaScript to show the figures. The raw data is in <a href="data.json">data.json</a> and <a href="incidents.csv">incidents.csv</a>.</p></noscript>
+  <noscript><p class="banner">This page needs JavaScript to show the figures. Without it, read the <a href="reports/">weekly and monthly summaries</a>, which link to a page for every day and incident, or download <a href="incidents.csv">incidents.csv</a>.</p></noscript>
   <div id="stale" class="banner" role="alert" hidden></div>
   <div id="error" class="banner error" role="alert" hidden></div>
   <p id="loading" class="loading muted">Loading the record&hellip;</p>
@@ -205,15 +206,16 @@
       <ul id="review-list" class="queue"></ul>
       <button type="button" id="review-more" class="button wide" hidden>Show more</button>
       <div class="howto">
-        <h3>Report an error</h3>
-        <p>Use &ldquo;Report an error&rdquo; on any incident, or <a data-repo-link="issues/new">open an issue on GitHub</a>. Corrections are published with a reason.</p>
+        <h3>Report a wrong figure</h3>
+        <p>Use &ldquo;Report this figure&rdquo; on any incident or day record. Accepted corrections are published with a reason and a link to the report. <a href="#report">How reports are handled</a></p>
       </div>
     </section>
 
     <section id="data" aria-labelledby="h-data">
       <h2 id="h-data">Data</h2>
       <p class="muted small">Each day record also offers its own CSV of every article published that day.</p>
-      <p class="downloads"><a class="button" href="incidents.csv" download>Incidents (CSV)</a> <a class="button" href="data.json" download>Full data (JSON)</a></p>
+      <p class="downloads"><a class="button" href="incidents.csv" download>All incidents (CSV)</a> <span id="downloads-years" class="downloads"></span></p>
+      <p class="small"><a class="standalone" href="reports/">Weekly and monthly summaries</a> &middot; <a class="standalone" href="embed/">Embed the counter or chart</a></p>
       <p class="muted small">Compiled by this project from news reporting. Headlines and linked articles belong to their publishers. If you reuse the data, state that it counts reported deaths and is not an official count.</p>
     </section>
   </div>
@@ -289,6 +291,9 @@
     <p>A scheduled program reads news articles, applies the rules in the methodology and publishes the result. No person checks each figure before it appears. It can be late, incomplete or wrong, so check the linked sources before relying on any entry.</p>
     <p>Outlet names and icons are shown only to identify sources. They belong to their owners and imply no endorsement of this project, or of them by it.</p>
     <p>Each figure represents people who died. They are presented without commentary.</p>
+    <h3 id="report">Report a wrong figure</h3>
+    <p>Anyone with a free GitHub account can report a wrong number, date, place or branch, a duplicate, a missing death or a death that should not be counted. Use &ldquo;Report this figure&rdquo; on the incident or day, or <a data-repo-link="issues/new?template=report-figure.yml">open the report form</a>, and give links to sources.</p>
+    <p>The sources are checked automatically and a person decides. Accepted corrections are published on the record with the reason and a link to the report. Reports are public, so include no personal information.</p>
     <h3 id="privacy">Privacy</h3>
     <p>This site sets no cookies, uses no analytics or trackers, and loads nothing from other websites. Your browser requests only this site&rsquo;s own files. The site is hosted on GitHub Pages, and GitHub may log those requests, including your IP address, under its own privacy statement.</p>
     <p>Search, filters and CSV downloads of a day are handled in your browser; what you type is not sent anywhere. Following a link to an article or to GitHub opens that site, and its own privacy rules apply; links are set not to tell it which page you came from.</p>

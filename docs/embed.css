@@ -1,0 +1,27 @@
+@font-face { font-family: "Plex Sans"; src: url("fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Plex Mono"; src: url("fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+:root { color-scheme: light; --card: #ffffff; --text: #20242b; --muted: #555d67; --accent: #254e78; --border: #c9cbc9; --warn: #a66f00; --warn-bg: #fbf3df; }
+:root[data-theme="dark"] { color-scheme: dark; --card: #19202a; --text: #e7e9ec; --muted: #a8b2be; --accent: #8fbbe6; --border: #3a4553; --warn: #dfac45; --warn-bg: #2b2516; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { color-scheme: dark; --card: #19202a; --text: #e7e9ec; --muted: #a8b2be; --accent: #8fbbe6; --border: #3a4553; --warn: #dfac45; --warn-bg: #2b2516; }
+}
+html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+html[data-size="small"] { font-size: 13px; }
+html[data-size="large"] { font-size: 20px; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--card); color: var(--text); font: 400 1rem/1.35 "Plex Sans", system-ui, sans-serif; overflow-wrap: anywhere; }
+.card { display: flex; flex-direction: column; gap: .2rem; height: 100vh; min-height: 8.5rem; padding: .6rem .8rem; border: 1px solid var(--border); border-top: 3px solid var(--accent); }
+h1 { margin: 0; font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+p { margin: 0; }
+.body { flex: 1 1 auto; min-height: 0; overflow: hidden; display: flex; flex-direction: column; justify-content: center; }
+.figure { font: 500 2.6rem/1 "Plex Mono", ui-monospace, monospace; letter-spacing: -.04em; }
+.since, .periods, .updated, .src, .wait, .fail { font-size: .75rem; }
+.periods, .updated, .wait { color: var(--muted); }
+.caveat { align-self: flex-start; font-size: .75rem; font-weight: 500; background: var(--warn-bg); border-left: 3px solid var(--warn); padding: 0 .45rem; }
+a { color: var(--accent); }
+[data-widget="chart"] .body { justify-content: flex-start; min-height: 2.5rem; }
+svg { display: block; }
+svg text { fill: var(--muted); font: 400 10px "Plex Mono", ui-monospace, monospace; }
+svg .grid { stroke: var(--border); }
+svg .bar { fill: var(--accent); }
+@media (max-height: 12rem) { .periods { display: none; } .figure { font-size: 2rem; } .card { gap: .1rem; padding-block: .35rem; } }

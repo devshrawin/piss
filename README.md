@@ -13,8 +13,10 @@ Site: <https://devshrawin.github.io/piss/>
 - A total, a daily timeline and a breakdown by branch of service and province.
 - An evidence record for each incident: source articles, how the figure was reached and what changed.
 - A record for each day (`#day-YYYY-MM-DD`), with every stored article, the decision made about it and a CSV.
+- A page for every day and incident (`day/YYYY-MM-DD/`, `incident/<id>/`) that reads without JavaScript, and weekly and monthly summaries (`reports/`).
+- A counter and a daily chart that other sites can show in an iframe (`embed/`).
 - Articles held for review, recent updates and revised counts.
-- Downloads: [incidents.csv](docs/incidents.csv) and [data.json](docs/data.json).
+- Downloads: [incidents.csv](docs/incidents.csv), and for each year complete JSON and CSV files in `docs/download/`.
 
 "Corroborated" means a figure was carried by at least two separately worded articles or one major outlet. It does not mean independently verified. The full rules are in [METHODOLOGY.md](METHODOLOGY.md).
 
@@ -33,6 +35,21 @@ Site: <https://devshrawin.github.io/piss/>
 | `data/runs.jsonl` | Recent update results |
 | `config.yaml`, `gazetteer.yaml` | Start date, sources, place names |
 | `docs/` | The website and its data files |
+
+The build (`pipeline/build.py`, `pipeline/pages.py`) writes these under `docs/`. Do not edit them by hand. Files whose content has not changed are not rewritten.
+
+| Generated file | Contents |
+|---|---|
+| `data.json` | The light index the front page loads: totals, daily series, breakdowns, one summary per incident |
+| `records/<id>.json` | One incident with its articles, figures, history and corrections |
+| `days/YYYY-MM-DD.json` | One date with every article published that day |
+| `review.json`, `search.json`, `summary.json` | Review queue and revisions; search text; the figures the embeds show |
+| `download/piss-YYYY.json`, `download/incidents-YYYY.csv`, `incidents.csv` | Complete downloads |
+| `day/`, `incident/`, `week/`, `month/`, `reports/`, `embed/`, `sitemap.xml`, `logo-static*.svg` | Static pages |
+
+If `data/id_aliases.json` (`{"old id": "current id"}`) exists, old incident links redirect to the current incident.
+
+Names shown on generated pages (regions, branches, statuses, attachment rules) are read from the site's scripts, so change them there.
 
 Classification uses rules, not an AI model: the same input gives the same result, and a mistake can be traced to a rule. Data is stored as text files in Git, which keeps full history.
 
@@ -70,7 +87,7 @@ Check the review queue on the site regularly: unclear articles, attributed claim
 2. **Settings > Pages**: **Deploy from a branch**, branch `main`, folder `/docs`.
 3. Only if your organisation restricts Actions: **Settings > Actions > General > Workflow permissions**, allow **Read and write permissions**.
 4. **Actions > Update data > Run workflow** once, to fill the data.
-5. Change the site address in `docs/index.html`, `docs/404.html` and `docs/sitemap.xml`.
+5. Change the site address in `docs/index.html` and `docs/404.html`. Generated pages take it from `repo` in `config.yaml`.
 
 No API keys or secrets are needed. GitHub Actions and Pages are free for public repositories.
 

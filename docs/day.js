@@ -1,9 +1,10 @@
 // The day record: everything behind one Pakistan-time date, loaded from days/YYYY-MM-DD.json on demand.
 import {
-  $, el, state, list, str, num, has, fmt, label, plural, plain, place, formatDate, formatTime, pktDate, hashLink, dayLink, BRANCHES,
-} from './util.js?v=f6ee5a92';
-import { article, firstFew, copyButton, figureText, RULES } from './article.js?v=f6ee5a92';
-import { headlineReport, statusTag, filterBy } from './incidents.js?v=f6ee5a92';
+  $, el, state, list, str, num, has, fmt, label, plural, plain, place, formatDate, formatTime, pktDate, hashLink, dayLink,
+  addIcons, issueLink, reportButton, reportNote, BRANCHES,
+} from './util.js?v=fe25d059';
+import { article, firstFew, copyButton, figureText, RULES } from './article.js?v=fe25d059';
+import { statusTag, filterBy } from './incidents.js?v=fe25d059';
 
 const OUTCOMES = [
   ['counted', 'Used for the count', 'Attached to a corroborated incident and reports the figure used.'],
@@ -81,8 +82,7 @@ function whyZero(incidents) {
   return 'The count is zero because no incident dated this day is corroborated.';
 }
 
-function incidentItem(i) {
-  const lead = headlineReport(i);
+function incidentItem(i, lead) {
   return el('li', {},
     el('div', { class: 'toll mono' }, has(i.toll) ? fmt(i.toll) : '\u2013', el('small', { text: i.status === 'confirmed' ? 'killed' : 'not counted' })),
     el('div', {},
@@ -127,7 +127,7 @@ function changeItem(c) {
   const known = incidentsById().get(id);
   return el('li', {},
     el('span', { class: 'kind', text: c.type === 'manual' ? 'Manual' : 'Revised' }),
-    el('div', {}, el('div', { text: plain(c.text) }),
+    el('div', {}, el('div', {}, plain(c.text), issueLink(c)),
       el('div', { class: 'byline' }, c.at ? `${formatTime(c.at)} \u00b7 ` : '',
         known ? [`${place(known)}, ${formatDate(known.date)} \u00b7 `, hashLink(id, 'View incident', 'standalone')] : id)));
 }
@@ -209,9 +209,12 @@ function body(date, result) {
     el('div', { class: 'day-actions' },
       day ? el('button', { type: 'button', class: 'button day-csv', text: 'Download this day (CSV)', onclick: () => download(day) }) : null,
       incidents.length ? el('button', { type: 'button', class: 'button day-filter', text: 'Filter the incident list to this day', onclick: () => filterBy({ day: date }) }) : null,
-      copyButton(`day-${date}`, 'day')),
+      day ? el('a', { class: 'button permanent', href: `day/${date}/`, text: 'Permanent link' }) : null,
+      copyButton(`day/${date}/`, 'day'),
+      reportButton(date, `day/${date}/`)),
+    reportNote(),
     el('h3', { text: 'Incidents dated this day' }),
-    incidents.length ? firstFew(incidents.map(incidentItem), 'incidents', 'recent day-incidents')
+    incidents.length ? firstFew(incidents.map((i) => incidentItem(i, day?.leads?.[i.id])), 'incidents', 'recent day-incidents')
       : el('p', { class: 'muted', text: `No incident is dated ${formatDate(date)}.` }));
   if (day) {
     const changes = list(day.changes);
@@ -235,6 +238,7 @@ async function fetchDay(date, signal) {
     if (!response.ok) return { problem: `the server answered HTTP ${response.status}` };
     const day = await response.json();
     if (!day || day.date !== date || !Array.isArray(day.articles)) return { problem: 'the file is not in the expected format' };
+    addIcons(day.publishers);
     cache.set(date, day);
     return { day };
   } catch (error) {
