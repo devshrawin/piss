@@ -135,3 +135,12 @@
   - r-9e3f8fd0a6
   - r-b2775ae49e
   - r-e07f06484c
+- action: set_location
+  id: inc-20261229-410e
+  value: Tank, Khyber Pakhtunkhwa
+  reason: Arab News places the checkpoint attack in Tank district. https://www.arabnews.pk/world/militants-kill-five-security-personnel-in-pakistans-northwest-officials-3011373
+  at: '2027-01-02T03:38:01Z'
+  reports:
+  - r-22fd7edf6f
+  - r-6302821316
+  - r-9676fd5f8e

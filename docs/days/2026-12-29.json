@@ -80,7 +80,7 @@
    "published": "2026-12-29T13:41:51Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Used for the count: reports 5 deaths, matching the incident on 29 Dec 2026 in Khyber Pakhtunkhwa; it is the article that opened the incident.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 29 Dec 2026 in Tank; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
@@ -99,7 +99,7 @@
    "published": "2026-12-29T14:52:48Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Used for the count: reports 5 deaths, matching the incident on 29 Dec 2026 in Khyber Pakhtunkhwa; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 29 Dec 2026 in Tank; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -118,7 +118,7 @@
    "published": "2026-12-29T17:05:45Z",
    "kind": "incident",
    "toll": 5,
-   "why": "Used for the count: reports 5 deaths, matching the incident on 29 Dec 2026 in Khyber Pakhtunkhwa; same province and matching dates.",
+   "why": "Used for the count: reports 5 deaths, matching the incident on 29 Dec 2026 in Tank; same province and matching dates.",
    "outcome": "counted",
    "incidents": [
     {
@@ -129,7 +129,14 @@
    "rule": "province"
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "at": "2027-01-02T03:38:01Z",
+   "incident_id": "inc-20261229-410e",
+   "type": "manual",
+   "text": "Manual correction (set_location Tank, Khyber Pakhtunkhwa): Arab News places the checkpoint attack in Tank district. https://www.arabnews.pk/world/militants-kill-five-security-personnel-in-pakistans-northwest-officials-3011373."
+  }
+ ],
  "discarded": [
   {
    "title": "Four soldiers killed in Machil avalanche LG Sinha condoles deaths",

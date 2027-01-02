@@ -135,6 +135,12 @@
    "incident_id": "inc-20261228-447f",
    "type": "manual",
    "text": "Manual correction (assign_report inc-20261228-447f): The same attack on the Shadi Khel checkpost in which Constable Basit was killed; Tribal News Network dates it 28 December. https://tnnenglish.com/armed-attack-on-police-checkpost-in-kohats-bilitang-one-cop-martyred-several-injured."
+  },
+  {
+   "at": "2027-01-02T03:38:01Z",
+   "incident_id": "inc-20261229-410e",
+   "type": "manual",
+   "text": "Manual correction (set_location Tank, Khyber Pakhtunkhwa): Arab News places the checkpoint attack in Tank district. https://www.arabnews.pk/world/militants-kill-five-security-personnel-in-pakistans-northwest-officials-3011373."
   }
  ],
  "discarded": [

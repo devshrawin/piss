@@ -1202,7 +1202,7 @@
   "last": "2027-01-02"
  },
  "discard_log_since": "2026-12-01",
- "generated_at": "2027-01-01T21:01:53Z",
+ "generated_at": "2027-01-02T03:38:02Z",
  "last_sweep_at": "2027-01-01T21:01:53Z",
  "tracking_start": "2026-12-01",
  "repo": "devshrawin/piss",
@@ -4985,7 +4985,7 @@
    "id": "inc-20261229-410e",
    "date": "2026-12-29",
    "date_basis": "published",
-   "district": null,
+   "district": "Tank",
    "province": "Khyber Pakhtunkhwa",
    "branch": "unspecified",
    "toll": 5,
@@ -5005,7 +5005,9 @@
      ]
     }
    ],
-   "flags": [],
+   "flags": [
+    "manual"
+   ],
    "history": [
     {
      "at": "2026-12-29T13:41:51Z",
@@ -5015,7 +5017,14 @@
      "why": "Arab News reported 5"
     }
    ],
-   "overrides": [],
+   "overrides": [
+    {
+     "action": "set_location",
+     "value": "Tank, Khyber Pakhtunkhwa",
+     "reason": "Arab News places the checkpoint attack in Tank district. https://www.arabnews.pk/world/militants-kill-five-security-personnel-in-pakistans-northwest-officials-3011373",
+     "at": "2027-01-02T03:38:01Z"
+    }
+   ],
    "reports": [
     {
      "id": "r-6302821316",
