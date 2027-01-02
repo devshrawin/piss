@@ -1,0 +1,44 @@
+{
+"id":"inc-20261215-4412",
+"date":"2026-12-14",
+"date_basis":"stated",
+"district":"Bajaur",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":4,
+"basis":"1 death: the highest figure carried by 4 separately worded articles.",
+"figures":[
+{"toll":1,"sources":4,"publishers":["ARY News","Aaj English TV","Hindusthan Samachar English","The Express Tribune"]}
+],
+"flags":[
+"manual"
+],
+"history":[
+{"at":"2026-12-14T08:00:00Z","from":null,"to":1,"report_id":"r-39b95e257f","why":"The Express Tribune reported 1"}
+],
+"overrides":[
+{"action":"create","value":"1, Bajaur, Khyber Pakhtunkhwa","reason":"The Express Tribune reports CTD Constable Arif Khan killed in an operation in Khar on Monday 14 December, a separate death from the constable killed on 12 December. https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur","at":"2027-01-01T20:57:46Z"},
+{"action":"set_date","value":"2026-12-14","reason":"The operation in which CTD Constable Arif Khan was killed took place on Monday 14 December. https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur","at":"2027-01-01T20:57:47Z"},
+{"action":"assign_report","value":"inc-20261215-4412","reason":"About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation","at":"2027-01-01T20:57:49Z"},
+{"action":"assign_report","value":"inc-20261215-4412","reason":"About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation","at":"2027-01-01T20:57:50Z"},
+{"action":"assign_report","value":"inc-20261215-4412","reason":"About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation","at":"2027-01-01T20:57:51Z"},
+{"action":"assign_report","value":"inc-20261215-4412","reason":"About the CTD constable killed in the 14 December operation after the attack on polio workers. https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation","at":"2027-01-01T20:57:53Z"}
+],
+"reports":[
+{"id":"r-a433087032","title":"Two Polio Workers Killed in Pakistan’s Bajaur Attack; Two Suspected Militants and CTD Constable Also Die in Subsequent Operation","publisher":"Hindusthan Samachar English","url":"https://english.hindusthansamachar.in/Encyc/2026/12/15/PAK-POLIO-VAC-TEAM-ATTACK.php","via_google":false,"published":"2026-12-15T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"manual"},
+{"id":"r-f79c516607","title":"Two polio workers, cop martyred in Bajaur","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur","via_google":false,"published":"2026-12-14T23:47:40Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"manual"},
+{"id":"r-813fbbe1f4","title":"Two suspects in polio team attack killed, cop martyred in Bajaur operation","publisher":"ARY News","url":"https://arynews.tv/two-suspects-in-polio-team-attack-killed-cop-martyred-in-bajaur-operation","via_google":false,"published":"2026-12-14T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"manual"},
+{"id":"r-65e88350cf","title":"Three terrorists killed in Bajaur, Tank operations; CTD official martyred","publisher":"Aaj English TV","url":"https://english.aaj.tv/news/330484823/three-terrorists-killed-in-bajaur-tank-operations-ctd-official-martyred","via_google":false,"published":"2026-12-14T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"manual"},
+{"id":"r-39b95e257f","title":"Three terrorists killed, cop martyred in K-P operations following killing of polio workers","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2645526/two-polio-workers-killed-in-attack-on-vaccination-team-in-k-ps-bajaur","via_google":false,"published":"2026-12-14T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"manual"}
+],
+"publishers":{
+"ARY News":"icons/ary-news.png",
+"Aaj English TV":"icons/aaj-english-tv.png",
+"Hindusthan Samachar English":"icons/hindusthan-samachar-english.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

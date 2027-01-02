@@ -1,0 +1,36 @@
+{
+"id":"inc-20261229-410e",
+"date":"2026-12-29",
+"date_basis":"published",
+"district":"Tank",
+"province":"Khyber Pakhtunkhwa",
+"branch":"unspecified",
+"toll":5,
+"low":5,
+"high":5,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"5 deaths: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":5,"sources":2,"publishers":["Afghanistan International","Arab News","Bangladesh Sangbad Sangstha (BSS)"]}
+],
+"flags":[
+"manual"
+],
+"history":[
+{"at":"2026-12-29T13:41:51Z","from":null,"to":5,"report_id":"r-9676fd5f8e","why":"Arab News reported 5"}
+],
+"overrides":[
+{"action":"set_location","value":"Tank, Khyber Pakhtunkhwa","reason":"Arab News places the checkpoint attack in Tank district. https://www.arabnews.pk/world/militants-kill-five-security-personnel-in-pakistans-northwest-officials-3011373","at":"2027-01-02T03:38:01Z"}
+],
+"reports":[
+{"id":"r-6302821316","title":"Five Pakistani Security Personnel Killed in TTP Attack in Khyber Pakhtunkhwa, Say Sources","publisher":"Afghanistan International","url":"https://www.afintl.com/en/202612296577","via_google":false,"published":"2026-12-29T17:05:45Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-22fd7edf6f","title":"Militants kill five security personnel in Pakistan's northwest: officials","publisher":"Bangladesh Sangbad Sangstha (BSS)","url":"https://www.bssnews.net/international/461588","via_google":false,"published":"2026-12-29T14:52:48Z","toll":5,"kind":"incident","funeral":false,"syndicated":true,"group":1,"rule":"province"},
+{"id":"r-9676fd5f8e","title":"Militants kill five security personnel in Pakistan’s northwest: officials","publisher":"Arab News","url":"https://www.arabnews.pk/world/militants-kill-five-security-personnel-in-pakistans-northwest-officials-3011373","via_google":false,"published":"2026-12-29T13:41:51Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Afghanistan International":"icons/afghanistan-international.png",
+"Arab News":"icons/arab-news.png",
+"Bangladesh Sangbad Sangstha (BSS)":"icons/bangladesh-sangbad-sangstha-bss.png"
+}
+}

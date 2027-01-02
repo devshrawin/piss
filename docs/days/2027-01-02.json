@@ -151,5 +151,9 @@
    "published": "2027-01-01T19:08:00Z",
    "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
   }
- ]
+ ],
+ "leads": {},
+ "publishers": {
+  "ABNA English": "icons/abna-english.png"
+ }
 }

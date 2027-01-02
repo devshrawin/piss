@@ -1,0 +1,30 @@
+{
+"id":"inc-20261215-311d",
+"date":"2026-12-15",
+"date_basis":"published",
+"district":"Dera Ismail Khan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Times of Islamabad","Tribal News Network"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-12-15T13:33:16Z","from":null,"to":1,"report_id":"r-2fc638d302","why":"Tribal News Network reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-8df299e730","title":"Police Official Killed in Dera Ismail Khan Attack","publisher":"Times of Islamabad","url":"https://timesofislamabad.com/16-12-2026/police-official-killed-in-dera-ismail-khan-attack/","via_google":false,"published":"2026-12-16T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-2fc638d302","title":"Three Martyred in Gun Attack in Dera Ismail Khan, Including Police Driver","publisher":"Tribal News Network","url":"https://tnnenglish.com/three-martyred-in-gun-attack-in-dera-ismail-khan-including-police-driver","via_google":false,"published":"2026-12-15T13:33:16Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Times of Islamabad":"icons/times-of-islamabad.png",
+"Tribal News Network":"icons/tribal-news-network.png"
+}
+}

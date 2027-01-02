@@ -1,0 +1,38 @@
+{
+"id":"inc-20261210-50d0",
+"date":"2026-12-10",
+"date_basis":"published",
+"district":"Lakki Marwat",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":6,
+"basis":"1 death: the highest figure carried by 6 separately worded articles.",
+"figures":[
+{"toll":1,"sources":6,"publishers":["Anadolu","Daily Times","Dawn","Minute Mirror","The Express Tribune","Tribal News Network"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-12-10T08:00:00Z","from":null,"to":1,"report_id":"r-12d7fd2064","why":"The Express Tribune reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-ef503337df","title":"Policeman martyred in Lakki Marwat checkpost attack","publisher":"Daily Times","url":"https://dailytimes.com.pk/1594121/policeman-martyred-in-lakki-marwat-checkpost-attack/","via_google":false,"published":"2026-12-10T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-ad5aed849f","title":"Policeman killed, 3 injured in attack on security checkpoint in northwestern Pakistan","publisher":"Anadolu","url":"https://www.aa.com.tr/en/asia-pacific/policeman-killed-3-injured-in-attack-on-security-checkpoint-in-northwestern-pakistan/4154432","via_google":false,"published":"2026-12-10T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-acb97e7130","title":"Cop martyred, 3 injured in terrorist attack on Lakki Marwat checkpost - Pakistan","publisher":"Dawn","url":"https://www.dawn.com/news/2050305","via_google":false,"published":"2026-12-10T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-9ac98a4a23","title":"One Policeman Martyred, Three Injured in Attack on Police Checkpost in Lakki Marwat","publisher":"Tribal News Network","url":"https://tnnenglish.com/one-policeman-martyred-three-injured-in-attack-on-police-checkpost-in-lakki-marwat","via_google":false,"published":"2026-12-10T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-49117ceba4","title":"Constable martyred in drone-assisted Lakki Marwat attack","publisher":"Minute Mirror","url":"https://minutemirror.com.pk/constable-martyred-in-drone-assisted-lakki-marwat-attack-672017/","via_google":false,"published":"2026-12-10T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"district"},
+{"id":"r-12d7fd2064","title":"Police constable martyred, three injured in Lakki Marwat checkpost attack","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2644872/police-constable-martyred-three-injured-in-lakki-marwat-checkpost-attack","via_google":false,"published":"2026-12-10T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"seed"}
+],
+"publishers":{
+"Anadolu":"icons/anadolu.png",
+"Daily Times":"icons/daily-times.png",
+"Dawn":"icons/dawn.png",
+"Minute Mirror":"icons/minute-mirror.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"Tribal News Network":"icons/tribal-news-network.png"
+}
+}

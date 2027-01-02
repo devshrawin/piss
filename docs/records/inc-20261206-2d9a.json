@@ -1,0 +1,66 @@
+{
+"id":"inc-20261206-2d9a",
+"date":"2026-12-06",
+"date_basis":"published",
+"district":"Kurram",
+"province":"Khyber Pakhtunkhwa",
+"branch":"military",
+"toll":4,
+"low":3,
+"high":4,
+"status":"confirmed",
+"independent_sources":10,
+"basis":"4 deaths: the highest figure carried by 8 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":4,"sources":8,"publishers":["24 News HD","Aik News","BOL News","Business Recorder","Daily Ausaf","Daily Times","Dawn","Egyptian Gazette","Geo News","HUM News English","Islamabad Post","Minute Mirror","Organiser","The Express Tribune","The Nation"]},
+{"toll":3,"sources":2,"publishers":["OrissaPOST","Tribal News Network"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-12-06T16:48:46Z","from":null,"to":3,"report_id":"r-8fd41fd11b","why":"OrissaPOST reported 3"},
+{"at":"2026-12-08T08:00:00Z","from":3,"to":4,"report_id":"r-07cb91de21","why":"Business Recorder reported 4"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-d55219e56d","title":"Four soldiers martyred, 11 terrorists killed in KP operation: ISPR","publisher":"The Nation","url":"https://www.nation.com.pk/09-Dec-2026/four-soldiers-martyred-11-terrorists-killed-kp-operation-ispr","via_google":false,"published":"2026-12-09T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":true,"group":0,"rule":"province"},
+{"id":"r-5dcc2a4d5c","title":"Azerbaijan's Defence Minister offers condolences to Pakistan over deaths of four soldiers","publisher":"AzerNews","url":"https://www.azernews.az/nation/268903.html","via_google":false,"published":"2026-12-09T08:00:00Z","toll":4,"kind":"incident","funeral":true,"syndicated":false,"group":10,"rule":"figure_only"},
+{"id":"r-ae8f9ee3e0","title":"Pakistan: Four soldiers killed in deadly border encounter, 11 TTP militants killed in Kurram","publisher":"Organiser","url":"https://organiser.org/2026/12/09/431597/world/pakistan-four-soldiers-killed-in-deadly-border-encounter-11-ttp-militants-killed-in-kurram/","via_google":false,"published":"2026-12-09T07:34:42Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-72c84689dd","title":"11 militants killed, four soldiers martyred in Kurram operation","publisher":"BOL News","url":"https://www.bolnews.com/pakistan/11-militants-killed-four-soldiers-martyred-in-kurram-operation","via_google":false,"published":"2026-12-08T21:13:43Z","toll":4,"kind":"incident","funeral":false,"syndicated":true,"group":2,"rule":"district"},
+{"id":"r-32fcc4d4ae","title":"Four soldiers martyred, 11 terrorists killed in Kurram border operation: ISPR","publisher":"24 News HD","url":"https://www.24newshd.tv/08-Dec-2026/four-soldiers-martyred-11-terrorists-killed-kurram-border-operation-ispr","via_google":false,"published":"2026-12-08T12:39:32Z","toll":4,"kind":"incident","funeral":false,"syndicated":true,"group":0,"rule":"district"},
+{"id":"r-ebe6444823","title":"4 soldiers martyred in exchange of fire with terrorists along Pak-Afghan border in Kurram: ISPR","publisher":"Dawn","url":"https://www.dawn.com/news/2049883","via_google":false,"published":"2026-12-08T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-e32d5560b3","title":"Pakistan: 11 terrorists, 4 soldiers killed in firefight near Afghan border","publisher":"Egyptian Gazette","url":"https://egyptian-gazette.com/world/pakistan-11-terrorists-4-soldiers-killed-in-firefight-near-afghan-border/","via_google":false,"published":"2026-12-08T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"figure_only"},
+{"id":"r-d9c0d870e8","title":"11 militants killed, four soldiers martyred in Kurram operation: ISPR","publisher":"Daily Ausaf","url":"https://dailyausaf.com/en/featured/11-militants-killed-four-soldiers-martyred-in-kurram-operation-ispr/","via_google":false,"published":"2026-12-08T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":true,"group":0,"rule":"district"},
+{"id":"r-6f7987f082","title":"11 terrorists killed, four soldiers martyred in Kurram operation","publisher":"Minute Mirror","url":"https://minutemirror.com.pk/11-terrorists-killed-four-soldiers-martyred-in-kurram-operation-671295/","via_google":false,"published":"2026-12-08T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":true,"group":0,"rule":"district"},
+{"id":"r-6570a5c069","title":"Four soldiers martyred during 24-hour Kurram firefight: ISPR","publisher":"Islamabad Post","url":"https://islamabadpost.com.pk/four-soldiers-martyred-during-24-hour-kurram-firefight-ispr/","via_google":false,"published":"2026-12-08T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"district"},
+{"id":"r-513c0b17cd","title":"11 Militants Killed, Four Pakistan Army Soldiers Martyred in Operation Along Afghan Border","publisher":"Aik News","url":"https://www.aiknewshd.tv/2612080026--3-","via_google":false,"published":"2026-12-08T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"figure_only"},
+{"id":"r-50b19623a5","title":"Four soldiers martyred, 11 terrorists killed in Kurram operation: ISPR","publisher":"HUM News English","url":"https://www.humenglish.com/news/1000309","via_google":false,"published":"2026-12-08T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":true,"group":0,"rule":"district"},
+{"id":"r-4f74354bd3","title":"Four soldiers martyred, 11 terrorists killed along Pak-Afghan border in Kurram: ISPR","publisher":"Geo News","url":"https://www.geo.tv/latest/694305-four-soldiers-martyred-11-terrorists-killed-in-kurram-ispr","via_google":false,"published":"2026-12-08T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"district"},
+{"id":"r-1e0e067ac4","title":"Eleven militants killed, four soldiers martyred in Kurram operation","publisher":"Daily Times","url":"https://dailytimes.com.pk/1593102/eleven-militants-killed-four-soldiers-martyred-in-kurram-operation/","via_google":false,"published":"2026-12-08T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-12074ea7a7","title":"11 terrorists killed, four soldiers martyred in Kurram operation: ISPR","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2644568/11-terrorists-killed-four-soldiers-martyred-in-kurram-operation-ispr","via_google":false,"published":"2026-12-08T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":true,"group":0,"rule":"district"},
+{"id":"r-07cb91de21","title":"Four soldiers martyred, 11 terrorists killed in Kurram operation: ISPR","publisher":"Business Recorder","url":"https://www.brecorder.com/news/40452641/four-soldiers-martyred-11-terrorists-killed-in-kurram-operation-ispr","via_google":false,"published":"2026-12-08T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-cdae7c75e5","title":"Eight Militants Killed, Three Pakistani Soldiers Martyred in Lower Kurram Operation","publisher":"Tribal News Network","url":"https://tnnenglish.com/eight-militants-killed-three-pakistani-soldiers-martyred-in-lower-kurram-operation","via_google":false,"published":"2026-12-07T08:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"district"},
+{"id":"r-8fd41fd11b","title":"Pakistan operation in Kurram kills eight TTP terrorists, three Army officers","publisher":"OrissaPOST","url":"https://www.orissapost.com/pakistan-operation-in-kurram-kills-eight-ttp-terrorists-three-army-officers/","via_google":false,"published":"2026-12-06T16:48:46Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":9,"rule":"seed"}
+],
+"publishers":{
+"24 News HD":"icons/24-news-hd.png",
+"Aik News":"icons/aik-news.png",
+"AzerNews":"icons/azernews.png",
+"BOL News":"icons/bol-news.png",
+"Business Recorder":"icons/business-recorder.png",
+"Daily Ausaf":"icons/daily-ausaf.png",
+"Daily Times":"icons/daily-times.png",
+"Dawn":"icons/dawn.png",
+"Egyptian Gazette":"icons/egyptian-gazette.png",
+"Geo News":"icons/geo-news.png",
+"HUM News English":"icons/hum-news-english.png",
+"Islamabad Post":"icons/islamabad-post.png",
+"Minute Mirror":"icons/minute-mirror.png",
+"Organiser":"icons/organiser.png",
+"OrissaPOST":"icons/orissapost.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The Nation":"icons/the-nation.png",
+"Tribal News Network":"icons/tribal-news-network.png"
+}
+}

@@ -1,0 +1,32 @@
+{
+"id":"inc-20261205-0120",
+"date":"2026-12-05",
+"date_basis":"published",
+"district":"Chagai",
+"province":"Balochistan",
+"branch":"military",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"1 death: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":1,"sources":3,"publishers":["Geo News","UrduPoint","news.sbs.co.kr"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-12-05T08:00:00Z","from":null,"to":1,"report_id":"r-019e5f5e32","why":"UrduPoint reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-2f018de774","title":"Pakistan Ends Mine Hostage Crisis: 8 Hostages and 1 Soldier Killed","publisher":"news.sbs.co.kr","url":"https://news.sbs.co.kr/english/article.do?news_id=N1008879793","via_google":false,"published":"2026-12-06T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-33d69df6a8","title":"Reko Diq attack leaves soldier martyred, 8 workers killed as SSG eliminates 7 terrorists","publisher":"Geo News","url":"https://www.geo.tv/latest/693927-security-personnel-martyred-three-terrorists-killed-in-attack-on-reko-diq-project","via_google":false,"published":"2026-12-05T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-019e5f5e32","title":"Reko Diq Camp Attack: 950 Rescued, Five Killed Including a Soldier, Three Militants Dead","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/reko-diq-camp-attack-rescue-operation-2304777.html","via_google":false,"published":"2026-12-05T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"}
+],
+"publishers":{
+"Geo News":"icons/geo-news.png",
+"UrduPoint":"icons/urdupoint.png",
+"news.sbs.co.kr":"icons/news-sbs-co-kr.png"
+}
+}

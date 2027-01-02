@@ -403,5 +403,45 @@
    "published": "2026-12-26T18:43:45Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261226-ebf0": {
+   "title": "Orakzai Police Official Martyred After Succumbing to Injuries in Drone Attack",
+   "publisher": "Tribal News Network",
+   "url": "https://tnnenglish.com/orakzai-police-official-martyred-after-succumbing-to-injuries-in-drone-attack",
+   "via_google": false,
+   "published": "2026-12-26T18:19:18Z"
+  }
+ },
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "AOL.com": "icons/aol-com.png",
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Arab News": "icons/arab-news.png",
+  "BizzBuzz": "icons/bizzbuzz.png",
+  "Cityairnews": "icons/cityairnews.png",
+  "DW": "icons/dw.png",
+  "Daily Independent": "icons/daily-independent.png",
+  "Daily News Egypt": "icons/daily-news-egypt.png",
+  "Gulf News": "icons/gulf-news.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "Latest news from Azerbaijan": "icons/latest-news-from-azerbaijan.png",
+  "NST Online": "icons/nst-online.png",
+  "Nacionale": "icons/nacionale.png",
+  "New Age BD": "icons/new-age-bd.png",
+  "NewsBreak: Local News & Alerts": "icons/newsbreak-local-news-alerts.png",
+  "Social News XYZ": "icons/social-news-xyz.png",
+  "The Avenue Mail": "icons/the-avenue-mail.png",
+  "The Canberra Times": "icons/the-canberra-times.png",
+  "The Defense Post": "icons/the-defense-post.png",
+  "The Economic Times": "icons/the-economic-times.png",
+  "The Hans India": "icons/the-hans-india.png",
+  "The Week": "icons/the-week.png",
+  "Times Now": "icons/times-now.png",
+  "Tribal News Network": "icons/tribal-news-network.png",
+  "Tripura Chronicle": "icons/tripura-chronicle.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "VOCO News": "icons/voco-news.png",
+  "www.daily-sun.com": "icons/www-daily-sun-com.png"
+ }
 }

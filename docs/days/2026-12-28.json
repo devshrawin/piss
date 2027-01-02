@@ -269,5 +269,37 @@
    "published": "2026-12-28T18:58:00Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261228-2d30": {
+   "title": "Two constables martyred in Jhal Magsi post attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2054266",
+   "via_google": false,
+   "published": "2026-12-27T23:41:58Z"
+  },
+  "inc-20261228-447f": {
+   "title": "Armed Attack on Police Checkpost in Kohat’s Bilitang, One Cop Martyred, Several Injured",
+   "publisher": "Tribal News Network",
+   "url": "https://tnnenglish.com/armed-attack-on-police-checkpost-in-kohats-bilitang-one-cop-martyred-several-injured",
+   "via_google": false,
+   "published": "2027-01-01T08:43:29Z"
+  }
+ },
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "Arab News": "icons/arab-news.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dailyhunt": "icons/dailyhunt.png",
+  "Dawn": "icons/dawn.png",
+  "Latest news from Azerbaijan": "icons/latest-news-from-azerbaijan.png",
+  "NST Online": "icons/nst-online.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Defense Post": "icons/the-defense-post.png",
+  "The Economic Times": "icons/the-economic-times.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Tribal News Network": "icons/tribal-news-network.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
 }

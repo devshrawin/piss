@@ -175,7 +175,7 @@ def test_report_links_and_report_numbers(tmp_path):
     ident = data["incidents"][0]["id"]
     entries = [{**override("set_toll", ident, 7), "reason": "See https://github.com/devshrawin/piss/issues/12."},
                {**override("note", ident), "reason": "Checked", "issue": 34},
-               {**override("note", ident), "reason": "Elsewhere https://github.com/other/repo/issues/9", "issue": True}]
+               {**override("note", ident), "reason": "Elsewhere https://github.com/other/repo/issues/9"}]
     render(tmp_path, reports_(), entries)
     full = json.loads((docs / f"records/{ident}.json").read_text())
     assert sorted(o.get("issue", 0) for o in full["overrides"]) == [0, 12, 34]

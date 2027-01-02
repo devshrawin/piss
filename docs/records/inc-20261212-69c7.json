@@ -1,0 +1,30 @@
+{
+"id":"inc-20261212-69c7",
+"date":"2026-12-12",
+"date_basis":"published",
+"district":"Nushki",
+"province":"Balochistan",
+"branch":"unspecified",
+"toll":4,
+"low":4,
+"high":4,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":4,"sources":1,"publishers":["News18"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-12-12T08:00:00Z","from":null,"to":4,"report_id":"r-2227433d74","why":"News18 reported 4"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-2227433d74","title":"Balochistan Unrest Deepens: 4 Pakistani Security Personnel Killed In Nushki IED Blast | Exclusive Details","publisher":"News18","url":"https://www.news18.com/world/balochistan-unrest-deepens-4-pakistani-security-personnel-killed-in-nushki-ied-blast-exclusive-details-ws-lrt-10464453.html","via_google":false,"published":"2026-12-12T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"News18":"icons/news18.png"
+}
+}

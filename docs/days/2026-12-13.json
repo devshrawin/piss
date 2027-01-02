@@ -478,5 +478,46 @@
    "published": "2026-12-13T13:26:32Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261213-be40": {
+   "title": "Two Pakistani police officers killed in gun attack in Khyber Pakhtunkhwa",
+   "publisher": "امید رادیو",
+   "url": "https://omidradio.com/en/2026/12/14/two-pakistani-police-officers-killed-in-gun-attack-in-khyber-pakhtunkhwa/",
+   "via_google": false,
+   "published": "2026-12-14T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "24 News HD": "icons/24-news-hd.png",
+  "ARY News": "icons/ary-news.png",
+  "Arab News": "icons/arab-news.png",
+  "Associated Press of Pakistan": "icons/associated-press-of-pakistan.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "CGTN": "icons/cgtn.png",
+  "Daily Independent": "icons/daily-independent.png",
+  "Daily Times": "icons/daily-times.png",
+  "Dawn": "icons/dawn.png",
+  "India Today": "icons/india-today.png",
+  "Indiablooms": "icons/indiablooms.png",
+  "Inshorts": "icons/inshorts.png",
+  "Mehr News Agency": "icons/mehr-news-agency.png",
+  "Minute Mirror": "icons/minute-mirror.png",
+  "Pakistan Connect": "icons/pakistan-connect.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "SAMAA TV": "icons/samaa-tv.png",
+  "Sharjah24": "icons/sharjah24.png",
+  "The Daily Jagran": "icons/the-daily-jagran.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hawk": "icons/the-hawk.png",
+  "The Nation": "icons/the-nation.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Tribal News Network": "icons/tribal-news-network.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "WION": "icons/wion.png",
+  "Yahoo": "icons/yahoo.png",
+  "امید رادیو": "icons/omidradio-com.png",
+  "خبرگزاری صدای افغان(آوا)": "icons/avapress-com.png"
+ }
 }

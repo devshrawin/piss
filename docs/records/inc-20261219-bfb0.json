@@ -1,0 +1,32 @@
+{
+"id":"inc-20261219-bfb0",
+"date":"2026-12-19",
+"date_basis":"published",
+"district":null,
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["The Week"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-12-19T08:00:00Z","from":null,"to":1,"report_id":"r-9b945b9494","why":"The Week reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-dcb480ae3f","title":"Kohat Police Chief Visits Family of Martyred Constable Sohail Khan","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/dpo-meets-with-family-of-martyred-police-con-2315802.html","via_google":false,"published":"2026-12-19T08:00:00Z","toll":1,"kind":"incident","funeral":true,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-9b945b9494","title":"Police officer killed 2 injured in attack in northwest Pakistan","publisher":"The Week","url":"https://www.theweek.in/wire-updates/international/2026/12/19/police-officer-killed-2-injured-in-attack-in-northwest-pakistan0.html","via_google":false,"published":"2026-12-19T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"The Week":"icons/the-week.png",
+"UrduPoint":"icons/urdupoint.png"
+}
+}

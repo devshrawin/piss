@@ -264,5 +264,27 @@
    "published": "2026-12-09T08:00:00Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {},
+ "publishers": {
+  "AzerNews": "icons/azernews.png",
+  "BOL News": "icons/bol-news.png",
+  "DNA India": "icons/dna-india.png",
+  "Daily Times": "icons/daily-times.png",
+  "Dawn": "icons/dawn.png",
+  "Dynamite News": "icons/dynamite-news.png",
+  "ETV Bharat": "icons/etv-bharat.png",
+  "Haberler.com": "icons/haberler-com.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "India Today": "icons/india-today.png",
+  "News18": "icons/news18.png",
+  "Oneindia": "icons/oneindia.png",
+  "OpIndia": "icons/opindia.png",
+  "Organiser": "icons/organiser.png",
+  "Pakistan Observer": "icons/pakistan-observer.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Nation": "icons/the-nation.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "VOCO News": "icons/voco-news.png"
+ }
 }

@@ -1,0 +1,50 @@
+{
+"id":"inc-20261201-590b",
+"date":"2026-12-01",
+"date_basis":"published",
+"district":"Washuk",
+"province":"Balochistan",
+"branch":"paramilitary",
+"toll":6,
+"low":6,
+"high":6,
+"status":"confirmed",
+"independent_sources":10,
+"basis":"6 deaths: the highest figure carried by 10 separately worded articles.",
+"figures":[
+{"toll":6,"sources":10,"publishers":["Aaj English TV","Arab News","Bota Sot","Geo News","India Today","Pajhwok Afghan News","The Current","The Express Tribune","UrduPoint","thekabultribune.com"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-12-01T08:00:00Z","from":null,"to":6,"report_id":"r-30e458d126","why":"The Current reported 6"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-c83f545602","title":"Pakistani Taliban attack checkpoint in northern Pakistan, killing 6 soldiers","publisher":"Bota Sot","url":"https://www.botasot.info/en/azia-bota/2421989/talebanet-pakistaneze-sulmojne-piken-e-kontrollit-ne-veri-te-pakistanit-humbin-jeten-6-efektive/","via_google":false,"published":"2026-12-03T09:57:29Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-281bff4962","title":"Naqvi condemns attack near Washuk that killed six ANF personnel","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/naqvi-condemns-attack-on-anf-team-pays-tribu-2302780.html","via_google":false,"published":"2026-12-02T09:35:03Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-e9ab7ae1a2","title":"Gunmen kill six anti-narcotics personnel in southwestern Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/gunmen-kill-six-anti-narcotics-personnel-in-southwestern-pakistan-3008713","via_google":false,"published":"2026-12-02T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-d2fe5444a0","title":"Balochistan erupts in violence: Six ANF personnel, two policemen killed in multiple attacks across Washuk district","publisher":"Organiser","url":"https://organiser.org/2026/12/02/430286/world/balochistan-erupts-in-violence-six-anf-personnel-two-policemen-killed-in-multiple-attacks-across-washuk-district/","via_google":false,"published":"2026-12-02T08:00:00Z","toll":8,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-c42567aa6a","title":"Six Pakistani ANF personnel killed in Balochistan attack","publisher":"Pajhwok Afghan News","url":"https://pajhwok.com/2026/12/02/six-pakistani-anf-personnel-killed-in-balochistan-attack/","via_google":false,"published":"2026-12-02T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-a9e783d5b5","title":"16 militants killed in Balochistan, 6 security personnel dead in separate ambush","publisher":"India Today","url":"https://www.indiatoday.in/world/story/balochistan-sees-fresh-bloodshed-as-16-militants-6-security-personnel-killed-3052185-2026-12-02","via_google":false,"published":"2026-12-02T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"province"},
+{"id":"r-8c5c04770d","title":"16 militants Killed in Balochistan operations; six ANF personnel martyred","publisher":"Aaj English TV","url":"https://english.aaj.tv/news/330483076/16-militants-killed-in-balochistan-operations-six-anf-personnel-martyred","via_google":false,"published":"2026-12-02T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"province"},
+{"id":"r-8a9c5facfa","title":"Gilani pays tribute to six personnel killed in Balochistan operations","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/gilani-lauds-security-forces-for-eliminating-2302745.html","via_google":false,"published":"2026-12-02T08:00:00Z","toll":6,"kind":"incident","funeral":true,"syndicated":false,"group":10,"rule":"province"},
+{"id":"r-7d785b661e","title":"Six ANF personnel martyred, 16 terrorists killed in Balochistan IBOs: ISPR","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2643480/six-anf-personnel-martyred-16-terrorists-killed-in-balochistan-ibos-ispr","via_google":false,"published":"2026-12-02T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"province"},
+{"id":"r-52b74518d8","title":"Pakistan Says 16 Militants Killed in Balochistan Operations, Six Security Personnel Dead","publisher":"thekabultribune.com","url":"https://thekabultribune.com/en/0012109","via_google":false,"published":"2026-12-02T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"province"},
+{"id":"r-0fd034adca","title":"Six ANF personnel martyred as terrorists ambush vehicle in Balochistan's Washuk: ISPR","publisher":"Geo News","url":"https://www.geo.tv/latest/693481-six-anf-personnel-martyred-as-terrorists-ambush-vehicle-in-balochistans-washuk-ispr","via_google":false,"published":"2026-12-02T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"province"},
+{"id":"r-00b6f6e730","title":"Military says 16 militants killed after six anti-narcotics officers slain in Balochistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/military-says-16-militants-killed-after-six-anti-narcotics-officers-slain-in-balochistan-3008725","via_google":false,"published":"2026-12-02T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":11,"rule":"province"},
+{"id":"r-30e458d126","title":"Security forces kill 16 terrorists in Balochistan operations, six ANF personnel martyred","publisher":"The Current","url":"https://thecurrent.pk/security-forces-kill-16-terrorists-in-balochistan-operations-six-anf-personnel-martyred/","via_google":false,"published":"2026-12-01T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":9,"rule":"seed"}
+],
+"publishers":{
+"Aaj English TV":"icons/aaj-english-tv.png",
+"Arab News":"icons/arab-news.png",
+"Bota Sot":"icons/bota-sot.png",
+"Geo News":"icons/geo-news.png",
+"India Today":"icons/india-today.png",
+"Organiser":"icons/organiser.png",
+"Pajhwok Afghan News":"icons/pajhwok-afghan-news.png",
+"The Current":"icons/the-current.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"UrduPoint":"icons/urdupoint.png",
+"thekabultribune.com":"icons/thekabultribune-com.png"
+}
+}

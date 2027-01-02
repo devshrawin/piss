@@ -215,5 +215,29 @@
    "published": "2026-12-29T18:39:01Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261229-410e": {
+   "title": "Five Pakistani Security Personnel Killed in TTP Attack in Khyber Pakhtunkhwa, Say Sources",
+   "publisher": "Afghanistan International",
+   "url": "https://www.afintl.com/en/202612296577",
+   "via_google": false,
+   "published": "2026-12-29T17:05:45Z"
+  }
+ },
+ "publishers": {
+  "Afghanistan International": "icons/afghanistan-international.png",
+  "Arab News": "icons/arab-news.png",
+  "Bangladesh Sangbad Sangstha (BSS)": "icons/bangladesh-sangbad-sangstha-bss.png",
+  "Bota Sot": "icons/bota-sot.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dunya News": "icons/dunya-news.png",
+  "New Age BD": "icons/new-age-bd.png",
+  "Organiser": "icons/organiser.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "Times of Islamabad": "icons/times-of-islamabad.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "Yahoo": "icons/yahoo.png",
+  "امید رادیو": "icons/omidradio-com.png"
+ }
 }

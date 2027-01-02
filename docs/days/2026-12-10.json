@@ -199,5 +199,28 @@
    "published": "2026-12-10T17:42:21Z",
    "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261210-50d0": {
+   "title": "Policeman martyred in Lakki Marwat checkpost attack",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1594121/policeman-martyred-in-lakki-marwat-checkpost-attack/",
+   "via_google": false,
+   "published": "2026-12-10T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Afghanistan International": "icons/afghanistan-international.png",
+  "Anadolu": "icons/anadolu.png",
+  "Daily Times": "icons/daily-times.png",
+  "Dawn": "icons/dawn.png",
+  "Minute Mirror": "icons/minute-mirror.png",
+  "MorungExpress": "icons/morungexpress.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "Times of Islamabad": "icons/times-of-islamabad.png",
+  "Tribal News Network": "icons/tribal-news-network.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png",
+  "امید رادیو": "icons/omidradio-com.png",
+  "وكالة سبأ": "icons/saba-ye.png"
+ }
 }

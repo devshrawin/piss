@@ -90,5 +90,14 @@
    "published": "2026-12-25T18:25:52Z",
    "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
   }
- ]
+ ],
+ "leads": {},
+ "publishers": {
+  "24 News HD": "icons/24-news-hd.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "News18": "icons/news18.png",
+  "NewsBreak: Local News & Alerts": "icons/newsbreak-local-news-alerts.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
 }

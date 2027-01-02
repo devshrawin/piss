@@ -115,5 +115,23 @@
    "published": "2026-12-19T14:25:02Z",
    "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261219-bfb0": {
+   "title": "Police officer killed 2 injured in attack in northwest Pakistan",
+   "publisher": "The Week",
+   "url": "https://www.theweek.in/wire-updates/international/2026/12/19/police-officer-killed-2-injured-in-attack-in-northwest-pakistan0.html",
+   "via_google": false,
+   "published": "2026-12-19T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Indiablooms": "icons/indiablooms.png",
+  "NDTV": "icons/ndtv.png",
+  "Nacionale": "icons/nacionale.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Week": "icons/the-week.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
 }

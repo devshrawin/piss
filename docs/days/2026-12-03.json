@@ -147,5 +147,18 @@
    "published": "2026-12-03T13:13:26Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {},
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Bangladesh Sangbad Sangstha (BSS)": "icons/bangladesh-sangbad-sangstha-bss.png",
+  "Bota Sot": "icons/bota-sot.png",
+  "ClashReport": "icons/clashreport.png",
+  "Dawn": "icons/dawn.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "Nacionale": "icons/nacionale.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "TRT World": "icons/trt-world.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
 }

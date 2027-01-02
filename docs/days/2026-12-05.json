@@ -95,5 +95,24 @@
    "published": "2026-12-05T08:00:00Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261205-0120": {
+   "title": "Pakistan Ends Mine Hostage Crisis: 8 Hostages and 1 Soldier Killed",
+   "publisher": "news.sbs.co.kr",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879793",
+   "via_google": false,
+   "published": "2026-12-06T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Balochwarna News": "icons/balochwarna-news.png",
+  "Geo News": "icons/geo-news.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "Pakistan Connect": "icons/pakistan-connect.png",
+  "The Spec": "icons/the-spec.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "news.sbs.co.kr": "icons/news-sbs-co-kr.png"
+ }
 }

@@ -1,0 +1,30 @@
+{
+"id":"inc-20261223-82f0",
+"date":"2026-12-23",
+"date_basis":"published",
+"district":"Nowshera",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["The Express Tribune"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-12-23T03:11:37Z","from":null,"to":1,"report_id":"r-2ecc4f89e8","why":"The Express Tribune reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-2ecc4f89e8","title":"Nowshera traffic cop martyred, 2 assailants killed","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2647017/nowshera-traffic-cop-martyred-2-assailants-killed","via_google":false,"published":"2026-12-23T03:11:37Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

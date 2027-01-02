@@ -458,5 +458,37 @@
    "published": "2026-12-02T10:35:54Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261202-9c31": {
+   "title": "Policeman martyred, four injured in AJK attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643593/policeman-martyred-four-injured-in-ajk-attack",
+   "via_google": false,
+   "published": "2026-12-03T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "ARY News": "icons/ary-news.png",
+  "Aaj English TV": "icons/aaj-english-tv.png",
+  "Al Arabiya English": "icons/al-arabiya-english.png",
+  "Arab News": "icons/arab-news.png",
+  "Associated Press of Pakistan": "icons/associated-press-of-pakistan.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dispatch News Desk - DND": "icons/dispatch-news-desk-dnd.png",
+  "ETV Bharat": "icons/etv-bharat.png",
+  "Geo News": "icons/geo-news.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "India Today": "icons/india-today.png",
+  "NewsBytes": "icons/newsbytes.png",
+  "Organiser": "icons/organiser.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "Pakistan Connect": "icons/pakistan-connect.png",
+  "TRT World": "icons/trt-world.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "Yahoo": "icons/yahoo.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png"
+ }
 }

@@ -1,0 +1,45 @@
+{
+"id":"inc-20261212-e824",
+"date":"2026-12-12",
+"date_basis":"published",
+"district":"Bajaur",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":9,
+"basis":"1 death: the highest figure carried by 9 separately worded articles.",
+"figures":[
+{"toll":1,"sources":9,"publishers":["24 News HD","ARY News","Business Recorder","Daily Times","Dawn","Minute Mirror","The Express Tribune","The Nation","UrduPoint"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-12-12T08:00:00Z","from":null,"to":1,"report_id":"r-0284fa616d","why":"UrduPoint reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-8c3d11bd00","title":"Cop martyred in attack on polio team in Bajaur","publisher":"Business Recorder","url":"https://www.brecorder.com/news/40453360/cop-martyred-in-attack-on-polio-team-in-bajaur","via_google":false,"published":"2026-12-13T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-85d50d6879","title":"Cop martyred in Bajaur ambush","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2645277/cop-martyred-in-bajaur-ambush","via_google":false,"published":"2026-12-13T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-7b7245f573","title":"Cop martyred, child injured as gunmen attack polio team in Bajaur","publisher":"Daily Times","url":"https://dailytimes.com.pk/1595283/cop-martyred-child-injured-as-gunmen-attack-polio-team-in-bajaur/","via_google":false,"published":"2026-12-13T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-06e0b178f4","title":"Policeman guarding polio team martyred in KP gun attack","publisher":"The Nation","url":"https://www.nation.com.pk/E-Paper/islamabad/2026-12-13/page-1/detail-2","via_google":false,"published":"2026-12-13T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-6bf3aa8ade","title":"Constable martyred, child hurt in attack on polio security team in Bajaur","publisher":"24 News HD","url":"https://www.24newshd.tv/12-Dec-2026/constable-martyred-child-hurt-attack-polio-security-team-bajaur","via_google":false,"published":"2026-12-12T09:58:16Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"district"},
+{"id":"r-a321757e7b","title":"Police constable martyred in attack on polio team in Bajaur","publisher":"Minute Mirror","url":"https://minutemirror.com.pk/police-constable-martyred-in-attack-on-polio-team-in-bajaur-672984/","via_google":false,"published":"2026-12-12T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"district"},
+{"id":"r-886ba82719","title":"Constable martyred, child injured in attack on polio team in K-P's Bajaur","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2645203/constable-martyred-in-attack-on-polio-team-in-k-ps-bajaur","via_google":false,"published":"2026-12-12T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":9,"rule":"district"},
+{"id":"r-65a43d6025","title":"Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur","publisher":"Dawn","url":"https://www.dawn.com/news/2050754","via_google":false,"published":"2026-12-12T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"district"},
+{"id":"r-4ddf745e6b","title":"Policeman guarding polio team martyred in Bajaur firing attack","publisher":"ARY News","url":"https://arynews.tv/policeman-guarding-polio-team-martyred-in-bajaur-firing-attack","via_google":false,"published":"2026-12-12T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"district"},
+{"id":"r-0284fa616d","title":"Policeman Killed, Child Injured in Attack on Polio Team in Bajaur","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/policeman-martyred-child-injured-in-attack-o-2310167.html","via_google":false,"published":"2026-12-12T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"seed"}
+],
+"publishers":{
+"24 News HD":"icons/24-news-hd.png",
+"ARY News":"icons/ary-news.png",
+"Business Recorder":"icons/business-recorder.png",
+"Daily Times":"icons/daily-times.png",
+"Dawn":"icons/dawn.png",
+"Minute Mirror":"icons/minute-mirror.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The Nation":"icons/the-nation.png",
+"UrduPoint":"icons/urdupoint.png"
+}
+}

@@ -95,12 +95,17 @@ An incident with no corroborated figure is **pending**: listed, but not counted.
 | `merge` | incident | the incident to merge into |
 | `set_date` | incident | `YYYY-MM-DD`, not in the future; a date before tracking began takes the incident out of the count |
 | `set_location` | incident | `District, Province` or `Province`, spelled as in `gazetteer.yaml` |
+| `set_branch` | incident | `military`, `paramilitary`, `police` or `unspecified` |
 | `reject_report` | article | none |
 | `assign_report` | article | an incident ID, or `new` |
 | `set_report` | article | the figure the article gives, where the software could not read it |
 | `create` | article | `N` or `N, District, Province`: opens an incident from the article. One article naming several deaths can be used more than once |
 
 The correction command checks an entry against the data it would produce before writing it. An entry that cannot be applied (hand-edited mistakes, unknown ID) is skipped, listed on the site as "Correction not applied", and fails `python -m pipeline.cli check`.
+
+### Reader reports
+
+Anyone can report a wrong figure through a public form. An automatic check opens the source links it can, reads them with the same rules as an update, and states whether each supports or contradicts the reported value, or that it cannot tell. This is not verification, and it changes nothing. Only a maintainer can accept a report. An accepted correction is recorded like any other, with the report number and a reason built from a fixed template. For a missing death, the checked article is added to the stored articles and the usual counting rules decide whether it is counted or pending.
 
 ## Updates
 

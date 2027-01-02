@@ -1,0 +1,38 @@
+{
+"id":"inc-20261219-f32b",
+"date":"2026-12-18",
+"date_basis":"stated",
+"district":"Bannu",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Daily Excelsior","The Express Tribune"]}
+],
+"flags":[
+"manual"
+],
+"history":[
+{"at":"2026-12-18T08:00:00Z","from":null,"to":1,"report_id":"r-f237499a7b","why":"Daily Excelsior reported 1"}
+],
+"overrides":[
+{"action":"create","value":"1, Bannu, Khyber Pakhtunkhwa","reason":"The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Rahimullah, Bannu. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts","at":"2027-01-01T20:57:37Z"},
+{"action":"set_date","value":"2026-12-18","reason":"The Express Tribune, published 19 December, says the officer was killed on Friday. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts","at":"2027-01-01T20:57:39Z"},
+{"action":"create","value":"1, Orakzai, Khyber Pakhtunkhwa","reason":"The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is Muhtaram Shah, Lower Orakzai. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts","at":"2027-01-01T20:57:40Z"},
+{"action":"create","value":"1, Peshawar, Khyber Pakhtunkhwa","reason":"The Express Tribune names three police officers killed in separate attacks on Friday 18 December; this one is ASI Jan Khan, Peshawar. https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts","at":"2027-01-01T20:57:42Z"},
+{"action":"assign_report","value":"inc-20261219-f32b","reason":"Daily Excelsior (PTI) names the same officer, Constable Rahimullah, killed at home in Bannu. https://www.dailyexcelsior.com/police-constable-shot-dead-inside-his-home-in-northwest-pakistan/","at":"2027-01-01T20:57:45Z"}
+],
+"reports":[
+{"id":"r-d623853021","title":"Three police officers killed across districts","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts","via_google":false,"published":"2026-12-19T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"manual"},
+{"id":"r-f237499a7b","title":"Police constable shot dead inside his home in northwest Pakistan","publisher":"Daily Excelsior","url":"https://www.dailyexcelsior.com/police-constable-shot-dead-inside-his-home-in-northwest-pakistan/","via_google":false,"published":"2026-12-18T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"manual"}
+],
+"publishers":{
+"Daily Excelsior":"icons/daily-excelsior.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

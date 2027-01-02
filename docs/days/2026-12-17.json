@@ -173,5 +173,19 @@
    "published": "2026-12-17T08:00:00Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {},
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "Balochwarna News": "icons/balochwarna-news.png",
+  "Borneo Bulletin": "icons/borneo-bulletin.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Capital FM Africa": "icons/capital-fm-africa.png",
+  "Dunya News": "icons/dunya-news.png",
+  "News18": "icons/news18.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "sabahnews.net": "icons/sabahnews-net.png"
+ }
 }

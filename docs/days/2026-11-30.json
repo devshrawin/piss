@@ -13,5 +13,17 @@
    "text": "Manual correction (set_date 2026-11-30): Daily Times (dated 1 December) says the two police personnel were killed on Monday, which was 30 November, before tracking began. https://dailytimes.com.pk/1589424/two-cops-martyred-in-musakhel-terror-attack/."
   }
  ],
- "discarded": []
+ "discarded": [],
+ "leads": {
+  "inc-20261201-d3a3": {
+   "title": "Two cops martyred in Musakhel terror attack",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1589424/two-cops-martyred-in-musakhel-terror-attack/",
+   "via_google": false,
+   "published": "2026-12-01T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Daily Times": "icons/daily-times.png"
+ }
 }

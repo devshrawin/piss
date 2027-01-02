@@ -265,5 +265,26 @@
    "published": "2026-12-24T17:20:00Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {},
+ "publishers": {
+  "AOL.com": "icons/aol-com.png",
+  "Firstpost": "icons/firstpost.png",
+  "Global News": "icons/global-news.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "Internazionale": "icons/internazionale.png",
+  "Khaleej Times": "icons/khaleej-times.png",
+  "Nacionale": "icons/nacionale.png",
+  "News18": "icons/news18.png",
+  "Pratidin Time": "icons/pratidin-time.png",
+  "Reuters": "icons/reuters.png",
+  "The Daily Jagran": "icons/the-daily-jagran.png",
+  "The Economic Times": "icons/the-economic-times.png",
+  "The Hawk": "icons/the-hawk.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "ThePrint": "icons/theprint.png",
+  "Yahoo News Singapore": "icons/yahoo-news-singapore.png",
+  "Yeni Safak English": "icons/yeni-safak-english.png",
+  "www.daily-sun.com": "icons/www-daily-sun-com.png"
+ }
 }

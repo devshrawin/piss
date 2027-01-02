@@ -978,5 +978,61 @@
    "published": "2026-12-30T17:45:00Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261230-7813": {
+   "title": "2 Policemen Martyred in KP Polio Campaign Attack",
+   "publisher": "BOL News",
+   "url": "https://bolnews.com/health/two-policemen-martyred-in-attack-on-anti-polio-campaign-in-kp",
+   "via_google": false,
+   "published": "2026-12-30T12:17:12Z"
+  },
+  "inc-20261230-e40f": {
+   "title": "Death toll from DI Khan police mobile attack rises to six",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/991148-death-toll-from-di-khan-police-mobile-attack-rises-to-six",
+   "via_google": false,
+   "published": "2026-12-31T05:15:00Z"
+  }
+ },
+ "publishers": {
+  "ARY News": "icons/ary-news.png",
+  "Abb Takk News": "icons/abb-takk-news.png",
+  "Amu TV": "icons/amu-tv.png",
+  "Anadolu": "icons/anadolu.png",
+  "BOL News": "icons/bol-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Daily Pakistan": "icons/daily-pakistan.png",
+  "Daily Times": "icons/daily-times.png",
+  "Dawn": "icons/dawn.png",
+  "Demócrata": "icons/democrata.png",
+  "Dialogue Pakistan": "icons/dialogue-pakistan.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Geo News": "icons/geo-news.png",
+  "Gulf News": "icons/gulf-news.png",
+  "HUM News English": "icons/hum-news-english.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "Islamabad Post": "icons/islamabad-post.png",
+  "KabulNow": "icons/kabulnow.png",
+  "MM News": "icons/mm-news.png",
+  "NDTV Profit": "icons/ndtv-profit.png",
+  "New Age BD": "icons/new-age-bd.png",
+  "Pakistan Observer": "icons/pakistan-observer.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "Report.az": "icons/report-az.png",
+  "SAMAA TV": "icons/samaa-tv.png",
+  "Sharjah24": "icons/sharjah24.png",
+  "The Defense Post": "icons/the-defense-post.png",
+  "The Eastleigh Voice": "icons/the-eastleigh-voice.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Week": "icons/the-week.png",
+  "Times of Islamabad": "icons/times-of-islamabad.png",
+  "Tribal News Network": "icons/tribal-news-network.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "sabahnews.net": "icons/sabahnews-net.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png",
+  "দৈনিক প্রতিদিনের কাগজ": "icons/pkagoj-com.png"
+ }
 }

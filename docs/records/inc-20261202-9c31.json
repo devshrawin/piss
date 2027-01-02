@@ -1,0 +1,38 @@
+{
+"id":"inc-20261202-9c31",
+"date":"2026-12-02",
+"date_basis":"published",
+"district":"Bagh",
+"province":"Azad Jammu and Kashmir",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":6,
+"basis":"1 death: the highest figure carried by 6 separately worded articles.",
+"figures":[
+{"toll":1,"sources":6,"publishers":["ARY News","Arab News","Dawn","Dispatch News Desk - DND","Pakistan Connect","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-12-02T08:00:00Z","from":null,"to":1,"report_id":"r-2abd6b57d5","why":"Dispatch News Desk - DND reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-1e4e90b70b","title":"Policeman martyred, four injured in AJK attack","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2643593/policeman-martyred-four-injured-in-ajk-attack","via_google":false,"published":"2026-12-03T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-13c9db6e20","title":"FC man martyred in Bagh shooting; IED blast claims lives of two kids","publisher":"Dawn","url":"https://www.dawn.com/news/2048697","via_google":false,"published":"2026-12-03T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-2656e1e73f","title":"Attack on police post kills one officer, injures four others in Azad Kashmir — police","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/attack-on-police-post-kills-one-officer-injures-four-others-in-azad-kashmir-police-3008742","via_google":false,"published":"2026-12-02T12:07:04Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-6b6254cafe","title":"JAAC terrorists attack Bagh district police post, one cop martyred","publisher":"Pakistan Connect","url":"https://thepakistanconnect.com/jaac-terrorists-attack-bagh-district-police-post/","via_google":false,"published":"2026-12-02T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-401170422f","title":"Cop martyred, four injured in attack on police checkpoint in AJK's Bagh","publisher":"ARY News","url":"https://arynews.tv/cop-martyred-four-injured-in-attack-on-police-checkpoint-in-ajks-bagh","via_google":false,"published":"2026-12-02T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"district"},
+{"id":"r-2abd6b57d5","title":"One policeman martyred, four injured in attack on police outpost in Bagh, AJK","publisher":"Dispatch News Desk - DND","url":"https://dnd.com.pk/one-policeman-martyred-four-injured-in-attack-on-police-outpost-in-bagh-ajk/330945/","via_google":false,"published":"2026-12-02T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"seed"}
+],
+"publishers":{
+"ARY News":"icons/ary-news.png",
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png",
+"Dispatch News Desk - DND":"icons/dispatch-news-desk-dnd.png",
+"Pakistan Connect":"icons/pakistan-connect.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

@@ -1,0 +1,44 @@
+{
+"id":"inc-20261213-be40",
+"date":"2026-12-13",
+"date_basis":"published",
+"district":"Shangla",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":2,
+"low":2,
+"high":2,
+"status":"confirmed",
+"independent_sources":9,
+"basis":"2 deaths: the highest figure carried by 9 separately worded articles.",
+"figures":[
+{"toll":2,"sources":9,"publishers":["Arab News","Daily Independent","Dawn","Indiablooms","Pakistan Today","Rediff.com","SAMAA TV","The Express Tribune","امید رادیو"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-12-13T08:00:00Z","from":null,"to":2,"report_id":"r-2d5e13f516","why":"Arab News reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-f5f8480bf6","title":"Two Pakistani police officers killed in gun attack in Khyber Pakhtunkhwa","publisher":"امید رادیو","url":"https://omidradio.com/en/2026/12/14/two-pakistani-police-officers-killed-in-gun-attack-in-khyber-pakhtunkhwa/","via_google":false,"published":"2026-12-14T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-29912dcf6f","title":"Two policemen martyred in Shangla attack","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2645455/two-policemen-martyred-in-shangla-attack","via_google":false,"published":"2026-12-14T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-ba43638b1e","title":"Pakistan horror: Two police constables shot dead while protecting polio vaccination teams","publisher":"Indiablooms","url":"https://www.indiablooms.com/world/pakistan-horror-two-police-constables-shot-dead-while-protecting-polio-vaccination-teams/details","via_google":false,"published":"2026-12-13T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"figure_only"},
+{"id":"r-8221d56adc","title":"Two CTD constables martyred in Shangla attack","publisher":"Pakistan Today","url":"https://www.pakistantoday.com.pk/2026/12/13/two-ctd-constables-martyred-in-shangla-attack","via_google":false,"published":"2026-12-13T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-82074d5e5f","title":"Two Policemen Guarding Polio Teams Killed In Pakistan","publisher":"Rediff.com","url":"https://www.rediff.com/news/report/two-policemen-killed-guarding-polio-teams-in-pakistans-kpk/20261213.htm","via_google":false,"published":"2026-12-13T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"figure_only"},
+{"id":"r-7b9dfb9bd4","title":"2 CTD constables martyred by armed assailants in KP's Shangla","publisher":"Dawn","url":"https://www.dawn.com/news/2050969","via_google":false,"published":"2026-12-13T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"district"},
+{"id":"r-4e45504e43","title":"Two policemen martyred in Shangla attack during polio campaign","publisher":"SAMAA TV","url":"https://www.samaa.tv/2087362101-two-policemen-martyred-in-shangla-attack-during-polio-campaign-pakistan-news","via_google":false,"published":"2026-12-13T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"district"},
+{"id":"r-4c7a13a84a","title":"Two police personnel martyred in Shangla firing, Governor Kundi expresses grief","publisher":"Daily Independent","url":"https://www.dailyindependent.com.pk/2026/12/13/two-police-personnel-martyred-in-shangla-firing-governor-kundi-expresses-grief/","via_google":false,"published":"2026-12-13T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"seed"},
+{"id":"r-2d5e13f516","title":"Two counterterrorism cops killed during militant attack in northwest Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/two-counterterrorism-cops-killed-during-militant-attack-in-northwest-pakistan-3009888","via_google":false,"published":"2026-12-13T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"province"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"Daily Independent":"icons/daily-independent.png",
+"Dawn":"icons/dawn.png",
+"Indiablooms":"icons/indiablooms.png",
+"Pakistan Today":"icons/pakistan-today.png",
+"Rediff.com":"icons/rediff-com.png",
+"SAMAA TV":"icons/samaa-tv.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"امید رادیو":"icons/omidradio-com.png"
+}
+}

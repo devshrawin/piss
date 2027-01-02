@@ -1,0 +1,40 @@
+{
+"id":"inc-20261228-447f",
+"date":"2026-12-28",
+"date_basis":"published",
+"district":"Kohat",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":4,
+"basis":"1 death: the highest figure carried by 4 separately worded articles.",
+"figures":[
+{"toll":1,"sources":4,"publishers":["Business Recorder","Organiser","Tribal News Network","UrduPoint"]}
+],
+"flags":[
+"manual"
+],
+"history":[
+{"at":"2026-12-28T08:48:26Z","from":null,"to":1,"report_id":"r-17e625936b","why":"UrduPoint reported 1"}
+],
+"overrides":[
+{"action":"assign_report","value":"inc-20261228-447f","reason":"The same attack on the Shadi Khel checkpost in which Constable Basit was killed; Tribal News Network dates it 28 December. https://tnnenglish.com/armed-attack-on-police-checkpost-in-kohats-bilitang-one-cop-martyred-several-injured","at":"2027-01-01T20:57:54Z"}
+],
+"reports":[
+{"id":"r-10cf6dcd1f","title":"Armed Attack on Police Checkpost in Kohat’s Bilitang, One Cop Martyred, Several Injured","publisher":"Tribal News Network","url":"https://tnnenglish.com/armed-attack-on-police-checkpost-in-kohats-bilitang-one-cop-martyred-several-injured","via_google":false,"published":"2027-01-01T08:43:29Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"manual"},
+{"id":"r-e07f06484c","title":"Kohat DPO visits family of police official killed confronting terrorists","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/dpo-kohat-visits-family-of-martyred-police-of-2323006.html","via_google":false,"published":"2026-12-30T10:32:01Z","toll":1,"kind":"incident","funeral":true,"syndicated":false,"group":4,"rule":"district"},
+{"id":"r-418cba9edb","title":"Pakistan: Policeman killed, 4 abducted by TTP men after attack on check post in Kohat district of Khyber Pakhtunkhwa","publisher":"Organiser","url":"https://organiser.org/2026/12/29/435165/international/pakistan-policeman-killed-4-abducted-by-ttp-men-after-attack-on-check-post-in-kohat-district-of-khyber-pakhtunkhwa/","via_google":false,"published":"2026-12-29T04:06:41Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-9e3f8fd0a6","title":"Cop martyred in attack on Kohat police post","publisher":"Business Recorder","url":"https://www.brecorder.com/news/amp/40455701","via_google":false,"published":"2026-12-29T00:12:12Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-b2775ae49e","title":"Policeman Martyred, Three Injured in Attack on Kohat Police Post","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/cop-martyred-three-injured-in-attack-on-poli-2321855.html","via_google":false,"published":"2026-12-28T13:05:42Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-17e625936b","title":"Terrorists Attack Police Checkpost in Kohat; One Cop Martyred, 4 Injured, 4 Abducted","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/kohat-shadi-khel-police-checkpost-attack-2321577.html","via_google":false,"published":"2026-12-28T08:48:26Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"seed"}
+],
+"publishers":{
+"Business Recorder":"icons/business-recorder.png",
+"Organiser":"icons/organiser.png",
+"Tribal News Network":"icons/tribal-news-network.png",
+"UrduPoint":"icons/urdupoint.png"
+}
+}

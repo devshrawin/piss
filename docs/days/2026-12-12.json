@@ -316,5 +316,53 @@
    "published": "2026-12-12T13:03:46Z",
    "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261212-69c7": {
+   "title": "Balochistan Unrest Deepens: 4 Pakistani Security Personnel Killed In Nushki IED Blast | Exclusive Details",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/balochistan-unrest-deepens-4-pakistani-security-personnel-killed-in-nushki-ied-blast-exclusive-details-ws-lrt-10464453.html",
+   "via_google": false,
+   "published": "2026-12-12T08:00:00Z"
+  },
+  "inc-20261212-b67d": {
+   "title": "Eight Pakistani soldiers killed in attack on military convoy in Balochistan",
+   "publisher": "ABNA English",
+   "url": "https://en.abna24.com/news/1901485/Eight-Pakistani-soldiers-killed-in-attack-on-military-convoy",
+   "via_google": false,
+   "published": "2026-12-14T08:00:00Z"
+  },
+  "inc-20261212-e824": {
+   "title": "Cop martyred in attack on polio team in Bajaur",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453360/cop-martyred-in-attack-on-polio-team-in-bajaur",
+   "via_google": false,
+   "published": "2026-12-13T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "24 News HD": "icons/24-news-hd.png",
+  "ABNA English": "icons/abna-english.png",
+  "ARY News": "icons/ary-news.png",
+  "Aaj English TV": "icons/aaj-english-tv.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Bota Sot": "icons/bota-sot.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Daily Ausaf": "icons/daily-ausaf.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Indiablooms": "icons/indiablooms.png",
+  "Minute Mirror": "icons/minute-mirror.png",
+  "New Age BD": "icons/new-age-bd.png",
+  "News18": "icons/news18.png",
+  "NewsBytes": "icons/newsbytes.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Times Now": "icons/times-now.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "Yahoo": "icons/yahoo.png",
+  "Zoom News": "icons/zoom-news.png"
+ }
 }

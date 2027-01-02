@@ -192,5 +192,38 @@
    "published": "2026-12-18T08:00:00Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261219-4c9e": {
+   "title": "Three police officers killed across districts",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+   "via_google": false,
+   "published": "2026-12-19T08:00:00Z"
+  },
+  "inc-20261219-c3af": {
+   "title": "Three police officers killed across districts",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+   "via_google": false,
+   "published": "2026-12-19T08:00:00Z"
+  },
+  "inc-20261219-f32b": {
+   "title": "Three police officers killed across districts",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2646343/three-police-officers-killed-across-districts",
+   "via_google": false,
+   "published": "2026-12-19T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "Daily Excelsior": "icons/daily-excelsior.png",
+  "Dailyhunt": "icons/dailyhunt.png",
+  "India Today": "icons/india-today.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "Social News XYZ": "icons/social-news-xyz.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
 }

@@ -219,5 +219,31 @@
    "published": "2026-12-01T08:00:00Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261201-590b": {
+   "title": "Pakistani Taliban attack checkpoint in northern Pakistan, killing 6 soldiers",
+   "publisher": "Bota Sot",
+   "url": "https://www.botasot.info/en/azia-bota/2421989/talebanet-pakistaneze-sulmojne-piken-e-kontrollit-ne-veri-te-pakistanit-humbin-jeten-6-efektive/",
+   "via_google": false,
+   "published": "2026-12-03T09:57:29Z"
+  }
+ },
+ "publishers": {
+  "24 News HD": "icons/24-news-hd.png",
+  "ABNA English": "icons/abna-english.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Bota Sot": "icons/bota-sot.png",
+  "Daily Times": "icons/daily-times.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "Moneycontrol.com": "icons/moneycontrol-com.png",
+  "Nacionale": "icons/nacionale.png",
+  "News18": "icons/news18.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "Social News XYZ": "icons/social-news-xyz.png",
+  "The Avenue Mail": "icons/the-avenue-mail.png",
+  "The Current": "icons/the-current.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "sabahnews.net": "icons/sabahnews-net.png"
+ }
 }

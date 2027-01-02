@@ -102,5 +102,14 @@
    "published": "2026-12-07T08:00:00Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {},
+ "publishers": {
+  "ABP Live English": "icons/abp-live-english.png",
+  "New Age BD": "icons/new-age-bd.png",
+  "News18": "icons/news18.png",
+  "The Daily Jagran": "icons/the-daily-jagran.png",
+  "The Economic Times": "icons/the-economic-times.png",
+  "Tribal News Network": "icons/tribal-news-network.png"
+ }
 }

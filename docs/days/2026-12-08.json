@@ -535,5 +535,37 @@
    "published": "2026-12-08T08:00:00Z",
    "why": "The article is about attacks outside Pakistan."
   }
- ]
+ ],
+ "leads": {},
+ "publishers": {
+  "24 News HD": "icons/24-news-hd.png",
+  "ABP Live English": "icons/abp-live-english.png",
+  "Afghanistan International": "icons/afghanistan-international.png",
+  "Aik News": "icons/aik-news.png",
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Daily Ausaf": "icons/daily-ausaf.png",
+  "Daily Times": "icons/daily-times.png",
+  "Dailyhunt": "icons/dailyhunt.png",
+  "Dainik Jagran MP CG": "icons/dainik-jagran-mp-cg.png",
+  "Dawn": "icons/dawn.png",
+  "Egyptian Gazette": "icons/egyptian-gazette.png",
+  "Geo News": "icons/geo-news.png",
+  "HUM News English": "icons/hum-news-english.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "Islamabad Post": "icons/islamabad-post.png",
+  "KalingaTV": "icons/kalingatv.png",
+  "Minute Mirror": "icons/minute-mirror.png",
+  "News18": "icons/news18.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "Public TV English": "icons/public-tv-english.png",
+  "The Defense Post": "icons/the-defense-post.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Insight International": "icons/the-insight-international.png",
+  "The New Indian Express": "icons/the-new-indian-express.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Times Now": "icons/times-now.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "وكالة سبأ": "icons/saba-ye.png"
+ }
 }

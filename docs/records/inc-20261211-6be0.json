@@ -1,0 +1,30 @@
+{
+"id":"inc-20261211-6be0",
+"date":"2026-12-11",
+"date_basis":"published",
+"district":"Dera Ismail Khan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["UrduPoint"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-12-11T08:00:00Z","from":null,"to":1,"report_id":"r-f59c3b06be","why":"UrduPoint reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-f59c3b06be","title":"Police Constable Muhammad Farooq Martyred in Dera Ismail Khan Militant Attack","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/police-constable-martyred-in-firing-by-milita-2309726.html","via_google":false,"published":"2026-12-11T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"UrduPoint":"icons/urdupoint.png"
+}
+}

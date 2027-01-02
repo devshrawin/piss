@@ -89,5 +89,12 @@
    "published": "2026-12-04T08:00:00Z",
    "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
   }
- ]
+ ],
+ "leads": {},
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "Borneo Bulletin": "icons/borneo-bulletin.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
 }

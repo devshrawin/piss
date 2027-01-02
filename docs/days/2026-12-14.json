@@ -243,5 +243,30 @@
    "published": "2026-12-14T17:35:13Z",
    "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261215-4412": {
+   "title": "Two Polio Workers Killed in Pakistan’s Bajaur Attack; Two Suspected Militants and CTD Constable Also Die in Subsequent Operation",
+   "publisher": "Hindusthan Samachar English",
+   "url": "https://english.hindusthansamachar.in/Encyc/2026/12/15/PAK-POLIO-VAC-TEAM-ATTACK.php",
+   "via_google": false,
+   "published": "2026-12-15T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "ABNA English": "icons/abna-english.png",
+  "ARY News": "icons/ary-news.png",
+  "Aaj English TV": "icons/aaj-english-tv.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "Free Malaysia Today": "icons/free-malaysia-today.png",
+  "Geo News": "icons/geo-news.png",
+  "Hindusthan Samachar English": "icons/hindusthan-samachar-english.png",
+  "India Today": "icons/india-today.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Manila Times": "icons/the-manila-times.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "امید رادیو": "icons/omidradio-com.png"
+ }
 }

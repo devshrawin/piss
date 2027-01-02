@@ -76,5 +76,21 @@
    "published": "2026-12-11T08:00:00Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261211-6be0": {
+   "title": "Police Constable Muhammad Farooq Martyred in Dera Ismail Khan Militant Attack",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/police-constable-martyred-in-firing-by-milita-2309726.html",
+   "via_google": false,
+   "published": "2026-12-11T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Aaj English TV": "icons/aaj-english-tv.png",
+  "Associated Press of Pakistan": "icons/associated-press-of-pakistan.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
 }

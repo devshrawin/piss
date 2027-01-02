@@ -132,5 +132,28 @@
    "published": "2026-12-23T11:54:13Z",
    "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
   }
- ]
+ ],
+ "leads": {
+  "inc-20261223-82f0": {
+   "title": "Nowshera traffic cop martyred, 2 assailants killed",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2647017/nowshera-traffic-cop-martyred-2-assailants-killed",
+   "via_google": false,
+   "published": "2026-12-23T03:11:37Z"
+  }
+ },
+ "publishers": {
+  "Business Recorder": "icons/business-recorder.png",
+  "ClashReport": "icons/clashreport.png",
+  "Daily Excelsior": "icons/daily-excelsior.png",
+  "Daily Times": "icons/daily-times.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "KalingaTV": "icons/kalingatv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Tribune": "icons/the-tribune.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "Yahoo": "icons/yahoo.png"
+ }
 }

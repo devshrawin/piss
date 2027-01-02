@@ -1,0 +1,36 @@
+{
+"id":"inc-20261201-d3a3",
+"date":"2026-11-30",
+"date_basis":"stated",
+"district":"Musakhel",
+"province":"Balochistan",
+"branch":"police",
+"toll":2,
+"low":2,
+"high":2,
+"status":"excluded",
+"independent_sources":2,
+"basis":"Not counted: the event is dated before tracking began, by manual correction.",
+"figures":[
+{"toll":2,"sources":2,"publishers":["Daily Times","The Express Tribune"]}
+],
+"flags":[
+"manual"
+],
+"history":[
+{"at":"2026-12-01T08:00:00Z","from":null,"to":2,"report_id":"r-80c2bdac46","why":"The Express Tribune reported 2"}
+],
+"overrides":[
+{"action":"set_date","value":"2026-11-30","reason":"Daily Times (dated 1 December) says the two police personnel were killed on Monday, which was 30 November, before tracking began. https://dailytimes.com.pk/1589424/two-cops-martyred-in-musakhel-terror-attack/","at":"2027-01-01T20:57:35Z"}
+],
+"reports":[
+{"id":"r-d2fe5444a0","title":"Balochistan erupts in violence: Six ANF personnel, two policemen killed in multiple attacks across Washuk district","publisher":"Organiser","url":"https://organiser.org/2026/12/02/430286/world/balochistan-erupts-in-violence-six-anf-personnel-two-policemen-killed-in-multiple-attacks-across-washuk-district/","via_google":false,"published":"2026-12-02T08:00:00Z","toll":8,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-c0b05e32aa","title":"Two cops martyred in Musakhel terror attack","publisher":"Daily Times","url":"https://dailytimes.com.pk/1589424/two-cops-martyred-in-musakhel-terror-attack/","via_google":false,"published":"2026-12-01T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"},
+{"id":"r-80c2bdac46","title":"Two cops martyred in attack on police station","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2643236/two-cops-martyred-in-attack-on-police-station","via_google":false,"published":"2026-12-01T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"figure_only"}
+],
+"publishers":{
+"Daily Times":"icons/daily-times.png",
+"Organiser":"icons/organiser.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

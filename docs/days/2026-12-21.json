@@ -47,5 +47,13 @@
    "published": "2026-12-21T09:31:45Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {},
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "The Economic Times": "icons/the-economic-times.png",
+  "The Tribune": "icons/the-tribune.png",
+  "Tribal News Network": "icons/tribal-news-network.png"
+ }
 }

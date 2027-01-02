@@ -1,0 +1,42 @@
+{
+"id":"inc-20261212-b67d",
+"date":"2026-12-12",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"military",
+"toll":8,
+"low":8,
+"high":8,
+"status":"confirmed",
+"independent_sources":8,
+"basis":"8 deaths: the highest figure carried by 8 separately worded articles.",
+"figures":[
+{"toll":8,"sources":8,"publishers":["ABNA English","CGTN","Inshorts","Mehr News Agency","The Daily Jagran","The Times of India","WION","امید رادیو"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-12-12T08:00:00Z","from":null,"to":8,"report_id":"r-e40fb90b0f","why":"The Times of India reported 8"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-f5873a9ccd","title":"Eight Pakistani soldiers killed in attack on military convoy in Balochistan","publisher":"ABNA English","url":"https://en.abna24.com/news/1901485/Eight-Pakistani-soldiers-killed-in-attack-on-military-convoy","via_google":false,"published":"2026-12-14T08:00:00Z","toll":8,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-ffa10cc37f","title":"Eight Pakistani soldiers killed in attack on their convoy","publisher":"Mehr News Agency","url":"https://en.mehrnews.com/news/250098/Eight-Pakistani-soldiers-killed-in-attack-on-their-convoy","via_google":false,"published":"2026-12-13T08:00:00Z","toll":8,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"figure_only"},
+{"id":"r-fd73808ce2","title":"Eight Pakistani soldiers killed in armed attack in Balochistan","publisher":"امید رادیو","url":"https://omidradio.com/en/2026/12/13/eight-pakistani-soldiers-killed-in-armed-attack-in-balochistan/","via_google":false,"published":"2026-12-13T08:00:00Z","toll":8,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-da95e4ed54","title":"8 soldiers and a civilian killed in an armed attack in Pakistan's Balochistan province - reports","publisher":"CGTN","url":"https://news.cgtn.com/news/2026-12-13/news-1SPAZD5byCI/index.html","via_google":false,"published":"2026-12-13T08:00:00Z","toll":8,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-c61f3d2325","title":"8 Pakistani soldiers, one civilian killed as militants ambush military convoy in Balochistan","publisher":"WION","url":"https://www.wionews.com/world/8-pakistani-soldiers-one-civilian-killed-as-militants-ambush-military-convoy-in-balochistan-1797103703112","via_google":false,"published":"2026-12-13T08:00:00Z","toll":8,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"province"},
+{"id":"r-31c7748613","title":"Balochistan Ambush Kills Eight Pakistani Soldiers Days After Reko Diq Mine Attack","publisher":"The Daily Jagran","url":"https://www.thedailyjagran.com/world/news/balochistan-ambush-kills-eight-pakistani-soldiers-days-after-reko-diq-mine-attack-10339688","via_google":false,"published":"2026-12-13T08:00:00Z","toll":8,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"province"},
+{"id":"r-2212bb63d5","title":"8 Pak soldiers, 1 civilian killed in BLA attack days after Reko Diq incident | Pak then launched airstrikes against Afghanistan | Inshorts","publisher":"Inshorts","url":"https://inshorts.com/en/news/8-pak-soldiers--1-civilian-killed-in-bla-attack-days-after-reko-diq-incident-1797150903738","via_google":false,"published":"2026-12-13T08:00:00Z","toll":8,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"figure_only"},
+{"id":"r-e40fb90b0f","title":"8 soldiers killed as militants ambush military convoy in Pakistan's Balochistan","publisher":"The Times of India","url":"https://timesofindia.indiatimes.com/world/pakistan/8-soldiers-killed-as-militants-ambush-military-convoy-in-pakistans-balochistan/articleshow/136685711.cms","via_google":false,"published":"2026-12-12T08:00:00Z","toll":8,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"seed"}
+],
+"publishers":{
+"ABNA English":"icons/abna-english.png",
+"CGTN":"icons/cgtn.png",
+"Inshorts":"icons/inshorts.png",
+"Mehr News Agency":"icons/mehr-news-agency.png",
+"The Daily Jagran":"icons/the-daily-jagran.png",
+"The Times of India":"icons/the-times-of-india.png",
+"WION":"icons/wion.png",
+"امید رادیو":"icons/omidradio-com.png"
+}
+}

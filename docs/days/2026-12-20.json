@@ -33,5 +33,12 @@
    "published": "2026-12-20T08:00:00Z",
    "why": "The article does not appear to be about Pakistan."
   }
- ]
+ ],
+ "leads": {},
+ "publishers": {
+  "Gulf News": "icons/gulf-news.png",
+  "Nacionale": "icons/nacionale.png",
+  "The Economic Times": "icons/the-economic-times.png",
+  "Yahoo": "icons/yahoo.png"
+ }
 }
