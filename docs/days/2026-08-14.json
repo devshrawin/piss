@@ -1,0 +1,281 @@
+{
+ "date": "2026-08-14",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260814-2da5",
+  "inc-20260814-986d"
+ ],
+ "articles": [
+  {
+   "id": "r-440a7857d5",
+   "title": "Two police officers killed in gun attack in Pakistan’s Lahore",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/two-police-officers-killed-in-gun-attack-in-pakistan-s-lahore/4027016",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Supports the incident on 13 Aug 2026 in Lahore, but it reports 2 where the count is 3; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260813-5f2a",
+     "date": "2026-08-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-47ba23e71c",
+   "title": "Funeral prayers held for three Lahore policemen killed in firing",
+   "publisher": "Aaj English TV",
+   "url": "https://english.aaj.tv/news/330467872",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 13 Aug 2026 in Lahore; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260813-5f2a",
+     "date": "2026-08-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-4f5f1e05fb",
+   "title": "Three Lahore cops embrace martyrdom in separate criminal firing incidents",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/08/14/three-lahore-cops-embrace-martyrdom-in-separate-criminal-firing-incidents",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 13 Aug 2026 in Lahore; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260813-5f2a",
+     "date": "2026-08-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-65fe2a1d52",
+   "title": "Balochistan Home Minister’s Convoy Attacked On Pakistan I-Day, 2 Security Personnel Killed",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/balochistan-home-ministers-convoy-attacked-on-pakistan-i-day-2-security-personnel-killed-ws-l-10273333.html",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Not yet counted: it belongs to the incident on 14 Aug 2026 in Balochistan, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260814-2da5",
+     "date": "2026-08-14"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-7897e9af17",
+   "title": "Two cops shot dead in Badami Bagh",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2623816/two-cops-shot-dead-in-badami-bagh",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Superseded: The Express Tribune later reported 3 instead of 2 for the incident on 13 Aug 2026 in Lahore.",
+   "outcome": "superseded",
+   "incidents": [
+    {
+     "id": "inc-20260813-5f2a",
+     "date": "2026-08-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-7cda952499",
+   "title": "2 suspects in fatal attacks on Lahore cops killed in Muridke fire exchange, say police",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2022832",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a31422865d",
+   "title": "Balochistan: Rebels attack Home Minister Mir Ziaullah in Mastung; Policeman killed in Bajaur of Khyber Pakhtunkhwa",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/08/14/375289/world/balochistan-rebels-attack-home-minister-mir-ziaullah-in-mastung-policeman-killed-in-bajaur-of-khyber-pakhtunkhwa/",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Aug 2026 in Bajaur; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260814-986d",
+     "date": "2026-08-14"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-c77e9472cb",
+   "title": "Three Punjab policemen martyred, two injured in targeted attacks",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2022696",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 13 Aug 2026 in Lahore; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260813-5f2a",
+     "date": "2026-08-13"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-cc9b4ee5a9",
+   "title": "Policeman killed, another injured in targeted attack in northwest Pakistan",
+   "publisher": "Daily Excelsior",
+   "url": "https://www.dailyexcelsior.com/policeman-killed-another-injured-in-targeted-attack-in-northwest-pakistan/",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Aug 2026 in Bajaur; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260814-986d",
+     "date": "2026-08-14"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-de82f366c0",
+   "title": "3 cops martyred, 2 injured in 2 attacks in Lahore",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/print/1431962-3-cops-martyred-2-injured-in-2-attacks-in-lahore",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z",
+   "kind": "recap",
+   "toll": 3,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f16ca91a62",
+   "title": "Cop martyred, another injured in terrorist attack on police post in Bajaur",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2022779",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Aug 2026 in Bajaur; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260814-986d",
+     "date": "2026-08-14"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-fb19492bf1",
+   "title": "Policeman killed, another injured in targeted attack in northwest Pakistan",
+   "publisher": "Telegraph India",
+   "url": "https://www.telegraphindia.com/world/policeman-killed-another-injured-in-targeted-attack-in-northwest-pakistan/cid/2174977",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Aug 2026 in Bajaur; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260814-986d",
+     "date": "2026-08-14"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-08-14T07:00:00Z",
+   "incident_id": "inc-20260813-5f2a",
+   "type": "revised",
+   "text": "Count revised from 2 to 3: Pakistan Today reported 3."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Returning from Pak I-Day event, Balochistan minister's convoy attacked, 3 cops shot",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObE9xTllZdVZ5VGxWc0dFR1pUTllxN0JQcmFpNzZEa0NJcjRIYlVtRHBSSXRQN2NtUG9UQmVobzFEUFlPMWw0a2Y5bkpnb3dwNmlCbEZfTUFJOFJjYjRTSTJXWVc0dk90OEM0NWFVNEFkOVcyQVN4WFJLRmFuSm1BRzdRU0t6WGJMY1Z1dUoyTzdZTHNCN1diVmhNN0VUeFJiOHItU0xubWJUamg1YkhwRUVyUGZkd3FBSXEwS2ZOOTFieXdWNld0Vy0tSlVheGczRi1RbjhVZUjSAd4BQVVfeXFMT1FtcnBOZERoSVJfYUlwcS0zYm9aM0VaWUM2WVp6dkJfMkJiREJ3eVNfV0VfU3Z0clJxaXU0TWxwTWluUUpacjNjX3ZBcHZBMkQ5RHhQdWZINGlGRG1nMTEyN0VadFEwZEFpSGt3eXlhczRqNldzcEZudE1VUHViQ3EwaXZfOXhBenIxRXliUTlEelJ6czdaMzZybmZTejRidXJCcnVRa2dkME5kTkJJT0JPNkIyczNXVDhVNjdJc3ZOcXBTZ3lzZkgxOHlUazczVGFDYTFGMGxCTHRmaVVn?oc=5",
+   "published": "2026-08-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan bombs Pakistan: ‘Air strikes’ in Balochistan after BLA kills 32 soldiers | Gravitas",
+   "publisher": "WION",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSTVOMnBiMnNwUjRBeGtKS0k0eDQzbmozVW1pd3ptdzl0OXFLMWd1VDBnVWZMei1RcDYtU0NvVTRQZzlpN19pOU1fanJhVFJDSEJ3QnM2anUwWFM1QVVwTDFfck1vUmlEelVtQVhES2NSLTZ2aGp3OW5sbE5oSGdNcl9JMDR1WGZUd0dIZkpMV2M0VFc1NW5hVmlFMUROcXd3elp6Qmc0UlBiTWwtYkNFcUVIcmxueFlwR3JIR3QyRnNXT1k4bzhJbkR0ONIB0AFBVV95cUxPdUx2emdxWWdSNC1ZMDlmdlhwbWhPWGt2Uy1IRko2eXpkV2lSTDFTT0FObmg1cVZIdnUzWEp5b05EUk40VFlfaGtiekdMajJXdTcxNFB6djVNNUdrdFVOUDlwOHZYRkdyNURyTkExS1BOZWl4bi1RaEg3RHktakhpbmNwQVJUWkEtWDlRaDlpcEhDYjE1SzBtV0pYbjFzMjZTWXlPeVdUYTItVnFrcEo5VUFLUktmaVJZOHRkTTFXcU5lcmtuZV9DWUR2TG5Ga01y?oc=5",
+   "published": "2026-08-14T07:00:00Z",
+   "why": "The article is about attacks outside Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260814-2da5": {
+   "title": "Balochistan Home Minister’s Convoy Attacked On Pakistan I-Day, 2 Security Personnel Killed",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/balochistan-home-ministers-convoy-attacked-on-pakistan-i-day-2-security-personnel-killed-ws-l-10273333.html",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z"
+  },
+  "inc-20260814-986d": {
+   "title": "Policeman martyred in Bajaur post attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2022860",
+   "via_google": false,
+   "published": "2026-08-15T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Aaj English TV": "icons/aaj-english-tv.png",
+  "Anadolu": "icons/anadolu.png",
+  "Daily Excelsior": "icons/daily-excelsior.png",
+  "Dawn": "icons/dawn.png",
+  "India Today": "icons/india-today.png",
+  "News18": "icons/news18.png",
+  "Organiser": "icons/organiser.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "WION": "icons/wion.png"
+ }
+}

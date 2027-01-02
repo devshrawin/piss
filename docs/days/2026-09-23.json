@@ -1,0 +1,184 @@
+{
+ "date": "2026-09-23",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260923-de13"
+ ],
+ "articles": [
+  {
+   "id": "r-0b8da074eb",
+   "title": "One soldier, 19 militants killed in multiple operations in Pakistan's volatile southwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/one-soldier-19-militants-killed-in-multiple-operations-in-pakistans-volatile-southwest-3002126",
+   "via_google": false,
+   "published": "2026-09-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 23 Sep 2026 in Balochistan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260923-de13",
+     "date": "2026-09-23"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-1fcc779761",
+   "title": "19 terrorists killed, subedar martyred in Balochistan IBOs: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2630980/nine-terrorists-killed-as-forces-foil-attack-on-checkpost-in-mastung-security-sources",
+   "via_google": false,
+   "published": "2026-09-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 23 Sep 2026 in Balochistan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260923-de13",
+     "date": "2026-09-23"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-5e8c795477",
+   "title": "19 terrorists killed, soldier martyred in Balochistan operat",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/09/23/19-terrorists-killed-soldier-martyred-in-balochistan-operations",
+   "via_google": false,
+   "published": "2026-09-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-6f0f6937ad",
+   "title": "Balochistan operations: 16 militants killed, two policemen also dead",
+   "publisher": "The Pioneer",
+   "url": "https://dailypioneer.com/world/balochistan-16-militants-killed-security-operations",
+   "via_google": false,
+   "published": "2026-09-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 22 Sep 2026 in Nushki; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260922-b237",
+     "date": "2026-09-22"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-9d2cbd999a",
+   "title": "Gunmen Kill Two Police Officers Guarding Polio Vaccination Team in Pakistan’s Balochistan",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/gunmen-kill-two-police-officers-guarding-polio-vaccination-team-in-pakistans-balochistan/",
+   "via_google": false,
+   "published": "2026-09-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 22 Sep 2026 in Nushki; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260922-b237",
+     "date": "2026-09-22"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-d7a5fca66c",
+   "title": "19 terrorists killed, soldier martyred in operations in Balochistan: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2032069",
+   "via_google": false,
+   "published": "2026-09-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Georgia police officer killed just days after arresting man",
+   "publisher": "The Mary Sue",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWmhuanFzd2phYmhxcGVuOGl4T1Jqd0p5UmR1UFZVSjRLNng1LXl0elZNakNQUWlJNFpyWG40RkRHU3NoN1o4OTFJaHJUSGNqY0Y1bGZMODhhekY2NFpsZS00MzJhcDAtYU84QnNiUVdNa2JwV19OQV9SZEZBV3V6Y2ljRjVBbUpsbzlSdDhQeVRMT01NLUVOVlZMcHNfWFFTVU5WWnk5TDNXSlZXT1hlRWFxQkVuVUZJbm9zMWNSTlN4anZlX3RMRHY4UF9tMjI2?oc=5",
+   "published": "2026-09-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop Was Nearly Killed in On-Duty Crash, and His Wife Chronicled Recovery. Years Later, She Killed Him in Murder-Suicide",
+   "publisher": "People.com",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRWc4RGx5Y1dNbUx2Wl9ZVzZYVUM4Yy1zSnJMVlo3RmxxTk1Xb3RGRC1NeElUcWdUc1VDUEJqRnNuQWltcW1NR3F6eGQ4ek9EQXZvYXJPX3ltTTJnM1lVLUNjVEhpQTF3MTYtZ1EtaUJaNFJFZkJkbTZINk9NWjdoSw?oc=5",
+   "published": "2026-09-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Plateau Attacks: Police Officer, Five Others Killed Despite Curfew",
+   "publisher": "Channels Television",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVk1pNE5VUXFFMHVWb2VxMV9JeUs0MHFiT0NmNHBtdmx1ZlZmRm9Xa1Q4azQzZF9FWHdaeWtURWt4R0szaTdCZGVVcWJYTHVPRldmQVp5RG1QVG9MODZ6U0owY0NMWmlBWm13SU05M00wRlVPa1ZUWDlYamVQWUxXaHJQTTFBNEpHc0NGblhNQWJUdDdmUGNTR1d1cjRsaEEwMFdoSTF3?oc=5",
+   "published": "2026-09-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 19 terrorists in Balochistan operations: ISPR",
+   "publisher": "Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVUzMzdiR3RQMDhNZWUtaVRHRjZodzhvNUdKQThUQ3pkaWxNVFN1QmlIT1dVQ1EwWGNoQUhJazNYN291RW5scGJkUUtIaFpJYzV0dGhJYTk3U1N3ZnhjaXdacDRWNVJEa1Z6LTU5MmEzdTRPQUNEa1d6aUU0eGs4Xzc1ekpGMXBfY0FuYXVmdHhZU05xV3BhdjZ1d0tjN216N2ZxSXhmV2fSAVZBVV95cUxNMHZWX3hOOXZsSTgxTnVJdmo1MnZvdW92RTdVTXBNZ0hrNlhZLXlvTWlUV0ZpbmNIVkh1cl9ENDBsWFNBeTVyc3N1b3RjQVZRYUhmRzRTQQ?oc=5",
+   "published": "2026-09-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 19 Indian-sponsored terrorists in Balochistan IBOs",
+   "publisher": "The News Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORTh1Q0xuN01EdXRSM2g1SWllUTlKTFVnTElzTkdjNVlweGcwWlNmeU9hZU1qd2s1eDVOUE9YWjhqbmFKXzI2RXNMeUJoODFLVmZrTndPQnRYckRCQWNXV2VydWZzbElWZFE4MUt0QmUtdWFWcndwTGp1NWMwZDNBeE1ZNEpyOFVkb2pQR0E4azdhZS1WZ2V6MWNXdl9KZ3QxZVZGMFdMVEV0amZP?oc=5",
+   "published": "2026-09-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Eight drones shot down after entering Pakistan from Afghanistan: security sources",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0pqMWFWaDEwSVRQOVRkYTJiamxjNjMzM2FlWjRGREswNF9kNlUzb1hTa2lnZUIzVkF3cDB4ckpNRUNiQVByQVhrNlU2cFBYbmt6QTZxNzJYSTl0N1F5Nk1DZnoyRHBCOFlydVZ4SkE4c3RzVk9WVnUtQW1VaHZmVVRLS0VnUDl0Tno4dEFBSVZ3bXVPeXRfQlBSaUx0eTVfa3Q2bHo0VWVxRzRZaV9YVm1rSQ?oc=5",
+   "published": "2026-09-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "‘You’re next,’ shooter told ex-girlfriend before San Bernardino police killed him",
+   "publisher": "San Bernardino Sun",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdWhvMXl2aGc0YUtxd2FiV3JvUnU0YmdiX0lsRmNVNGJsLTNpNU5JQjI2Q1JaeHVjSEdwM1NFX1VyWGF4WVBSZzRYQ1oxaE5OWG9oN1VFTmRMS05TczNzNEZGWW9lcFZnQmZwVEVDbmpPMjROQUtqazRCa055NGVWdHg3dWhWZGhtT0Y4dUo3YkQ3RDRfTk1mWGVObXcxakVud0JSaGdFclVHSmZxN1ZSOUFkeHRFaWx1ck03WQ?oc=5",
+   "published": "2026-09-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260923-de13": {
+   "title": "19 terrorists killed, subedar martyred in Balochistan IBOs: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2630980/nine-terrorists-killed-as-forces-foil-attack-on-checkpost-in-mastung-security-sources",
+   "via_google": false,
+   "published": "2026-09-23T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dawn": "icons/dawn.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Pioneer": "icons/the-pioneer.png"
+ }
+}

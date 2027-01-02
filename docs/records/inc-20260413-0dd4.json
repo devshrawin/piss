@@ -1,0 +1,34 @@
+{
+"id":"inc-20260413-0dd4",
+"date":"2026-04-13",
+"date_basis":"published",
+"district":"Hangu",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"1 death: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":1,"sources":3,"publishers":["Dawn","Pajhwok Afghan News","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-04-13T07:00:00Z","from":null,"to":1,"report_id":"r-658a5b69ac","why":"Pajhwok Afghan News reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-bc54dd7b97","title":"Policeman kidnapped, martyred in Hassankhel","publisher":"Dawn","url":"https://www.dawn.com/news/1991585","via_google":false,"published":"2026-04-14T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-bbc1e0b4fe","title":"Cop martyred as polio security team ambushed in Hangu","publisher":"Dawn","url":"https://www.dawn.com/news/1991498","via_google":false,"published":"2026-04-14T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-ecf0d1fd1e","title":"Cop martyred, 4 injured in attack on Hangu police team en route to provide security for polio drive","publisher":"Dawn","url":"https://www.dawn.com/news/1991304","via_google":false,"published":"2026-04-13T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"seed"},
+{"id":"r-dc49069576","title":"Police officer martyred, four injured in attack on polio team in K-P","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2602509/police-officer-martyred-four-injured-in-attack-on-polio-team-in-k-p","via_google":false,"published":"2026-04-13T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-658a5b69ac","title":"Policeman killed, 4 wounded in attack on polio team guards in KP","publisher":"Pajhwok Afghan News","url":"https://pajhwok.com/2026/04/13/policeman-killed-4-wounded-in-attack-on-polio-team-guards-in-kp/","via_google":false,"published":"2026-04-13T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"Pajhwok Afghan News":"icons/pajhwok-afghan-news.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

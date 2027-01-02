@@ -1,0 +1,44 @@
+{
+"id":"inc-20261118-327d",
+"date":"2026-11-18",
+"date_basis":"published",
+"district":"Bannu",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":2,
+"low":1,
+"high":2,
+"status":"confirmed",
+"independent_sources":6,
+"basis":"2 deaths: the highest figure carried by 3 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":2,"sources":3,"publishers":["Eastern Mirror","IANS LIVE","The Express Tribune","The News Pakistan"]},
+{"toll":1,"sources":3,"publishers":["Dawn","Rediff.com","UrduPoint"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-11-18T08:00:00Z","from":null,"to":1,"report_id":"r-4e6d7dda3f","why":"UrduPoint reported 1"},
+{"at":"2026-11-19T08:00:00Z","from":1,"to":2,"report_id":"r-36b386924f","why":"IANS LIVE reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-bc1abc74c8","title":"Two cops martyred in Bannu attacks","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2641126/two-cops-martyred-in-bannu-attacks","via_google":false,"published":"2026-11-19T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-8fca61d350","title":"Pakistan: Two police personnel killed in attacks in Khyber Pakhtunkhwa","publisher":"Eastern Mirror","url":"https://www.easternmirrornagaland.com/pakistan-two-police-personnel-killed-in-attacks-in-khyber-pakhtunkhwa","via_google":false,"published":"2026-11-19T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":true,"group":1,"rule":"province"},
+{"id":"r-36b386924f","title":"Pakistan: Two police personnel killed in attacks in Khyber Pakhtunkhwa","publisher":"IANS LIVE","url":"https://ianslive.in/pakistan-two-police-personnel-killed-in-attacks-in-khyber-pakhtunkhwa--20261119122200","via_google":false,"published":"2026-11-19T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-1311b1d3cd","title":"2 cops martyred in DI Khan, Bannu","publisher":"The News Pakistan","url":"https://www.thenews.pk/print/1449503-2-cops-martyred-in-di-khan-bannu","via_google":false,"published":"2026-11-19T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-d5ec8909a9","title":"Targeted killings continue as policeman abducted, killed in Bannu","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2640960/targeted-killings-continue-as-policeman-abducted-killed-in-bannu","via_google":false,"published":"2026-11-18T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"district"},
+{"id":"r-7dd169571a","title":"Policeman martyred in Bannu","publisher":"Dawn","url":"https://www.dawn.com/news/2045253","via_google":false,"published":"2026-11-18T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-7a767239e4","title":"Policeman martyred after being abducted, tortured in Bannu","publisher":"Dawn","url":"https://www.dawn.com/news/2045384","via_google":false,"published":"2026-11-18T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"district"},
+{"id":"r-6a89211692","title":"Unidentified Gunmen Kill Police Officer In Northwest Pakistan","publisher":"Rediff.com","url":"https://www.rediff.com/news/report/police-officer-killed-in-northwest-pakistan/20261118.htm","via_google":false,"published":"2026-11-18T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"province"},
+{"id":"r-4e6d7dda3f","title":"Constable Kidnapped and Martyred by Armed Men in Bannu","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/another-cop-kidnapped-and-martyred-in-bannu-2292490.html","via_google":false,"published":"2026-11-18T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"Rediff.com":"icons/rediff-com.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The News Pakistan":"icons/the-news-pakistan.png",
+"UrduPoint":"icons/urdupoint.png"
+}
+}

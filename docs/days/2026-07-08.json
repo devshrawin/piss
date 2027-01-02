@@ -1,0 +1,263 @@
+{
+ "date": "2026-07-08",
+ "counted": 11,
+ "incident_ids": [
+  "inc-20260708-0cda"
+ ],
+ "articles": [
+  {
+   "id": "r-1f9a060f2c",
+   "title": "Pakistan says 42 security personnel killed in Balochistan attacks this week",
+   "publisher": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/pakistan-says-42-security-personnel-killed-balochistan-attacks-this-week-2026-07-08/",
+   "via_google": false,
+   "published": "2026-07-08T07:00:00Z",
+   "kind": "recap",
+   "toll": 42,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-383a41e2f8",
+   "title": "Pakistan military says insurgents killed 18 abducted policemen and 11 soldiers in separate attacks",
+   "publisher": "AP",
+   "url": "https://apnews.com/article/pakistan-militant-attacks-balochistan-killed-soldiers-police-cd01e29b392baf5356dfb9dedb23e867",
+   "via_google": false,
+   "published": "2026-07-08T07:00:00Z",
+   "kind": "rollup",
+   "toll": 18,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-46d624149d",
+   "title": "42 Pakistani Troops Killed as Army Blames Afghan Taliban for Militant Support",
+   "publisher": "Afghanistan International",
+   "url": "https://www.afintl.com/en/202607081031",
+   "via_google": false,
+   "published": "2026-07-08T07:00:00Z",
+   "kind": "claim",
+   "toll": 42,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4916827d56",
+   "title": "Pakistan military says insurgents killed 18 abducted policemen and 11 soldiers in separate attacks",
+   "publisher": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/07/08/pakistan-militant-attacks-balochistan-killed-soldiers-police/a47134c0-7ac8-11f1-b194-f872dd4ec5aa_story.html",
+   "via_google": false,
+   "published": "2026-07-08T07:00:00Z",
+   "kind": "rollup",
+   "toll": 18,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-52e3e4e395",
+   "title": "42 military, police officers die in Pakistan in 3 militant attacks on Balochistan",
+   "publisher": "ANHA",
+   "url": "https://hawarnews.com/en/42-military-police-officers-die-in-pakistan-in-3-militant-attacks-on-balochistan",
+   "via_google": false,
+   "published": "2026-07-08T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-5889a57255",
+   "title": "19 terrorists killed, 11 soldiers martyred in Balochistan operation: sources",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/672072-19-terrorists-killed-11-soldiers-martyred-in-balochistan-operation-sources",
+   "via_google": false,
+   "published": "2026-07-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 8 Jul 2026 in Balochistan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260708-0cda",
+     "date": "2026-07-08"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-642a4da67d",
+   "title": "38 security personnel, 4 civilians killed in clashes in Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/38-security-personnel-4-civilians-killed-in-clashes-in-pakistan/3991043",
+   "via_google": false,
+   "published": "2026-07-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 38,
+   "why": "Held for review, not counted: The same figure is reported elsewhere as a total of several days.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-abac355ff9",
+   "title": "38 security personnel martyred, 54 terrorists neutralised in recent Balochistan attacks: DG ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2013868",
+   "via_google": false,
+   "published": "2026-07-08T07:00:00Z",
+   "kind": "recap",
+   "toll": 38,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b974342296",
+   "title": "9 policemen killed in terrorist attack in Balochistan",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/9-policemen-killed-in-terrorist-attack-in-balochistan/articleshow/132251195.cms",
+   "via_google": false,
+   "published": "2026-07-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 9,
+   "why": "Used for the count: reports 9 deaths, matching the incident on 7 Jul 2026 in Ziarat; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260707-3a5f",
+     "date": "2026-07-07"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-bb7c77fb97",
+   "title": "11 soldiers martyred, 14 terrorists killed in army convoy attack in Balochistan's Bela-Winder: DG ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2617140/dg-ispr-to-brief-media-on-balochistan-security-situation",
+   "via_google": false,
+   "published": "2026-07-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 8 Jul 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260708-0cda",
+     "date": "2026-07-08"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-529d44a7ed",
+   "title": "11 security personnel, 19 terrorists killed in clash in southwestern Pakistan: sources",
+   "publisher": "TRT World",
+   "url": "https://www.trtworld.com/article/3fc60ec853ef",
+   "via_google": false,
+   "published": "2026-07-08T12:25:16Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 8 Jul 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260708-0cda",
+     "date": "2026-07-08"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Ex-police officer-turned-UCF professor, brother killed in Casselberry crash after suspect flees traffic stop",
+   "publisher": "WKMG",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUnNOUDBPeGhjU2lnbnlFWS1PVHhxODNVUlRqZUJtNTFXbGNjSG9SeGFzX1VKUkV4QjVudkZIcWd3X1BBU2VsREVqdnJjSkR1c2NhdkN5QXBGNVdjSDEtTUVGVF9VZGpVY2c4aHhRSi1MLW9KcHdmTTVEYkZLbXZ1MVVlenI1bGhSUkNrNVFWeHN2cFhVM2lTSDlFbWpWTUxnT2tCVnUybmFyNEdGSW9aNTA2UXR0X0ZOSWlwRE03TlhvMXZUWlFFQ19SbUlmY2VDeDBzRmZJN2lnWS1rMmFLb3k5cVA4clp3ajdkbld1VVo?oc=5",
+   "published": "2026-07-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Metropolitan Police officer who shot dead Chris Kaba set to keep his job",
+   "publisher": "GB News",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEZHSldKR3ZFRDZfX1JfWHFENjBaWHl4eHdIYkVQRjlTOWJfajdaSGwyQUtmOG9SV1ZJRTdqOVlLQ0l0WTJrZ1hmTEh2N1pJNTJQLWc4RXdHWHNXZ1UxU1JQMEtaYlBaWnhQRS1QUzlaZGgzNW4teng4Yk1vVXMzWll5d2g?oc=5",
+   "published": "2026-07-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Illinois releases video of police shooting during hostage standoff that killed 3-year-old",
+   "publisher": "KWQC",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGR1MFZIRURNZGU3c19LTEdTWXg5S1lQMF9KNGZkTnJUdE1RelYyR0h5SzNiUVBHbVhsWEU5MWdOQjV1T2NteDM2anlGblotUmowWU9EdzVGLV9sdlVxMEtpbVJrNkVrREtQdHRRUGE4bE80QWJ5RG5IUlhwV0Ryb2FkNXExcjBHU0h0NTVTQVjSAaQBQVVfeXFMTlhUR0xTb3ZIZE1mcUt0MEw0bGoxUTFoaDhOU0tzWnR0YXZZRmlLbHNHaHh6RWpkUmlIQW1odkFuSmFHTEo4X2xnbTYwTFVPc3NSWEg5YmhST0dTUFZIeVhCZ0x5Ty05RzVieENfM1puVE51MmRFZWZNNTM4UW44dlAzMmdJQl9sZ0lvUjlvOE9YRWx5VVk1R2k3emhpUmVZMXdFdHc?oc=5",
+   "published": "2026-07-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Anti-narcotics cop killed in Cavite ‘shootout’",
+   "publisher": "Philstar.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdTdkbHRKb3lZSVdPdXItSl95TWo4MTVIZHFWZkZBR1l3YlJBcHQyOWxLRU1JTklSb2V0WDBCbDdNcnRnV1BrdUhFeThPa0lkanJ6Ynl3dHRCTEJtTXN2anA4NDk1bUFTZThpNG1BMUlMUDQ3NnROdkZUQ3lrZExPVlNWZGJ1QlFGUlZ5c3ZoYm1WWVhwSG5Z0gGeAUFVX3lxTFBWX1dxZTJFRVYwLXNlamxVZ2ZtMkNtWXVCaGZ5WnFMb3o4SFJqeERjcm9zbzk4TGwyOURUOXF6LXJqYm5janpnR3VXN0hIZldxNkp0NDhLRmprU01pZzlBMUJzeU5lZ3dCbk1RMldtNDRJeVJKUHIyejBVaVRVLW8tLXYtbnRRNGl5bmtrclBvNUJIUXVOazYwZDVxSWRn?oc=5",
+   "published": "2026-07-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Constable in training killed in Ontario crash remembered as 'awesome human being'",
+   "publisher": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMEZqUGtkT1V5MDcxUXp6MnkzZVhVLVdDaU5DRkoyeHNBekhCMVZKNk1GTFFiMHN3SWQ0WXpmOERtOXJNYm9XLUd0aVdkYVM4SGd4aG9oM0Jmb01VTy1qMjVYblVpVnA4cVRHeTlBaU5VTG1CaEVUSlQ1OHJMdlVkNnA5cnd1VjNSMUR1Y1doRmdGY0ZuNjBKNzVMNkRSUmpmVlo0NWFEX0Z4Zw?oc=5",
+   "published": "2026-07-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan military says 42 killed in fighter attacks in Balochistan",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPelhRV3d2NWlVY2JGSXJ3dzJlTG8td2lpZlZ5aWEzdEtDWjMxNDVHQXc5R1hXV2MwY21RNjRLd1gyTGZkTXlLR0JKVUM4N2xfYWwxZ0xEbmVpU29vNmU1X2VfRWNfMEsxSHVRSnhteWJBZVBwenBqVDhPOVEtQmVsdnUwdG9PUE1yVVBaODRxMVp4RG1GSXZZVlE0SHFsckhud0wtY2lwRE9Pd9IBrwFBVV95cUxQTjRpaFhUai0yVWJhZi1xYndFSnFtUlFmNzJtbVUyQThlRl81TkRIUXJpZzlBc3FuWGt3UERfZmloSXJCOXE1VDJ1LVNsd0RDX0RVQVdHdDJJNVo1empOb3dUVUV0cGpnZUxDNWt1VDRhWERXV09sTWZIc1JtUG9yTHItOEtyTU1Wbk1YNWJFRmFMNnk2MmJUaEdrc1FsX01SdzRET2FSRV9sYXR5OGIw?oc=5",
+   "published": "2026-07-08T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Durham police recruit killed in Ontario crash made a ‘lasting impression’",
+   "publisher": "CTV News",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUkJnbWwzOExzUkFBTklhUDF5NXI3cllsNWVIc3RfZ0VKOFZBM0JZNGZySUdTNk1Ga0w5c3F1V19wUW5NWU5XYVEzcl81djhfUkxfRzkyQWJMYTVtSlRmVjRkaFB0QXhkV092alNzdnZpckVlNDZKX0NaaGZneUh4NGVOTWgwZFMyMFR3b0ZUZ2FULXFscXQ2ZXJESjhraDlWb0Njd05MSVh5ME9mWFF1dVNUWHQtdUhIR243ckJVQ0tJdw?oc=5",
+   "published": "2026-07-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Durham police recruit killed in Ontario crash made a ‘lasting impression’",
+   "publisher": "CP24",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUtfcFh2RVlySlVSMG91M3dIa2xPeUpyVWlPUVNqcWMxLXhTWmY3TU41dncwYUlISTRROG90RHU4ZUdJRFV1Q1U2Zy00djhPb01aR20wdDYtb2Q0ZVdyaExmbl9LMWYyUHRKMGhueVNSRXkzTnUtR0I4MkduTHpVZzJMbmt5V1d2ckR1R3lJVTlRYmFGcDU2WlhFWjUyU2htNHJEam1adGd3UjIzd2lnTEtLLXFzYTN3dTJ4NW11SEhHMzdG?oc=5",
+   "published": "2026-07-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260708-0cda": {
+   "title": "11 security personnel, 19 terrorists killed in clash in southwestern Pakistan: sources",
+   "publisher": "TRT World",
+   "url": "https://www.trtworld.com/article/3fc60ec853ef",
+   "via_google": false,
+   "published": "2026-07-08T12:25:16Z"
+  }
+ },
+ "publishers": {
+  "Afghanistan International": "icons/afghanistan-international.png",
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Anadolu": "icons/anadolu.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Reuters": "icons/reuters.png",
+  "TRT World": "icons/trt-world.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Washington Post": "icons/washington-post.png"
+ }
+}

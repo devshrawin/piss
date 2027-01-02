@@ -1,0 +1,94 @@
+{
+ "date": "2026-04-01",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20260401-0373"
+ ],
+ "articles": [
+  {
+   "id": "r-2af5c497a5",
+   "title": "Cop martyred, two robbers killed in Lahore encounter",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Crime/943483-cop-martyred-two-robbers-killed-in-lahore-encounter",
+   "via_google": false,
+   "published": "2026-04-01T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 1 Apr 2026 in Lahore, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260401-0373",
+     "date": "2026-04-01"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-575103da92",
+   "title": "Motorway police official killed after being hit by truck in KP",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1987424",
+   "via_google": false,
+   "published": "2026-04-01T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": 1,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Security forces kill 13 terrorists in 2 separate intelligence-based operations in KP: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81WHU2d0xDalBrRUJId0JjSzFoTFhsSzhOOExIa1J4SnJfdVJISlc3SU05ZEozQTNkdW9PSU5YaEJsTlJaRlZweQ?oc=5",
+   "published": "2026-04-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Shocking verdict reached in shooting death of NYPD hero cop Jonathan Diller",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSjZ6bndqYmdvNktfNkZSX1NWUlRxT3V3YWhBY3R6N2VnWW5XbEJJM1BsLWw2cnhXbXF6clpYdHZYWW9KNjNxZUZsazZGNXpzX1gzYWZiTDdOQzgzVk4wWGJsQzFqX1QtQ1dQZVg4WnBRN3RRQVcyTjFSNVpUZngyZll6RGg0UWEzMXI2ZnZLSVdPN0NONndPLTZHQ3JJN3BIMVAwZXZWR0VzUQ?oc=5",
+   "published": "2026-04-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Funerals held for 3 of the 4 soldiers killed fighting Hezbollah in southern Lebanon",
+   "publisher": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3hEY3g2UjU1RTlrUmc0VGF4ODhySVROWkV1QnpUVWpQZy1ZVnV4a3loeHRDX2NYWjdEdDczSTN1b0JlYmlneXo5U1JHbTJrZDdDU2VjYzFHZWFiNmxtSjdKT0pXTm5IcHBBQ0FmN0hmSGZEUDlmampMZm1jNGg1enhDLXROVzlST1FZZnhoWDFuY2JKSUk0S0Y0VlJBU1VMOWU0MW8xRXpUdVJMVGJweVlB0gG3AUFVX3lxTFBWRUVMUExxZ2phaFBFc000TTBhZTF3a3A3VmhsY3hfT3hRcUhPaTZ2elZ0ZTQwUlVtZ1Rwc3ZFd3JQcldUX05xUngzMDJUcTJWX3k0NHlEeUoyQ1VOQVNNYm5VbjB6blhDeVpPdHUyaWx5QkQ4SlBLRS16Z0dqd2JudXZLRC1fcWIyaTFjNGQ0SWV3Wk5zVEJJVXpiNEdhMTVqTU1NV2xpZEIyX0JORE9BcGNuQkpVUQ?oc=5",
+   "published": "2026-04-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police kill man who stabbed woman to death, killed another man in Delco home",
+   "publisher": "NBC10 Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3VMcF9Yb2szcTRQaHpSRXhsMnZ4M1BBNkUtaHVWMFZsR1pXRWdCcVZDRXBFV0VKUkxxbHQ4U01UU1NHb1pLV1p0cWMwd1FjYkhONkRXbVZLZE9OWTVKRkFqUzlZNTZyMmw2U0lSaklab3JJT3JBcHE0ZlA4aVljdFBfR3M3UVlTcV9RR1lGY2RFZF9FMlpDZXJwMmtDYTY1UFFXZ3FBVF9KRGRwcDJvcXNoMlAyWFExN3VN0gHDAUFVX3lxTFB2a3p6dkI2SkM3Qmo0TGJBNjVMVjZUWXhxT2tjNnBpS0VtbEhac2lxcDJCZVJUSFhiWU1tbGIxc1ZoVkVYcW9zWGJSRlZ0Mnc3eW1wczVDNFRpOS0xeGtjejJMaXMwbXRhSkIyRUpuT1B3VjZTUWNjZnhEZm1wN0tpU3I1Q2lCQkRObXl4Q0FOc1NtRFByNHNwLWJIMGptenFQdFc0dDk4djA5Sm5nQ0N4eHo0NC1UOGtKZVNTVXBGUU84Yw?oc=5",
+   "published": "2026-04-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan army kills 13 terrorists in twin northwest operations",
+   "publisher": "TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yWGtuSmpwa3hfMkFsVWRBazJMekpVaV9DaGp4WHFaT0VGNDJnSFlmMHNOV2ZKVWhOMldQRXN5RUtyREExYUhVM194NW5BLXFFaWpCeHRTTEc?oc=5",
+   "published": "2026-04-01T08:30:10Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260401-0373": {
+   "title": "Cop martyred, two robbers killed in Lahore encounter",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Crime/943483-cop-martyred-two-robbers-killed-in-lahore-encounter",
+   "via_google": false,
+   "published": "2026-04-01T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "TRT World": "icons/trt-world.png"
+ }
+}

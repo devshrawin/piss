@@ -1,0 +1,572 @@
+{
+ "date": "2026-11-11",
+ "counted": 11,
+ "incident_ids": [
+  "inc-20261111-9a2e"
+ ],
+ "articles": [
+  {
+   "id": "r-060551ef37",
+   "title": "10 Police Personnel Killed in Militant Attack in NW Pakistan",
+   "publisher": "Tasnim",
+   "url": "https://www.tasnimnews.ir/en/news/2026/11/11/3746062/10-police-personnel-killed-in-militant-attack-in-nw-pakistan",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-1415f5906a",
+   "title": "Pakistan Terror Attack: 10 Cops Killed In Deadly Ambush By TTP Affiliate In Kohat | Exclusive Details",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/pakistan-terror-attack-10-cops-killed-in-deadly-ambush-by-ttp-affiliate-in-kohat-exclusive-details-ws-lrt-10421952.html",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; it is the article that opened the incident.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-148953a204",
+   "title": "Gunmen kill 11 policemen in northwestern Pakistan",
+   "publisher": "A News",
+   "url": "https://www.anews.com.tr/asia/2026/11/11/gunmen-kill-11-policemen-in-northwestern-pakistan",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 11 Nov 2026 in Kohat; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-21f257d71a",
+   "title": "Pakistan militant attack kills 10 policemen in KPK's Kohat, gunbattle still under way",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-militant-attack-kills-10-policemen-in-kpks-kohat-gunbattle-still-under-way/articleshow/135735108.cms",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-488e48aed9",
+   "title": "Eleven Pakistani police personnel feared killed in attack, rescue group says",
+   "publisher": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/eleven-pakistani-police-personnel-feared-killed-attack-rescue-group-says-2026-11-11/",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4c99436990",
+   "title": "10 cops martyred, 18 terrorists killed in KP’s Kohat operation",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/story/1448194-12-cops-injured-as-police-party-ambushed-during-gold-mining-operation-in-kps-kohat",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-4fbe4c8654",
+   "title": "At least 11 policemen, including DSP, martyred in terrorist attack on Kohat police team",
+   "publisher": "Mashriq TV",
+   "url": "https://mashriqtv.pk/en/2026/11/11/at-least-11-policemen-including-dsp-martyred-in-terrorist-attack-on-kohat-police-team/",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 11 Nov 2026 in Kohat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-59784f1a60",
+   "title": "10 Police Personnel, Including DSP and Sub-Inspector, Martyred in Kohat Attack",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/dsp-si-among-10-police-personnel-martyred-in-2287944.html",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-5dc7720c9f",
+   "title": "10 policemen martyred, 18 terrorists killed in KP's Kohat gold mining operation",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/690660-dsp-among-12-policemen-injured-in-firing-during-kohat-gold-mining-operation",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-66c148ae25",
+   "title": "Ten policemen, 18 militants killed in gunfight in Pakistan’s northwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/ten-policemen-18-militants-killed-in-gunfight-in-pakistans-northwest-3006738",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-69a48e4e29",
+   "title": "10 police officers killed in armed attack in Pakistan",
+   "publisher": "Operativ Media",
+   "url": "https://operativmedia.az/en/post/147738/10-police-officers-killed-in-armed-attack-in-pakistan",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-79d123c776",
+   "title": "Terrorists attack police team in Pakistan’s Khyber Pakhtunkhwa, at least 10 personnel killed",
+   "publisher": "Telegraph India",
+   "url": "https://www.telegraphindia.com/world/terrorists-attack-police-team-in-pakistans-khyber-pakhtunkhwa-at-least-10-personnel-killed/cid/2188960",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-79d7d76d6a",
+   "title": "Gunmen kill 11 policemen in northwestern Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/gunmen-kill-11-policemen-in-northwestern-pakistan/4120674",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 11 Nov 2026 in Kohat; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-7d52c46aa6",
+   "title": "At least 10 police officers killed in Pakistan militant ambush | Daily Sabah",
+   "publisher": "Daily Sabah",
+   "url": "https://www.dailysabah.com/world/asia-pacific/at-least-10-police-officers-killed-in-pakistan-militant-ambush",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-80342bd5d0",
+   "title": "10 Pakistani police personnel feared killed in militant ambush in Khyber Pakhtunkhwa",
+   "publisher": "Firstpost",
+   "url": "https://www.firstpost.com/world/10-pakistani-police-personnel-feared-killed-in-militant-ambush-in-khyber-pakhtunkhwa-14059370.html",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-9274142faa",
+   "title": "Pakistan: 11 police personnel, including DSP, killed in terror attack in Khyber Pakhtunkhwa",
+   "publisher": "The Statesman",
+   "url": "https://www.thestatesman.com/world/pakistan-11-police-personnel-including-dsp-killed-in-terror-attack-in-khyber-pakhtunkhwa-1503661448.html",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 11 Nov 2026 in Kohat; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-96fb4fbda9",
+   "title": "18 terrorists, 11 personnel killed as police party comes under attack in Pakistan’s Khyber Pakhtunkhwa",
+   "publisher": "Deccan Herald",
+   "url": "https://www.deccanherald.com/world/pakistan/18-terrorists-11-personnel-killed-as-police-party-comes-under-attack-in-pakistans-khyber-pakhtunkhwa-4215126",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 11 Nov 2026 in Kohat; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-a4bb003c71",
+   "title": "10 cops martyred, 18 terrorists killed as police party comes under attack in KP's Kohat",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2043793",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-ab97a3fa6c",
+   "title": "At least 10 policemen, including DSP, martyred in terrorist attack on Kohat police team",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2639771/at-least-10-policemen-including-dsp-martyred-in-terrorist-attack-on-kohat-police-team",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-d783e0abd9",
+   "title": "Gunmen kill eight police officers in Pakistan’s northwest",
+   "publisher": "Al Arabiya English",
+   "url": "https://english.alarabiya.net/News/world/2026/11/11/gunmen-kill-eight-police-officers-in-pakistan-s-northwest",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 8,
+   "why": "Held for review, not counted: Could belong to any of several incidents in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-de28e74d7e",
+   "title": "10 policemen martyred, 18 terrorists killed in Kohat attack",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40448450/10-policemen-martyred-18-terrorists-killed-in-kohat-attack",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-ef0630832e",
+   "title": "Gunmen Kill 11 Policemen in Attack on Police Team in Northwestern Pakistan",
+   "publisher": "Arab Times Kuwait News",
+   "url": "https://www.arabtimesonline.com/news/gunmen-kill-11-policemen-in-attack-on-police-team-in-northwestern-pakistan/",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 11 Nov 2026 in Kohat; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-ef1b0ebb79",
+   "title": "10 Police Officers Killed as Militants Launch Deadly Ambush on Security Vehicles in Pakistan's Kohat District",
+   "publisher": "Republic World",
+   "url": "https://www.republicworld.com/world-news/pakistan-militants-ambush-police-convoy-in-khyber-pakhtunkhwa-killing-10-officers-including-two-senior-cops-2026-11-11-140839",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-f45d3b34a7",
+   "title": "At least 10 police officers killed in militant ambush in Pakistan",
+   "publisher": "The Business Standard",
+   "url": "https://www.tbsnews.net/world/south-asia/least-10-police-officers-killed-militant-ambush-pakistan-1599656",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-fb6fc3e80d",
+   "title": "10 Pakistani police officers, 18 terrorists killed in attack in northwest: police",
+   "publisher": "TRT World",
+   "url": "https://www.trtworld.com/article/56bb4dc51422",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Supports the incident on 11 Nov 2026 in Kohat, but it reports 10 where the count is 11; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261111-9a2e",
+     "date": "2026-11-11"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-fb93ad6410",
+   "title": "Gunmen kill eight police officers in Pakistan’s northwest",
+   "publisher": "Kuwait Times",
+   "url": "https://kuwaittimes.com/article/53472/world/gunmen-kill-eight-police-officers-in-pakistans-northwest/",
+   "via_google": false,
+   "published": "2026-11-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 8,
+   "why": "Held for review, not counted: Could belong to any of several incidents in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-11-11T08:00:00Z",
+   "incident_id": "inc-20261111-9a2e",
+   "type": "revised",
+   "text": "Count revised from 10 to 11: Mashriq TV reported 11."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Militants ambush police vehicles in northwestern Pakistan, killing at least 10 officers",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT0c4T3g3OUhjRHdQUXNvQVhjcHF3MDV1d2ZGNHlJWXBwQWVoenlOSk1QVWI4RUpRTGUxRTNwXzZOcXV6azNWTEt1MUpuRXZaakNhUkN0dEFzQUczNloxLVA1Tk9NeklfRXBrMXZ3Z0wtdVlmUV9oRUFxMlJZQWZMbEUtVUhqazRVSHUxV2VDWVBIWUR1VEg4czhaUWVXTDg1anFIME00anRBbUFDNEVJc0hzMVJmMGdGV1A2YW0yZWpzclBWSGpjRThNZ21tRUFKV3pEQm96Y0MwSjlpblRoMjZlNU3SAesBQVVfeXFMTWg1NTJHTEFoVVlXeEs3TWZ6ZmswYjctZTBseVFfM1AteWNxVThjREJmWHZiOWVzSFQ5UUVIMldjMHU0dUJ6cXk2cHVuZU0xZTF4bHJrMXFzMzFRbVZjVDNoM0Rlc0RrYzktQXhlRGdwSnJGd2xZcWxKaFlXQUlycjlVX0pCX19VQWI3Y2ZKRkFpRG93N0RQTVVYTE4zRWdUR0tGbGtrYjFDR1BOOWd1U1VTZnBwSzVWaVhLei14UVJVZGl5QVR5WE5zR3RhQlFVSkNwMUlNVTc2T3BZYU9qMGxNQ0haaDJPVEVtQQ?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "‘Tragedy befell this small town’: Soldiers killed in fire honoured on Remembrance Day",
+   "publisher": "Toronto Star",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOd0xnRUl6dXVDd2VGTEg0UG93eXc3OF9lYVNjTkx6QTJGUVJyLXRqdHRDN1dmUG1QWnY5SEV2VjlOcDd1SnZKSnAwaDhLbURNN2hOcU53RXoyeTh6VFltZ3dDRnpLWU43ajB0RmNkejUza1lDQ0JWWTUwLXFxZlhrVmdla2UxTDhoWlhFdk1JUVR2UGh3RFdUSmhpQmNkZUVzTkMwSlNDM0txNmpXTDJHbzhjN0hFV3daVFZoVHZRSS1nWWJ0RGxiUUtxaGVWbTVrbGZXOFhrRGNmX1d3NXJ4YTlQd1A0RnpqUXlOSEtYMA?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man freed in 2007 UP CRPF camp attack case shot dead 300m from police station",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSk03NzlIbFIzWldwdzE2Y3lSazB6Mm9tWENFdFVkNkxUZ1VCVmE2akV6aG01YmRaYjFnYko4Q3M0WkxfcWFVM2pNMWlSZWt1WFlMSENoMEhBRlZhZU1sei1tc0JFVEJKRjJWbklfTW1rOEYxb19wZjdBdnZHZ2czSVVYcVRJWmtSRVhBaUtEYjRCQTJhNjl0ekhOUXM0eWZpcDR1QmthVXlQVmdKVlZ1ZFA2WFE5QXlQeDhPbl9QeW93UnA5NVEzaDNpRTQzZEw0OXBwU00wMno2czVwNzFvTzhxMlVGSmxKTWJMWlV4VdIB9AFBVV95cUxOMzdEc19ESHNWOXZOOEE4VzM3LVFDVTQyWHk5N25fRmY3SHBKc0tKT3EwUmRQYUhfX1l4NzF3YjFBNDhPNnh4SXlJXzU1elFJZVFVakNUeE95dGUxdGhQUGduM2w4ZWdyTEZhVzVLTlhNXy12TFVsT0lHamQyNVUxT2cwcThrcEpjektHaWNNbUM3V2dCZzR6Z0NEZ0tiU3pabmp4ZEd2bTAyMDlBSF9jOUJ4YTNWWHBBQmJmVy1QUjVaand2SFc1YnlkUzA1U21sVlhVMTRybTZROWtqUjdlS010OWdaZktab2lXOERkTHB5YzFl?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'Tragedy befell this small town': Soldiers killed in fire honoured on Remembrance Day",
+   "publisher": "thecanadianpressnews.ca",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV2RDWUJheXlzdXFvd19mOUlxaGlwRk1oRkFkV0FXT3phM1F4bnlMMWE1SzUyYnh3aXNVZGV2Y0docElyWjhJVG5RY25pdWtUd2VySVZBaE1ZV2tqQm5SLXlSejF1RksxU1hRdzNScVFjU2REeEVjX0N6dUY2TnZEdm9WNFZQUnBBOHRZdG1uMVFRRWhGM2ozVkRnXzlDN1dOazZ6LUY4bEYyaGt5Nkx2cUdLaFoxRjFUbzVpLVdtZlRNUFRzaWdHTktrbU8tamtxdG1MWTU4TWN5aGlrem5Yc1pDQ0UzbGpIRDgxREhsMm0wdWRocFZpaHc5TmVDOEpxQ2djQkxhclo?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security Forces Kill Two Terrorists in Operation in Kech District, Balochistan",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXFycEMydU8tYXdqcHk4UVF0M1dsWm9OVDIyQzRpd3NsRnhEWjhxRWFjYmFmMGhjLS0weV9LcmhSR19sZkdSMXJRVElrTWJSUnpNbFE0cHhHRDFQQm5Nay1fYm9URGV1V2I5d3ctSkhKNV9Ma2tBZUJMbkFYSjdhYVNiLXVyRGFhcFdteU9QSjJRRHVzazF4UTF0VUt2ZTBuZ3E2MWhoSGs3a1XSAasBQVVfeXFMTXFxcnBDMnVPLWF3anB5OFFRdDNXbFpvTlQyMkM0aXdzbEZ4RFo4cUVhY2JhZjBoYy0tMHlfS3JoUkdfbGZHUjFyUVRJa01iUlJ6TWxRNHB4R0QxUEJuTWstX2JvVERldVdiOXd3LUpISjVfTGtrQWVCTG5BWEo3YWFTYi11ckRhYXBXbXlPUEoyUUR1c2sxeFExdFVLdmUwbmdxNjFoaEhrN2tV?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Militants ambush police in Pakistan, sparking gunbattle that kills 10 officers and 18 militants",
+   "publisher": "AP",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUlPajFoQ0JJek9uOW5KdHMyV2tZT3I4V1FNTWtlcXpqR2JFMVBHNkRPc21yNmdWVHNPbXlZVDVZTnF2RTJSYkE3RUE5ZkNYWDdlaGR0WkcwbGJMSjhLYThJcnZvX25QcnlVb2llSTBKbWdyZkdnQUhfX09taGptZEstTnlsTjNSV0JRVS1YbWNVOHJHWlhoXy14eGRnNDRzdnFYaWg5YUhEOEllSGM3cXdOZEs?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Militants ambush police in Pakistan, sparking gunbattle that kills 10 officers and 18 militants",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUhmam5HU1ZVd1llMDZLWS0xOFk4M0w2SzFuSklfNkkzOXVwY010VjRyTWUzeTZrdldzTjNxNmEzRm9ySjAzWVNpOWVkN1V0MjgyLVNvc0VyUWJJLUxuajAtZ0duWTN4TDdCWHZsUlZpaXRtbzhHdnNCVHZQWjhqbHFxZkRaY09sbjF0ZFRRR095Y3pObGtBNjVublpUa1Y2ME1sdzJQZE85c3NDb1VKa3I5WHFLUzBKelhkZlhWTnBaRTZ5NnRRak5tYTlCUQ?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20261111-9a2e": {
+   "title": "11 Police Officers Killed in Armed Attack in Pakistan",
+   "publisher": "Dunyo",
+   "url": "https://dunyo.info/en/news/pakistane-pri-vooruzhyonnom-napadenii-pogibli-11-policeyskih",
+   "via_google": false,
+   "published": "2026-11-12T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Al Arabiya English": "icons/al-arabiya-english.png",
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Arab Times Kuwait News": "icons/arab-times-kuwait-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dawn": "icons/dawn.png",
+  "Firstpost": "icons/firstpost.png",
+  "Geo News": "icons/geo-news.png",
+  "News18": "icons/news18.png",
+  "Republic World": "icons/republic-world.png",
+  "Reuters": "icons/reuters.png",
+  "TRT World": "icons/trt-world.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Toronto Star": "icons/toronto-star.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
+}

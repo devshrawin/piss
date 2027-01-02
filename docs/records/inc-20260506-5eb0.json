@@ -1,0 +1,28 @@
+{
+"id":"inc-20260506-5eb0",
+"date":"2026-05-06",
+"date_basis":"published",
+"district":"Shikarpur",
+"province":"Sindh",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["The Statesman"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-05-06T07:00:00Z","from":null,"to":1,"report_id":"r-aff21c14ad","why":"The Statesman reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-aff21c14ad","title":"‘Mistaken identify’: SHO shot dead in newly-owned car by police official in Pakistan’s Shikarpur","publisher":"The Statesman","url":"https://www.thestatesman.com/india/mistaken-identify-sho-shot-dead-in-newly-owned-car-by-police-official-in-pakistans-shikarpur-1503590563.html","via_google":false,"published":"2026-05-06T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{}
+}

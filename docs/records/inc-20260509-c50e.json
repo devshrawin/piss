@@ -1,0 +1,54 @@
+{
+"id":"inc-20260509-c50e",
+"date":"2026-05-09",
+"date_basis":"published",
+"district":"Bannu",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":15,
+"low":4,
+"high":21,
+"status":"confirmed",
+"independent_sources":10,
+"basis":"Set to 15 by manual correction: The Express Tribune, two days later, gives 15 police personnel killed in the Bannu checkpost attack; 21 was an early figure. https://tribune.com.pk/story/2607461/death-toll-from-bannu-police-attack-rises-to-15",
+"figures":[
+{"toll":21,"sources":2,"publishers":["Al Jazeera","Amu TV"]},
+{"toll":15,"sources":7,"publishers":["Arab News","Asia News Network","BBC","Dawn","EFE - Agencia de noticias","The Express Tribune","The Hindu"]},
+{"toll":4,"sources":1,"publishers":["Pajhwok Afghan News"]}
+],
+"flags":[
+"disputed",
+"manual"
+],
+"history":[
+{"at":"2026-05-09T07:00:00Z","from":null,"to":21,"report_id":"r-198ad7f029","why":"Al Jazeera reported 21"},
+{"at":"2026-05-10T07:00:00Z","from":21,"to":15,"report_id":"r-541c52e624","why":"The Express Tribune reported 15"},
+{"at":"2026-05-10T07:00:00Z","from":15,"to":21,"report_id":"r-9574c80594","why":"Amu TV reported 21"}
+],
+"overrides":[
+{"action":"set_toll","value":15,"reason":"The Express Tribune, two days later, gives 15 police personnel killed in the Bannu checkpost attack; 21 was an early figure. https://tribune.com.pk/story/2607461/death-toll-from-bannu-police-attack-rises-to-15","at":"2027-01-02T04:57:01Z"}
+],
+"reports":[
+{"id":"r-4d079b531a","title":"Pakistan issues demarche to Afghanistan after 15 police personnel martyred in suicide attack","publisher":"Asia News Network","url":"https://asianews.network/pakistan-issues-demarche-to-afghanistan-after-15-police-personnel-martyred-in-suicide-attack/","via_google":false,"published":"2026-05-12T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-8b1dc4bfe9","title":"Afghanistan issued demarche after 15 police personnel martyred in Bannu suicide attack","publisher":"Dawn","url":"https://www.dawn.com/news/1999430","via_google":false,"published":"2026-05-11T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-9574c80594","title":"Car bombing, ambush in northwest Pakistan kill 21 police officers","publisher":"Amu TV","url":"https://amu.tv/238531/","via_google":false,"published":"2026-05-10T07:00:00Z","toll":21,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-541c52e624","title":"15 policemen martyred, three injured in Bannu suicide attack on checkpoint","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2607297/15-policemen-martyred-three-injured-in-bannu-suicide-attack-on-checkpoint","via_google":false,"published":"2026-05-10T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-4cb979735a","title":"15 police personnel martyred in Bannu suicide attack","publisher":"Dawn","url":"https://www.dawn.com/news/1999132","via_google":false,"published":"2026-05-10T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":10,"rule":"district"},
+{"id":"r-34043fd96d","title":"15 security officials killed in militant attack in northwest Pakistan","publisher":"The Hindu","url":"https://www.thehindu.com/news/international/15-security-officials-killed-in-militant-attack-in-northwest-pakistan/article70962458.ece","via_google":false,"published":"2026-05-10T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"province"},
+{"id":"r-27040250c7","title":"15 Cops killed in Pakistan suicide attack","publisher":"EFE - Agencia de noticias","url":"https://efe.com/english/latest-news/2026-05-10/15-killed-pakistan-police-checkpost-attack/","via_google":false,"published":"2026-05-10T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"figure_only"},
+{"id":"r-1d13b278eb","title":"Fifteen cops killed as suicide blast targets police checkpost in northwest Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/fifteen-cops-killed-as-suicide-blast-targets-police-checkpost-in-northwest-pakistan-2642986","via_google":false,"published":"2026-05-10T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"province"},
+{"id":"r-1aedc5ed0c","title":"Pakistan car bomb attack kills 15 police officers","publisher":"BBC","url":"https://www.bbc.com/news/articles/czd2y0d90n7o","via_google":false,"published":"2026-05-10T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"figure_only"},
+{"id":"r-187f58b213","title":"4 Pakistani police killed in Bannu car bomb attack","publisher":"Pajhwok Afghan News","url":"https://pajhwok.com/2026/05/10/4-pakistani-police-killed-in-bannu-car-bomb-attack/","via_google":false,"published":"2026-05-10T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"district"},
+{"id":"r-8f69842aa0","title":"Police foil suicide attack on Bannu post; at least 2 personnel martyred","publisher":"Dawn","url":"https://www.dawn.com/news/1998957","via_google":false,"published":"2026-05-09T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":11,"rule":"seed"},
+{"id":"r-198ad7f029","title":"Car bomb attack and ambush in northwest Pakistan kill at least 21 police","publisher":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/5/9/three-police-officers-killed-in-car-bomb-attack-in-northwest-pakistan","via_google":false,"published":"2026-05-09T07:00:00Z","toll":21,"kind":"incident","funeral":false,"syndicated":false,"group":9,"rule":"province"}
+],
+"publishers":{
+"Al Jazeera":"icons/al-jazeera.png",
+"Amu TV":"icons/amu-tv.png",
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png",
+"Pajhwok Afghan News":"icons/pajhwok-afghan-news.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The Hindu":"icons/the-hindu.png"
+}
+}

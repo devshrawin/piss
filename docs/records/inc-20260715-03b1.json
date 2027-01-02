@@ -1,0 +1,42 @@
+{
+"id":"inc-20260715-03b1",
+"date":"2026-07-15",
+"date_basis":"published",
+"district":"Lower Dir",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":3,
+"low":2,
+"high":3,
+"status":"confirmed",
+"independent_sources":5,
+"basis":"3 deaths: the highest figure carried by 4 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":3,"sources":4,"publishers":["AP","Arab News","CTV News","Pajhwok Afghan News","SAMAA TV","The Express Tribune"]},
+{"toll":2,"sources":1,"publishers":["Dawn"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-07-15T07:00:00Z","from":null,"to":3,"report_id":"r-0f157aeb15","why":"AP reported 3"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-d15e7e4c34","title":"Three cops martyred as police foil terrorist attack in Lower Dir: K-P police chief","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2618567/three-cops-martyred-as-police-foil-terrorist-attack-in-lower-dir-k-p-police-chief","via_google":false,"published":"2026-07-16T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-c05d9be7f7","title":"Two cops martyred in twin K-P attacks","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2618502/two-cops-martyred-in-twin-k-p-attacks","via_google":false,"published":"2026-07-16T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"province"},
+{"id":"r-b038492fe5","title":"Twin attacks by militants kill 3 police officers, wound 20 in restive northwest Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/twin-attacks-by-militants-kill-3-police-officers-wound-20-in-restive-northwest-pakistan-2651069","via_google":false,"published":"2026-07-16T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":true,"group":1,"rule":"province"},
+{"id":"r-7a8c5a00d3","title":"Two policemen martyred in Dir clash with terrorists","publisher":"Dawn","url":"https://www.dawn.com/news/2015832","via_google":false,"published":"2026-07-16T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-393e514544","title":"3 policemen martyred, 15 injured in Lower Dir terrorist attack","publisher":"SAMAA TV","url":"https://www.samaa.tv/2087353672-3-policemen-martyred-15-injured-in-lower-dir-terrorist-attack","via_google":false,"published":"2026-07-16T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-1216f0cc89","title":"3 policemen killed, 4 injured in KP attacks","publisher":"Pajhwok Afghan News","url":"https://pajhwok.com/2026/07/16/3-policemen-killed-4-injured-in-kp-attacks/","via_google":false,"published":"2026-07-16T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"province"},
+{"id":"r-da6af89923","title":"Twin attacks by militants kill 3 police officers, wound 20 in restive northwest Pakistan","publisher":"CTV News","url":"https://www.ctvnews.ca/world/article/twin-attacks-by-militants-kill-3-police-officers-wound-20-in-restive-northwest-pakistan/","via_google":false,"published":"2026-07-15T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":true,"group":1,"rule":"province"},
+{"id":"r-0f157aeb15","title":"Twin attacks by militants kill 3 police officers, wound 20 in restive northwest Pakistan","publisher":"AP","url":"https://apnews.com/article/pakistan-twin-militant-attacks-northwest-afghanistan-b22a0c1ba54d8925ab93eaf20fa5a710","via_google":false,"published":"2026-07-15T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png",
+"Pajhwok Afghan News":"icons/pajhwok-afghan-news.png",
+"SAMAA TV":"icons/samaa-tv.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

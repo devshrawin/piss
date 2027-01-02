@@ -1,0 +1,30 @@
+{
+"id":"inc-20260916-b63b",
+"date":"2026-09-16",
+"date_basis":"published",
+"district":"Karachi",
+"province":"Sindh",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["ARY News","Dawn"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-09-16T07:00:00Z","from":null,"to":1,"report_id":"r-4b87381996","why":"ARY News reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-0d05fb8593","title":"Cop martyred, another wounded in attack on Karachi's Sharea Faisal","publisher":"Dawn","url":"https://www.dawn.com/news/2030462","via_google":false,"published":"2026-09-17T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-4b87381996","title":"Shaheen Force official martyred, another injured in firing near Karachi airport","publisher":"ARY News","url":"https://arynews.tv/karachi-airport-firing-shaheen-force-official-martyred-another-injured","via_google":false,"published":"2026-09-16T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"ARY News":"icons/ary-news.png",
+"Dawn":"icons/dawn.png"
+}
+}

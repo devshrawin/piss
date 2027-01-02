@@ -1,0 +1,282 @@
+{
+ "date": "2026-11-18",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20261118-327d"
+ ],
+ "articles": [
+  {
+   "id": "r-4e6d7dda3f",
+   "title": "Constable Kidnapped and Martyred by Armed Men in Bannu",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/another-cop-kidnapped-and-martyred-in-bannu-2292490.html",
+   "via_google": false,
+   "published": "2026-11-18T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Supports the incident on 18 Nov 2026 in Bannu, but it reports 1 where the count is 2; it is the article that opened the incident.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261118-327d",
+     "date": "2026-11-18"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-6a89211692",
+   "title": "Unidentified Gunmen Kill Police Officer In Northwest Pakistan",
+   "publisher": "Rediff.com",
+   "url": "https://www.rediff.com/news/report/police-officer-killed-in-northwest-pakistan/20261118.htm",
+   "via_google": false,
+   "published": "2026-11-18T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Supports the incident on 18 Nov 2026 in Bannu, but it reports 1 where the count is 2; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261118-327d",
+     "date": "2026-11-18"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-7a767239e4",
+   "title": "Policeman martyred after being abducted, tortured in Bannu",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2045384",
+   "via_google": false,
+   "published": "2026-11-18T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Supports the incident on 18 Nov 2026 in Bannu, but it reports 1 where the count is 2; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261118-327d",
+     "date": "2026-11-18"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-7dd169571a",
+   "title": "Policeman martyred in Bannu",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2045253",
+   "via_google": false,
+   "published": "2026-11-18T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Supports the incident on 18 Nov 2026 in Bannu, but it reports 1 where the count is 2; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261118-327d",
+     "date": "2026-11-18"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-d5ec8909a9",
+   "title": "Targeted killings continue as policeman abducted, killed in Bannu",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2640960/targeted-killings-continue-as-policeman-abducted-killed-in-bannu",
+   "via_google": false,
+   "published": "2026-11-18T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Superseded: The Express Tribune later reported 2 instead of 1 for the incident on 18 Nov 2026 in Bannu.",
+   "outcome": "superseded",
+   "incidents": [
+    {
+     "id": "inc-20261118-327d",
+     "date": "2026-11-18"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-e25fae87ea",
+   "title": "Ahsan Khan pays tribute to martyred Pak Army major, reflects on children left behind",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2640970/ahsan-khan-pays-tribute-to-martyred-pak-army-major-reflects-on-children-left-behind",
+   "via_google": false,
+   "published": "2026-11-18T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 17 Nov 2026 in Poonch; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261117-ad78",
+     "date": "2026-11-17"
+    }
+   ],
+   "rule": "figure_only"
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-11-19T08:00:00Z",
+   "incident_id": "inc-20261118-327d",
+   "type": "revised",
+   "text": "Count revised from 1 to 2: IANS LIVE reported 2."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Who is Lateef Bhat? LeT commander who killed a cop, two migrant workers shot dead after eight-day manhunt",
+   "publisher": "OpIndia",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVW9JUnJEU05mX0pIVWszUFZVRDVJMnNsRzg2dGlzZkJhMUJWTjhGRHhuSldmSklvb2p0c0RyWWpoeUF0V3cxMHhaX0d4UzlyLW1YNzY0dF9yU091ME5BWEhMNVY5Wko2SjFTY3BydHRLNGYtX3lUaUFKSU5QNWctMXNBV1Q2NkxXNmNINDY1WEJ3aE01TFNQakVRVXR1QVRYRTBqZy1pNXdOMVg0Rmk2U2dObFgya2tybGZlMEdZZDYzbjdPdXlIMFlZMk1HUkJNMUtmVng4d0c?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "CCTV captures Russian military plane crash in Siberia that killed all 19 onboard | World News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU1ZQMjlRd0lpVGt4eWRJNF82Vk1jcm5WdVhielA3cTlYcjFrVU81bW1VbFN0QVQ5TURIOG5laG5KSGxUOVp2ZEFqV0taSF9CdXlQRU56QmVZS3dNRlhfTGdSRmhEX2JyZ1lHNkxaWjdqaGlTUHNJdVNJbF82N2swczRUc2M5M0dzMkdVMHZzOGtBdVFtMTljQmZrUTJzaWdKcjBNWmRpaUx6WUJxSmxPdm1nU1I4R0ZKMHd3a0JzUXBUQVJSZVdQbXk3VlQxa1ZZWnBVVHAtb21BcWvSAeABQVVfeXFMTlZKWU1VUkJxY3RDb2kxd0hYM0lfNWJOY19MTThnaWhGSFBPenYydWtnZ2tuUVZQWGN4amhRbnNkeHFfdzUwY0FDeTk5Vlh0cVlaRTVxOUtMcndudnlfWjVSTTV4T0ZrdkxHdnV3b1YwOTlsTzRQZThzaVlkSmt0YWdCV1hEVGI1cm82MHFEMC05UGhjRlhHY2FVakRVaW9LRDVqb19zUlNmTEVfVnA3NjA4OWo3c1lNUmZDU2oyS0lzXzBYUHZvdXdKZ2l5TktlU2pfWEVmbkg2d3FLT2RRS0k?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Indian Army captain killed, 3 personnel injured as armoured vehicle plunges into Manipur river",
+   "publisher": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeEdvc0J1QUY2NnZsZEdWTnBMb2tMWnoya08wb2RqZ0twLWtYUUlhQVIyeVplZEpSYlpHSmFPVE05R29xZjVNYm9DNWJLT1o3bU1UV1NSeVl3eFFQVVRrQ0lIQ2dkWFJ2eGx0TXF0VjBrbHBtbU9CS3NBT0E1NmN0N1FRcmFyMEFzdEVPVDR5SGtHVE4wSEN5bnA4cUpsekJ3ekx6R1oxZTVKTWEtZGs2cnVpN2pUVGlRX2NWVEEtb0FjZVI2di14ZVI5LVQyLUxwLXZsbkZMSjdYNkRydWd1cW9VSlPSAeoBQVVfeXFMT1pMeHhhUFMyeDhjQkd2MUZud3owX2pvaHppRFVGWDNsYkFBT2ZNTHZrY3I5T25lWjBXdGdGVFZIOW1mNWd5SDlOT01CLVA2dGJxM1FhVmNnNUZNVWozREV4cEU2cC1mbEd0dWgwMkw0SnlIcEdNTkpLUUVyblVmRFZNQ2FidV9pbXVMa2wtLWVxQkdLd05WU1BtU1ZZOHR1WlYyMWpPRUR1VFR1U1Z5T1dvcVY1LVdhZHk0VkFaeUJQMWQ4WHNYdm5YS21RLXJfQXV6eENhU1ZMckpwb2IwVVl3d3JBOEE0S2dR?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Family reeling after teen killed by McKinney police",
+   "publisher": "Star Local Media",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV212VjVpOXd6c1YtTlhDNkppb1pvbGpKM2Q1cy1JbVFOUVVqcWhOMUw3NWU3R0ZwRlVMbWI0X19qZTJSWmV3Zm0xMHZGTV9rWDNrcXpkOGZ3ZDhoU2RqSlRxcE1CbTljaVBqMENjbzc2WHBEbDI2SG5PUTFzWXRIdTJwcjN0SUZTaXptRC1VZ2R0ZlNSNDdWeXhjY3M3eHlYUExKYWhDTHdTelVudEt1b01FX1JLZHB5Vkh4V1JvQnZ0SWhJY3FkZGJ2cWNDT0pJc1FYMmlTeXhqRE14ZDQ3RDJHNEZEcWJDN0RzZA?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mum ‘stabbed to death’ is pictured after cops arrest man, 27, for ‘murder’",
+   "publisher": "The Sun",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3ZNTkZZbWpwMEl4SUJpTExCZXFGclpHR1ltd1FqcU40RlE1NWxjd0tZRTV5M1BIQW16elI4SFc5b05ZeVlselIxN3Q5OGlhb2Y1R0xKT0Vfb2laZUlxbldJZDNPVWxhRHdsQWtkTnZrVWRBMzhsOF80dDlxdUlfZGwxdlpjWWhhaHdF?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man found tortured to death; cop's brother shot dead",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOXRleXp2dF9NQ1NsM0Q5QUtXSnFmNEs4ODFhMTVfdUZUY0VEMUdqNVZXQkdoSTlXeHM3Sy1uQU9OSC1UbFV3d29QcVZneVBwTHF4eDQtVFhiS3dvQlhTWklVQXdxdFdDbmtMLUowYzlsVmlBem94SDV2cUc4eTlicmZvdzRfclE4bW1HcWUxcVTSAZgBQVVfeXFMTWFUQm1FTjJ2T1B3bzBicmpZM2hKUDRHbDRUbURmdmdORHE2czdnRXh3eFZfNUl3V0p4X2tvZHFXS0Z3d1V4RFNYWkp2YUM1OTYzcHdLMzE0XzNfeWN2bS1BWUstMkMzUFEwMUtPbkRZU2xEZVBldzVJQ0tSY2hNUGN4SUNQSWJMcmliLUR6Q2ZsdU5oT3YyN3k?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Indian troops kill militant hiding in a mosque after siege of villages in southern Kashmir",
+   "publisher": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdU9ZUHZLOW1sVXdOSjQwWVk1ZFZtUkI4RG91Qkxqd0lwMmhXdm5lb19yMHBpY1d3bW5XalY0dlQtN3RSb3lYRWJXZm85dEZtUmZsNURkVUpSMHVJWS1DM1pLM1ZHTjhZM0NTRGRhdHVCeUIwdlVFM05PWUx1TnJvT2VtSEJxeHJjcW5jN2dQOEducnV3TTVuNl9DNTM1dw?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Four terrorists killed during police operation in Lakki Marwat",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3RIaHUwaHBtUmV2N1NXTUxrWVl6bGVkTWwwTWVsMi1XVURnZXRaeUZ2RkVsWGV1cERuZkxpakpHUGQwSnl1aGlBa2F3b1IzRHIxZ0wtNUx4dVkyQ1JZdXpCWVlRY0p3QWNNMTBiVlo2MW4tWVA0NUFSZnItZzhTeFVuc3dQUHZvZ3BQbW5MQVp0N0NYWHQ2anNxYjFjTXBC0gGoAUFVX3lxTFBxb0FGck53UXAzdFd6N19IR2p5TWlYX2VzWC1oYlJ3RXN6Nm1wRGhaLTMxOFJiY3hoTXFJNkhWdDgtSG16WlpjMVlJUWxQODA1ZjZzNU5HZloyVE1PRjJGbXltbWg4OTlOSnpJdWtoM1pFcmt6Sm4xSGVEM1pnRFQxQnhaVGJ2TVVsQnZxQkNZVjJGSHJTcmpQdWltU1JXbzV6RjZRc3lQbg?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Indian troops kill militant hiding in a mosque after siege of villages in southern Kashmir",
+   "publisher": "AP",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQjdMWDdoVDJXVDlDenRNemFVNi1BcEtjTm5DSERqb0RBZlZnMFJQRFRuUU5JM0JBM3dqMHBLTHpHZHZVM3k2NGg5Nzg5dmdOQlQ0VTRlU0lxM3NfYkpodGhMVXQ0WHRlRW1SaTd5T25rejBKdHRXQlhJSHl1Nkx4aF81RXcwOFptSFRkaDR6RWVnbmEwbWdFbk93aGxjYzJUTUE?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Lashkar terrorist hiding inside Mosque killed by Indian security forces in Kulgam",
+   "publisher": "The Pamphlet",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRm51c05RMVNUeWRaUkJSQXJhQXByQkJVci1HWlJJc09NRlUtV3FFX24zT0cwcEwteVJ2VU9ScVc4ZnZoUTE1OFAyNHcySzlVZXJCWTA2UVFHTkVrdnlEdUpmVi1PMklVUlRVNUxJNWNHNmd6dDJOQzQyWG1sYlJ1bkFSSEtlOUFDWUNKZWJtWkxnTUxaQm9waDJySDJxejJkNndmZktDRks?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan military says it killed 22 militants in raids on hideouts in northwest",
+   "publisher": "AP",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3V4RDZPWUpSQkxCMlk3cVh6anIwOEFoZGVuUmwxN016VXVhWGdlN243OHRodUx2Q2pVb1hINUlrVEdCVVlQLUpfUk1neVdBMy1zQ21CYmYxdWdsaHZPMDBaVjJTRDYzN3JsQzZUY3BhV0hMX0ZuMFdMX3I5QV94ZWpKUDV3R19MV1lYeGxjbVhxbjBoT1dpUU1nNVNfOG9JN2k1Y3lsdDNnZHM?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Four militants killed in gunfight in Pakistan’s restive northwest, police say",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZHQ5eFg3MW9Cc2NFTkF1NUFGSWFZQlNwM3V1d2ZFTmRfYWhoNXh4bmFoT1k2X3BtY2dmRnlRUnNFWmNZUTNld2NfQlF6SFplQjJPSFBDUlQ4SGQ2eFJRTGNBSnpZTGRqN3lRVWhCWlVfZXdwV0M0RUJvcUVVWlUzUmItZnlQdUw0V0p3ejJnU0pCNFV1MTB0T1lQOW9Uby12bTM2YTl0bEp1Y0IyTER0d2kwM01pNk0?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Indian forces kill militant commander after cordoning off villages in Kashmir",
+   "publisher": "United News of Bangladesh",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFVwXzl4SENDb1l3b0VSMGJXQTFCWWtsWG05N0hwbTdmTDNkRlphbjRxVThQZWxFei1HQU5qd1RqVzIyUmo5WmJFTE9odjNCWkZoR2pzMExONUVNZXhGcEdBOVU1QnEzNlA4VGhiaHBkZ0JDbWhYczRWcUd1M3lTWi0zZTB0STAxNmNMaXFzNm5YZzRPdjQ3RE9CS0xzNHNxcURRSjZMbkFZREV3S3ZzQ19lYzYtZ3dYOHc?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan military says it killed 22 militants in raids on hideouts in northwest",
+   "publisher": "The Seattle Times",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV1hNdVdTMkloN0VCaVpVM3E1cjA5Wjk4SmpPbUhNcndGSWtYckg1YlpVbEIwUnJ6dWsycXFkX1pPN1RJbzlVRFNoSlM5SHpoOHlVOXU4bmFkdXlLZURibXZvMHNCcHpSeExGVE1zNTVPQkNYVEctWVJ0cjZMMlgyQUx4Qk5XeEtaUWZQa3liZGU1TVg4V3B5eGFZLTRDSV9Sb0NYWGl5ckkwRExHU0VuZkxkODR6aklDdGVVZ1RNcw?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Mother of teen shot by Henry County police to speak out",
+   "publisher": "WSB-TV",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRXRpN1hSREtGTEFLRktKZ0RpNlowT0RTMmVsQzN5YWlYZU11RlBsdElhMnZmMm1IR05uSVQ0VHJFV0tkUVVSUWZMWFRvMVNrYjBoSWpnM0VaOTZ1b0dubVRoQklmQTZwbTFvS25RenlFOUNQQ0xYX1d6MFNqc09reTVDVHFzV2lram5KdzAxZmtBS2Z0SkpXZW9NN2JDYURDWTlMcWVId0lMVEtUZ20wUnBhM3VSR3ZUQ3Nvcm1MeC3SAdQBQVVfeXFMUFJuWUZvUzgwak05U2xZZFQtZ1FvMTU4SHRQWGttUGFQWmtJOTRQSTF6UWRXeThyRWowT0NWdVRUcE5Qd3R3RjFpQl93VTF2emdEMmVXWlQ0QWd2bWFmVFh6UlVpRHhZbE5oWTRHZ1hGeFhDQy1SVkN2VmszS01TNDZzcWk1M0p2dklZenhicTNYNFBMWU05WkFRd09qektZd3JVX01VWEFIY2ZvSE8xbHFNSzdaQVRRSEFob0FXZW9ILWFLSGdvemU1bWVRZXlLRzQzbE8?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "JK Police: Militant killed in Kulgam military operation identified, weapon recovered",
+   "publisher": "Free Press Kashmir",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOTFyUDdQajlvc1VuNG1QeUNIQWVwOEJMQzJ3YUZVRkRtLUhZU2ZKMjZKLUVYYlhDekpPSnlOUnNUbjhzYzBDaF9TU2oyWXRNQm94Z2hqWVlnbnVBMVY2YVl1UElZeEIza1g5QVdZVDByZ1RBQ0pZdUZzc1kzMVlPa2t0Y3FHa0V1N2VSVFgwYnF1VkxPMW5OWmtTUENWYXF0S2xRSDFkd0pudXBfOXcxV1BldGtyTXJWT0I0eWJJVm5DQdIBxwFBVV95cUxOTVlrMkRiVUtDZ0hhSjRxS3JIZUFYNlhMNFdwY09obDdUN0x5MTJvVTRaaEdkX3V1MGNTRUF4QVVDLW9Ya2xzdTcxUXpnWWxnSEZxRzBBbWRDaTliM1JoRFIyV3B2eEh2MGVpLW1MMmR4T3VGUGtRUHdTQk1wQnA2N1BMV1F5NTJaNVV1SXFvVGNoTldGSXQzUW5zbXl5MXJDUlRCamUycVNnZ3dwQmgwb2JxbTYxNnY0eW5qTF9IS1NQN0RoSEs4?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Indian troops kill a militant after siege of villages in southern Kashmir",
+   "publisher": "Al Arabiya English",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc2VDQjhPZlFIbEhyTWdTaGctYXRRWnoxTUQ3NFhWRHBObjEweEhNMVpUZzA4WmFFMTFQc3FzZ0JXLXpCWkRqdlA1SkdiRk1JWkFWN2xmVjlDWlgwX1lYUkZnS2RVVEhqTWFYbUZuWjNIaGZVZF9NWG0xajlTSU9udEJULVpVTWJmc3BRQUFoSm9USjY3UlJWOXhUYkNUQlJBT093X0JLN29IYkNjX0Jad0tkQWpZbmZLd1NpQ09XVElLWGfSAcgBQVVfeXFMTVNJVjRJeVpQdkZxWW9NR09vVnhIeDd5dFFrenJ1SWRBNEhfN18zS09lVWtmWVViTVNrU0pKZ2lMaU03aEJmY0ZSREJVRXNTYk80LUNDMVE1NWk1Vk5yT0ZjazdmeF9TSFpmbXpzSHRlTVZnZ3VpWUhRY2JtUUxLcEJIbDFoR1MyMk11NHllQ2dkVUFzRVZoXzhWZ3BVNndwTUZ2WlFQX2RsTnR1VGtzV0Z4N2VOaHNMemtSai1yVTdWUzdiVVh0NTM?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Army captain killed, 3 personnel injured as military vehicle plunges into river in Manipur",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNekl5QjZWTkRSZk1sTDA2dF9oSWZIOVRRSlVoMzVhUEk0dlo1dGF5M0NhQk5sOERESjVKZHFBV2IyZkgyYmFPTjFYb2RodDg5U0FIRVNOc2NaaHQxWXJQMzBKNWFBQk5JdG4xR0VWWTNxR2Q5M1ZZN2xSbTJNZlZNNEhxUVVkaFNfbEZKZE1YbnFXUXJLNU9IVDdteEJmbk4xTmJGRFFlNjA2V0lXdVlsWGZKb3BiOV9jc3ZjYUZDc2Nvd2RFLVJMVXBB0gHOAUFVX3lxTFB4MTJqYUpnX1lseV9LQTdvN3RTSzJBUnN1X0pTc2I1aFhkWDF2d2VxbXpBMXB3M3R4TDJKM2ZMRkxNX1lDNC1BaktlXzA1cjVaaVM4OS1ldFNuUzJxT0dIaTVHX0NfRmV1RzFtb1gxcEtVRzB3djllWE44VGRTNURESFdyWi1VX3hXaWtKTC0zcGJocTlwRFBVeGdlMFpCNUtuOG9pU1ljY2lGRjlYdTBvRG9CVmZhUDJWQXRuNGtsazJnN1YzeDVvR2h2bWpR?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261118-327d": {
+   "title": "Two cops martyred in Bannu attacks",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2641126/two-cops-martyred-in-bannu-attacks",
+   "via_google": false,
+   "published": "2026-11-19T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Al Arabiya English": "icons/al-arabiya-english.png",
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Free Press Kashmir": "icons/free-press-kashmir.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "OpIndia": "icons/opindia.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "The Economic Times": "icons/the-economic-times.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Tribune": "icons/the-tribune.png",
+  "United News of Bangladesh": "icons/united-news-of-bangladesh.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
+}

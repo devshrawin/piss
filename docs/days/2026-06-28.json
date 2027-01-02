@@ -1,0 +1,458 @@
+{
+ "date": "2026-06-28",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-00cb9cd69d",
+   "title": "Three Rangers martyred, three terrorists killed in Karachi Rangers attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2615389/rangers-foil-attack-on-karachi-camp-three-soldiers-martyred-ispr",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-0e77d76385",
+   "title": "Three rangers and as many militants killed in attack on Pakistan paramilitary camp",
+   "publisher": "The Independent",
+   "url": "https://www.independent.co.uk/asia/south-asia/pakistan-rangers-karachi-attack-afghan-b3004481.html",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-0f816a00db",
+   "title": "Three Rangers personnel martyred, as many terrorists killed in attack on Karachi camp: ISPR",
+   "publisher": "SUCH TV",
+   "url": "https://www.suchtv.pk/pakistan/sindh/item/136404-three-rangers-personnel-martyred-as-many-terrorists-killed-in-attack-on-karachi-camp-ispr.html",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-21e0802457",
+   "title": "Three Rangers personnel martyred, as many terrorists killed in attack on Karachi camp: ISPR",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/670555-three-rangers-personnel-martyred-as-many-terrorists-killed-in-attack-on-karachi-camp-ispr",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-2455e2d21a",
+   "title": "Three Rangers personnel martyred in Karachi attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2011274",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-33c52553df",
+   "title": "Pakistan Army: 3 soldiers killed in southern camp attack",
+   "publisher": "وكالة سبأ",
+   "url": "https://www.saba.ye/en/news3732937.htm",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-4c268a14f1",
+   "title": "Three Pakistani rangers killed in Karachi attack, military says",
+   "publisher": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/three-pakistani-rangers-killed-karachi-attack-dawn-newspaper-reports-2026-06-27/",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-5c0de0aeb9",
+   "title": "Pakistan's military says 3 soldiers were killed in militant attack in Karachi and vows retaliation",
+   "publisher": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/06/28/pakistan-rangers-karachi-attack/8958dbc6-72bb-11f1-8730-e7fd0e2a6404_story.html",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-6ad9fa7fa9",
+   "title": "3 Pakistani soldiers killed in Karachi attack on Rangers HQ",
+   "publisher": "Pajhwok Afghan News",
+   "url": "https://pajhwok.com/2026/06/28/3-pakistani-soldiers-killed-in-karachi-attack-on-rangers-hq/",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-6b3bca7c90",
+   "title": "Pakistan: 4 troops, 6 terrorists killed in 90-minute gun battle at Karachi rangers HQ",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-4-troops-6-terrorists-killed-in-90-minute-gun-battle-at-karachi-rangers-hq/articleshow/132044781.cms",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 27 Jun 2026 in Karachi; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-83c432e8ba",
+   "title": "Three Pakistani troops killed in terror attack in Karachi",
+   "publisher": "Gulf News",
+   "url": "https://gulfnews.com/world/asia/pakistan/three-pakistani-troops-killed-in-terror-attack-in-karachi-2-1.500589491",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-91e4e9e02f",
+   "title": "Three Pakistani rangers killed in Karachi attack, military says",
+   "publisher": "Internazionale",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/06/28/three-pakistani-rangers-killed-in-karachi-attack-dawn-newspaper-reports",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-9ba7ccd442",
+   "title": "6 terrorists, 4 soldiers killed after attack on Pakistan Rangers headquarters in Karachi",
+   "publisher": "Firstpost",
+   "url": "https://www.firstpost.com/world/6-terrorists-4-soldiers-killed-after-attack-on-pakistan-rangers-headquarters-in-karachi-14026979.html",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 27 Jun 2026 in Karachi; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-9be25f57be",
+   "title": "6 terrorists killed after attack on Pak Army base in Karachi, 4 soldiers dead",
+   "publisher": "Moneycontrol.com",
+   "url": "https://www.moneycontrol.com/world/6-terrorists-killed-after-attack-on-pak-army-base-in-karachi-4-soldiers-dead-article-13960240.html",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 27 Jun 2026 in Karachi; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-c62a288f61",
+   "title": "Three Pakistani rangers killed in Karachi attack, military says",
+   "publisher": "The Jerusalem Post",
+   "url": "https://www.jpost.com/international/article-900671",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-d789559316",
+   "title": "Three Pakistani rangers killed in Karachi attack, Dawn newspaper reports",
+   "publisher": "The Straits Times",
+   "url": "https://www.straitstimes.com/asia/south-asia/three-pakistani-rangers-killed-in-karachi-attack-dawn-newspaper-reports",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-e2e8b1b818",
+   "title": "Pakistan’s military says 3 soldiers killed in militant attack in Karachi, vows retaliation",
+   "publisher": "The Boston Globe",
+   "url": "https://www.bostonglobe.com/2026/06/28/world/pakistans-military-3-soldiers-killed-in-attack-in-karachi/",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-eb7ce1f672",
+   "title": "6 terrorists killed after Pakistan army base attack in Karachi, 4 soldiers dead | World News",
+   "publisher": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/explosion-heavy-gunfire-in-pakistan-karachi-near-rangers-offices-101782579975265.html",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 27 Jun 2026 in Karachi; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-f0f3f8953f",
+   "title": "Three Pakistani troops killed in terror attack in Karachi",
+   "publisher": "Edition.mv",
+   "url": "https://edition.mv/world/52035",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-f743a517b9",
+   "title": "Karachi terror attack: Gunfire, blast reports rock Gulistan-i-Jauhar, 3 Rangers killed",
+   "publisher": "Telangana Today",
+   "url": "https://telanganatoday.com/karachi-terror-attack-gunfire-blast-reports-rock-gulistan-i-jauhar-3-rangers-killed",
+   "via_google": false,
+   "published": "2026-06-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Karachi Rangers attack foiled, six terrorists killed and one captured",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQVROMlptTHNfcC0wekxsTUVoMWpaN3I4VUphczlWVmVGOVJ1dWkwWnpjU0gwU2JPMW5aRUx6aFZxbE9yU19VRGlXdnZwRVZUOUhxMnVLRVB6aDFRcXc4VUxqUTBuYWhJTnZ1M2QyQTBiZ0pfZ3dwYnhIZWZaZFJIMHo3bmFXSG5OdFNwWE5HZFF4bGJYd25QV0Y1Vzl6eEtCT1d1bVNsQU5WQ3UwRzFSS01hMWRhZjB0VzhFRWNKRU9vVUN5Z3d2d3ltdnl5RGc0?oc=5",
+   "published": "2026-06-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Overman: 35-year-old Indiana man was shot after stabbing borough police officer",
+   "publisher": "Indiana Gazette Online",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOY3p4T1VHRk9Mbk5yc0JQdWdwUHZMWHNmM2hNWVpKOVdJMVRydXlTcWpIMkI2VUZrZHl5Q3lXajBhejh4azYwX285czNSZm5RbnRCRkRZZ1A4SGZzaVp5azhYQ2Y5anpQWGVkS1NfUlBmb2hHQkw3eWU1Z2t6LXJnV2RkZ2s2OUREcXpBdEZFYkZwZUd1LWMzWm5rM1Zvek5TdUR4UF9OMnF5cm55S3BsR2Y3UjVCRXd1MGpuNlNKU3BSU2tPcmU3WUVaeXJiZnJuVHVscVJiZzlHbTNmNEl4bkx4U1A3UjdLRW5mZ1dYajdNMXZnampz?oc=5",
+   "published": "2026-06-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop stabbed to death while arresting murder suspect in Migori",
+   "publisher": "The Star, Kenya",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTU9TM21TSmhVUjdUdURRYmxyVnBISXJIenIyd2FDUjg2UFN1U2lSV2FvWmhXVE9qelpaWjg4azZiTk1SNmI5Umc4OHJsUmFPb21Yc1piQWZHWlpsZUhlOVFOTUlyNF8xdElzZEhuWEpjakktb2VhdzcydWtQRy0tU2hMdVVIZ1JlWlZxOQ?oc=5",
+   "published": "2026-06-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "UPDATE: SUSPECT WHO KILLED MARYLAND COP/FIREFIGHTER-NOW FOUND DEAD IN JAIL CELL",
+   "publisher": "Firefighter Close Calls",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTmpoV1I3RG1mU29IanY4YnNwTnkxalhuTW1vNFhuMXh3aDZOUTJIb0xlSFpzdmd5NU1CUlk2R1BxcWg4b3BLTTdSYzRzUFZwLTdwd0Z1S0NCem5CU1VqU2ZJWmpkUGsyUW5WTXpFUEVwZGphX1dKcnFETEFGeGtrbXVQMVFYNU1SSFhJME1YLU44Sm9kMXU5T2U0ZWswTVB1U2lUbFE0MF9PU1BLN1BJQ2hMNEY3UVU?oc=5",
+   "published": "2026-06-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Attack on a Military Base in Karachi: Six Killed and One Afghan Attacker Arrested While Injured",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdU1xWW5kWmFUVkhlY0lKRGM1ZnVEZHJra2hWalJKbEdzU0M5S0Fweng3dTF5ZXhzLWoyUmtkVlQ5UUUzYW1vNXVQWnE4QVgwSFBTdU0tRHQyRWNSNEZDakFhTXEyMXd0bm5sbDBUNGVKZGtoMDMxZW1Kb3NoaGhFTGd1U0VMeWpRWjY4MFI5VENKTnhpcE9zT3FzYWVKY1pxZW4wOUxEbWxNeDVGQng1QUJTX0dvU1h5N3ZkYm1qR2EyZw?oc=5",
+   "published": "2026-06-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Operation Sindoor row: Defence Ministry denies hiding deaths of six military personnel",
+   "publisher": "Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdkJYckwwOTVUQ2NIYlhTYmJsS28tcHAzS0pEV0QwWFdxbm9WRWdzUEpUVWRCQnZTN1Z2ZFhETlEtNEZxQVdxaTRwOGhWUWd2SVNuYzFSY0M1aGhtWXBJR1ZabXpRamV6YmVhdEJKQ2lJRmEydG1OeWxxYllfZzd0eUk3X3NlaHBfM2FIdURlcTlMR3UyS0hOakV5N1ZwaHZZWFM3OVRuc3JlaDcwNkFHX0VrbWdRN0hDb09QZnRENHdXSFpKY0UzV05md9IB0AFBVV95cUxPbTlISkpEdktSbmFPb3laVVhTYUhtUzV0bmVfZU92cDVtc2xsMXRLLUdnV1VvcThwWFNkQ3V1OEFibWtFdEMwdUxYaWtOdmZhSVB6aVBvenpqQ180U0ZJWDBLcDNqVmtqdVRIOVFHRERPUzhCdlJnYmNieDR4ZndaYWVqdFZzWFk4Uy03T1c4QjIwOXFmaDhZakUwQndiLTVSWXBNdDRUaUMwSm5aQVpwT0FIMjBBcndVbmdNbDhGbVFtU1JlVmR5eWx6NWJwUWwz?oc=5",
+   "published": "2026-06-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Arkansas police officer killed overnight in a fatal crash",
+   "publisher": "THV11",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRHJwOW0xZ1ZKY3IzLXUwMS03UnpIWElxaXd2MVpIbDZlT1dOeVdDRnhBNXpnYTNKTGs1cF82NjgxVmxMUmxmUm14dlJNS3gyTDVqSXZaVGk4aktCSW1mUTNQTEZ1VnhsclFsUDVlSW5FSHhvajZVUE0yUFUxNGwxMVdNZU1fQnFjTFRNMGJmTVdrMTdqTko5LUNHRWpXZzhoNUROOTd6cXNXa2xZQXBqYVluTGV4eTdjaEtEMGZuQ3BmR2pHUWpiT0tzR2czZw?oc=5",
+   "published": "2026-06-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Firstpost": "icons/firstpost.png",
+  "Geo News": "icons/geo-news.png",
+  "Gulf News": "icons/gulf-news.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "India Today": "icons/india-today.png",
+  "Internazionale": "icons/internazionale.png",
+  "KabulNow": "icons/kabulnow.png",
+  "Moneycontrol.com": "icons/moneycontrol-com.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "Reuters": "icons/reuters.png",
+  "SUCH TV": "icons/such-tv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Washington Post": "icons/washington-post.png",
+  "وكالة سبأ": "icons/saba-ye.png"
+ }
+}

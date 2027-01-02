@@ -1,0 +1,93 @@
+{
+ "date": "2026-03-01",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-ac7efd3397",
+   "title": "12 killed in Karachi as American troopers at US consulate fire at pro-Khamenei mob",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/mob-attacks-us-consulate-with-sticks-stones-in-paks-karachi-over-khameneis-death-2876115-2026-03-01",
+   "via_google": false,
+   "published": "2026-03-01T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b99b697a2a",
+   "title": "International media reported that following the killing of Ali Khamenei, thousands of people protested in Pakistan, and 17 were killed in clashes with the police. Agence France-Presse (AFP) reported on Monday, March 2, that protesters attempted to seize US diplomatic missions in various cities across Pakistan. In Karachi, protesters tried to enter the US consulate building, resulting in 10 deaths and 70 injuries. See more..",
+   "publisher": "Facebook",
+   "url": "https://www.facebook.com/8am.media/posts/international-media-reported-that-following-the-killing-of-ali-khamenei-thousand/1392644522905260/",
+   "via_google": false,
+   "published": "2026-03-01T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d9dddd6e9b",
+   "title": "Taliban claim 32 Pakistani soldiers killed in overnight attacks",
+   "publisher": "Amu TV",
+   "url": "https://amu.tv/228834/",
+   "via_google": false,
+   "published": "2026-03-01T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Family Demands CBI Probe into Accused's Death in Gurdaspur Policemen Murder Case",
+   "publisher": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnFXWlphNEQyX2JvVjNoMThqRmNaNHNpa0MtdGRGd3ZZc2g3N2daSFo2ZDRScC1Bb295SUxhZFltMkdDeEdhTGU4WlR6eHY4U1A5cjlpclJWTGV2RE9Gc3RIZjZiRDRmb08xTDY0TURBWV9uX2lfUFBpZHFZQmozeUs0UEc5TkctNFliREE1ZTNWWjDSAZYBQVVfeXFMT19yRWR2bG1JbXdrOVg2Smh3NFJicjZyS1JUMzdNT1JleE5sTUVWbnA3MGdoTS0xU2dEMmQ1RXN4SVFPRVVRM3RSYXc2dUdwRE9McVkwMTdTekdJLVVCZGhQR1N6NHRLVG5RZWI4VjJUQkxpTEFMQXpfNWVaTTJWV2dtenlleC1rd3JmaXdWZVpvVFlYc3JR?oc=5",
+   "published": "2026-03-01T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Death toll in Bolivia military plane crash rises to 22",
+   "publisher": "Hürriyet Daily News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcFhYUmtzN29TdUFvYnE3aXhNQkhJeGNQSEVSTk4wM1pWSE1jYndEeUtfTU1OaFRGYzAtOU1mYUJTSDFZNFVPR0U4aVlnNW1wY1dJdG92REVkR0NBb2lLbjk0c25ZMmtKdllpUjA2R0I2blAtU01sWUhRalk3Q0NUZmVEMEhsOVBITkZnbEd0Z2hqV0NoQjZ4T1lkdw?oc=5",
+   "published": "2026-03-01T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "AAP ministers meet family of cop killed in Gurdaspur in Punjab, extend support",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlBhcXJRTzdQVnlTNzFkNzc1VlpyemtHQlY5ek9jSnlmUnhsbjN4VThCQXhOakRNWUhXLXNQQWZPbU5NcmFwRlRrZGFqWE1rRkE1NnV4ZHNsNC1XT1U0STh4Mjk3RnQzamdtN3JXSjY0a0pfWWJ4VzJqeTdZQmJ4RXVkbld2RzZjV2NLTmhmN1pnaEVsU3QzWGJqWWZrZFI4Uk5kamJYWlQxRmZEQ3fSAbMBQVVfeXFMUDhFWW9NbUc0MjROQ3o4LUdDQjMzenc5SlZBU1pWYUpENF9IZXlzNE9UeUhsYXQ5TmItTEIyNVZHY1MtVlI1UHVhZEhIUHdmRV92OEM1TE55U09jdi1TOEszR09MT05qN1pfNGg4OWRoREhySEktUjJYUmU5WGhuNndKdzJVXzlTaUl4Z0J4cmRqWmsxYXVFb3kyTjRSRVhZZ0p0bGxWMXlHbTRjaVd5OUFuM3c?oc=5",
+   "published": "2026-03-01T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Death Toll Rises as Pakistan, Afghan Forces Keep Up Clashes",
+   "publisher": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNTA3U0xndmtlQWRRRFhNblpPeWZDeXhJcFEtdGtxaFIwSHBYUF9XZE5kNHZFcWRMUm14ZlZkMnZhT0J3RnlZUmh5MW9qVWV2VDRXX1c5NTNncW56UktUWFJRTEhUN2tCM3U3YU5rX3FmUkFQSzducExWTlZnWkdrMjNqc2VqS3lOZTZtQ3JyRktfbFllaGcyQ250cU5TakFSSXBIcHlpT1BlNEhUREE?oc=5",
+   "published": "2026-03-01T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Trump says more U.S. casualties likely after 3 American troops killed in escalating conflict with Iran",
+   "publisher": "Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd1FLWjJvbWhGaTdweVByOC00bEZJTHhlQVJoLU9MdnJSNmpVbWdUNTZtem0tcDN0anNZWV9Ub0M4ZXZZVXhRd1hGLWRlNHpSb3JLRmszQlU0ZnZ4M3pUa0xWS09WeEpod2hKMmYtMk9ZLVN2b0hTbnRCTTcta1Iwb1JkT09QdXl1ODU5MVoyc3RGUUh5dWkyUzMyTzJTX0Viczd1ODFQZVpFV2IxLXZ4QzRhd2ktYlNL?oc=5",
+   "published": "2026-03-01T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Amu TV": "icons/amu-tv.png",
+  "India Today": "icons/india-today.png",
+  "Rediff.com": "icons/rediff-com.png"
+ }
+}

@@ -1,0 +1,32 @@
+{
+"id":"inc-20261010-5c24",
+"date":"2026-10-10",
+"date_basis":"published",
+"district":"Kurram",
+"province":"Khyber Pakhtunkhwa",
+"branch":"military",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Dawn","The Express Tribune","thekabultribune.com"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-10-10T07:00:00Z","from":null,"to":1,"report_id":"r-9f8fe0a4a7","why":"The Express Tribune reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-7a3030b49c","title":"Pakistan Says 12 Militants, Soldier Killed in Border Clashes With Afghan Taliban","publisher":"thekabultribune.com","url":"https://thekabultribune.com/en/0011497","via_google":false,"published":"2026-10-11T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-661b1ac830","title":"Soldier martyred, 12 terrorists killed as security forces foil infiltration attempt in Kurram: ISPR","publisher":"Dawn","url":"https://www.dawn.com/news/2036382","via_google":false,"published":"2026-10-11T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":true,"group":1,"rule":"district"},
+{"id":"r-9f8fe0a4a7","title":"One soldier martyred, 12 terrorists killed as security forces foil infiltration attempt in Kurram: ISPR","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2634214/one-soldier-martyred-12-terrorists-killed-as-security-forces-foil-infiltration-attempt-in-kurram","via_google":false,"published":"2026-10-10T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"thekabultribune.com":"icons/thekabultribune-com.png"
+}
+}

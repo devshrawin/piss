@@ -1,0 +1,113 @@
+{
+ "date": "2026-09-14",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260914-8f49"
+ ],
+ "articles": [
+  {
+   "id": "r-62d5cda9ed",
+   "title": "Elite Force constable martyred in armed attack in K-P's Bannu",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2629228/elite-force-constable-martyred-in-armed-attack-in-k-ps-bannu",
+   "via_google": false,
+   "published": "2026-09-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Sep 2026 in Bannu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260914-8f49",
+     "date": "2026-09-14"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Shot Down, Alone For Two Days: US Air Force Officer Who Survived Iran Shootdown Shares His Ordeal",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd01IUGlRU19uTlYyM0gxWVhzQ0VNYVd6Z2dhdkNrUFl1bGhzMkpZNWlyME9ZRGY3UzZINm1fRG5IYTJ1TE5fUFRBMGxoUmsxXzM2UzBBMlVaVXExT2d1X1JKcFl5RjZHRU5VaHBKS2s0OUl1MDJMc0tGTEE0UWNIa0NxRXNDZXBQeTFmdGRfbnd5YXBPODNhTW1pN3l2SlNGWUgybkxiMVl4MWRGMTc0RkNBZ3h0VUFWbXU3dUNlTXlJdGxXR3JmYnRud2lhNGlXWHJRQjVvZFVMOHfSAeABQVVfeXFMTko0SWZZTHJ0LTVoNkdtVFJEYU0ya3E5U0ZRaFVFSUExVnZJTGlJYk9CbW9HY2Q1WnJPU0dEU0k3SzdKUl9NRkI3X3JuUExrUzVyLTMzeHQxaUhjeTJWTW1tQ2hGWTBobE9lazBsY1dScGNvMmFxakdfR2tKbDh0bkxYRllMR3JFN0UxNDYwT1JTd2VxWTVmaEpvRGEyZUJUaV95N0p5NDBoYWpoVEZKMzlQVmpQYktPN09TaVpoaUl6WFl4ZHpncUFueE9VN3F1eUI3bVdzSFdsZ1RSdEtZaUo?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Balochistan: Sammi Deen Baloch raises alarm over reported civilian deaths, injury to 7-year-old in Wadh FC firing",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWFczZGZtbDBrYlNpLWdGS0JTX0ZfWDZJS0tIckxFYVJiZC1aaVl5bTlzSWtJczFCazE3WHRlY3F6WEpzZlpWb2V3ZWlVSU1HS2xjZEdRODBER00xNnF3Um1zUVpWQmN4WVMyR2ZEb0V4UXYxWnJob0psdUdnY1UtM3lXZ1EtZlJqVUpnRkhQS0RvNHlzZ2xZOGpCMEZrandybXhXSExybDd6Zi1UR0ZSSkJQb1RpMW1lYnQ2WDdiUDlITkpHRGM3ckJ2VXFYS2lBSTZ6dUF0RWp4Tm4zR1ExU2t6TlBPQmfSAesBQVVfeXFMT3JSay1pLTdYM1RJT012cmpGYVNZRnE3RUlOcmpWN0d6Uk9yNVdaaktfbVlESU9MakdiOS1VQ1BjNl9VYkdxVUNKRkRrWFhaNUtnRnBUaFdXemZ6TEY2ZTl6Qjc4QVRkYlpaTjJRU3ZyUEFpaDNXS1pYdGp1Uk1QYzA1MXdzSEp3bDAtbDVXUGp4OXlXUWpGTjVjclp3UXozMmhxT3ZqNG03WW1PMEY5NG14U1g4YThMb2daQUtxX29wYklFZzZKdy1UNVNZNDZjWUU1cVpFN2dCVXlNdElDaTJ4SkJ2XzMyb2dTaw?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 3 terrorists, including commander, in Balochistan's Mastung: state media",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yQWcxTUpRcEVTTEJ5LWN4OWItUklTRmxTa2xhVXM2WVlEVWZPeFE1Y21KZ0tFTXg2VzlwdzhWQzM0c2xLdjB2dA?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Rangers, CTD kill ‘wanted terrorist’ in Karachi's Shershah",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0YWxtcV8yaVZSaEd0djJMbk1yNEo5UTZLLWw0QnB1OGZUS1c4ZXhGRTBSbTR4Q09xODRFWm9lSE13ZGNJYU1PaA?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan forces kill 3 terrorists in Balochistan operation",
+   "publisher": "Latest news from Azerbaijan",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGVUempEVk10SG1yaW02S2wweEZEeS0xQzc3d2FMZExLdU10QWFYcjFWX0J0SDhBREpSTy1EUFpEUEVSWlhQX0hiZmZOVlN5UU44WVVxZWI2dEpHYlJodDNUa2k5ZlNBakpDQjNWNDJyMW9sejljYUNJQkNaZ3RCZzhlam5CQQ?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Over 500 Yemeni soldiers killed in Houthi west coast offensive",
+   "publisher": "The Siasat Daily",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZi1Tbkk0d1NKcW12UEFDZUw3Rnd3RE45VUpMWWFidzd1Q1BJRkNzMlRYQ05ndWEtbWlWLU1jOEhJdGNyTUJrWEk3d3hjLUlhVXN0bUtxem9QVklwNzBjMDRPNUZGRi1IWlExcVZ2ZXlIaC1yeFZscVFNQ0hYV0lwdEowd0pMNnhudjhTOGlPNlUxZ1JiaVNNV05R0gGfAUFVX3lxTE5ybkNUSlhVREZEaUJyMVVGQy1hbkpCWnF1eGJLUFJXVTlGUHBkWnhUTzdnd1BaQlY2emxTY1AyRmFSLVRHcDRyakIxZ2IyVTNqN1Q0NWZHcHBNT0VlMzNoS3MwODdpRjQ4VVVXT0w1eHI2dktPc014T2t2VS1Qc3dVUXZOWDlNbnF4bGJoOXR2T3JRWDN3RC1HN3lpRzBRRQ?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan: 9 Militants Killed in Two Security Operations",
+   "publisher": "Qatar news agency",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEtRUXB1X0pBRzNFZUprdnBzLTN0Uk5VNlJtVmFqLVNZNXFQTTB5RVVJWC0tVFNPUmptMU5TX05OSDd4WDBQZUNNWjJZU1p1bFp2WkJmeWN0SHVhLVRHQi1JNzFWSFMtOXMxamhrM2ZKdzFIem5mY2NKcjhaMDN3alZnMDhKc3RzNWkwcm1uQXdnYllmdElaQW9Hcjl6SHVWM0NN?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Militant commander among three terrorists killed in Mastung: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa184aGJrSmN3SW1nckJRbWFKWEpZeVJXZ0ZtXzFseXpXUnNTMnZPYVA4MmpabHNXUFNIbjA3aWxHTFliZ2l6czRiS3FsY0lRSElYbTZBZWVHMGFBLVV3TGxhdEVRdEdWaFBnbXFfRTBqblZxN21EdldMQ3VfbElEYjBnSHR2a1NablFzSkpwT1hBSlVDUGVEanBLT19vQndldWc1eXZMeV9GTllJYWFQcg?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Trump dismisses report China entities helped Iran before attack that killed US troops",
+   "publisher": "Ariana News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQjlIQ2Q1Y3BFcF9MWEc4M194Y3lPUXphQUlVYngyV0JFM0FZNl9vM1NnVE1MVDF0NlF5alAwZmdTYlNESm5KWmtHT3NyZkRLQk5TbjR4OGU4ZnlxLTF1alZfSjhjcXRPMnhMQkxHUXd2d1hnTlF4MUlSN2d2eHUtWkJ0eF9YTkN2Y2xkN0tLTkhRUlViakhmUFM1cVdzZTlpLUNJOXFLRVprSkIyRHNzQWJB?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260914-8f49": {
+   "title": "Cop martyred in Bannu firing",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/print/1437461-cop-martyred-in-bannu-firing",
+   "via_google": false,
+   "published": "2026-09-15T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Ariana News": "icons/ariana-news.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Latest news from Azerbaijan": "icons/latest-news-from-azerbaijan.png",
+  "News18": "icons/news18.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

@@ -1,0 +1,30 @@
+{
+"id":"inc-20260826-871f",
+"date":"2026-08-26",
+"date_basis":"published",
+"district":null,
+"province":"Azad Jammu and Kashmir",
+"branch":"unspecified",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Arab News"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-08-26T07:00:00Z","from":null,"to":1,"report_id":"r-041ad6f16e","why":"Arab News reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-041ad6f16e","title":"Ranger killed in Azad Kashmir road-clearing operation amid months of unrest","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/ranger-killed-in-azad-kashmir-road-clearing-operation-amid-months-of-unrest-2655938","via_google":false,"published":"2026-08-26T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png"
+}
+}

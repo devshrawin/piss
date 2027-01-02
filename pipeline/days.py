@@ -166,7 +166,8 @@ def day_records(data, reports, overrides=(), discarded=()):
 
     listed = [a["id"] for record in records.values() for a in record["articles"]]
     assert sorted(listed) == sorted(stored) and len(set(listed)) == len(listed), "a report is not in exactly one day"
-    assert sum(r["counted"] for r in records.values()) == data["totals"]["confirmed"], "day counts differ from total"
+    counted = data["totals"]["confirmed"] + (data["earlier"] or {}).get("confirmed", 0)
+    assert sum(r["counted"] for r in records.values()) == counted, "day counts differ from total"
     return records
 
 

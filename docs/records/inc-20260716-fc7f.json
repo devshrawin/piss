@@ -1,0 +1,30 @@
+{
+"id":"inc-20260716-fc7f",
+"date":"2026-07-16",
+"date_basis":"published",
+"district":"Bannu",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Dawn"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-07-16T07:00:00Z","from":null,"to":1,"report_id":"r-199b981157","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-199b981157","title":"Cop martyred, 10 others injured in attack on Bannu's Miryan police station","publisher":"Dawn","url":"https://www.dawn.com/news/2015898","via_google":false,"published":"2026-07-16T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png"
+}
+}

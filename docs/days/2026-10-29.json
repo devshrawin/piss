@@ -1,0 +1,118 @@
+{
+ "date": "2026-10-29",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-7a7548bb6f",
+   "title": "Baloch rebels kill over 80 Pak troops, Afghan shells blast Pak border in Munir nightmare | Gravitas",
+   "publisher": "WION",
+   "url": "https://www.wionews.com/gravitas/baloch-rebels-kill-over-80-pak-troops-afghan-shells-blast-pak-border-in-munir-nightmare-gravitas-1793214569634",
+   "via_google": false,
+   "published": "2026-10-29T07:00:00Z",
+   "kind": "claim",
+   "toll": 80,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-bc521a5d51",
+   "title": "Former SHO Nihal Brohi Killed in Shooting at Shikarpur’s Rustam Chowk",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/former-sho-shot-dead-in-armed-attack-in-shika-2279419.html",
+   "via_google": false,
+   "published": "2026-10-29T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": 1,
+   "why": "Held for review, not counted: A retired or former member; not a line-of-duty death.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f299199274",
+   "title": "Operation Almas: Baloch Liberation Front says it killed 80 Pakistani soldiers, captured FWO camp",
+   "publisher": "OpIndia",
+   "url": "https://www.opindia.com/news-updates/operation-almas-baloch-liberation-front-killed-80-pakistani-soldiers-including-intelligence-and-ssg-captured-gwadar-fwo-camp/",
+   "via_google": false,
+   "published": "2026-10-29T07:00:00Z",
+   "kind": "claim",
+   "toll": 80,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Bawariya gang member with Rs 1 lakh bounty shot dead in police encounter in Ghaziabad",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWkFpYV9sNzZvWnJ6MTEtRklTR2VuZ0N6QXcxcDlJaHNpUnMzaS10Zmk2SHM3ekl5U2ZZYlJUNjJQVkQ5YjFKa3dkRzJiOEVBNXpjaWl5NllxUnU0TDJhZXJmb0Vya1BDX2tINmtkejNVT05JVkJaTEhMZVNxTnZtRURKYnViOWVUYmE5NnpqZG96c2pIdlhXUnlTOVdmcGJ1MTFPTXVIc2ZNRFd2SUtadU5LRzR5SE5OUHMzNEw5cjRmaGN6VG5aNUxOd1lmY1EtU2RKUjVhdkJDeFBuem5LSlNUR1BBUVdGR2ZnMVE4Z9IB9AFBVV95cUxPLTA1RVFhV2hwTnBzaWRaSW1Wby00RUw1MU1CZVdmTEh4VmdsYll2M2VYeF9JWmdrNUh3ZFlvbWNQMmNBU3lwX0V4WWR5dE5OVjFNQ2k5dUZSbE1yTzJ6TUQ1dTBWVkxJeEdpeVRCT1JHcFZ4SzEzdk00cGc1OGM5aHVaZk12TUtvVllOakJYa0w2YS1zeXJrdFktcElNT20zR21IcEhKOUJ2eWdzMUcxWWhSRUt4VUdET1NxU2x2NzFoN3VpRkMyYlNCNTkza2dYV0NraGJZVWVmT3FaeDJYOUVPdUxmcktJdXB0SU93ZjBMMGJq?oc=5",
+   "published": "2026-10-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Jatrabari youth killed during SRB drive: police",
+   "publisher": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Dd00yanltZE9laGVRUUJGRU9XeXNROW50TXpRcWxTQzNDZU9nam1Xd004WUpyMUwzTC1OYTRYVUdXTkFjUzIySWdHUHp3YU9FT29OMEZuRFRqaTFSZEE?oc=5",
+   "published": "2026-10-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Retired Cop From Tabernacle Killed In 3-Wheeled Motorcycle Crash On White Horse Pike",
+   "publisher": "DailyVoice.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZjE5bVFQMU84blZIWWxyV3JOczR2ZWhuc0xFcmJXMXk1eFZWcjFOeDJtWlRiRV96b3Jpb2E0S1VfVi16VDlNVjRZWEFLVkxsZmZBLXh0Y2xXcUxyclkydGRMRTVjXzV2NURLYk1qc1Z5V1lMSmF6ZjQ5U0t4WjQ2a1pzM0x6eGJ2VUhLYUVma18?oc=5",
+   "published": "2026-10-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man Dies After Traffic Police Seizes His Motorcycle",
+   "publisher": "ProPakistani",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2Nsa1Y1TlFDZ1o2SU03NUZ5VjlIdkZhaW55bmlXdVU4b2M3ZXpRb2FENmh4NU9UY09DaEh1UTJQRE1nUE1nNVA2SmVLbnBVOTFZYXktRWN1S2oxSEw0UnA2TTZ4STRsdEtQMjVhOVg1TjlybkFoNkEwM3EwOEdSNmNUYlFrMTA5cG9kVU80NTLSAZYBQVVfeXFMTlVKTGFvbGV4bkZQY05jNUQ4ZDlPaDZ3QXpnZ0JaVFM1QVFaeWxpVWptMjhpRDBmbGFVQnNFVkNFZW1aR0dxcjg1TUs3bVBGVTBRckdYYUI2TVluZnFDZGE2cEdpUzRWVjJfVFBuTXB0NjIxZ2hDUlRzQUktOW5iNS0wcWhaUFJxU19iaE5pM3RyY1RrV3JB?oc=5",
+   "published": "2026-10-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Driver shot, killed by Atlanta police after ramming patrol car, APD says",
+   "publisher": "FOX 5 Atlanta",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcFVaYm9EOFhQek02bV9TUnFiV0Q4cndDWGpvZ09iNndFNUJsbzI4LVpKYzd4WGxLdWhlQ0R5WnhVaF84djZKUE50cy1uVEZlSi1LSFN3aUtmYU5MOGtSc3QyeTVQS1gzTHh3YWxYMm12WkZ3VGoxNEpFUlV0cXlBckhPZXJGc1JXSXhXODU2R0diZ9IBlwFBVV95cUxNZndOM2Z3SXlrMG1CSDJzdEhXVnZ0MzFialRQYkI1ZlY1cUNnZGtkSUZSbTZoOHgtNTlidzUwcm1BanowdXZNb2puYk04TGdtVzNWb3JlSTI4RENueVlHczAzUUtWLXpOV25aYXBfVVlseW9jTFFtRDJEWFN0OHhRc1RzYTdDUTB2TVhEWW1uM2UwRE1BamlJ?oc=5",
+   "published": "2026-10-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "President Zardari Praises Forces After Terrorist Killed, Abduction Attempt Foiled in Kech",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUXo2c29CMlY3TUhBaFFiWE1ZZ1p2bk5iSkJ5Z2lQazJuNFNzcEdONV9WNzhkMmN2X1pMVXVMdXl0NmdqdGxqY0d0T0NEQXFwRkhaWV9xSVRtdWRQR01BR1NZeGFxQ3lwNDJEZlBxY0xKZWhXbzZ5ZnZKZ1ZucmtPSGcxbWwtamNYNUFIeGkzbmp4ZWNkSGkzS3pYRmU?oc=5",
+   "published": "2026-10-29T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill terrorist in operation in Balochistan's Kech",
+   "publisher": "Dunya News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWQ5V2VobGlYUjlBbm1laUMzV3RiWXNpQjNFcm56eGg4Zk4zUU9aZUhLZFFENXlWeU1zX2dWbzVsRE9GRjFqRkp5NlRzdUVBX1ZtS3ZoX2h6QnFGQ2Vzb3huT3U4LXREV0JLSkRycGdtT0pFOHdsdmRRdmxYSU5lQTNJLVJmWmdDNDJadVZBVjRwQlVpdk55eU1FWkxReHpaYXd0OWtaMNIBVkFVX3lxTFBWek91ZjNXRlF6R2FadzNadkJEV1hLUE82dWpXZ2VSRW9zZFp6N3pZc3gta2doOTRENDZZY2RneUxsSVZEQlZxUzUwOTVQLXlUcTJjZ3RB?oc=5",
+   "published": "2026-10-29T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Afghan police say two children killed by Pakistani gunfire near border",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZnNLd0dDUUR2ZGJaOExDb1prU1pic3lsZnF4ZmF5WFNlZmNZejAwdFZtVVl3WVVmeWZPTGpDOElNNTJrMUItcm91SmFOSWIwZk5mMm40WkFXaTcxM0ViOWRMT21DMUN4VlBuUjFoLWEzRWVtc2VocTVhVzk1ZzllRmZMNHgwQ2FyQVJ3UC1saHFLeHZHcGtZODdlZ004enJEUWNpaGtkVjNmRXJONkw2aA?oc=5",
+   "published": "2026-10-29T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dunya News": "icons/dunya-news.png",
+  "New Age BD": "icons/new-age-bd.png",
+  "OpIndia": "icons/opindia.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "WION": "icons/wion.png"
+ }
+}

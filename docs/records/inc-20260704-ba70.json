@@ -1,0 +1,30 @@
+{
+"id":"inc-20260704-ba70",
+"date":"2026-07-04",
+"date_basis":"published",
+"district":"Gwadar",
+"province":"Balochistan",
+"branch":"unspecified",
+"toll":3,
+"low":3,
+"high":3,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"3 deaths: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":3,"sources":1,"publishers":["Arab News"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-07-04T07:00:00Z","from":null,"to":3,"report_id":"r-9cc506e334","why":"Arab News reported 3"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-9cc506e334","title":"Suicide attack kills three security personnel, injures 15 others in Pakistan’s Gwadar — official","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/suicide-attack-kills-three-security-personnel-injures-15-others-in-pakistans-gwadar-official-2649630","via_google":false,"published":"2026-07-04T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png"
+}
+}

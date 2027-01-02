@@ -1,0 +1,75 @@
+{
+ "date": "2026-02-08",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260208-c520"
+ ],
+ "articles": [
+  {
+   "id": "r-5b2d78288c",
+   "title": "Policeman martyred in South Waziristan firing incident; father, brother injured",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1971877",
+   "via_google": false,
+   "published": "2026-02-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 8 Feb 2026 in South Waziristan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260208-c520",
+     "date": "2026-02-08"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "UNAMA says 14 former security personnel killed in Afghanistan in three months",
+   "publisher": "Amu TV",
+   "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1rVVBaTUF3WHdXNUltS1pOVDc0RGUzRnFsZC04MHB3SmdORXpYc2Z0WW03OWhkYWJfS3c?oc=5",
+   "published": "2026-02-08T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police identify man killed in daytime shooting at busy Woodbine Mall in Etobicoke Saturday",
+   "publisher": "Toronto Star",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOTlSZjFLX09KNFlOQzUyZHZCWTRkdkdFRTdSRW5RSVhNQzBCRHBDSW5GdGxBdUVFNEhPdTRrdVc1N3pHaWw1TEtWVzVCWEdBdWlOVU16VlRRbHJGRlZiSUlYalVrekpTVnh4TEYwTFhpYk1NNVRoRXdoMnQxXy11Vk1pQmVXYm9ublk5V01BaDluLXJVWHNFeDkxVVpLazdRN29WZ2VBM05wQk5GaDVxTDBxbHNGSGNnMGRjaUdUVzRmNWdRVWhMZ3hfalhob2lZTjBVWUF1cnlTZ2c3eDBtYU5TVHVIX0dDREJFLVR0cmtpd0JROHl0bXlmTVFSb0xfRnN3?oc=5",
+   "published": "2026-02-08T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man shot, killed by police in Skowhegan",
+   "publisher": "Centralmaine.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMXdXX3VWWTRhdUJLay1rTkZqRTYyYnY1OWE3MDBsRG1RS0paeTBWallpZ0JGcldyWjJIY2hBQVVMSWVVTUp1NThCWDFkN2ZJbHlPd2F2STJtQlQxYjR0b1dZSzJWYmUwU0dadW0wYjVldWplanVDNjB5c0Q0MVF2OGFtMk4tQQ?oc=5",
+   "published": "2026-02-08T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Bangladesh Election Series Part-1: How Sheikh Mujib turned into a dictator and was killed by his own army",
+   "publisher": "Bhaskar English",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeTNkV1JXWm1CWU9OSGRsSGpCeHlRZ3hUd2g4V2tFcnNpblczSXpZY3MwNW9Gb3hzVHYxVE1VRENhNGZRUHhXZjhNcDVDR2VjWWlWNEpfeTZGOEpXSUh0VXpydWFCVXNKbkxiSFFtZnVVMGEySlhmeDRmbHdyeWpDTHdVMXowYjZiRDlkQ2dFTzVjM3M4enhyTmRISEpGZTdBTUJPM0VZUlpBSFhqVWtEb2NiLVJ3QdIBuwFBVV95cUxQVVJJdjhKeE50NDFpaC0zVFo2VnM5Tlh2b3l1Vm5yRUZHTGJaUFJFTEUxc3FTTk51UjJzcHRxVHhOaHExR3JQcTg1blAycjZPa0xGZXM3Mk5ueDVvVDJFWGltSmlYN24zRUlmRERRV3ZGXzRnX2J5SGJ1TlZEVlBJOFpjS24zRENoWmNiNXhzT2FidEtVbU4xcVR1bmxoLXBiakJ3Y3dBUTVBcjVDR090d2JoVHJkSWlLT1Fr?oc=5",
+   "published": "2026-02-08T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260208-c520": {
+   "title": "Police Officer Killed in Targeted Attack in South Waziristan, Pakistan",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/police-officer-killed-in-targeted-attack-in-south-waziristan-pakistan/",
+   "via_google": false,
+   "published": "2026-02-09T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Amu TV": "icons/amu-tv.png",
+  "Bhaskar English": "icons/bhaskar-english.png",
+  "Dawn": "icons/dawn.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "Toronto Star": "icons/toronto-star.png"
+ }
+}

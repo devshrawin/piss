@@ -1,0 +1,118 @@
+{
+ "date": "2026-04-27",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260427-ad3e"
+ ],
+ "articles": [
+  {
+   "id": "r-9963c3061d",
+   "title": "Constable martyred in terrorist attack on police checkpost in Balochistan's Pishin - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1995498",
+   "via_google": false,
+   "published": "2026-04-27T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 27 Apr 2026 in Pishin; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260427-ad3e",
+     "date": "2026-04-27"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-bf97f04f11",
+   "title": "Six Pakistani soldiers killed in clashes with Afghan forces in Kandahar",
+   "publisher": "Ariana News",
+   "url": "https://www.ariananews.af/six-pakistani-soldiers-killed-in-clashes-with-afghan-forces-in-kandahar/",
+   "via_google": false,
+   "published": "2026-04-27T07:00:00Z",
+   "kind": "claim",
+   "toll": 6,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Eastern Cape traffic cop killed in head-on collision with bus on N2, road closure in place",
+   "publisher": "News24",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMVdVX0g5TC1ySjd1SGxSNkZCYndxN3k2MF9VVnV6SzkyWUVoZDRPNlpLRmhUcjFQY1hGdHhENl9naENwZmUyTGdfQ0lONkp2ZE80SGNGVUF3TUlDWlo0ZjRlRTg4N2pkRTlKMndaMFRUY05nTjUtZVlOazhLcFVxYkc2d21nVl9XeWN3MVNXanFvZUhKeG9CQTdqMWZSQkY1T29QSlpGUndyX2xNUDJBN1lEX2IzVXBfVEx1dVpPeGZrZkN3S0ozZlA5SEV0LUpDazljV1ZqUjd0dmkt?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Delhi cop shoots food delivery agent dead, another injured as bullet pierces through his chest | India News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV2RzNlNhWEpFZ04tUUNrelpTVlpVbUpFNm9yUEZBNExNVlFRUWpDcEtQbERPNV9QSXpQMVZqUEdyYlVoY1RsRHVOMDJleEpXWHo0UUg0TG1PZWRvYXJlOHY5VnBuN2hFdDRxM2c0UWk3dTA1U2hvcEp1Rjk3TzZwNXVnOVlCWWlMRnU4VzlTTDdhZm5paE5OdjB0LVdOZE5uVnl4ZzJTTFBVd0pHOWRGR2RRZXdiV25mT0tUZTdOSWgxanQ1U0JPWlprUkRTZDlZSWJNc2hVWXhFOENTdTJ5NFJaM0htQdIB6wFBVV95cUxOUmE3elBxTzlJaVlfM3RCby1leVpjcVpPMkVwZk9YWF9tWFFtT1JFcjQ3RXk5bDRidXJ6ZzliMjdIcWlPM0REU002a0d4VVkzSzh3YWtIUUpidDhPMU1ZdFctOGRDRldYWjlsZDdRYk91Y2M2c2c0YnNYenQzdDFKNzBUVTY4V3NQU0xMYVN2bFd3TEl5eWw2MmF0RmRVWUh2bmRSYmdVSkU1TGNlbm9PV0pSSlAtRVZzT2lyNFhhLVRpQ0hMR2VFUjRRS2o4WjFkcmVCYktPZXJHNkt6cjI2TUI5Y3Q5QmtLeUtF?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Swedish Hospital shooting Chicago: Alphanso Talley charged after John Bartholomew, Chicago police officer, killed, another injured",
+   "publisher": "ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQjVTcGJjWXF1c25QaEhtT01zYXpTSWZJNWhGUm9PaG1lVU5menN0c0JrWldxWXR4dVhQWmVoWDRHN0xCNGEwYk8xQUQtcGdmV3M5VzhYQzlCM2NJUHV4V3M0dGk3SjZkU3NMQzA4UGVjTUN3QTVPZVcweW5ZdXRBeTJVUkNYc3RqdUhqT3FQalVsNnRqNFdiRHdwS3ZJYTZueG9KOENNYmo2Z294SWFsYV9wdkM2QUkwc2YxY0ZJV0NlcDBvSk5FQ2FzZ2xhTVllZXJvWk45WUs2UFVzZGkxQzEtQWtveHfSAewBQVVfeXFMTWtMd3ltODdneW5UOGVYSU9JbHlENDNveGVUSTJiS0puYmprc2ROb2tkZ2liQjVaRnZ6ZVg4VnR1XzRoZV9Oem5BUjh4Tko5VWFOUHhXXzF1TkI1M3pZTnlQc1BuNjZ6UDdxSGw1LWtZcFM0RHJHbUczT3U3VFZPaEw5QUVXeFA4eHVOQTMyVVFTR0djX2xJelJMV0dMcVNZNnlya216cjllMUphdkdla09SUnBuNFhYTncwejVpLXFwOGFKdlBxRGdMY0RmRWJZbW1YSlhCdjRvVmFkeVBaSjhMeDQ5U0sxekRQcF8?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'You Are Bihari, Leave': Delhi Cop Shoots Food Delivery Worker Dead After Altercation; Bullet Pierces Body, Hits Friend",
+   "publisher": "ETV Bharat",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeG84d3UtZ0hpWTVzeDFsMTZOSnRUbUJLSXhVd3lJVHltOG10OU5IendrNlBNRGhrUlN6UW5LUXN0cjhhRFlfN214UUcxSmtDRTQyV01YWHpPUW1EQ01QS0EwMWhJcm9mU3dwTzVGSDk5TF9fS0UySWgxNlRKc3VJVmY2Qjc4OEFlSktqTEV4cGhubGxBSGJaYXRRcF9lSWtvVVBxZWpQT3l5bHNsRkRIS29LbFVwS1NOTXNTWG9DTWZYVEwtMER6OE5rdDNoaU45RzVic014LUYtRlZEWG9ZcHJ6M1l4aVd4RkwwTkc0SHAtdlAtUmfSAfsBQVVfeXFMT3BNcEs3c1pwbjZEc0M5MVFKTHNIUC1IemxXV08yUXMyN294djlKOU1HcHp3MzZ2YW5XUElzTjdjdWp6cXE5c2R0cFAtNWVaSUl1U3lWeTJUZ1E5OExzcVcwOXFjUy1ZemI2SDNwYzNxeTE2dkN3eGpVcjlNQnhTbHY1VVdmZkdXcDVMRTZZMHJweFRVY3dySlA5Q2JUYTNtWkduSEg2ZXJaSDZjZGxmeVBVOHZ5dV9UdmFtaEo3UVExdzhnampVdk5WZE9vUndaVnJLN0xLSnR0cWMtM081NW1lYnFwNWsxWUhsZTJxeHdiSFNnVkVocHp4am8?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pyongyang ignites military symbolism: North Korea unveils a memorial to its soldiers killed in the Russian-Ukrainian war",
+   "publisher": "صوت الإمارات",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZHhzTUMzLWRZT2dCT1ZBLVZ3WjlsbC1URmhUZklxVFh1Vk9vOExoaGZzeUNwU0FCVGJzdUpKcWVrYlBCN2RoSXlmY2pCTmMwZTh0T0ZIUWoweUluQ1FZb0tuRnd6SDNkQlVUOFRPeVQ5VzlZSDAtOUFHdzcwcnh2Z19CWEQyQ3RnODVBVFdxcW1jc3A4T05jT0JaU1ljS2Z5NWpYdVFzRWlKTnBTbVdYczg3UXRCZTlXUk5tT2otMml1eEIyNTRGZS0xSmJUUHIzMDFERlM3M2o5QnJZbkhfUjdKVVVVNmI0SE1TTGRScDdRRjh0Z0I3RlZ3WGVZY3l6?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop 'killed jogger, 27, in crash after driving on wrong side of road at 60mph'",
+   "publisher": "The Sun",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUFlFRkIxY2xTWHo3eVF6eEVpem1NalQ3d19POUlzSEplNEdJMnd1OVJhVERIUm43aFpJNUJyVThqb0ZVWnNNX0JyMVdxdWJ3X3M1YmtnNFE0cDdOY25CZG1USlB4TWxuRlRRMUp1UHFGemx1QkNETWNtenFVTFFhdnN1V0FiWXpO?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "A midnight dispute. ‘Bihari’ taunts. Then a delivery agent is killed by a cop",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYy02MzlCNjlRVWlWcEU3MjhPOURCUlNhNDFENWR5UWs5YWhmS1d4MGZZZV9KNjBWbldfcHhVbGU4RU82V0RFeFVqYlY1eGl1YURiVDdTZl9DbzFvR2JYeXgxZUZqajlTWUhMN1NiWWloajBkTHFUcEdGZUNHOXN4aGxyV0xLSVR1Z3JNeUNoZTBtUm5LUXZ2SVdrT0dXYjRKMF9hMUtR0gGsAUFVX3lxTE90UWlCa1p2Z1kyZFIwSVlqQm1kWk1zb3drUS1qOGZWOE5lWWxzbGNhV2o1UDZjOW5BdnJIbDhqenV1bHNCZUFKQUlMcUtpeVhsVS0zX2lmRXJiYlkyTjB2cFg2Y2RXUE52akZCY0paSFBYLUc0bkkxdUlnQ1d4cG4zNGxMWVJobmU3UURFcm1hM2ZXOVdYZDlsSW40NU1hUzJNU2J0UHMwRVEyMEU?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Delhi cop shoots dead delivery worker, injures his friend after argument; arrested",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUlTM0E3TG5OXzhjYks3LXZzV2lDcXZ4bTFQRXB5TWFfZ2FBd1F1aEJ4WDhvbUxoQUVvSkxRYzhGbEhRdVJDWUJXSEtreGRPNnR6NzZmRUpYN3dmRHBrUWNaYUlXNEpyOGJoVGd5VDI0V1VfNDVqTmNTOTJkNmdkSWJDeno1b3pCcE9lVEJpcFNwOVdvNEhPOGpLWE8zRVFObDA4Sm9Ea0FqM044eFpST3g0eEpsWlnSAbwBQVVfeXFMUFktZ2EycE1vNUJOZlkyZEx0UmJZdTZjOEZ6Y0V4NHBHeHpSU1dCQzNyRk5BOTVYTGo1Q2VDeWdNdjFCVTg3aFdJbFdqTjZmYzJfOXIzQmxSSlVSTU0tT19sLVltcHg1UXhkRTJRc2FEdmNwR25FZTZ3bktpRFpWVW96amstZG8zc3llNFRaOXpPWVYwX0NuRWNVVHJVOGpMQ2hsMUNIb0xNbTI0UzRndmVNSHVuQ3QyQzJlbHM?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260427-ad3e": {
+   "title": "Constable martyred in terrorist attack on police checkpost in Balochistan's Pishin - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1995498",
+   "via_google": false,
+   "published": "2026-04-27T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Ariana News": "icons/ariana-news.png",
+  "Dawn": "icons/dawn.png",
+  "ETV Bharat": "icons/etv-bharat.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "صوت الإمارات": "icons/voiceofemirates-com.png"
+ }
+}

@@ -1,0 +1,30 @@
+{
+"id":"inc-20260208-c520",
+"date":"2026-02-08",
+"date_basis":"published",
+"district":"South Waziristan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Dawn","Khaama Press"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-02-08T08:00:00Z","from":null,"to":1,"report_id":"r-5b2d78288c","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-bd1176199a","title":"Police Officer Killed in Targeted Attack in South Waziristan, Pakistan","publisher":"Khaama Press","url":"https://www.khaama.com/police-officer-killed-in-targeted-attack-in-south-waziristan-pakistan/","via_google":false,"published":"2026-02-09T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-5b2d78288c","title":"Policeman martyred in South Waziristan firing incident; father, brother injured","publisher":"Dawn","url":"https://www.dawn.com/news/1971877","via_google":false,"published":"2026-02-08T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"Khaama Press":"icons/khaama-press.png"
+}
+}

@@ -1,0 +1,34 @@
+{
+"id":"inc-20260705-7e49",
+"date":"2026-07-05",
+"date_basis":"published",
+"district":"Islamabad",
+"province":"Islamabad Capital Territory",
+"branch":"military",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":4,
+"basis":"1 death: the highest figure carried by 4 separately worded articles.",
+"figures":[
+{"toll":1,"sources":4,"publishers":["Dunya News","Islamabad Post","The Times of India","sabahnews.net"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-07-05T07:00:00Z","from":null,"to":1,"report_id":"r-603ff279a5","why":"Dunya News reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-b6054096b1","title":"Pakistan air force captain gunned down in broad daylight while rescuing woman","publisher":"The Times of India","url":"https://timesofindia.indiatimes.com/world/pakistan/pakistan-air-force-captain-gunned-down-in-broad-daylight-while-rescuing-woman/articleshow/132197321.cms","via_google":false,"published":"2026-07-05T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-86c7c9ac2a","title":"Lawlessness in the Capital Air Force hero Group Captain Asim martyred while rescuing woman","publisher":"Islamabad Post","url":"https://islamabadpost.com.pk/lawlessness-in-the-capital-air-force-hero-group-captain-asim-martyred-while-rescuing-woman/","via_google":false,"published":"2026-07-05T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"figure_only"},
+{"id":"r-6da1786fb1","title":"Group Captain of PAF Asim Tariq martyred during in an effort to save the woman from kidnapping in Islamabad","publisher":"sabahnews.net","url":"https://sabahnews.net/english/news/group-captain-of-paf-asim-tariq-martyred-during-in-an-effort-to-save-the-woman-from-kidnapping-in-islamabad/","via_google":false,"published":"2026-07-05T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-603ff279a5","title":"PAF Group Captain martyred while helping woman on Islamabad road","publisher":"Dunya News","url":"https://dunyanews.tv/en/Pakistan/960917-paf-group-captain-martyred-while-helping-woman-on-islamabad-road","via_google":false,"published":"2026-07-05T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"seed"}
+],
+"publishers":{
+"Dunya News":"icons/dunya-news.png",
+"Islamabad Post":"icons/islamabad-post.png",
+"The Times of India":"icons/the-times-of-india.png",
+"sabahnews.net":"icons/sabahnews-net.png"
+}
+}

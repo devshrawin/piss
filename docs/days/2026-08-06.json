@@ -1,0 +1,155 @@
+{
+ "date": "2026-08-06",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-afdbad9242",
+   "title": "Army claims killing 12 militants in southwest Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/army-claims-killing-12-militants-in-southwest-pakistan-/4020334",
+   "via_google": false,
+   "published": "2026-08-06T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Racist MAGA Crowd Boos Marine Veteran Cop Killed in the Line of Duty Because He Had an Arabic Sounding Name",
+   "publisher": "MeidasTouch News",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdmdQU3ZEcWhhR3l5WUo1WDRYbzExbmJTY3hMY3FRSVRxV3FTU2pSV1VhUnZiVE1pelhPa041ZTRuSGNiZ2QzWkhQVmtMLVlHXzM5SHh6blh1dmlnTDZQVFBvS3B2THlXZTBET2tnNjVSSmQ2OHJ1LVVuUExka0lWeThONDVaeExObEtleGxRb2wxTjhYMUJya2ZPTFVuTHg1ZFdDNzRYcnZhdUlSWE12OExWWFBLWUJDcXM4REVuSTFRTklvU3BFMnRMSTlYMlll?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man, 19, dead after Toronto police shoot at vehicle in Mississauga weapons probe, SIU investigating",
+   "publisher": "Toronto Star",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSEtDU0tONzRLTC1iNGFBeHRRVWlEaE1rejJ4eUFibUpoQWI1Z3o3bmMxUjJlVjFtOEVvTW1femRyNzg3dnpjZjROcjVuUmNGenYyNEtvUmNlME1xUFZLcVVoa2JMQXBmamRrMnlndFFvVFFOQm1JRjREWU56NFVtTmJMMjN5aXQ1aTdnS1RaQmlxNjI1ZUdyc3JEdmhvS0gwRlQxSXVjZS1YbHg0VklIRDExZGxKdU0tcDZVdkVIMlZHNUNHM0VLWkZuQTZYX1FPQ0tFQ19iS1FmdTFkd0hTWHo1emRHUDV0WkNpX1FhMDc2RDh3dkE?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 12 terrorists in Balochistan's Mastung, Washuk IBOs: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52TEtXX1Fpend1NHFpbENMZS1mNmxub09XRmhraDctYTJXajFjYXJwMDlHcTZ1X2daakF1Z25XeEh0RThTX3Z3Nw?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two Israeli soldiers, one Lebanese killed as violence flares in south Lebanon",
+   "publisher": "Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nenBhZTk5aGVHb1hYSjg5RVdoTzVoSXU3RWVzajZINzRrNmVoSW84SWNnMk85WFRXSjdULXR1UTFuTmt5YUFzLXJmYUJfNW5t0gFWQVVfeXFMUHlBTkl6SGpESkw2YWkwLUpEUl8yUHl3bnZDOUcxSW9zWkNyblBVR0E2bkV3amZoRllMVjVzMlNYd2JzN1BhTWIydVdvQXVEcVVmSnZuWFE?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Houthi attacks reportedly kill at least 30 Yemeni government forces",
+   "publisher": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XdVllVF9tQ1VqR3RqWW15aE05d1NlQW45ODN3cldPQ3g3S0c2b1RhSzVlSHdRWllGMjdyOGNrV2l0LUcwenJxQXRiVU1LRFhjRjFydS1GU3d0QQ?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Balochistan: Journalist Shot Dead in Dera Allahyar, Police Arrest Suspect",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYUZBZ3BPR0N6WDdBMUU2ZXdDR2ptLU0yWVRpVUFuNGUzeVVKNTV1X0JfV1E4Zl96eUs2R21fTVUyNm1vUU4zb1NualQzNnN1YmItQTdLS195YV93ZU5EaVFkbEdhSUpOVTRmcTlrRE5mZVdmeWd6UmduLXgxUUIxY2tR0gGCAUFVX3lxTFBhRkFncE9HQ3pYN0ExRTZld0NHam0tTTJZVGlVQW40ZTN5VUo1NXVfQl9XUThmX3p5SzZHbV9NVTI2bW9RTjNvU25qVDM2c3ViYi1BN0tLX3lhX3dlTkRpUWRsR2FJSk5VNGZxOWtETmZlV2Z5Z3pSZ24teDFRQjFja1E?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Black Residents Warned of Abusive Cops for Years. Then Police Shot and Killed a Toddler.",
+   "publisher": "The Intercept",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYmxCWUVCRFRST2RRWDNiZ2IwcTRNUDF5cllvYnBCWXBjVTNLRmZWcjRvV3ltN0xuOUhNT1VmdmZJUGowV1dmZzUxSE5LdWRzVjNfejFQTElOaWR6YVpnRy1wSGhUYTc4UWlEWFlvQzY2TlNrX2hjOWdlN3ZNd2ZZaWVWakk4bDFOTDhwaTdsZw?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Russia’s ‘black widows’: Wartime marriages, a soldier’s death, and a payout",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWjhScjdMSkhPRXFVNXN4MkYwSm9TU1dSUC1QRjIxV3AyZFExd1hsZ0tPMW50eFpNZzlwWGZEeW1HZVA0RGxzUHhldTAxeVcyOFFVS0YtSFBnbkRoTTVUdTJVZTIzdTZmZjFTbHpPT3pSV2RYamVtOW9rRjhreTVmUUlwdWFVSDZQU0RnM2plb0lpUdIBmAFBVV95cUxNZ3FWQVZucFhJdnp3Z3FVSW8wcEJFVlhaWXVCTDF2WnJNU0pseWNyOWtoSndBbFhVRk96WVMwTFhJVVNsZ0xsV3BraVkxak9iM1NRMmdBN1dfRGhHbGF1cnhGWk1FbnUwOTlqMF84M2Z1WUtNUDN5VS1qWi1GZE5wRXdvdllsd3QxY09YZ1dlemRuUXlxMzBYcQ?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Middle East: Hormuz deal near, IDF soldiers dead in Lebanon",
+   "publisher": "DW",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFdDcmRadlNIWUY0UE5RZnFrNUh0SWo3emRHTWlyS0lBUEd3aW4wVFQxYmNnUHBubmt3M3ZoU1ZGUmFGazhsdW1HVU0yd2hOU21Fdjl0Slotaml3WDR1anRfbmxOZXBoaEdaeGdxTFJsMGFEVWwzdHprSDJ0VW9yQVQyWlZ2blRDUDN4VVgzbENoVFJ6azYxcw?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 12 terrorists in Balochistan IBOs: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcWVSeUdldDR2UmEyQ2FzcWhockloVTJQNjI1YjZiNURDbTVhX2V3U3plc2hmc3ItNm5VY1VUSjBlbjFIeEplR3NKSHJBRW5sMVJGTGhfWGFTTFgtSmxZQlAxWnp3dkZCOVMwM3FlQWxGVWM1c0RnN2w5VnMxOFA3M2VpWDNBV3p3cDhOckpEdWVVdHFDcnJSejJiV1k?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Balochistan: Security Forces Kill 12 Terrorists in Washuk and Mastung Operations",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON1lxeTZaRFhKVmdWLVBuSU9xMXNYLVdhT1Y3MHpiX0I5clBrdC1hWlMzbHVIT0FqeW5CWlJ1SGpodHlXdVFMQ1ZYZUJkdHpBc3dpakVKVGYxa2RkZXROMzVzVllYdE8za0pZQ001MGZaUkpyNzZjM2x4UXFiSk0ySjI1a2RYVENUM1lvUnhpQ0xEUDZ5S2lndGxnaUNnUWhS0gGgAUFVX3lxTE43WXF5NlpEWEpWZ1YtUG5JT3Exc1gtV2FPVjcwemJfQjlyUGt0LWFaUzNsdUhPQWp5bkJaUnVIamh0eVd1UUxDVlhlQmR0ekFzd2lqRUpUZjFrZGRldE4zNXNWWVh0TzNrSllDTTUwZlpSSnI3NmMzbHhRcWJKTTJKMjVrZFhUQ1QzWW9SeGlDTERQNnlLaWd0bGdpQ2dRaFI?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Trump crowd members boo Vegas cop with foreign-sounding name killed in line of duty",
+   "publisher": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNjI2ZFhSeXFXamVVY3Juc3ozTW9PdHh2X3pQSzF5ZzZfM0JQb2xhTUUtZlZJS3BuRTdvUUZYcXFJek5vV3lPU2tVZzdIRS1kZWV1UXVEYkJNQ1ZUenZZdGRJLTBWS29SR2xjajVSd01uQXVhbU5qdGp1TWJ1ak02Qm0xZHAyb3ByTW1QZnZkWGRtbExTek9uNVJ3SXVuTDhSUUE?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Second officer identified in shootout that killed Las Vegas policeman",
+   "publisher": "FOX5 Vegas",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWU5GWjdaYTZxa0dTU2JKcFE0NlhxaGlRNkFneTRtQ2N5dll0UV84NEtkYjA4b1lNWE95cVFjTFJkZHUzektWU21rM1lTRmhXWFN5UmtSdVJWTFctMnBjOEc5cWdLSEdFQTFDN1ktSnE0amRzZWNIcWJBRFdpa2pKbjNSeFNSa2NrYnpNdXhGc25CVTE1QUI1czRXZmJkNHFiU2RmZHEwOA?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Houthi attacks kill at least 30 Yemeni government troops",
+   "publisher": "TimesLIVE",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcUZiU3AtU1hQWVQwWEV5TmdUbHh2NmdGTUt6LU5ERS1Qc1pTMDgwUEMzTkNVLW43X1B6YVRFTkVHWW5pVzN1LTgtUXBLNWVfbFpOeHVVeWo4THdMVnFuZ3FQakNXSGR6QlB5NjczbzNzbU5BaVVRRndMNzR2a1NtZy1TTEV0UWtHazNQOXBfajlDYl9VWWtIaHROclhMT3dFMS1lcjYwMVAyRVk?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Houthi attacks on Yemeni government forces kill at least 30",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUTZFVkJ1MkFwSmJma1RPdm1wdnJmd1BsQ1BFdnVlYWZmbklOWmZGN1hKUUkyb0pQUXZHcjEzcEZGYmZvMzlVM2d5bmRDa3g4eUs5eGE1V0dPVE1abnphYzdaVFhURWw3dTRMODNVdzhSRVhPWGJycXRSaVU5bVEwd1ZNSkVsVXBSN04tS1R2Sm5icmxtODdGcUQ2VUw5T0Q2TUpZQWU3U25fYjM3THdr0gG0AUFVX3lxTE9KRzNmSW5LOFktOTFwdnVPclItMWNvNUZLSV9fYXN1bDRfSVhvaGhMVWprVFBsTGNmMlIxajdRRko5cVVjOXF5Q0hqV3A3LUs0RzZQYjExZGl0ZG9aMVNsODhJRlljQ0Y4RTdrNDNWM3hwQ0lNYXpLYkprejJZcDFfaXNPenRaX3F1VXUyRHpMVGlibXYwalN3S2xXQ0MweC0xbnVKM24xSGExQUtnMU5vbFM5bQ?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 12 terrorists in Washuk and Mastung operations",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGZlLVpETU15NDRWVkJOV1BjU2dXOEowcjRpNS1BZG5xcEF5N3FwbFNyOHpjdEJOb0VsLVM5TXRJbmo1LTV1aV9iUlBNakthcTNzYUZtWG9NeFpnYmQ5cUtpWlBjZldKMHdXdUdfNWI5XzFNZGYtdm41Nkt2VmxlZ09tUlFXbDhWMnVCN0plVUJxdFZPRExZN0wwUzlfRURHR0V6SEx0d1IzaVpRMmxlMg?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Houthi Missile, Drone Attack Kills 45 Yemeni Government Troops, Injures Dozens More",
+   "publisher": "The Media Line",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOU5tanBHVzdSSTlmOV92ZVdkbTRLTVdsY0VDRHlfRzlxSkx4dF96LV9sZmpGYXpsS0hKUU1fbklNMWtCUG83dFIycndMRUQ4TEc4UHhtRFFRX1N3cWs1UFFzTlZ2UHlYWUg3WXdNNTFPQnpDemprTVNIQlNfWlhDQnFiZDNHbG9QeUdRVFZMaHVBMXBweUNfWnM3ZEFHTUNGX2FKRG5jajNCZ0RhajdyQkViR1VtYVhy?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Anadolu": "icons/anadolu.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "DW": "icons/dw.png",
+  "Dawn": "icons/dawn.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "Toronto Star": "icons/toronto-star.png"
+ }
+}

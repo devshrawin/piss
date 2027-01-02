@@ -1,0 +1,126 @@
+{
+ "date": "2026-03-03",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-b78e052894",
+   "title": "150 Pakistani soldiers killed in Afghan counterattacks: Khwarazmi",
+   "publisher": "Pajhwok Afghan News",
+   "url": "https://pajhwok.com/2026/03/03/150-pakistani-soldiers-killed-in-afghan-counterattacks-khwarazmi/",
+   "via_google": false,
+   "published": "2026-03-03T08:00:00Z",
+   "kind": "recap",
+   "toll": 150,
+   "why": "Not counted: a running total of a long operation or campaign, not one event.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan forces kill 67 Afghan Taliban personnel in overnight operations: Minister",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUEhWUmpONXpMWmpJSjE3TFlFV3pPcGwyM0Y0cmVvci01Y1BCZ2pkeXo4QlRJbDNJS0Z5SldFd1ZHUjlnSmVEOUMtNkdVTzc1WG16WEZkWFZ0Z2REREZjWVd4d1NhcklJYjh2d3hPMnhhU1N3Q2hsRGpXNEtaVmNCek9CbllLQjlaTXY5UjdFX25UTlhndEJyWVlmWUFNS0N6OHhaNHBlVG1Ka193ckVyU3JrcDRfbWhtZS1iampoaDVVRHNBVlNDcWctVExWVzg4djdIbF8xMGRQVU1TcFHSAeQBQVVfeXFMUFE1MTlEenlxZEtDQ2ZYX2pmWG41NEcxaVdjS1lDamNDSjBzY3V1aEh6dTdVdnhnamVHaU9FRHNFbXZObUZwZ0FHMmQ0TmJ1M3pLSlhsdXFDdE54RC1JVTBTMGRDaXhtZnRBRENQT0ptNEM5bDA1T1V1blFPeDJPakliZTZEUENIMGNlMWdac29tYk8zU2ZBR2lvLS1VRGwyd3VtVlpCYmc4b1lENXk0ajEzVUJHWnE2TlhWUkdSeWdGT0hRRHZ6Q1Zod3ZJRHM5c3BmeE5vNzNPN2ZaRjRIRlhaQjg4?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "US military death toll in Iran war rises to 6",
+   "publisher": "SunOnline International",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1oWHA4LVFGSHJvMzdTMDRIbWN1UmFHVUdYNVJtWV96NjVrZXhPRmYtamJlLVpzY21wZll4dVpJOGRIQkU?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Protesters torch Balakot police station after TikToker’s killing",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iWDBFWl9ZVVViNVlIN29BSy1nc0FSUmE1TlViOGRPa1l3c1BfczBSVG4xRm10dUpGM0doLWY3eGdib0lWdkpIMQ?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan says its forces killed 67 Afghan troops in cross-border clashes. Kabul rejects the claim",
+   "publisher": "Boston Herald",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WY1d1UjZjd0pyVWk4Qk1PT3ZYRk9sVUJZOUhvVWRqS1RLRmRKTkJTMDZfVTFhRkp3bUJGejVzd1hzaWswU3pGZ2J1ejMycjFXa2pHMzY1QlI1OHZ4LTZ0d25IX05nYlU1NzJqbWRoclhkVFdRUG5yaw?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan claims dozens of Afghan Taliban troops killed",
+   "publisher": "DW",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRnJtUW1jZmxIY0dKUkJQQnBobU5RMUFPakwtU2dLOWZjMk9SaXJjTndLbVpwQnVMc2NDQk9IMTZIdkRtZHRQYWpLSzA1Rlh4eDBSSEkwOVV0WmZZN1JoVDhvQk9DRkNvbTgxUzdBdTBOMVlsNlVlYTJNTk5fRDVRVjdrYXFvN2hFZFU1Z2lKMVPSAZABQVVfeXFMUG1SaVNOV1hEenlhSHJVZjMtV2o1aEJiVUp3Q2lFYkdlWkFodjBKR19xZlRrN2NEMjBLc0tIWFpka1pFdnBDbTU4bGROVlZmYjZiR2hpSnBtR2NJLVRCRWVIVFJOUWxnZm1nVHMycjlndDQ1ZGp2M2tURXAtZE9PWG5fWmQySVhYZ3Fsd19GVnVP?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Middle East conflict: US military death toll rises to 6; Iran says Strait of Hormuz shut - top developmen",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONzBrcE5leGw0dGFablFCLWdaRUZQVzkyWXZWeE1nWEhIOV9FYkFLMHpFUnZYMFhfVUlOOU8tMkU1SGtEWTgwR1BKcDVIaXNqajVzMEZ5eFZyTUpyeUpQSXczQlg4RzlUM3RUS194YTF6QWNGNGhhb0o4dVRQVkZ2MU1iQmxSQ2kybEpKUUxiSXpTVjgwUHJLU0lXelYtTEk2V1Z2U0Y1czNBVzFLYTJrRWRaTTRRTlI1UlNPWHIxU19xdjcxZldkXzYzMC1Zam5VM2g0UGVBa2pVa0ZQbkJhS1ZhQVF6N2VlbEk5RFhDSTFzYzRlb19oOVEzOWx2X0V2N3pDY0twZ0ZickkwUWItdNIBlgJBVV95cUxNbUYzUl9KOXphMFI4ckdTUEJvZ2E1OGtYMEp2SXctbHo5X2VoS3hLOXQxQlB5UV9HWlpWaF9qVjBaTGtPYTAwaGo3SF9tV2FFNEFhQ2NaN2JSMm9OT0lwMzhZOHVPR01OQ21KVnd5RmZGV2U4ZTBxQWhUNmhkZXVONWFUY0t0VTRKSFoyYVZ3SFNsNmI2ZV95TnpqSnB3THJpMnc3M1VQSHp3alE4N3dPcTdGRzJhd1MwbE5BbUd5R0JrWkJ5UFpZU2tQTDUzbXJtRnRkZjBndFozblZobEJvbndYSi0wajhPTTJVMkVVa3FxUTlzYThoQWtSUG9WZHBOMzRUOHBFUGRubGJwVzQ2Vmw3Vmczdw?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "IRGC Claim of 650 US Troops Killed or Wounded Proven False",
+   "publisher": "The Media Line",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnpBRUxCbTBrM1VBUktNQ0xkQ0R0Q2o4UVYzVkpPMlpXa0haT3FjMWYxQ3dycFpFYUd0ekFtZjdJYTZkVERibDZyWmQ3VUhsYUtxcU9UdDZqbGdNRl9YdFpuQ3Rockh2WHdnX2NFWldaVzRtTEM2TUpITU01bnF5bE03dTlfY2JKRVkweVdFTXQwYUFoYnlYMHp3?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan says it killed 67 Afghan security force members in fifth day of fighting",
+   "publisher": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkNhazljWElUWXNaajExNE5UWkY4WWtRZlZ4Z0NGZC1sZXBDSTFCckZJSUhBMUFQQUVsYXk1YTZNd0VLa1lSWm5tdXhVcHVoYWJ4UE9vcjBFRzRhODFhdUYwVGF4Wm12dy1jSTlvczdXcmlxd2FuR2Q3ZVc2VlNTUnFwbHVCNGV6ZUp4RkoxdkQ3Q1NKRnVmVkJ3Z2daQQ?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Family seeks answers after \"senseless and callous death\" of autistic man during encounter with Howard County Police",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXQ3ckxoZkQ1a19sNWlNRGFvXzEyRkFVZ3VudURsS053WTNGWGN4am43ck0tNFNXeWxjNW5RZGJ4M1puMVgxZklNclJ0bXFGaG54REdDNTZpdGJiSUlVZERlMWNFOGIwbU5WVGpzN0U3QXh4ME1TODFjUHRyUEhPZHJTYjBkNGNvcUs5Y05OeVNOUHcxUFJRUlhmQ3VCc2d1bnpyd3FGUXE?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Dozens of Afghan soldiers killed in fierce fighting on Pakistan border",
+   "publisher": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVDNnRjVFRmtldHJPZXFWSnNES0VVbjBJZHVsM1lpWEZXeHAyZnN5akhZYkEyQVVWRThGQ09DX2JyTGlRN3ZUX2JCcm9oYTV3SmlUWnBXNm1fbElVQWdVdWh1N1FTM1NBaWdKQ3hOWUtNZU1ONWQ0bzFqa09yZExwMGN0R2V6OThpaUhGbTBOT3ZWSm1kWTdwMzM2X1pESVplZThKS1Vzc0dBSmxu?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Former Police Officer Shot Dead in Kabul as Targeted Killings Persist in Afghanistan",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaElNQWdSX1MweE9aRlNqWkhrY21wbE52NWtLSE4yMWFjVDB4NFh2Nk5rT3hLUHA4ZzB6cEhNdDQyUXF3bmxZTF9zX29CbVZHSUlkVzctTXpibXMyYlE4WmlTS2ZoQnBldFUyNDVWNXpaRFlHcWZfbG1wWVpMeDRxS0FZT1J0WVFMVlkzOXVhZ18tMlNERVBsYkw0bDZiWExscHNMMzFFUUlQb2dT?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "IEA reports 25 clashes with Pakistani forces in 24 hours; Hundreds killed or wounded",
+   "publisher": "Ariana News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcnpjSDJ5MVVZOWx1NzVSZ2NWTmVtSElpSmxwMzVNSGVnNll2dGJ6WEJHWmwwNU9WamtidkJKX21FR1dCQkxGRmVWbldoQnM2WG1Lai14anBRX0pIS2c5LXVGZ1ZicTdjUTJuY1hQdmRNLXNYVkRNb3ZBcDU5Zm9GZjVqdEZCY2NXUEg0QjNONlBpdUdtZzRKc1BLcGtPMlh4V19ndGlXdjlFeUNIVExN0gG0AUFVX3lxTE55SUhOTmFFRXZaRUx2LU9vcDg1QllrNFJjb1liWFhPOElsdUlsNjdIbUVEWnJuaWg1T1ZYQUNLQjhDbHpha1UtQ3dTV09SdUZGTklrc2FDVEhndk9NRHY4dF9aYS05QzhjVkhDeXRNTmluX2tTTE1jUWdfRFdXemdqb25NZmxPOFY2UHRVcWM1ekdXTmoxQVlNQ0RxSXBxbGEyOW9sTGl1RTVubHcxQ0JwU0lHdg?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani and Afghan troops clash, UN says 42 Afghan civilians killed",
+   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdnJjQVl5NW1JUTA3MDllVlNYNE1rVEYzeDhsa3RVNVY2dHI5Y1V6M3BibGgtb3FROWprbFNZYnNoeWEtaGZXWmpUX1Z0azF4S1Nla3l0STlmeHFhbTMyaEhMcFpickNVNnRhTEVrYTdTMlFOTUlGQ0lmbHNkbnN4MkpCc0ZUd3JYQlZ4cENoOWtYQllPaXFJZVpKTWt6cm9tYVdBQzBHQW5ES3ZDWGFkSG5GOUlBOXRwWTUwT2ZydVlyMFZ2ajA4Ymd3?oc=5",
+   "published": "2026-03-03T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Ariana News": "icons/ariana-news.png",
+  "DW": "icons/dw.png",
+  "Dawn": "icons/dawn.png",
+  "KabulNow": "icons/kabulnow.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "Reuters": "icons/reuters.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

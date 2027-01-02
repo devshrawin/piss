@@ -1,0 +1,124 @@
+{
+ "date": "2026-09-16",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20260916-a0cf",
+  "inc-20260916-b63b"
+ ],
+ "articles": [
+  {
+   "id": "r-0cf77da234",
+   "title": "Cop among 5 killed in armed attack on Shafiq Mengal's Khuzdar camp",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2030375",
+   "via_google": false,
+   "published": "2026-09-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 16 Sep 2026 in Khuzdar; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260916-a0cf",
+     "date": "2026-09-16"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-4b87381996",
+   "title": "Shaheen Force official martyred, another injured in firing near Karachi airport",
+   "publisher": "ARY News",
+   "url": "https://arynews.tv/karachi-airport-firing-shaheen-force-official-martyred-another-injured",
+   "via_google": false,
+   "published": "2026-09-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 16 Sep 2026 in Karachi; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260916-b63b",
+     "date": "2026-09-16"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-bbdd64758b",
+   "title": "Policeman among five killed in attack in southwestern Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/policeman-among-five-killed-in-attack-in-southwestern-pakistan-3001416",
+   "via_google": false,
+   "published": "2026-09-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 16 Sep 2026 in Khuzdar; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260916-a0cf",
+     "date": "2026-09-16"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Retired soldier, daughter hacked to death over property dispute in Kittur",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMmtpOXpfd3YyME1hamFBWmR2X0pPOVVPOEpzTC1DUDA0blpEZjBkTVhVLU9yNVVOWkVxbi0xY05fZWxrU1o3UFlnc1JaelZoZ29OUjdDM3gyeUExWUJtVEJKSlpLQkJyejlQM2Z0WTQteGt6aHBkU1YxLXlNSFRvWktPWkJGR19UZDhCRkt1OUtNZDVCbUhILW04RHdpVWI5Y3h5dVZjQTVoNEJ2UHpJNjRZYWt3ejJmaEY3bURGa0NqTWd5bFp3MDRCTDM4VXVpandicUU0b2VJWlFyUm9RU0lB0gHnAUFVX3lxTE9nclFHZ0dMMkpqU0VrNF9oVzBub1c5cDRHcXpPT29lOENBZExoU0IwbDhxUzhJVm02Y1VCQ3dnQlYyMGFpa0dLV0NvQW5ITEVFakpFVGQtNFpWWnlYaFVuMGdNbm12R3JNNFBpWmoyVUFxaGVfenlXMHhqTndOaFB5VGw0Ul9YYjhBZl9TaDNsLTRQSUVKampwN1hJZGlFQU5RbFdaZEsxc3NFUHQ2RU9zUWNCQTNiMUtSR3o5WnFSMjNOSmZtemxhUjZiRzBuTGw0OXhSTGE4d0VJOVo4a19OdHJUckFGYw?oc=5",
+   "published": "2026-09-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security Forces Killed Two Fitna Banned BLA Terrorists in Jhal Magsi Operation",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XRnpiQmtBT2RPZkp2UTc3OUFzVU84R2NNMWFZakxmMWZuUUdfVEh5ZHdhSEJra3NjQ1k3OF9LcVVZeGIxeUl0dmdQN3BENE4zVFU0bVZib0lteGF1aG9ZRkJDQnYwa3NsUjZWN2ktWGRpS1JSc3l4SdIBeEFVX3lxTE1XRnpiQmtBT2RPZkp2UTc3OUFzVU84R2NNMWFZakxmMWZuUUdfVEh5ZHdhSEJra3NjQ1k3OF9LcVVZeGIxeUl0dmdQN3BENE4zVFU0bVZib0lteGF1aG9ZRkJDQnYwa3NsUjZWN2ktWGRpS1JSc3l4SQ?oc=5",
+   "published": "2026-09-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Imran Khan's sons accuse Pakistan army chief Asim Munir of ‘cruelty’ against jailed ex-PM: ‘Trying to slowly kill him’ | World News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNV0x0YTdBNzhnTTZfeFZ1SzFYNFp1Ry1PLWJadUdJUExyWHNkdHNjNXRpTHNJc3hLczVXcm5hbDBDN3UwV2xtUE1MandwMmx1VDVlTkNoM2tpQXhRczVnZDVLQUlIc1FGTUd5VXZMb2VqZmFqRlltWjZubmJScjdxVF95ZXB4ZFI0Y2Z3eVJRaU1UTXp1MzNpVFlaUlpwaHRRZzUyT2VORHBybWR2MlpxelgzVjM4QTBJc0JNbTFCQjJYX01HMURoc1RiNVZwX29aZHFpNE9xN1ppY0M3UmViQTBJd0VVTi1SM0ZIaWxtZXFUM1dCMFpvYzRfYzdvUUdPc3hZOWVn0gGLAkFVX3lxTE5DTzNaWXBUZFdZV3V5Tm8xZUxGalpPakFQOWFuUDYwWEVHd1pIblhUNm9xb1NpdXhoTkdZczRGTTEzRmNIOTZjTHB5ZVo4MWdmV1F5TVRUdWc2NjlnODRqbWczVE9aeXphTGhONmg0NDFmS29RTXJieFprQk5EUm1WNjlOX0VvQXUxUV9VSWczR0ZPUzY5QW9EN2Vjdm1vTHZiTDBBcDVkZzN0RUhZejR6SzVkVDA0dm10a3E4ZDBvTzRNM3FmVUw5V2RkakhjdG5BU3FqVEtWU1hGZFV1OXFjSHVxdDJ1UXRSRzBUSk1CSWRjeENfM3VfU3c4TUR3b2lONmhoaDVndzROMA?oc=5",
+   "published": "2026-09-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Five Killed in Arinji Levies Check Post Attack",
+   "publisher": "Daily Independent",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRHRHM2lSYWRaTURrTGloR3RIYWk2Z21zT3JFaDZDZTh4aGFZSk1CazFKMEppSzdlQ3RqMVpXZFJkZmhDN0VhV1B1ZHllRU1mSUlEdldWaWxabEVEaUZmVDBpbnA5YWpRaU9kV3hvQVBfQVl4dWlnNE1QWFhWZ2RLcDBLdTBEWDRjVE45VUFadHYtUWZaVzduZ1BB?oc=5",
+   "published": "2026-09-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260916-a0cf": {
+   "title": "Cop among five killed in Khuzdar firing",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2629761/cop-among-five-killed-in-khuzdar-firing",
+   "via_google": false,
+   "published": "2026-09-17T07:00:00Z"
+  },
+  "inc-20260916-b63b": {
+   "title": "Cop martyred, another wounded in attack on Karachi's Sharea Faisal",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2030462",
+   "via_google": false,
+   "published": "2026-09-17T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "ARY News": "icons/ary-news.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Daily Independent": "icons/daily-independent.png",
+  "Dawn": "icons/dawn.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

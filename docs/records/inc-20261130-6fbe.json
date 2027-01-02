@@ -1,0 +1,39 @@
+{
+"id":"inc-20261130-6fbe",
+"date":"2026-11-30",
+"date_basis":"stated",
+"district":"Musakhel",
+"province":"Balochistan",
+"branch":"police",
+"toll":2,
+"low":2,
+"high":2,
+"status":"confirmed",
+"independent_sources":4,
+"basis":"2 deaths: the highest figure carried by 4 separately worded articles.",
+"figures":[
+{"toll":2,"sources":4,"publishers":["Daily Times","Dawn","Rediff.com","The Express Tribune"]}
+],
+"flags":[
+"manual"
+],
+"history":[
+{"at":"2026-11-30T08:00:00Z","from":null,"to":2,"report_id":"r-1b8baccefb","why":"Rediff.com reported 2"}
+],
+"overrides":[
+{"action":"set_date","value":"2026-11-30","reason":"Daily Times (dated 1 December) says the two police personnel were killed on Monday, which was 30 November. https://dailytimes.com.pk/1589424/two-cops-martyred-in-musakhel-terror-attack/","at":"2027-01-01T20:57:35Z"}
+],
+"reports":[
+{"id":"r-c0b05e32aa","title":"Two cops martyred in Musakhel terror attack","publisher":"Daily Times","url":"https://dailytimes.com.pk/1589424/two-cops-martyred-in-musakhel-terror-attack/","via_google":false,"published":"2026-12-01T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-80c2bdac46","title":"Two cops martyred in attack on police station","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2643236/two-cops-martyred-in-attack-on-police-station","via_google":false,"published":"2026-12-01T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"figure_only"},
+{"id":"r-b672c9760b","title":"Two policemen martyred in terrorist attack on Musakhel police station in Balochistan","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2643147/two-policemen-martyred-in-terrorist-attack-on-musakhel-police-station-in-balochistan","via_google":false,"published":"2026-11-30T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"district"},
+{"id":"r-1fbe6927e9","title":"2 cops martyred as armed men attack police station in Balochistan's Musakhel: official","publisher":"Dawn","url":"https://www.dawn.com/news/2048102","via_google":false,"published":"2026-11-30T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"},
+{"id":"r-1b8baccefb","title":"Two Policemen Killed In Attack On Balochistan Police Station","publisher":"Rediff.com","url":"https://www.rediff.com/news/report/two-policemen-killed-in-balochistan-attack/20261130.htm","via_google":false,"published":"2026-11-30T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"}
+],
+"publishers":{
+"Daily Times":"icons/daily-times.png",
+"Dawn":"icons/dawn.png",
+"Rediff.com":"icons/rediff-com.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

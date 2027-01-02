@@ -1,0 +1,43 @@
+{
+ "date": "2026-05-25",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-0a79f3a76b",
+   "title": "Pakistan: More than 30 people killed after suicide bomber targets train carrying military personnel",
+   "publisher": "Sky News",
+   "url": "https://news.sky.com/story/pakistan-more-than-30-people-killed-after-suicide-bomber-targets-train-carrying-military-personnel-13547487",
+   "via_google": false,
+   "published": "2026-05-25T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "ASI shot dead near Amritsar; 3rd cop to be murdered in 3 months",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNckJKVUJZblhvcGpXbERXMTFhS1V3ck00OWIzYlM5ckx6TkFZU3NCdHNUVDlsbE9ycWZaLTNrbzh0alc3c0N3eWdjTHdzRS1KNG1BRXd0ODFSU2lvNmUxdjBiM1VPTDZVZ2NRbW9UNWlMVWFSdlhSZHo4QUdZYm51M0NmdEJqWktMRUdScnlmYS1sSDBjaFNKX3dVd3JFN3JfSUM5amkwdk55WldXNGhoMnBkOGpRTWhsU25ldnRlYTgtdDlvYXhlZnNRSGM1dGVnTEtFTE1wMNIB3AFBVV95cUxPVHJDMlB0UnRqUjZ0VnZ4TVBfN3NWVVN6TXhqWUx4ZDZsR2R1ejFEYUJ4OFowRG56Y3RGbVZ0dGxwczZLN2gwcHN5UXZwZ1FpVFZFR3dDclQzOEI4QmFzOHU2bmEtdUxqb1hGYXNsaWVHbUc0dEJaazlWRmhjUWEwWS1acDBvYl83eG94cDZ4Q3NQbjU0RC1abW5fZ0ZxM0k2VUhDbG5PdHF0cmpiT3l1VV9mUmNMUWZsNDVSeXdPRm93Vmtyd212WkFXUHFOWkxYTm54V3dLTXc4U0pW?oc=5",
+   "published": "2026-05-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Amritsar ASI found dead with bullet wounds",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTkQxcTBGb2VHR19rZ1dFTE9jRXZwc1o1OFNJUjlzZFRTZGh3MGNHVFRTbjh0UHdDRHFMZ0dpLTlZaUN3eW9FOGJmZ3RmMVpISUtDdmRfYVJTMEh1RzVFQVdKdFNyOHJMa09wbll4V0tkdDFIYmxUMjhRTko5aE94Q2x3VjFwSC1iNDE0dmxlS0NGRkZhR05rOHR4RV9IMTF4X1NXMzV1c1c5NXJSaE5GTUVyMHFEclgw?oc=5",
+   "published": "2026-05-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Hindustan Times": "icons/hindustan-times.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

@@ -1,0 +1,58 @@
+{
+"id":"inc-20261103-a245",
+"date":"2026-11-02",
+"date_basis":"published",
+"district":"Mohmand",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":2,
+"low":2,
+"high":2,
+"status":"confirmed",
+"independent_sources":15,
+"basis":"2 deaths: the highest figure carried by 15 separately worded articles.",
+"figures":[
+{"toll":2,"sources":15,"publishers":["AP","Al Arabiya English","Anadolu","Arab News","AsiaOne.com","Balochistan Pulse","Business Recorder","Dawn","Geo News","News of Bahrain","Pakistan Observer","Pakistan Today","South China Morning Post","The Express Tribune","The Nation","The Week","Washington Post"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-11-02T08:00:00Z","from":null,"to":2,"report_id":"r-b196eed797","why":"AP reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-b3eac0e19c","title":"Two police officers guarding polio vaccinators shot dead in Pakistan's Khyber Pakhtunkhwa","publisher":"The Week","url":"https://www.theweek.in/news/world/2026/11/04/two-police-officers-guarding-polio-vaccinators-shot-dead-in-northwestern-pakistan.html","via_google":false,"published":"2026-11-04T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-49a33b9703","title":"2 policemen guarding polio workers shot dead in KP’s Mohmand","publisher":"The Nation","url":"https://www.nation.com.pk/04-Nov-2026/2-policemen-guarding-polio-workers-shot-dead-kp-s-mohmand","via_google":false,"published":"2026-11-04T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-fcdb9cd70e","title":"Two police officers killed, four polio workers abducted in northwest Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/two-police-officers-killed-four-polio-workers-abducted-in-northwest-pakistan-3005959","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-efeebf5893","title":"Suspected militants open fire and kill 2 police officers guarding polio workers in Pakistan","publisher":"Washington Post","url":"https://www.washingtonpost.com/world/2026/11/03/pakistan-polio-vaccination-attack/a9bab96c-d750-11f1-930a-e08f8086f5ac_story.html","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":true,"group":3,"rule":"figure_only"},
+{"id":"r-e7fbb80cd7","title":"Pakistan Polio Team Attack Kills Two Police Officers","publisher":"News of Bahrain","url":"https://www.newsofbahrain.com/en/article/polio-protection-mission-turns-deadly","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"figure_only"},
+{"id":"r-d8c26449ee","title":"2 police officers guarding polio vaccinators gunned down in northwestern Pakistan","publisher":"Anadolu","url":"https://www.aa.com.tr/en/asia-pacific/2-police-officers-guarding-polio-vaccinators-gunned-down-in-northwestern-pakistan/4109888","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"province"},
+{"id":"r-d25d9c7f08","title":"Two policemen martyred, one injured in attack on polio team in K-P's Mohmand","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2638416/two-policemen-martyred-one-injured-in-attack-on-polio-team-in-k-ps-mohmand","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"district"},
+{"id":"r-c59b9fc453","title":"Suspected militants open fire and kill 2 police officers guarding polio workers in Pakistan, Asia News","publisher":"AsiaOne.com","url":"https://www.asiaone.com/asia/suspected-militants-open-fire-and-kill-2-police-officers-guarding-polio-workers-pakistan","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":true,"group":3,"rule":"figure_only"},
+{"id":"r-bc1217ebba","title":"Suspected militants open fire and kill two police officers in Pakistan","publisher":"Al Arabiya English","url":"https://english.alarabiya.net/News/world/2026/11/03/suspected-militants-open-fire-and-kill-two-police-officers-in-pakistan","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"figure_only"},
+{"id":"r-b7b65779d7","title":"Two policemen martyred in attack on anti-polio team in KP’s Mohmand","publisher":"Pakistan Observer","url":"https://pakobserver.net/two-policemen-martyred-in-attack-on-anti-polio-team-in-kps-mohmand/","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"district"},
+{"id":"r-96ac125e60","title":"2 Pakistani police officers guarding polio workers killed by suspected militants","publisher":"South China Morning Post","url":"https://www.scmp.com/news/asia/south-asia/article/3373114/2-pakistani-police-officers-guarding-polio-workers-killed-suspected-militants","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":9,"rule":"figure_only"},
+{"id":"r-7ed31314dd","title":"Two policemen martyred, another injured in attack on polio t","publisher":"Pakistan Today","url":"https://www.pakistantoday.com.pk/2026/11/03/two-cops-escorting-polio-team-martyred-in-mohmand-attack-amid-nationwide-drive","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":10,"rule":"figure_only"},
+{"id":"r-75993ccee7","title":"Two Policemen Killed in Attack on Polio Security Team in Mohmand","publisher":"The Nation","url":"https://www.nation.com.pk/03-Nov-2026/two-policemen-killed-attack-polio-security-team-mohmand","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":15,"rule":"district"},
+{"id":"r-662bc08bc6","title":"Two cops martyred, one injured in attack on polio team in KP's Mohmand","publisher":"Geo News","url":"https://www.geo.tv/latest/689484-two-cops-deployed-with-polio-team-martyred-in-kps-mohmand","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":11,"rule":"district"},
+{"id":"r-3e7e03ce62","title":"Two policemen martyred in attack during polio campaign in Mohmand","publisher":"Business Recorder","url":"https://www.brecorder.com/news/40447205/two-policemen-martyred-in-attack-during-polio-campaign-in-mohmand","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":12,"rule":"district"},
+{"id":"r-36103aadea","title":"Two Policemen Martyred, One Injured in Attack on Polio Security Team in Mohmand","publisher":"Balochistan Pulse","url":"https://balochistanpulse.com/two-policemen-martyred-one-injured-in-attack-on-polio-security-team-in-mohmand/","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":13,"rule":"district"},
+{"id":"r-0cdea31cfa","title":"2 policemen martyred, 1 injured in attack en route to polio duty in KP's Mohmand","publisher":"Dawn","url":"https://www.dawn.com/news/2041809","via_google":false,"published":"2026-11-03T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":14,"rule":"seed"},
+{"id":"r-b196eed797","title":"Suspected militants open fire and kill 2 police officers guarding polio workers in Pakistan","publisher":"AP","url":"https://apnews.com/article/pakistan-polio-vaccination-attack-238b69b3202ec07b49be9c3979a43025","via_google":false,"published":"2026-11-02T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"late_match"}
+],
+"publishers":{
+"Al Arabiya English":"icons/al-arabiya-english.png",
+"Anadolu":"icons/anadolu.png",
+"Arab News":"icons/arab-news.png",
+"Balochistan Pulse":"icons/balochistan-pulse.png",
+"Business Recorder":"icons/business-recorder.png",
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png",
+"Pakistan Observer":"icons/pakistan-observer.png",
+"Pakistan Today":"icons/pakistan-today.png",
+"South China Morning Post":"icons/south-china-morning-post.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The Nation":"icons/the-nation.png",
+"The Week":"icons/the-week.png",
+"Washington Post":"icons/washington-post.png"
+}
+}

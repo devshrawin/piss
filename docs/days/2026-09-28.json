@@ -1,0 +1,292 @@
+{
+ "date": "2026-09-28",
+ "counted": 3,
+ "incident_ids": [
+  "inc-20260928-33ea"
+ ],
+ "articles": [
+  {
+   "id": "r-01cdb242c0",
+   "title": "Motorcycle-borne gunmen kill 3 cops in Pakistan's Khyber Pakhtunkhwa",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/motorcycle-borne-gunmen-kill-3-cops-in-pakistans-khyber-pakhtunkhwa/articleshow/134539045.cms",
+   "via_google": false,
+   "published": "2026-09-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 28 Sep 2026 in Tank; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260928-33ea",
+     "date": "2026-09-28"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-069d4e0621",
+   "title": "TTP’s low-cost war on Pakistan? 3 traffic cops killed in daylight as hit-and-run attacks spread across..",
+   "publisher": "Moneycontrol.com",
+   "url": "https://www.moneycontrol.com/world/ttp-s-low-cost-war-on-pakistan-3-traffic-cops-killed-in-daylight-as-hit-and-run-attacks-spread-across-southern-kp-article-14040209.html",
+   "via_google": false,
+   "published": "2026-09-28T07:00:00Z",
+   "kind": "opinion",
+   "toll": 3,
+   "why": "Not counted: opinion, explainer or fact-check.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-3eba50fdc0",
+   "title": "Three traffic policemen killed in gun attack in Pakistan's northwest, official says",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/three-traffic-policemen-killed-in-gun-attack-in-pakistans-northwest-official-says-3002561",
+   "via_google": false,
+   "published": "2026-09-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 28 Sep 2026 in Tank; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260928-33ea",
+     "date": "2026-09-28"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-3f62d90cd0",
+   "title": "Three traffic police personnel martyred in Tank gun attack",
+   "publisher": "SUCH TV",
+   "url": "https://www.suchtv.pk/pakistan/kp-fata/item/136886-three-traffic-police-personnel-martyred-in-tank-gun-attack.html",
+   "via_google": false,
+   "published": "2026-09-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 28 Sep 2026 in Tank; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260928-33ea",
+     "date": "2026-09-28"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-440a4444b9",
+   "title": "Three traffic police personnel martyred in Tank gun attack",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/684020-three-traffic-police-personnel-martyred-in-tank-gun-attack",
+   "via_google": false,
+   "published": "2026-09-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 28 Sep 2026 in Tank; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260928-33ea",
+     "date": "2026-09-28"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-816a9fd406",
+   "title": "3 policemen killed, 2 civilians injured in gun attack in northwest Pakistan",
+   "publisher": "The Pioneer",
+   "url": "https://dailypioneer.com/india/pakistan-tank-police-van-gun-attack-three-policemen-killed",
+   "via_google": false,
+   "published": "2026-09-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 28 Sep 2026 in Tank; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260928-33ea",
+     "date": "2026-09-28"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-a4a9619f29",
+   "title": "3 traffic policemen gunned down in northwestern Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://aa.com.tr/en/asia-pacific/3-traffic-policemen-gunned-down-in-northwestern-pakistan-/4071601",
+   "via_google": false,
+   "published": "2026-09-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 28 Sep 2026 in Tank; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260928-33ea",
+     "date": "2026-09-28"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-e89e6ab541",
+   "title": "3 traffic policemen martyred in attack on vehicle in KP's Tank",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2033254",
+   "via_google": false,
+   "published": "2026-09-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 28 Sep 2026 in Tank; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260928-33ea",
+     "date": "2026-09-28"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-e564469bf6",
+   "title": "Mohsin Naqvi condemns Tank attack that martyred 3 traffic police personnel",
+   "publisher": "Associated Press of Pakistan",
+   "url": "https://www.app.com.pk/national/mohsin-naqvi-condemns-tank-attack-that-martyred-3-traffic-police-personnel/",
+   "via_google": false,
+   "published": "2026-09-28T12:56:35Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 28 Sep 2026 in Tank; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260928-33ea",
+     "date": "2026-09-28"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Security forces kill 4 terrorists in Dera Ismail Khan IBO: state media",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB6Q20ySnJUUExBaDFzX0o3UTQ2NV9lQllMb0tZU2ItN3hGY3hUaVAzM205Sl9BTWRxODFwRHgyVEJnSTY2dnBMNg?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "33 killed, dozens injured in military airstrike on Rakhine State in Myanmar",
+   "publisher": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRQWNrX3dQbVE1bHJUTDJIdHp0SGZDWWxvaklZMkVHTDFtMlcxdVoycW5xNVNZWXpmb2lCaVgwQ3FNTDRLT1pwUEpoajFDTHlySkZvMWhfeFV1eTVVMmNuUi1LYV82d0E0bzdZQ1JkQW9IX1Z5VVRn?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security Forces Kill 8 Terrorists in Separate Nokcha and Dera Bugti Operations in Balochistan",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUDhPU092NHJaMTF0cFBoRURJQjFPQXVPbVBoeTl1cS1uVEhrMS1aZkhwNGNtRWxpMFIyWFRNck14SXJ5WTJvTGJUclZUcGF1aHg3TmlUMkk0dEJ5TGlaS0lsa2U0T1NHTEc4SG9NVDVwNWZQNU83ZDZuM1JnVTRTYlVqSlNGVkJ5N3ZsZUl4OHFyLTNX0gGUAUFVX3lxTE9QOE9TT3Y0cloxMXRwUGhFRElCMU9BdU9tUGh5OXVxLW5USGsxLVpmSHA0Y21FbGkwUjJYVE1yTXhJcnlZMm9MYlRyVlRwYXVoeDdOaVQySTR0QnlMaVpLSWxrZTRPU0dMRzhIb01UNXA1ZlA1TzdkNm4zUmdVNFNiVWpKU0ZWQnk3dmxlSXg4cXItM1c?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security Forces Kill 6 Terrorists in Dera Bugti as Operation Shaban Intensifies Across Balochistan",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDI4cDdPeVlodzFyZ01mejhhMWF5WnlxUkstMTg0aTFSTzQyS0paRXBjQkVReVZWSTdUMHBQTmkzWjdFSFBGNFpUbndBREFNNmZKUjNHNFZ2MmQ2ODhHcGZIcjdEdGZXUEdLZnFZY2U3NkY4dnBPNnR4aXQ1eTMzUG51aUVPTVJGXy1abDBsN2l0THZTZEpaSTZYb9IBmwFBVV95cUxOSDI4cDdPeVlodzFyZ01mejhhMWF5WnlxUkstMTg0aTFSTzQyS0paRXBjQkVReVZWSTdUMHBQTmkzWjdFSFBGNFpUbndBREFNNmZKUjNHNFZ2MmQ2ODhHcGZIcjdEdGZXUEdLZnFZY2U3NkY4dnBPNnR4aXQ1eTMzUG51aUVPTVJGXy1abDBsN2l0THZTZEpaSTZYbw?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Officers killed in suspected militant attack on police vehicle in northwest Pakistan",
+   "publisher": "AP",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzMtT28ybUktZUVoMGpFZzhyT0R6SjMwaGNzX0hxb0hDa19SalN0RkFybzl5QjcxYWRnSVJwenRtWGktc3VKRWdSMDdoNlMyVXZaalBGNEJQX2JiTm5NWl8xZWJpQ0xaaTBRNkFJWkdmZ3ZGYUM1YXI5RzJlVmlHUndURjR0OFJvZ1V6YjVyTjJHZnh0Q21LT2pRcGpvZWl1?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Kentucky trooper killed in I-65 shooting, suspect taken into custody",
+   "publisher": "WZTV",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbWs5MWhTVTNpZUc5YUJFelFMbG8tOUM2MW95QXV6bm5vTlR4QXNHSjU0Nk9SNG85Qjh3dkd5b203b2RHYmk0c2xUQkpZcEZtTjdfOW1qVTZ0V3lrTmhWU200cTV0MF81VXgzd2toa2xKZzQwY0xUZko3ZFdwUTlRejEzTEo3R0R2SDByRUVrR3BhMVlWZHA2YW83a0FjUzZvanIxYQ?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Six terrorists killed in separate K-P, Balochistan operations: security sources",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjdwcjZtTm1CMjNsNnhYMExpVVNseGdIN0VNWi1Xcmc0dGJvZndoY0U3aDBCVjUwcEx1RjE2Y0ZFR1RScGdxaWJnV1JWNXNhcTY1YWJaNDQtSU02Z05oNjE4RGFoUFNNeWNSRmUzTGFJZHA0NDRkNGprUF9JWmtVckVSTkNPOGhCTlRYUEVYak84RmFrUmVRRGk2UjdsTlJ4VzZza1ZfcFNkSGRlTWc?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "More than 70 terrorists killed across Pakistan’s Balochistan in past 4 days: military",
+   "publisher": "Asia News Network",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOFFMN0JLZGZIcWR1TDliYnBmR0hMZ1UwTGJreFV2NTBONXpia2ZZamJ3dXJfc2NMUWw2a2k4bkp6NjdZRWVfT0h4Z0N0cl9lV3U5TXR4RGJiRXQyZUVISWxROWlNcy1IbmJYSXE1Wm83bUZnbFVsZ0ZXMFlEYXNPMTJOOXpNcWVuajV2bnYyZmV3WW5hZnI5NTltcnVxZEEtcVhRNGVsQmxLYzVMWEE?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Three traffic wardens martyred after gunmen attack police vehicle in K-P's Tank",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTFOWXc5UmRUQ2RNNG9OeFpOUjUxZ3hiZktFMlprUzJlb2NBN203dVdzTUF1QzZrOHU4QmgyZlowWl8wUGxFVzktWEEyeDMzbGQ2eklBQUVQaC00NjZPa2JkaVBTNGkxazhLZmhxYnpnTUctRzM3WnZpSmlZMXN2dFB6cXlLNHJkWGp0UXoxUzNBWXEzSGZjTHFzeGp6NkZpMXJkSlBaUmxwa25IOXpwdVVtQllfUQ?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Kentucky State Police identify trooper killed in interstate shooting. Here’s what we know",
+   "publisher": "WSMV",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRVZ6S2tIUzgyWEd1YW14WFBQTmhlSlYzRXAtOEYza05KTUpXWXpLbWh5dUE4Nm9POFNPS0dOWVBqc3dXY3A4WUthX3MzNTJSY1BXdTVualJpdlNfYWh5cnotblhOTlhvZ0diRldJYnVvdktOOVBrU0l0OUNldzRWQ09HTVdiTktPSGVOQzVqQ2hyRTFjV0d6SGdLb19Pa1BCR0hhcnRjY2JseUR1QTN2NmVoNDM1MGNT?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police honour 20-year-old Australian constable killed during urgent response",
+   "publisher": "Stuff",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNEk5UjBZOGFOSC1OUXpnVTI0Vl9tWHhCdXZQakhaRFAwYTRaUzVVdDNuZ2JHeDA0aFp3dDVYLUloeEFKbmJMUHowU1dkV1pIelA1aDdVV0tCMEFaT28yTWp5N2U2UDE0LWF6aGw0TGh6bmZ6bTJDQ19wYTVkUzh6OGdzYm4xaGFKTklaY2xiSk1Eek9Fa1VMUGNNREw4dzNuaklrS0N6d1VjSDFyb1NGRVJ5OERUdEpBSkE?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police force to honour ‘well-respected’ constable who died in car crash",
+   "publisher": "Nine.com.au",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblBxSDVpN3QtZmpDRDlnOER5bzNMeTdzWjlvb0lXU1F5ZWdRUjBPa2tmcmdlZjhHSm5VNWZ2ckhyUGRLSHRIM0hINEloU0U0TDNZRTRtRnNLZC1lLUo2cmp5UGdfajNqb3NweVZmekVTdEVtdmxSV1hIYmVZemdyOW1mdVpqRVYyXy11azRna05FZUprc3d1STRNN045bzFYV05VVmt1dDB2UjNxMllSSng4NmRUZ1BENWhaYVJMZERRSERuTFJDTG54RQ?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three traffic policemen martyred in firing on police mobile in Tank Breaking",
+   "publisher": "Independent News Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMUZfamlmYU04TEFnR0VYU0JpTTIyVWgtRVdrTEVtdWp6ZVFiZU1GaTVHVkV1ZUppeFVLWmVxVy1Xb2wxc1o4cU5VYkp4UWd3Yl8yV051WnlRbjZkNU9Vd3N4M3RuQlZSOXNfTWhpd1Z1R3RueVBVd3BrbW14V3ZFTV9Ea0tKOExDaDBNbFhjdmhuQ21YbmRRcEh5Wm5wOWpXUGpQdWJrY2VKRXVLWWswUA?oc=5",
+   "published": "2026-09-28T11:45:50Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260928-33ea": {
+   "title": "Mohsin Naqvi condemns Tank attack that martyred 3 traffic police personnel",
+   "publisher": "Associated Press of Pakistan",
+   "url": "https://www.app.com.pk/national/mohsin-naqvi-condemns-tank-attack-that-martyred-3-traffic-police-personnel/",
+   "via_google": false,
+   "published": "2026-09-28T12:56:35Z"
+  }
+ },
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Associated Press of Pakistan": "icons/associated-press-of-pakistan.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Moneycontrol.com": "icons/moneycontrol-com.png",
+  "New Age BD": "icons/new-age-bd.png",
+  "SUCH TV": "icons/such-tv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Pioneer": "icons/the-pioneer.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

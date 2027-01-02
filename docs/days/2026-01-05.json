@@ -1,0 +1,27 @@
+{
+ "date": "2026-01-05",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Austin club shooting: 2 arrested in constable’s killing",
+   "publisher": "Austin American-Statesman",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnltV1NrUEd2NVd6VkZSeENlWExZUUNMS2xkYVBGbG9RLU1EdW1fOTM0NnB2MjUzRmZUQWdfMlE0T2lCWEhsaFBLcC12TTRRT2VrSDhUQTdjd0FUWlBOOEFBWVFOZ05hVXFQdFhuOVplaEpnR3hrcXBMZzRCeDM4SGJHTHZ4dnhMVUxHYXhFTQ?oc=5",
+   "published": "2026-01-05T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Sarpanch shot dead in Amritsar: AAP leaders blame security lapses, cops demur",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUzVLcG5mcnA5czdXbFc1UG1MbVFFQlRkMlFEdFNHUHA0LUFsRkJWaWxWenI4SHNLc1lFZ2tRSDlMTExnc2FPMmNkY1R3ZjE5QmdiVC1odHB2Tks2MTdRUVdvXzRZbzAyWnY0cTFFc1ZyNU9GUUFocDBjS1V5dXBLYnV5dkMzc0Y5aF9vSXlTOGRRODRmY3kzcmdtQmhKRE02YTExSTV5SFVSSlXSAa8BQVVfeXFMT0R1STN4cTZKWk03MFFQaFhuWjVucjZWN0k0Rl9YNXhRNEVQMktfdHA4Mm9EczBTUFZ1VFJWUnhZdjd2Rzh0Tm9QSTV2ZDd0bVZfSVBEWTJWY1QxY1ZQbGhsdHVnUnJBQmxzSndQTmhwWkhiNGFESmZhUW9nTEQ0UkJZY3g2aklEX3QzTUlqNkxVckZRZnJYcmxEbGpUcVNrS2FCUlNZSThSYkVqZ0xYdw?oc=5",
+   "published": "2026-01-05T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

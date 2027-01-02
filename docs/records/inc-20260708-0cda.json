@@ -1,0 +1,32 @@
+{
+"id":"inc-20260708-0cda",
+"date":"2026-07-08",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"military",
+"toll":11,
+"low":11,
+"high":11,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"11 deaths: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":11,"sources":3,"publishers":["Geo News","TRT World","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-07-08T07:00:00Z","from":null,"to":11,"report_id":"r-5889a57255","why":"Geo News reported 11"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-529d44a7ed","title":"11 security personnel, 19 terrorists killed in clash in southwestern Pakistan: sources","publisher":"TRT World","url":"https://www.trtworld.com/article/3fc60ec853ef","via_google":false,"published":"2026-07-08T12:25:16Z","toll":11,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-bb7c77fb97","title":"11 soldiers martyred, 14 terrorists killed in army convoy attack in Balochistan's Bela-Winder: DG ISPR","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2617140/dg-ispr-to-brief-media-on-balochistan-security-situation","via_google":false,"published":"2026-07-08T07:00:00Z","toll":11,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-5889a57255","title":"19 terrorists killed, 11 soldiers martyred in Balochistan operation: sources","publisher":"Geo News","url":"https://www.geo.tv/latest/672072-19-terrorists-killed-11-soldiers-martyred-in-balochistan-operation-sources","via_google":false,"published":"2026-07-08T07:00:00Z","toll":11,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"}
+],
+"publishers":{
+"Geo News":"icons/geo-news.png",
+"TRT World":"icons/trt-world.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

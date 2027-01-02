@@ -1,0 +1,30 @@
+{
+"id":"inc-20261123-b3ab",
+"date":"2026-11-23",
+"date_basis":"published",
+"district":"South Waziristan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Daily Times"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-11-23T04:34:27Z","from":null,"to":1,"report_id":"r-21759c33d2","why":"Daily Times reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-21759c33d2","title":"Traffic cop martyred in Wana Bazaar shooting","publisher":"Daily Times","url":"https://dailytimes.com.pk/1585469/traffic-cop-martyred-in-wana-bazaar-shooting/","via_google":false,"published":"2026-11-23T04:34:27Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Daily Times":"icons/daily-times.png"
+}
+}

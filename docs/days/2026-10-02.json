@@ -1,0 +1,159 @@
+{
+ "date": "2026-10-02",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261002-f994"
+ ],
+ "articles": [
+  {
+   "id": "r-3e842e4808",
+   "title": "Policeman killed in gunmen attack in Pakistan’s khyber pakhtunkhwa",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/policeman-killed-in-gunmen-attack-in-pakistans-khyber-pakhtunkhwa/articleshow/134641420.cms",
+   "via_google": false,
+   "published": "2026-10-02T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 2 Oct 2026 in Tank; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261002-f994",
+     "date": "2026-10-02"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-4324b51a73",
+   "title": "Netizens say Dhurandhar 3 in the works after India falsely claims to have killed Pakistani soldier",
+   "publisher": "Dawn",
+   "url": "https://images.dawn.com/news/1195939/netizens-say-dhurandhar-3-in-the-works-after-india-falsely-claims-to-have-killed-pakistani-soldier",
+   "via_google": false,
+   "published": "2026-10-02T07:00:00Z",
+   "kind": "claim",
+   "toll": 1,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-5cfa5d3f8d",
+   "title": "Cop martyred, another injured in attack on police in KP’s Tank district",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2034246",
+   "via_google": false,
+   "published": "2026-10-02T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 2 Oct 2026 in Tank; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261002-f994",
+     "date": "2026-10-02"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-80fdcbc12d",
+   "title": "India says LeT commander Hashim Musa killed; Pakistan presents retired soldier named Muhammad Asif",
+   "publisher": "Mathrubhumi English",
+   "url": "https://english.mathrubhumi.com/news/world/hashim-musa-budgam-encounter-identity-dispute-india-pakistan-gl1hc2s0",
+   "via_google": false,
+   "published": "2026-10-02T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan Army presents man it claims India ‘wrongly identified’ as militant killed in Kashmir",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWnhRSlRSbUxYd2ZUYlM1Z0lJVERLa0R5Y185Q1JuY1RlSVRwV25DaFQ2ZXRhWkxsZUJUMW9ycllCOHVWSVMxb0paWHJPWGZUSWtiRnRvV2RUQ2tJZ2Q5aDN3QW8wck9wSE1TeFhidHcwSDJMNXpQY0FmSElKX09HbTFvVmtjWnNpQmlzR3dQOGhCcVJWRzNhald4S2djSlFzcURWYlJWZHF4QXRMUzl5T0ZFaTZBd0paVEotVDM2SmZ4Y09adENwSkF1aTNkQmVJSmJQZzVqY3FZZ291OFM0dGdGek9pY2RoaVBv0gHyAUFVX3lxTE5wVENwWTZicEFiSEJMTjZ6ZW1zWGVoS2laeFgxNlg5SWRjcDZUQXg1ZXlZUklCcl9sRExMMUtXZWlHZy1idE5oa2RxRmo0NGp4QXEtNVZic1YzcjVaRlF0ZmJlbHhfZXNiTEc2QXRqeWdVVFFkNV96dTUtU1d0b21NRC16a1NZbnJQZmpHMzEyRFprZFBKcV9NeS1hR3RjZV9GTE5SMFZCZG8tY2cxX01YcEtyeHdMc0tnSmxLbVYwX1FuUV9MSWpJUzV2aEFFNEZ1RVpuNFVrYlUxY3E2SzBUaTd3TVlaUmF6U3lnRVZUa0hn?oc=5",
+   "published": "2026-10-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "2 civilians martyred in firing by Indian forces near Kasur border: state media",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HLW5LQnBZZVpNd2lQb2hUNnFpUjFhLTl3QVBZUUsxTXVsOXZ5SlZpSWU4cjZOV0Z3Tk5fbklwa2xrTng0QjUyLQ?oc=5",
+   "published": "2026-10-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Fallen trooper among 3 officers killed in action from the same training class",
+   "publisher": "KCTV",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb1paaU50eVJ4Ulh0eHEzN195YWU1cHVGVDRYM3RFREpoS3drWlB1ODNackExV3VRczdPanlDZHVQQmlTVEIwWmo4RlFBdmlhcUtfOS16dE5xZEtQVWI4dUVMODNBQ2FINHZXQ1pUNmpXdHhmSllMdUJPMzFKNWxZd1RPMFlWMnhLMEJVMVhGYWVOcXJYb0dmWVF4TGN5cVJo0gG0AUFVX3lxTE1LOWdkb2QxZnlIdVZGQjk3dTRtZVBNZjJ5WWxDS2N0VlVuOEJoOWRlSTFvYmUwZERXckx2aGdhRTd5VmpNWVlNY2lfZE5jVGJPeGUxc0Z4Yi04b0RZNHo3SVRCSmU3NUVsNlA5WFNQcVZ3X2N1d3N3TUM4Y0JKSmVRWlNQNWpHYzQxeW5wR2hCNUgwSGdYaWdNQWtBckZoaG5GUVJNY3NLMXNqTXQ5eGZoUm5HQw?oc=5",
+   "published": "2026-10-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man accused of attempted break-ins shot, killed by Philadelphia police after confrontation",
+   "publisher": "6abc Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWHllc2NxLW9KdVNwNmFaenlEZHNMVXlyQWRGZTZSU2R3TVY1dEdWMDB4QnhDYnJGYTNwYmtyM0xGeE82OE95ODhIektFY1NPUjN6QlFIdEV0YjA5aVhFZFVzWVM0REs0ZUVWcnQyMWRfb0FDVGJYRWRVX1A4WFB1TFotc0ZIVlhIZ3ZUaDVHUGtoRTZ3YjF2X2ZmSU1reThqQnV0d0lR0gGrAUFVX3lxTE14M3Y3X2Q0c1ZRU1NTNGc3Y2ZYV3hqSHFmeXUxNHppUHNYTjkwQnR2SHhYa2hGeU9lQjg2TGdnbGJoaDdCSTRsQ3B6VDVsVVRfN2Mzcy1HdUlaX0d5RXhJY0htTG9ycEFkUUl3akp4THllM0o0QkpwRFgxTUtZc2lid0lScHNUUncyMTFsaktGY0RyQmF2aFNma3hIR01CVjBDcGtSd0d6SnNQSQ?oc=5",
+   "published": "2026-10-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Ex-Cop Who Killed Black Man in His Own Apartment After Mistaking It for Hers Is Granted Parole",
+   "publisher": "People.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc3BBWS1iVE40Q3F2eXozUTExMGFSakk5cjhZMF9fRmdRNExvdzNrR3JxTWtMM3RuVHYyeng1cTVJRnVxWmNHYTlTbDlnemM2d3BDZURCaGN2Q3FqQjdZYjFza2ZaUmN6U0xNNDlHUFVnNVpTbm5fS2M5MTI3UkZXLWVSTG9oVGFsNEF2eDBfckZVN2FNWlZBWVg1V2c1WDRVeFJjVjhB?oc=5",
+   "published": "2026-10-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'Dead' soldier appears alive: Pakistan Army exposes Indian false-flag operation",
+   "publisher": "Dunya News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckRfaFFzci1JdzhDMlJjTHB1UTRxSF9pbnBnZG1lWVBULV9OV09GWHRMRXFKeXRfUGJrZTh2SEdHTElHYWx3Zm5lUEMydlBla09kTHdDanZOTkI5SnJVTi04S0c4WWJ5UXhZcWJoTWY1aG9NSk1sLUZxSGZDSnNDSnZIQll1VnVlck5fdlhXR3Uxd2lNbG5BZnZkaWVGdjdhV1ZIZDRybWlJQdIBVkFVX3lxTE5jdzlXQUxBWVZtM3djdldSbE1KZmVKTzVPX3VtNDdObTBFYzdNOVU4US11WlIycDlGeWREb2ExNHNwYnBqUU5XTWNWSF9MeHFjN0FtZ05R?oc=5",
+   "published": "2026-10-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill seven terrorists in North Waziristan IBO: state media",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWxhSEt5S0dNcU9QN2Q3eTh0Ymh2d1JSc1pRVnhCeHpENE81dlo0bzlIa1p6M0NaR3FpbGRmVV9RaFg2WGY0cGZwUU9iLTNHTi1sWVg1N1EwS3ZpWC00Ml9HRUt3VW1TRV9BRXBmcDZrX0VYSjNaU0RKSWNKTVE2ZElBcGtIT3VuV0RHTnBwTktBUWktQUVkWHJiUEkwLVhJQzYxWERRVzVVRVl4a1Mw?oc=5",
+   "published": "2026-10-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill seven India-backed terrorists in North Waziristan IBO: sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeHpsWXh0V0oxNnJXcFM1QWtuQ01FSEQ1Q2pLRFF0WkI2WUE5LVktVUVXZlI5RTdIYjlxTHNnUUVyRENJT1Btb2xpTGNoalIwOVEzZEF5Q3ZrQnd1RzdSelZaTnZyZlZjQmJzdm10OTlrcm13Y245ZS1ZNTR3cklXQTNvV01qdUgwdXVlSzFVT0IwcnM0Wi0yZFZlUzRHemktQ21BLWVVVEFzei1QRmFHRnZRWDY2UQ?oc=5",
+   "published": "2026-10-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two ‘intruders’ shot dead by BSF along Punjab Border, Pakistan Rangers agrees to take back bodies",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ3JWdnVFWXd3ZlFKc0tTVmNjLVgzN2lGQm5MRWVJM1I0Nm1Zc01Zb3hhbHFuM1UzdlZsb0tkekQ4cUIzT2FaeGt2bmFFWjlycjFsbC02azJMSm9pWVF3c24wSXlGd25zYlNCcWNKNFpkbHdBZEhuTk5RdFl6dWJmakpvRTdoc2NNSW9xOXlURmI2RzBqVzMyYkF5OFBZMHRPcnE3eGc3QjFyRXpoUlJMSkFja2JXQUJmRl800gHCAUFVX3lxTE5mOThuV0JZQzJNTm41ZTB0R1N6YzdJSnJwWU9qdkt0ZXhUQkFDQjJpRmYtemwzV3JZc0NZOFlJMWZiM0tHa3lIZXNNbnV3X1N3aTBRSW5aVGZfc0FfaEdoZG5Yb3ZPTWZ0MEY3SXdlMWRrd3phUlllc2pfT3ZraGVkNmFPMEFPQXV4RF9hOFoxRGw4TUtGbDZ1d0c5MXNBLVdjVm8zQ1JhdlpyLUtDVndZWThmMGlUS2VWbjZ6bk9tX1h3?oc=5",
+   "published": "2026-10-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20261002-f994": {
+   "title": "Cop martyred, another injured in attack on police in KP’s Tank district",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2034246",
+   "via_google": false,
+   "published": "2026-10-02T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Geo News": "icons/geo-news.png",
+  "Mathrubhumi English": "icons/mathrubhumi-english.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "date": "2026-10-05",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20261005-9c47"
+ ],
+ "articles": [
+  {
+   "id": "r-70d7e03b2d",
+   "title": "Panjgur IED Blast: Soldier Martyred, Another Injured Near FC Camp",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/panjgur-ied-blast-soldier-martyred-another-injured-near-fc-camp/",
+   "via_google": false,
+   "published": "2026-10-05T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 5 Oct 2026 in Panjgur, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20261005-9c47",
+     "date": "2026-10-05"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "US military kills four 'narco-terrorists' in Caribbean strike on suspected drug vessel",
+   "publisher": "TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ldGFLZmRQUS03SmVwY0Z4bEZORmJIblgtMFFiMWI0UnBGek91Tk9xREJLTWZOVkt2SVdoeVRSMFF6YzI3UTdOVmtWSmYxcmZncHRUQzNVQ08?oc=5",
+   "published": "2026-10-05T06:39:21Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Turkish vessel with Indians onboard hit by Russian drones, captain killed: Zelenskyy",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN2R3bEpqTzQ1d1FRb3hHQjdDb2ZidVNzZ3NTYlZocHZ4bGo1YWUzVktKcjZ1QzdNdHFPaUpheUtCWjB3YmRfYTlhNWUwNXAxMUxXS1RFYU1OZV9JMEJ3RmtFT1JRNnViX0xtYlJuT0ZJUFR5dlVUWjJLWU5CbkVHTnp1MnA0QU10TE1qVHNwQ0tXR18zaGxobndNX2NMTmxPUEp4SFBfcFpKQVhZdmxqUWdoUGhrWmhabFBfbTdUYkI3Z0FwN2RZRl9BUEZWZ1BTME5RZXZuUTJSMjlwV29PcXAxMEI4ejBGdGpOR0FR0gHzAUFVX3lxTFBRVWpWLUFfZmxncVptdHFOcW5SNUxETktaOFh6UktLUzBuVzYwZXgzcnZmM1BzWlJ2MHRoNDlqWk85ZDJjMFJTM3dna3ZwLTRIbVdpT0R2UDQ2YVBpNXFEbjc0VnFtRnVubkdIOEtGbUVaMEFpQ1BQYVh5bzJWU0NZN3BkTTRXOEFlTmtUc0gyZzgwbHAta1hGenZ5azRyWnRhMTZmTDNiR1J3dmlzeFk3UmpIVUloMHRiTUV1b3VDSTZPUmpkLXljNDZNYU9CNjNNSDhOZkZuOWJhT2xKXzExb1lHbEJ0eG5IUjk4aWhCVFVZMA?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pit bull shot dead by police, second dog captured after neighbor attacked",
+   "publisher": "KMPH Fox 26",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdHVIU1d2dFFZMWJNNGxhMWFIenp0Ym1FWHh3X0dYT1BwZkxPWlVhUFZvNzllbFI5czlNaERiM21qVHVRUy1uNzBwYzMwRGR1aFprY2szeHhEbElNYkg4T1RadFJYczRiYTdNclFaeF9SWk9DOUpBQmt0cUhDRDNPMzNvT0JLVFVDejBtZm5UNEpVUFVFM2FDb0JXcDJWdzk4SE1FbUY2Uzd1Yllfb0szZUZGZnBMWF9UYnlUR1Y1Y3ZlTloyazdlWmZIVUd3LXNsYzl0WFowZjByNENzNTdaZ1dXSFl2c29iZ213QmRJeXNCZw?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 3 terrorists in DI Khan IBO: state media",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PVFlnaE9sd0RIWDFyUTA1WHNtN1pIU1hQRHJtWlNLamFBQjY1QWdoWEl4VVliMWVJTy1tTnRaSWpFWFZ4SFhfbQ?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "‘Cop killed our breadwinner!’",
+   "publisher": "Daily Sun",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85bTFhd242SFhwMGtnNkdkREROSXhZMVFCdUlBWjdYX3Q4Ni00X1MxUzFxQzZ1X1NmMXlKcklKNnpZb09YamNRRXBHMS0yOHVyakJ3VzVZRXdZaVJBMDloY0FxSmUwdFlJTEVhYkQ5Q3k?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security Forces Kill 3 Terrorists in Intelligence-Based Operation in Dera Ismail Khan: Sources",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU1pyN2pOcXRFaWxNRXJxTHlBbVlCcmNLMGQ1SHF4cnRSVDZGQkpJQjRaQjFYQ0hvV21VZU9DZm1PZWdtbEF4UmpycEZSNHBPanJTeV9DSm1jRXR1SEt5UnU1VWFVVlRxR1ZKU1F3anhEbERtX1ppSEdSZVpVMFVUUXRR0gGCAUFVX3lxTE9TWnI3ak5xdEVpbE1FcnFMeUFtWUJyY0swZDVIcXhydFJUNkZCSklCNFpCMVhDSG9XbVVlT0NmbU9lZ21sQXhSanJwRlI0cE9qclN5X0NKbWNFdHVIS3lSdTVVYVVWVHFHVkpTUXdqeERsRG1fWmlIR1JlWlUwVVRRdFE?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Army: Disappearing the Living and Raising the Dead",
+   "publisher": "Brighter Kashmir",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZDRNN2J2REg2Y0NITm5paXpQcE9qVURxX3hjWjBncEk4S05zUXQ1ZFk3dUdnYzJJYkdVQmNBTVBfd21OZ1RiLTQzYy0tTGgzVGhYZmVqRE5WRmxpYk9ZUWg4MlVrZmdpU19FV2RGU1pxaFF6U3lSTHFta3RBUnhzUnZSa3V4cURBWFRYZGxqbUFKUQ?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "2 police officers martyred in a terrorist attack in SE Iran",
+   "publisher": "Mehr News Agency",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMmROcjBJYlN3MDlUWnpFOFBmSEZFWkFWdU45ek9KQ3l6aURBaHlpbHNBTzJoZGJ2WVhtUW5mVzNkY3dBWVRwaFNjOFdRQ3l0b0l1RUxuMVJTWm5RcExSUXJSR3pSczF3bXNwNGlaMFZ1S1hMTVlsbGxkS3JZYWg2cGRSUEtTa2FoNVczQzBYZm1qcHB6Q0xCT2dUdw?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "1 dead after police shooting at Billings apartment complex",
+   "publisher": "Billings Gazette",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOalpwWU9ZdzJlS0JXQzFyZ2FONFp5dGhNVEpZUDFhX3ZYRVREYUNXeWk2djFOdWRpY1Vja0U3aE9pT0xGUnRYNndRNG9WOWlObDJ6QnN6Sl9kTXN1WGd2MkRNNXJhdy0wWlRPNWtwLUd1MWU5eXBacUpxWlloM0ZTdjRGdHE0R29zbmFra19ZWkMxcXJWTFJkZzIyRGNmUUpyU1FF?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Army: Disappearing The Living And Raising The Dead – OpEd",
+   "publisher": "Eurasia Review",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWFVVXpuX0JOeUdFNWlCQ3ZlRUJGbHlVTXJ2Z1JRbHlCVkV0TUY4Q21XUndhSGdWbWs2UzF4RlhpRjNIU3JGckxRM2w4RDZzcVZXUW5vUGtSbS1EZlJ4T1hVSElEUG9uWHBlQlFhTzJpN3J4RkNZZzAxcTFHZlZ0dEFHSHdGN1c2cEZnU0ZNX19xNkR6aGIzVlQzaE1uX0UycVU4bXJ3?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Three India-backed terrorists killed in DI Khan operation: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbjJjQzQyZzNKbUgwUnZINjJFb0paV2xpbzBNbVNwU1VqeVJ4LXRodzVMa3ptMlE3STNOTEVkOENWNkhCZkhidGhZNkRBUHhMQ1lQdXg5OHN2anZpVXhNb203SU5XLTZ6bjl0WjZ4cTN0WWRHeGNCeWJjQ2ZRV3FXdUx2RFNWRDM2YVVMVlpzZjAwYldHWDZfMFcwZld3WXVpWC1NNFFqUnpFOUU?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security Forces Kill Nine Terrorists in Panjgur and Chagai Operations in Balochistan",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd2pmcGFnaFhqLXhRaEVybU96eDJXZFh1YVBDWVhoQll1Y3ZqQ0lrUzZjb0pubzBKQzBxZGJlazFkUEg0WnE1SzBRSEl4RXRJQ0VJMkstM3RsNUlJSTlLbVpjOFJnVTZPZGhVMGUtS2R3dFpFcUlNcWVhOWt4ME5weW5ReEpBS1NxR2JBRTZWeHo2UEZnRnowVXJoQ0NwYVlpNm5VVERIRmFxT1XSAasBQVVfeXFMTXdqZnBhZ2hYai14UWhFcm1PengyV2RYdWFQQ1lYaEJZdWN2akNJa1M2Y29Kbm8wSkMwcWRiZWsxZFBINFpxNUswUUhJeEV0SUNFSTJLLTN0bDVJSUk5S21aYzhSZ1U2T2RoVTBlLUtkd3RaRXFJTXFlYTlreDBOcHluUXhKQUtTcUdiQUU2Vnh6NlBGZ0Z6MFVyaENDcGFZaTZuVVRESEZhcU9V?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Video | Punjab Cop Shot While Returning Home After Duty, 3 Attackers Followed Him",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUjVORzhfazlMQlYzMmJKRndyZlpmZUk1UzhTRzR3LXVTVzU3X0lYRHdWc2g3NGhnSTg5MUFLSjVaMVZPd3hOSXpCSmZ2RHVYYlVmR21BcTkzSmgwV2V1T1lHakRlQ09DS1U4MUVmUlJvMkVEb1ZUQnlZZDJEamdTZm42UVl3MUJrTEpfdS1hWVhvanFMV2k0ZmpZZkRPSXlOY3hFaG5KY0NmRTQ?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "18-Year-Old Pleads Guilty in Crash That Killed Off-Duty Police Officer",
+   "publisher": "Ohio Attorney General (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbXF2bWF0V1VMcmt0UUM1MWJGYmpsSi1XVW52R1AtZXBkN29QaktBQ2tyLWlPeGVMTGRxajZsamFLVE9zeVRieUJnV1hoVVFKdUtOT3J0M3RGZDc3ejNsNUVrVFgwSnpXWWdxTEhvbThXM1FIYVQ4dkFrNHRpb0NBWHk4ZUFPYm1JZ0hsX0JDOXk5OXdzMkRkR0VnVzlBM1hLWkg2MnZsQkJPTTQ4Z2oyWDBTXzQ2enZnYXRJ?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261005-9c47": {
+   "title": "Panjgur IED Blast: Soldier Martyred, Another Injured Near FC Camp",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/panjgur-ied-blast-soldier-martyred-another-injured-near-fc-camp/",
+   "via_google": false,
+   "published": "2026-10-05T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Mehr News Agency": "icons/mehr-news-agency.png",
+  "NDTV": "icons/ndtv.png",
+  "TRT World": "icons/trt-world.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

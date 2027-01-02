@@ -1,0 +1,30 @@
+{
+"id":"inc-20260920-7692",
+"date":"2026-09-20",
+"date_basis":"published",
+"district":null,
+"province":"Punjab",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Republic World"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-09-20T07:00:00Z","from":null,"to":1,"report_id":"r-d9f6c01210","why":"Republic World reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-d9f6c01210","title":"Film The Murder And Send Video: How Pakistan-Based Man Orchestrated Killing Of Punjab ASI Harjeet Singh","publisher":"Republic World","url":"https://www.republicworld.com/india/punjab-police-s-big-action-in-asi-harjeet-singh-murder-key-accused-shot-dead-in-encounter-in-amritsar-2026-09-19-137325","via_google":false,"published":"2026-09-20T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Republic World":"icons/republic-world.png"
+}
+}

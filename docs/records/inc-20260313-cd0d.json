@@ -1,0 +1,30 @@
+{
+"id":"inc-20260313-cd0d",
+"date":"2026-03-13",
+"date_basis":"published",
+"district":"Bajaur",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Dawn"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-03-13T07:00:00Z","from":null,"to":1,"report_id":"r-1cad8d4ded","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-1cad8d4ded","title":"Abducted policeman found dead in KP’s Bajaur","publisher":"Dawn","url":"https://www.dawn.com/news/1981729","via_google":false,"published":"2026-03-13T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png"
+}
+}

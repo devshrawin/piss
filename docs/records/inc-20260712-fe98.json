@@ -1,0 +1,30 @@
+{
+"id":"inc-20260712-fe98",
+"date":"2026-07-12",
+"date_basis":"published",
+"district":"Buner",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Associated Press of Pakistan"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-07-12T10:47:39Z","from":null,"to":1,"report_id":"r-2c90367e3d","why":"Associated Press of Pakistan reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-2c90367e3d","title":"Cop martyred in Buner terrorist attack","publisher":"Associated Press of Pakistan","url":"https://www.app.com.pk/kp/cop-martyred-in-buner-terrorist-attack/","via_google":false,"published":"2026-07-12T10:47:39Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Associated Press of Pakistan":"icons/associated-press-of-pakistan.png"
+}
+}

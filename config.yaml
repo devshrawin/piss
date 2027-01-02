@@ -1,4 +1,5 @@
-tracking_start: 2026-12-01
+tracking_start: 2026-01-01
+complete_from: 2026-12-01   # the headline total starts here; earlier days were collected afterwards and are incomplete
 lookback_days: 4            # at least; a longer gap since the last good update is covered too
 min_items: 100              # fewer items than this from all sources together means the update failed
 repo: devshrawin/piss
@@ -40,6 +41,24 @@ google_queries:
   - 'Pakistan militants kill police constable'
   - 'policeman guarding polio team Pakistan'
   - 'suicide attack soldiers killed Pakistan'
+
+# extra searches for a backfill only: past windows return thin results, so narrower searches find what is missed
+backfill_queries:
+  - 'cop martyred'
+  - '"constable shot dead" Pakistan'
+  - 'police martyred Bannu OR "Lakki Marwat" OR Karak'
+  - 'police martyred "Dera Ismail Khan" OR Tank'
+  - 'constable shot dead Peshawar OR Kohat OR Hangu'
+  - 'soldiers martyred "North Waziristan" OR "South Waziristan"'
+  - 'soldiers martyred Kech OR Panjgur OR Gwadar'
+  - 'police killed Quetta OR Mastung OR Kalat OR Khuzdar'
+  - 'Levies OR policeman shot dead Balochistan'
+  - 'policeman martyred Bajaur OR Mohmand OR Swat'
+  - 'captain martyred operation ISPR'
+  - '"FC personnel" OR "Frontier Constabulary" martyred'
+  - 'CTD official martyred'
+  - 'policeman shot dead Karachi'
+  - 'police constable martyred dacoits Punjab OR Sindh'
 
 tier1:
   [Reuters, AP, AFP, BBC, Al Jazeera, Dawn, The Express Tribune, Geo News, The News International,

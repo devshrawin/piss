@@ -1,0 +1,139 @@
+{
+ "date": "2026-08-09",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260809-55b8"
+ ],
+ "articles": [
+  {
+   "id": "r-10c578a8d5",
+   "title": "Army captain martyred in Hangu operation",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2622899/army-captain-martyred-in-hangu-operation",
+   "via_google": false,
+   "published": "2026-08-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-63bc38674a",
+   "title": "Police constable martyred, another injured in Lakki Marwat attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2622927/police-constable-martyred-another-injured-in-lakki-marwat-attack",
+   "via_google": false,
+   "published": "2026-08-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Aug 2026 in Lakki Marwat; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260809-55b8",
+     "date": "2026-08-09"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-7b36776381",
+   "title": "On-duty cop martyred, another injured in Lakki Marwat attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2021694",
+   "via_google": false,
+   "published": "2026-08-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Aug 2026 in Lakki Marwat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260809-55b8",
+     "date": "2026-08-09"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-c000eb61f5",
+   "title": "Pakistan Army captain martyred, 7 terrorists killed in Hangu operation",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/966868-pakistan-army-captain-martyred-7-terrorists-killed-in-hangu-operation",
+   "via_google": false,
+   "published": "2026-08-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Security forces kill 15 terrorists in Balochistan IBOs: state media",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBRTmZRYTdjdkFBXzl2cjBVN1hRZ2xPVDVCX29mZ3dqY01aYjlDX3ppbXJseVBCcUZ0UG53S1F0R3Y3QUpLbFJvNQ?oc=5",
+   "published": "2026-08-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Outrage in Greece after police kill unarmed, autistic 20-year-old in Argos",
+   "publisher": "World Socialist Web Site",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jVkdYYVUzcGRFdEdFaTRJWWdRdFUyYTNQVHR4S0pWNEV3YThDMGhxNlJwelR5bEduUll3OGMwS3NWMHNWUFNNb1FPQlNnbDNUYW9mMVVhdV9BS1NudDRJcUpBQzZJWDlt?oc=5",
+   "published": "2026-08-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "15 India-backed terrorists killed in Balochistan IBOs: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFo5SDZ1S3dHbV9XekstOWZBZ1FFbjFuUDVZcjdKS25GcG96dy1rTGRXcVNWbUlvT0NGdEVXQjVXWHlQYS0wOTZQSTZDaDBLbXpybWhSdFNyOGdtbFBYWGFVZnlMZVVvbXFHZFotS3ptSFZMU0NpekhhSlAwLUZTQmg4TVVEVFhWcFF6U21LcmltMDZrcU55MkdvamlKV1c1Tm15QU1B?oc=5",
+   "published": "2026-08-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "15 terrorists killed in IBOs across Balochistan: security sources",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeUlVN29ITkxuU2pqcGxOZ3k3WERfbHMzRnotZUlxQloxVGx1QXdkeDk5X3I4Uy1XR1dOanRRaDNvRHFuZks5QzZNQlpMVnFXMk02Yl9kTF9PQWJ3Nkw5bDI3V1hPS2ljWTc0ejM0TVdhdjdfYW1hcDc3UzMyZmNERWdvbDBucDI1YVVwTmZsb2NJTnlZOU5DY29vOThVcFM3cVhfOHo1bEZsYnl4cnR1NXAzRjV2VWFHRTFNdmNFM1FJQ3VJ0gHMAUFVX3lxTE1xWVROV2VPWWVyRmp2S1pXS3VzQXBDT2N2WC1ldVhybzE5c2l6TVdSTUhCU0RBRmt5THVQN0R4REZtcXdXQXEzMWlISzZld0ZiRHI2N3RaVUFpeklJUnE3NFBmVE15Rm1UTU9Jb1kwdHlTX0pPVjM0S2xlSEdhT1JfNlBrSGVPWFM1Z0oyTWZYZnJRLWJoZ3dqazZUSURhQk1vZWVwNk1ySWR6M2hSZEJKM19nOGtUQnJnekV5WmRTN0gtTldyTjFnMmVqcQ?oc=5",
+   "published": "2026-08-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "70-year-old dies in car crash in NW Delhi; cop’s ‘drunk’ son held | Latest News Delhi",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTXh2YnJYM2NIMW1ZSEgzRkx2ODBlZGEyclZ6WHUzWk9OOUFWNnBlbkZ4cXFSdDVuaEdRUkVoUUVCVklpNnZSX0JVMnAxXzEyeWNhbzRJTS1Qakg5R1lsYUEyTVpyQjlrZGZNZmJ4ZTNtMFU1RzRiZlJxZC1yQzZ0NGQ3dHJjU3g1V21ueUU2a0d0dnlSWE1QMTJoa29NcG84UVlHaDdycXo2dEd6Z3Jvd29MbjlwSFZ0UC00bjNhQ3lJRUplNlJpZXpn0gHPAUFVX3lxTE1QMVhXaXZCX211OUthSDNoLTRBazhsa0g4LXUxdmtsaW9jVlJYQUNYUlhjcVhVOUVZdV9LOTZzMWdFdzZFNmlZRmYxZ2RUUXhYM2xYTk1QdU5iN3FTQnA0Q1NuMjhUbkcxTk4xV0RYR1N6aG9OdngtWXhKaXAzWTBEZXFTSjIzcnd5YU1lcE90M0dPU0loX0hscGkxWlByazRrN3JvblZONElDdW9RT0ZJSWtYR0dFeU13LVlmMkd3RUZFNUFPbXJrODhhS3A4OA?oc=5",
+   "published": "2026-08-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260809-55b8": {
+   "title": "On-duty cop martyred, another injured in Lakki Marwat attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2021694",
+   "via_google": false,
+   "published": "2026-08-09T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Geo News": "icons/geo-news.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

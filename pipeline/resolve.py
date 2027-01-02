@@ -5,6 +5,7 @@ result does not depend on how often updates run, and a later day cannot rearrang
 import re
 from collections import Counter, defaultdict
 from datetime import date
+from difflib import SequenceMatcher
 from functools import lru_cache
 from itertools import groupby
 
@@ -82,6 +83,37 @@ def _same_dead(r, inc):
     if mine and theirs:
         return bool(mine & theirs)
     return bool(_names(_POST, [r]) & _names(_POST, inc.reports))
+
+
+_RANKS = re.compile(r"\b(constable|head constable|sepoy|asi|sho|dsp|inspector|sub-inspector|major|captain|naik|"
+                    r"havildar|subedar|lieutenant|colonel)\b", re.I)
+
+
+def _same_name(a, b):
+    a, b = (re.sub(r"^(?:muhammad|mohammad)", "", x.replace(" ", "")) or x for x in (a, b))
+    return a.startswith(b) or b.startswith(a) or SequenceMatcher(None, a, b).ratio() >= 0.7
+
+
+def _other_death(r, inc):
+    """Is a single death next to another single death a second person? "different" when both name victims and no
+    name agrees; "unsure" when rank, post or force differ, or the wording says another one; else None."""
+    mine, theirs = _names(_NAMED, [r]), _names(_NAMED, inc.reports)
+    if mine and theirs:
+        return None if any(_same_name(a, b) for a in mine for b in theirs) else "different"
+    posts, other_posts = _names(_POST, [r]), _names(_POST, inc.reports)
+    if posts and other_posts and not any(_same_name(a, b) for a in posts for b in other_posts):
+        return "unsure"
+    ranks = {x.lower() for x in _RANKS.findall(r["title"])}
+    held = {x.lower() for i in inc.reports for x in _RANKS.findall(i["title"])}
+    if ranks and held and not ranks & held:
+        return "unsure"
+    # police and Frontier Corps or Constabulary are often confused; a soldier and a policeman much less so
+    if {r.get("branch"), inc.branch} == {"police", "military"}:
+        return "unsure"
+    if re.search(r"(?i)\b(?:another|second) (?:police(?:man)? )?(?:cop|policeman|constable|soldier|official|ASI)\b",
+                 r["title"]) and r["date"] > inc.date:
+        return "unsure"
+    return None
 
 
 def _latest_per_publisher(reports):
@@ -298,9 +330,21 @@ def match(r, incidents):
                 continue
             if r["date_basis"] == i.date_basis == "stated" and gap >= 2 and toll not in i.figures:
                 continue
+            # "11 soldiers killed" a day after "SHO martyred" in the district is a new attack, not a rising toll
+            if gap and n > i.last and toll >= 5 and toll >= 4 * i.top and i.top and not _RISE.search(_wording(r)):
+                continue
             same.append(i)
         if not same and toll == 1:
             same = [i for i in here if i.top == 1 and 0 < n - i.first <= 7 and _same_dead(r, i)]
+        if toll == 1 and same and all(i.top == 1 for i in same):
+            # two single deaths in one district are easily two people
+            verdicts = {i.id: _other_death(r, i) for i in same}
+            fits = [i for i in same if not verdicts[i.id]]
+            if not fits:
+                if all(v == "different" for v in verdicts.values()):
+                    return ("new", None)
+                return ("review", "another single death in this district; possibly a different person")
+            same = fits
         if same:
             best = _closest(r, same)
             return (_attach(r, best, "district") if best
@@ -364,6 +408,31 @@ def _absorb_totals(incidents):
                 for r in total.reports:
                     part.add({**r, "kind": "rollup"}, "combined_total")
             del incidents[total.id]
+
+
+def _absorb_vague(incidents):
+    """One large event is often reported with the district by some outlets and with the province only by others,
+    with figures that differ a little; the two must not both be counted. An incident without a district joins the
+    one it evidently repeats: same province and force, dates a day apart (two for an equal figure when one side
+    states none), and a figure within a third. Only tolls of five or more, as small ones are common."""
+    def twin(v, i):
+        gap = max(i.first - v.last, v.first - i.last, 0)
+        days = 2 if i.toll == v.toll and "published" in (i.date_basis, v.date_basis) else 1
+        return (i.id != v.id and i.province == v.province and not i.closed and not v.closed and gap <= days
+                and abs(i.toll - v.toll) <= max(1, round(max(i.toll, v.toll) / 3))
+                and (i.district or i.toll > v.toll or (i.toll == v.toll and i.id < v.id))
+                and ("unspecified" in (i.branch, v.branch) or (i.branch == "police") == (v.branch == "police"))
+                and (i.date_basis != "stated" or i.date <= v.published))
+
+    for v in sorted(incidents.values(), key=lambda i: i.id):
+        if v.district or not v.province or v.toll < 5:
+            continue
+        found = [i for i in incidents.values() if i.toll >= 5 and twin(v, i)]
+        if found:
+            best = min(found, key=lambda i: (abs(i.toll - v.toll), abs(i.first - v.first), i.id))
+            for r in v.reports:
+                best.add(r, r["rule"] if r["rule"] != "seed" else "province")
+            del incidents[v.id]
 
 
 def _hold_duplicates(result):
@@ -435,15 +504,26 @@ def resolve(reports, entries=()):
             return False
         return True
 
+    # figures that an article gives as the total of several days ("42 killed in Balochistan this week")
+    period_totals = [(r["date"], r["toll"], r.get("province")) for r in live
+                     if r["kind"] == "recap" and (r.get("toll") or 0) >= 10]
+
+    def a_period_total(r):
+        return not r.get("district") and any(
+            r["toll"] == toll and _days(r["date"], day) <= 2 and (not r.get("province") or r["province"] == province)
+            for day, toll, province in period_totals)
+
     # one publication day at a time, looking only at what had been published by then
     for _, batch in groupby(live, key=lambda r: pkt_date(r["published"])):
         batch = list(batch)
         located += [(r["date"], r["toll"]) for r in batch
                     if r.get("toll") and r["kind"] == "incident" and r.get("district")]
-        combined += [(r["date"], r["toll"]) for r in batch if r.get("toll") and r["kind"] == "rollup"]
+        combined += [(r["date"], r["toll"], r.get("province")) for r in batch
+                     if r.get("toll") and r["kind"] == "rollup"]
         # figures known to be totals of several events; the same figure without a district is that total again
-        totals = [(day, toll) for day, toll in combined
-                  if not any(toll == t and _days(day, d) <= 1 for d, t in located)]
+        # (one or two deaths are too common for a matching figure to show that it is the same total)
+        totals = [(day, toll, where) for day, toll, where in combined
+                  if toll >= 3 and not any(toll == t and _days(day, d) <= 1 for d, t in located)]
         for r in batch:
             if r["id"] in creates:
                 for o in creates[r["id"]]:
@@ -461,8 +541,13 @@ def resolve(reports, entries=()):
                     flag(r, "unmatched", "assigned by correction but it has no figure")
             elif r["kind"] in ("claim", "ambiguous"):
                 flag(r, r["kind"], r["why"])
+            elif r.get("date_doubt") and not r.get("corrected"):
+                flag(r, "ambiguous", r["date_doubt"])
+            elif r["kind"] == "incident" and a_period_total(r):
+                flag(r, "unmatched", "the same figure is reported elsewhere as a total of several days")
             elif r["kind"] == "rollup" or (r["kind"] == "incident" and not r.get("district") and any(
-                    r["toll"] == toll and _days(r["date"], day) <= 1 for day, toll in totals)):
+                    r["toll"] == toll and _days(r["date"], day) <= 1
+                    and (not r.get("province") or not where or r["province"] == where) for day, toll, where in totals)):
                 rollups.append(r)
             elif r["kind"] == "incident" and not place(r):
                 waiting.append(r)
@@ -504,6 +589,7 @@ def resolve(reports, entries=()):
         else:
             flag(r, "unmatched", "combined figure that does not add up to the listed incidents")
     _absorb_totals(incidents)
+    _absorb_vague(incidents)
 
     def find(o, ident="id", members="reports"):
         return corrections.find(o[ident], o.get(members), incidents, merged)

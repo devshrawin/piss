@@ -1,0 +1,40 @@
+{
+ "date": "2026-05-15",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20260515-b4de"
+ ],
+ "articles": [
+  {
+   "id": "r-7e31e163e9",
+   "title": "9 security personnel killed, 21 injured in suicide attack in northwest Pakistan",
+   "publisher": "سانا",
+   "url": "https://sana.sy/en/international/2316866/",
+   "via_google": false,
+   "published": "2026-05-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 9,
+   "why": "Not yet counted: it belongs to the incident on 15 May 2026 in Khyber Pakhtunkhwa, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260515-b4de",
+     "date": "2026-05-15"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [],
+ "leads": {
+  "inc-20260515-b4de": {
+   "title": "9 security personnel killed, 21 injured in suicide attack in northwest Pakistan",
+   "publisher": "سانا",
+   "url": "https://sana.sy/en/international/2316866/",
+   "via_google": false,
+   "published": "2026-05-15T07:00:00Z"
+  }
+ },
+ "publishers": {}
+}

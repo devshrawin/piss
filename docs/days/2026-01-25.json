@@ -1,0 +1,35 @@
+{
+ "date": "2026-01-25",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Security forces kill 3 terrorists in Balochistan’s Panjgur during intelligence-based operation: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBJc0hMMjZNMmNSNHU2UTk1YlBOWjlfenNrRmlfY0FMWHlyVlRzUnlIN2ZiWmFsSjE3dXhlbkRGLTlIZ0pKeUpLVw?oc=5",
+   "published": "2026-01-25T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "The Bunker Kill That Shook Pakistan’s Military Doctrine",
+   "publisher": "TICE News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3M2b0xlT1l1Tm9jSFZkMjZTOFFLWnB5VkI1LXprS0JfNHhQTzRWVlRDTjlnWktSVmo0NEdPMURsUmVvMDBvcDdTWlIwRHRvSFdOMmpoZ2FqOGpLa1ByTllicVFNSVBya25RbVVFSE5MeG0wUkFZdk9DR2NQV0w4QWZmY09GbFlrTzVMVtIBjAFBVV95cUxOR3M2b0xlT1l1Tm9jSFZkMjZTOFFLWnB5VkI1LXprS0JfNHhQTzRWVlRDTjlnWktSVmo0NEdPMURsUmVvMDBvcDdTWlIwRHRvSFdOMmpoZ2FqOGpLa1ByTllicVFNSVBya25RbVVFSE5MeG0wUkFZdk9DR2NQV0w4QWZmY09GbFlrTzVMVg?oc=5",
+   "published": "2026-01-25T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Punjab Head constable killed by unidentified assailants in Patiala",
+   "publisher": "The Week",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUVPMERvbE5ZZVR5Rlliamp0aTJ3LXZ1MG4xbFNjUW44OUxScms4cjhXYUNwcDJ3ZVZfYk95eXhiRTNGVjZmS3ByODR5RFJNbl9EQzVvZE5kVS1DbDZFMVo4U3pkQURIQkJaME43dzZqSkJZV0hfN1lOb3NnZl92cEpWYV9ERDYtSWJ2M3pTRVBtUDhRMFdVbmpmX3hUTUtxNHQ5Z0l1UGVrYnBQWEFwV1dxMHpFRWZrY2lVbGNReDJxNlE2Z2fSAcsBQVVfeXFMTW50dk1WVmVERHo0d3BPTjRNQ1g5RWhnNVBmVUpoSEdKOVJpaHlWSENqOFBKNnJfdWpfeXk0QnlrbUc0NFhQRmoyTms1Z3ctVWRIOUtFa2UwZFFjdlNEZW9EbmxOcnRjTF9EbEhhdWg0REI5SGppbW5fdmx0WEl6T1dFLUlBemhpRDVuVGUzVG5ZMEdvWFVJY1JwLTRwRnJueFJwaHRaQUNJeXJnSjNVNW9FTzBUd3J3aEZEWW1TOVYtS3lrV3NUbkhWN2c?oc=5",
+   "published": "2026-01-25T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "The Week": "icons/the-week.png"
+ }
+}

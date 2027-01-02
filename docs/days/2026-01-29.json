@@ -1,0 +1,108 @@
+{
+ "date": "2026-01-29",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260129-baa0"
+ ],
+ "articles": [
+  {
+   "id": "r-5c3004ed14",
+   "title": "Lt Col Imran Diyal martyred in DI Khan ambush",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1442980/lt-col-imran-diyal-martyred-in-di-khan-ambush/",
+   "via_google": false,
+   "published": "2026-01-29T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 29 Jan 2026 in Dera Ismail Khan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260129-baa0",
+     "date": "2026-01-29"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-e875b6971b",
+   "title": "Army lieutenant colonel martyred in Dera Ismail Khan shooting",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2589558/army-lieutenant-colonel-martyred-in-dera-ismail-khan-shooting",
+   "via_google": false,
+   "published": "2026-01-29T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 29 Jan 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260129-baa0",
+     "date": "2026-01-29"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Delhi Police SWAT commando dies after husband hits her with dumbbell",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUnVSYVJqeDcwWkFSZmc2aC0yMHhvcE5kd2NyaVJMZjBwdGdxejY1OVA2SDBQZWN6TTNlbExPZllyRUR1MGJVejlpamg2TENQRkJMb3dyRmVTXzFxNkVkUFZiMUZId2JoSm9oa0pPTHBad2lSM2hQaGh5NVNORndmRGRUVFc1UURHMHVfbUtIaEdnaGRVdlQxNWVjMWcxNU02YktjQmtLS3l6ODVLUVl5WWtDbUtyalJESm1rUXJyNTRqQkdDRGFFSjdoUEJZMHJiV2kw0gHYAUFVX3lxTE5SWHpqaHpvRG9kQ0hGSDNGNS1SV2hjd1NiczFCdlptLXRROExzWm5sR3V1bWs1UUpUTkpMMHFRSmNmajdzR0dseUZNUjJIN3ZDMDd0RWtOVHhkWXBRaXJRbFc1dnlQb3p2SC1BSnJDVzJpeTZyV3VYWExWZ0djWngwVm9WanFKNWVQSnZvOGFGR2QzbnhKOXVBdkdDOW10ZFRhUVF1ckw2THk1cG9Fc2dqSDhqRGRWN2VKT3JZbl9GeE9FRnB5UUVDc3JrMl92ZHE2Wmwxa0xVOQ?oc=5",
+   "published": "2026-01-29T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Phoenix cop shot and killed wrong man Monday, family member says",
+   "publisher": "Phoenix New Times",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDZwdGxWaTJ2ZG1ESEJYZXNvZWF1aTFYbWpQa3BHb1AtdUhRVGRsY0VYbnk3b2UxU0JTemJkcFZGb2JuNVdIUUNsTHF1WENWWm1Rbi1aMncyYTBveUhWNXJGQmJ4YnJVU2ctMkZEbS0xUlBLY04tVm9DMUROVk9KeG1HQnU0ZVljeUxpTXUtYzY1eEdsSFhWZ2xhNFlXZ0dlZnNj?oc=5",
+   "published": "2026-01-29T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Independent autopsy finds Brentwood police killed 72-year-old woman",
+   "publisher": "ABC7 Bay Area",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlJIR0xubWNaZm1LZlRQZ3VsbTlzVDdCdkdiM1VLdk82c0ppdkQybzRSQVFhX0N2ZmN4RXBXR0hzUVYtUS05QTJmYWVscm1lMGNKeXJpYUs4WnFTWldYTG1BblNUY2ZXemIxX250cVNtMm1PUGNqZXZ6elY0aklfcE9LYjB5UFdMY05MaVRFNjdqNjQySklnckJud0dNVV8xOFpXSmNn0gGrAUFVX3lxTFBSUndDem5OcUd3VUdvSlRlb0VZdGVQMG9WN0l3M3NCa0tZWEFyNWxXSy1fSUo3c3BQUDdhQnhUVkt6RmJxTWJlbHJlRGVPbEZTMllZQ0JMSUVNc05tdzhJZ1Jxd2l0cGxxdVhRVk5sSkh0dUJrNWZCQ3RFS2xaMkZXOW9tMUlKV1BPNnZFdkVYSzBNVldxXzY3dlV4c1c2aFlIOWpaWmx1c3h6WQ?oc=5",
+   "published": "2026-01-29T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Days after he was shot by police, the family of a Phoenix man waits for answers about why he was killed",
+   "publisher": "12News",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQWDBsV0Rvanowd1RwbE1pUjJZRUN2aU50TGZRTlV3cG5KOENsYkRiOUMzSG9lMDhOZHljQnhpM3Q3dlFyWHktdlkzRC13RzB0VzVuV0lzeHVHRUdnX1hrRXJwRTVpZVZOamI2VEZXbU41RzRJcjFlWGxpZm5kaVd0dGtZU0xydTJHRi1SOTNOajhJQThKSk5HTnFYemRLeF8yS0RTd2Q3T0VDTk1zVWRnd0g1RWxVYW1yd3BqRTdreTNwQktsU3AwZlFJaWxDN2dTZ2V4Z09tRFVxWkpJZkhUbXZ3N2pKNkJxbTAyNWRZT05pQkt1UmM1RGhKQnlVamgwdWFJS0dTQWRhZDBhUFVmUjBfLTM2QXZnUlJVTmVXaUczRFFQTzVKNDVKOEdtWVZy?oc=5",
+   "published": "2026-01-29T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan police say 3 ‘terrorists’ killed during security operation in northwest",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZXI3aTNxT1VZU1VacU1hRy0zSzZWeldQdDVGMjVHZHRHVFZnejllTFNrYnlXVG5nblFFU1dwSkI0dWNpd2ZSX1JoaTV0bUFJZnZWZ3VSb1dZdEVPR3o2dkRpd0dnMVRmWlE4d19zTGtFTE9BZk5RVnRHTEsyQmlKRnNWendzNkNWZ1plQUUxMFU5VS1xTElmd0tibDFFa2J3UEJWdFZnWDJpMmxnc0JoREdnT3BhS3A2QWln?oc=5",
+   "published": "2026-01-29T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bludgeoned by dumbbell: Delhi Police commando killed by husband over money",
+   "publisher": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFdTMVluSzdzbTk3N25laEdOaVdOa28wVXZpbkRRMVlaQzhNWmZVRkhFX3RQX1hBZkxZN3hoZ1BCQlN0d2hWdGE1ZmRvYTlKTm1yZ1ZaU3VKWDA1ZXNGaUxQNGJpM0h6V0JUR1p3UXROOXlkVy1JcFVvMU1NdnBzSDdnY2pXZnZudXhoNTVNS0pSV3Voemw5YUxXTHluVTB6OE1yOGxfNXNOUENwVXdQRzItdFNqakNWc3FEM3FZd0rSAdYBQVVfeXFMTWh6OW02S0JhUlZIbko5Q1FjbEQyRkszSHhjaV93TE5rRVhQZmt5dG5jLVBrd0pGQ2ozc081N0lrTmh1QjRBTGxaUjJfbTd1YkdmQmFFNzN1dlRpWnQ3ZnY5R2doWnFTVkd3VWFDdWJTWlljamNzcTI3STZzd2Y1dWpneXpvN09GSlFYOXhNOTdkd1lacTJQVkU1c054SVRhN19xNmloSTBqdDhTRzJLM2loVEdSS0pBdUFEczNXTnlCOER4djNyWEYta3RoTEtWdjd4MmM0QQ?oc=5",
+   "published": "2026-01-29T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260129-baa0": {
+   "title": "Army lieutenant colonel martyred in Dera Ismail Khan shooting",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2589558/army-lieutenant-colonel-martyred-in-dera-ismail-khan-shooting",
+   "via_google": false,
+   "published": "2026-01-29T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Daily Times": "icons/daily-times.png",
+  "Gulf News": "icons/gulf-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

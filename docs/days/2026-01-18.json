@@ -1,0 +1,27 @@
+{
+ "date": "2026-01-18",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Off-duty police officer dies in ‘security incident’ at Marine base, NC cops say",
+   "publisher": "Charlotte Observer",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVpxQm52VXlMSkNYTHlKQVllM3haUHZKem5DOVczaTBCYnc0SHZOazFMMDg4YjVLb2doM0JTdU0xR2Y2d21ERnJMbC1QUFRoXzRocVhlQk51RkI2cnpQcEpOZFd0Tk5PdWtldGwwS2FzY0hMbm5nRHROWUFDaEZBMndqeHRzeTc50gGIAUFVX3lxTE5aYzF4X0VGajJ2cTFrVU40OUcwblV1Mi1DcEN4czVoM3F2NDIwR25NTm9FVmE2QXN0ZWxwUGtIcl9QaUttSkxzNEJYb3FOUWhoLXZlUXJJSlk4VEJGTDV4a3duVDVGaldqMGF5Y0c1M05CV0lOUTUwNUtua0NXOWlWa0VxZWR3cWg?oc=5",
+   "published": "2026-01-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Security Forces Kill 12 Militants, Thwarting Attempted Hostage-taking in Southwest",
+   "publisher": "ASHARQ AL-AWSAT English",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmd1S3V4VmEtYjFVcTV3eFd4bXBXVUNZNG1JMUtzV0Q3dkxkWTZISEhQdGN4QWFUYVczX1NUV2ljOVBjRGQwUGljOWZKYWdaRDk0LUNURmZqRHVacVd0ZGNPZkI0UE5iLUdpSGlRbGJBdElkRzhvckluTld4UnRpeGVyOGtqRVh3aDZGRWNmWExvaEVSaExoY29uWFBpTDlMWHh5MkRvb2xYRC1FYWc3cmpLTkwtR2xyMWc?oc=5",
+   "published": "2026-01-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ASHARQ AL-AWSAT English": "icons/asharq-al-awsat-english.png"
+ }
+}

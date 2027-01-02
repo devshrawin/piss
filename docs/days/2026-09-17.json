@@ -1,0 +1,178 @@
+{
+ "date": "2026-09-17",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260917-35f5"
+ ],
+ "articles": [
+  {
+   "id": "r-0d05fb8593",
+   "title": "Cop martyred, another wounded in attack on Karachi's Sharea Faisal",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2030462",
+   "via_google": false,
+   "published": "2026-09-17T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 16 Sep 2026 in Karachi; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260916-b63b",
+     "date": "2026-09-16"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-4b35515696",
+   "title": "Police officer martyred in Swabi attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2030447",
+   "via_google": false,
+   "published": "2026-09-17T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 17 Sep 2026 in Swabi; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260917-35f5",
+     "date": "2026-09-17"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-bd4b58a6bf",
+   "title": "Cop among five killed in Khuzdar firing",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2629761/cop-among-five-killed-in-khuzdar-firing",
+   "via_google": false,
+   "published": "2026-09-17T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 16 Sep 2026 in Khuzdar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260916-a0cf",
+     "date": "2026-09-16"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-daf98b506b",
+   "title": "BLA claims killing 43 Pakistan military personnel past week",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/bla-claims-killing-43-pakistan-military-personnel-past-week/articleshow/134299542.cms",
+   "via_google": false,
+   "published": "2026-09-17T07:00:00Z",
+   "kind": "claim",
+   "toll": 43,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-e33b15f60a",
+   "title": "Roadside bomb kills 6 soldiers in Pakistan as troops kill 10 militants in multiple raids",
+   "publisher": "The Seattle Times",
+   "url": "https://www.seattletimes.com/nation-world/roadside-bomb-kills-6-soldiers-in-pakistan-as-troops-kill-10-militants-in-multiple-raids/",
+   "via_google": false,
+   "published": "2026-09-17T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "At least 23 government soldiers have been killed over the past 24 hours in missile and drone attacks by the Iran-backed Houthis, as hostilities between the groups and Saudi Arabia continue to escalate. | via ANC 24/7 Link to the full story in the comment section.",
+   "publisher": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVG52UmdZRmVCUmdLR19SMXY2NV9jSjl6YjZWdDNkZ242NGxXcTByVF85SlZSUlFQbFJxXy1YYkFIalhUS3Z4OUh4QlFoMl93QXZkRkNWNWNTMnFHZmtyU2FyZjJONUpUd1VrY1V3U1NKYW1ZVTR3amUyNGVSRS1RQzg0VHdkeEtpTUtUNzVEalpQYmx0Y1JQYXloTGlobThwMUhTMXgwWWY4VFN2YW1qbXh6X3RyLWJ5OFFYWnBMS1AyYlZ2N0Ftb0Q0TnlfbWdscU9kNG9PRQ?oc=5",
+   "published": "2026-09-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "8 years after Apple manager shot dead, UP cop convicted of culpable homicide",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRXBfZUxuTm5kOGdzOE9jbi1FbVFCZUJVaVlwcUN1OFF4Yk93REp2Zld6S3V0TnJ5VjdsamV2Z1pqcGVDWEw1djJjR1k4aWxzNEUxZC0tX2RNZmRYODZEczNqVUI4UXU4bFM3LXhGNF9lMUQ3UUVqdnEtVW5kOU5FeUFHZUFSeDhwNHo4NEc3ejRoUWZqY1ZCVENmOVNTXzZWVnJtWEphRUpLQzd0V3B0MHlYWTBjcUh6czN3TDg4ZXV6Nzdzb3Rhb1RCNXp3bUgtcjFqMG8wSFpYMUZJMGhfdkpJenDSAeoBQVVfeXFMTk8yTTZIZjlZOWw5ZzBOWkJkZnUxcnJERnNkWHpnUXNodUdUbGZYV3FVcXNQU3Rsc0RKMnR4cmg1ZWlQc2YzcW83aTFXbjVteWN2VWExbGFxRnZWSm9objRFeDFYYkx1Y1V4VXpVSVlxbHFNeURxMkhrNTZxX042WjJiODM5cm4yajJ2SkJROC1iUnhKV29SajVNSm5hUzRxUVRoZmtGVGx3SjhEa0hjZU1aM2J5aHQwSTlfUEtFeUZtV2hyYnRvME1tcVF2T3RxS09kYnczb051RzJCVjVhN2p6aXlwSmNrU2VB?oc=5",
+   "published": "2026-09-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 3 terrorists in Balochistan's Awaran district: state media",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE13cXdBOGxsX1BJR1BKLUJ0aFU4UmRWUUxNUHBCazBzekpzUExmMDUtLUt1OFo3Vk5ZOHE1cW1SZTBqeVJLWTc0ZQ?oc=5",
+   "published": "2026-09-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Security Forces Say Three Militants Killed in Balochistan Operation",
+   "publisher": "thekabultribune.com",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44VzdJTTZ1WWtfaC1Ia3h2eU5JSXpyT0c4U3BqZzRISmw3Y1c3MDA1bjZrMW5HM0RkNU9VRV9TTldwTnV1ZEpkWXhmQjNSa3c?oc=5",
+   "published": "2026-09-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill three terrorists in Balochistan IBO: sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0xNMmgzeGZiVHlDeU9oUGpsX1kyTlkweEl3SG5CX0dRZ08wMmVzS2kwSXpQWFJiM0xtejZFbE43TW5aNmRHN3lzS0lLYU1tdnJfZDdmQzQ5ZzdZSHBOY1VfbFV0ZVlLeEN3Zm83UEhIbmxBbDFacjRRckN6bkZDNGs5b0poMUItOG5qaUVoZWNhZFdVZnJPUXU1VXRYQQ?oc=5",
+   "published": "2026-09-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "St. Louis County police officer killed gunman in Oakville standoff",
+   "publisher": "STLtoday.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOakZkaEhsRVMyYXVhX1RKWC1ySzc2THIwQTF0T3JNbUFyZWZWVkVzcWVuOWpQYi13WkZHRHh1WjlkUFk1M0h1eUFheXZaTUhJWVNkWXVYSE9qazVHWGV4LW8zT1R4bGdKaW45NzJxQkxKQUcxOFlqeXlXeWZhdVBNU2dWdWlDWGJ2VVdGSmlZVjdVT3ViMkgxSThKcHp0WFk?oc=5",
+   "published": "2026-09-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Afghanistan Freedom Front claims two Taliban soldiers killed in Kabul attack",
+   "publisher": "Free Press Kashmir",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT2pzWFhHNzBpX2Fyc25mN1FBWlhTUERqeHN1UGVmQVZDR3c5SW50dHp5Z2JiMVhvLXlIc0ZVa3k3ekpwVnhyQmRJYTZ4WWloVTd0Z2FZakVYc2dDdUlsRmVjT3FBYXNEX1hyYW1wNlhqOXFNQXhEVHExTmFsRW5tLU9BNjd6ZW5MaU80eWhFR0NXaFNCM0gtVjJLOHZvN1E1Y09pSHBrSk9ZUkNveHIxSTgxNGY5UFltaUHSAb8BQVVfeXFMUGFUT1NkZGpwSGlaYzVOOEJnUjBwX2l4WkYyTExyaTh1eDZjY1ZNYms0akZiVk5YVUV4Q2ZQVW9MTWZrWUlEd0F4bUw1UjFZLVlqYW52R1l3OFBCOEN2NTkyVHVrVWI0Y1JzQ09xZHc1bUQwUnRTUTIyREtacjZjZXN6ZEhINk1TNTRIQWtkZi1lV3NoYl9vcG5CRXl2MUJVS3JET1A1WVhkTklLTWtlcWYxeEVGbkRrRWtOaFlFRkE?oc=5",
+   "published": "2026-09-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani security forces kill three militants in restive Balochistan province",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2NIWG5KZll1NnFmN3lsbGE5UnhNMWp3WFQyUUNpT2JsSHRSUHdWaklMVG5fMmtKUU1JVjlOdmdKODBZR1NvVFlkeWFsMFI5UkU0QngxbWVtNHhFNHpYczRaMVo1b1hYQ3VsczI1cDhkWUp2bjFPVnptTE8tZC1JbE9QT2lFamJhX2J4OXVSN0duTVFpU0ZZa1NEZEZXX3RwbEkwLXVvY0NnUjhhbXhRcnBLTXVvdEM1MU9z?oc=5",
+   "published": "2026-09-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill three terrorists during IBO in Balochistan's Awaran: state media",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSUVwdS1teVl4Ql96NlRkNm53Sm9yQlFMM3FrSlBtbkZFbVFybUhXM3hPZHZ2VFhqX3d0S1E1OFNOYy14RmJubm5LU2hOQlZTMkE0YnZtWnlRVVM0Z1otNmNneVZtRlk3Qi1HQV9Ra2RyNjltUFQxNEthbVF6dkRDYVRpRDFLSUdnVnZ1X2ZQTkJINzdTNDJpYUp1anN0VmhJVUh2ZU9DUG5yMUJoMUI1N0RuZG9FZEp5X29jYg?oc=5",
+   "published": "2026-09-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260917-35f5": {
+   "title": "Police officer martyred in Swabi attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2030447",
+   "via_google": false,
+   "published": "2026-09-17T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Free Press Kashmir": "icons/free-press-kashmir.png",
+  "Geo News": "icons/geo-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png"
+ }
+}

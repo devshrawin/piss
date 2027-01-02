@@ -1,0 +1,141 @@
+{
+ "date": "2026-08-12",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-8b61ce2619",
+   "title": "BLA claims 38 operations across Balochistan, says over 32 Pakistani military personnel killed",
+   "publisher": "ANI News",
+   "url": "https://www.aninews.in/news/world/asia/bla-claims-38-operations-across-balochistan-says-over-32-pakistani-military-personnel-killed20260812115528/",
+   "via_google": false,
+   "published": "2026-08-12T07:00:00Z",
+   "kind": "claim",
+   "toll": 32,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ab2d010021",
+   "title": "BLA claims 32 Pak soldiers killed in 38 Balochistan attacks in 8 days",
+   "publisher": "Rediff.com",
+   "url": "https://www.rediff.com/news/report/bla-claims-32-pak-soldiers-killed-in-38-balochistan-attacks-in-8-days/20260812.htm",
+   "via_google": false,
+   "published": "2026-08-12T07:00:00Z",
+   "kind": "claim",
+   "toll": 32,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan says troops killed 10 militants and a car bomb killed 3 civilians in southwest province",
+   "publisher": "PIX11",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObkJNVlNvTzctMjhVQTZZOHRYd0FDMDRGdGViSDhfbWFrMk81TmtVODJPSlpOVy1WUm1UbklYT3ZBeDJyQmpxNXg1d290ZVo4Y2hYeEhabkdvcE9pM3FNZXg2TFZobFk2Z0dyX0NUZWg5eDBRX2lOSmJBNzVtQURvOV96U1FHZEc1dVlnbFdzcm1EQmtlblhKRXdUSmtFVlBpNkk2LXVCN19sRmNRNEM4TlN2d25XWHNsYjNqNnQ4NFBFZElwSm1GR0JHTzUzOGh00gHWAUFVX3lxTFAza29oUHdZRm96RU03Yi14WnFQVFRLOHQtVmV0dXdfd3lKUjU3UTRfOVhkXzgyaFN1bG1OX2ZRNlZHSnJQUHc3alVTRFhtOTViWXQ2N3BWblMzSk5kNmY0SDdiQlBGeXRRZy16eENFWm4yZE14anZrY0t4Z2pad3JfTGpmdURnODYxSTFBVUswQkh0dWt5VlZWbUpOcGFORmphS2syUFBsMU1pcDFrZldFZjZQbW1vcWVBQVpfRjE2RzlxYmxVdTV0OUpBVHZ3cW5VenVsN0E?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Army says 18 militants, 3 civilians killed in blast, counterterror operation in southwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVmdnYzlEWG8xMTlHTW9mLUpIUDlrQ2JRclUwSkhNZ0NnOEVBbEY2YkNkeFIzVERoZ0pkZ1NMcm9BTF9ORE5LQjMtY0NDTTR3Y3NaSlgycGZqd2F6UGtyQ2ZKWHFTRkVlSi1meUlUeDF6LTkwblAzVWZhSl9xRlR1OU5EOEd5WFBQVm12cjQ1aTlKTkxaREhIVHRqNHFELWRWclVjOTAxVnNPOXp4ZWxua08xd0ZZVG5laXREWGQtRlM4TW5xc1M5bGt4bVUxQ05laGVB?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Drunk driver who plowed into Long Island nail salon killing off-duty NYPD cop and 3 others learns fate",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWGRHdy1seklnZXlPMEs1ZGJ6MnJqcTBuZUtoeWZrSWJpRHpEUENuMmN3VjZCUV9wbGxZXzlIOXMwa3d4aXFyeUFmd05Oc1Y5WWdGS1ROeXpJb2dPR09raEJsc1lSbkdqbFdZbUNBSTNEcUlPczRZdk1LNEtNaDlaMjlmMGV5RWE4Q0ZmLTdpUHVEN1BDNzJUS0l1UVRoVmhES0xIZjNGNVlPZF9tU21YVFFrSW9GU2Y3Q3hhMk1nU0xMbFF5aVZBTUk1bmVTQklzVmx0YV92UHQ?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani Military’s Balochistan Massacre: 28 Civilians, Including 9 Children, Killed In Midnight Airstrike",
+   "publisher": "ABP Live English",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTUtZVDh5aUZkWXdiZ0gwd1VORFpfNXZyaE1DazIwVU9zRjhrcFlISEo2a3QwTWJHUkVfZks0dnVfc3l6RDZ6OE5HYWlSMERyYlJac0NtbGJDQkxkUmNBTDNIWmJ5cnFpdG9UaTBWNVQxYXh0TlcwMENsbkNSVGR1UFVJMk5nR09XSktvUl9nNnhxejJlTjE1bEVfU3ljdWpWV2d4TmdWVl9PN2RBeDdTYXV6bWVoUG9jUDFCSzIybTBOWlpRNEpIVHBnMGFMRC1TWDRBY21teUVtcElvWGfSAeMBQVVfeXFMTmRzOGx2VGpqTExJYlVWN1I1V1RqUUpTNDdubUlmbGljRVFkY0IwUWZqME1aU3hwVUFlRGcwSkpiVEZmYzZQek5QNXotRkltNUticGNJR3FkeEVncWI5TmJ3VUFKNUpoUTlDeTBKY1RvcGdObTF2ZjlMQW9OcEh1ZVppWU5YWTFmUktlSXZuN3FjMDYzb2lDcUVDR3A2empzbHBaa185SzBSM3hwTkx0RjFmSXQ2R3JncWlVb0p6Zm41a2hEMVlLdHlEZ0trMnVWWUZKblU1d1hBaUdSaEc5V3ZUYWM?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan says troops killed 10 militants and a car bomb killed 3 civilians in southwest province",
+   "publisher": "Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcDUxYk10RExpcEZXMDNBZl9XN2ljaUphMzNSYll5ZVh4dU1yZXBlVHRMaXB3S0pzSUVVbXl6aGl6eUtvcmFMVnNDUmZFQXVFdThqOHRmZmdYczhjR2VNZjZuN0RxQXpTUDI2WTRKNDJESDJCTEUwNnJHUUFmMF9LazI2VEU3aXJjUk14YmNETkcwY0pNQjNTUFYtREExOEdYYmlyV2ZhMVZ3SndOTEZXLURELXl2SFlmQU04ZEd2MWRVdHZwNWVJMlYwQ3BGTFF3cUdSZFcycVZUb2FmN0tGOA?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan says troops killed 10 militants and a car bomb killed 3 civilians in southwest province",
+   "publisher": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS1NPeXZWM1I0RC1YbENKR2hDejJQblBBWkNuU0NMZ1JCcXVhSlA4eFJ5VnNtWW9rNzg3cnNETEZwcnV2VFpFanZrYlZtWHVvUTZtSE9yUzBUR0FMMmdBeFhOUTZ3c05COHRnNXc0dml3UUpvVWg3Slo3dnhPR1YxaE9zQ0VOb3ZuSXgxOWplak1yTTdjOHRPelFfSVFycnhrYlg4YUdtdXEtdENBeWppXzdZUmJib0NMVmxaYkVCU2JWaURoZlFYdmxxMEpsQzlYWk9IX3lXSmM0SmllVnNxeVhhNNIB6AFBVV95cUxQc2RHeHlVVlcxMVlBSy0zMnJHdk15Vzh4cFZ5YWpGZmtjRjBhRHVlaUNhQVBBVmVRMXpEQU4yd3ZxTFM5ZUo0ZnNVdHAyR3NqeXZ6ZGZUcHRMQ3V4X1JRRWpyTHZMWVd3cHBsYTRQSDY3M05TUHdDckFXd2RHUm5HR2F2ZDlxM2dGSF8zVmF0WmtuYndTelFnZ0tuRUlFSlE3TzdGMzFNdFpaVEh4NHZzS3ZYeHo3U1lUZFVRUl9LWjAyWU9EYTZsMGtDaWRNZjIwMFZBNHpPSDkxUFNRVlItZzFsTWdYMkFO?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "RM200,000-plus aid for family of cop killed in Sabah electric shock incident, says home minister",
+   "publisher": "Malay Mail",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNkJpNnJpdDdwZk9CRDZZNjk4NVF3LV9NbG9ZZFZGRFA0ZDZCUHFCOFpDd09PRlYyTmVRTWk3QzlqWEhhaS1RS3lxV3RVQmd0Ry1VcVJrS1FObkNyT0xweGZpQWpXZ3Z0MUJUWUpoMkE5cXpMbi1DS3NSZkl4a0pxODdVa01aNDk1c1VZcGdNdWh2eDlPU2RXU2VvcG9QWFE2YVlhWFNPQV9PUldwVXFPbG9va3pLVDJkbkw0QVVOM1VyY0RWYUtTa25JVWl6NG9pRWlScHVqSmtmYWpyVC1jNWZJcHBqYWvSAewBQVVfeXFMTkwyZ1FwMFJjQUJ4RmNiVW85MGlXMmtaQ3UyUHoxY08tVVpldFlEMUJUUHN3UVFzU0hvRnRTZFRPYzdPNVlOem0ta2JPTlVOakNNaExiVjFUSFpLZmE2X1BhNDh2Y2FpR0xFX0k1bEtTWmg2S3FSOEFLZ3hhWlBWQ0haRU9oVnlvTmJoVnJPUk9ubDRmNlFuSmE0MlpnUEVyRnFPQUp2VFp5UUJHSEg0RDBoQWFvT0U0Q1lpeF95ay1UNEV0alBtLWZ3OGJfWEhtTk92aS1NdkUxdndVNDlGNWJwUWo0WWdsd3pPa2E?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Airstrikes Hit Balochistan Again: 30 Civilians Reportedly Killed in Sorab Amid Brutal Military Crackdowns",
+   "publisher": "Organiser",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcllqWkVwOEx6dEQtRjN0dFdVSnZaZmxZX2QxWGxndXhXcEt4LVlWTnVMa0JRekdvenNlLVVSYTBDMW5vaTJRZmRBTl9sbk15elM4Q044VkgtQzFlaWJSUkw3R3NoUDFPV3JWakJUQjNkOFRNcThsSjZyNW1iR0tMallmaVhYM2ZzZzdOTHRKRGZWaFdNejlYUmFFZFV4OHZEU3dYNEs0U2w2Njlma1R1S3NERjdXdExKbkJMVlVUQURxZ0xNTE10allBVXg3WlMzUjFYZ180OWxnV1VMWHM5UkR5NW1PQ2pwbUx4SzkxVTRWQdIB9wFBVV95cUxNbUxVdHBjYmpGU0JMbXVFR2tlNm9UaEJZRUNhQkJBTi16V0thR3F4MVNYUGJwV3laQmphTkRuYWJ5WlhRTVZrYkZzUjdhX1Y4MFVYMEo1Q2VmTmlFTjBYbHBsejZibU1hNGNaay0yYWhTa0N5TUVoY1NHQnNwOTdrakd5T2JnM1VCZks2ZXE5WkJBQ2MwV1pVdVRVNTdXVmg0eF9fSTI0RVphM0FCejhZX1pySFYyOUo5Q2hzaXVualFxQW80QV9ueDZCMnFyY2RSRDVtSmg1bUZ6R0lTcUU0TlZ4XzVsb0dDWFlzMGJHZC12V0ZwejRR?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "The article is about attacks outside Pakistan."
+  },
+  {
+   "title": "Security Forces Kill 5 Terrorists In Intelligence-Led Operation in Panjgur, Balochistan, Weapons & IEDs Recovered",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRkFUWEVBRDZ6Rjl5SkFPWDR6ZEJGN21FbDRibk94MTA0MkpmX1o0S3RBQS12WXVJUmRsOXQ3SkNjTlI5d0Vkd3BlOHN5R3p1OGFCTnBWOVlvd0N5TVp1UG5nanZBXzVUTllqVGtqdWw2QWFRQWRKa2liYnZWdGN4MXg0WGVTbUQ5ZkhjUjVNMFZLV3UwYWI5cUxUdzE?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Army says 18 militants killed in southwest",
+   "publisher": "Anadolu",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdElpc2tBcW5tVm14cWhXQ2RfRnk2Z296Y1R3Tm1EeTBubzY0dlRsV0FzSVlJaTltNlBnMmsyNU9idmxOLXRTUU5wNy14b3VaV0E5QXhvMGMxV0NxV3JMM2NEaFBGcmJxQnV6NGYtalg4bS1keldHbVJhUmYwdERVQnhfMFI2YzNKVXJJTkYtNVhsUC1jLU9ENnN1MmtIUQ?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "18 terrorists killed in premature VBIED blast, security operation in Balochistan: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWEJ3bkFyTGw1Nks1RmsxMDg1MmtKTzdjMjVoc0VnQ2dDdW0wVkVQWVFsQnhzS2xJRnJDSFFPZG8zRG9DQmNtNGlJdnNiOGpvQnFOd2lzVGNqMy1tYm9MaWRweWQ2VHJoMmJIRTRJdThZSl9PTWdkanBPZnhmc01xT1ZRQ2FLSWljT1I1RTQtX0dTdnV4VXdUUHBjWF9zY0xGT3lDNEpYbWFFUlhGWlQyWg?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Las Vegas police identifies suspect in shooting that killed 2 people, injured an officer",
+   "publisher": "KSNV",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWkFVbjE5eUFWZDRxODE3ZDVHNkhWSk1RNm9uY1NHaURLRk5ja1FrRXNzUkpWR0ZaNTZLaDNycWJzSnV5VlVZZ1Vpa2dMNDZzaGk0anpVS1llOTNUWm9EazFDblhWem55N1FxaGVvMEZvcHV6VHpMQ0lydjNMTFRBQkh0eE9KY3FWSWg3LUQwd1pHRlUwMjFUVDRnTUlzRnFlSWNqZHlWb3MxVlY1WHA5R3h5YkJLU2Zi?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan says troops killed 10 militants and a car bomb killed 3 civilians in southwest province",
+   "publisher": "WTOP News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZzliUHE4Mm1UNE1qbERoNlI4NERHS08tR1lLcXI1SjVjVG9xQjBzdDU3VC1rc19IM3RuaV9SUGZTcmd6RTk2QnZkWVRfMVZfN3BBdlFDVlNMZVpGWWZ6a3QxYWRJYW1xeU5NVFdjVnZIR3FkcGpLLWU3WURBUXhWV2FvalgybWpRa25PNjZ0cHE4ZHdnUmVhQWdtTkhZMHVval9DSlBMak16X1ZqWE9ZeEd3ejlHRGdzbE1RUkUxWkJQQ1B3OW9r?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ABP Live English": "icons/abp-live-english.png",
+  "ANI News": "icons/ani-news.png",
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Organiser": "icons/organiser.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "Washington Post": "icons/washington-post.png"
+ }
+}

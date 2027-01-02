@@ -1,0 +1,29 @@
+{
+"id":"inc-20261012-3763",
+"date":"2026-10-12",
+"date_basis":"published",
+"district":"Quetta",
+"province":"Balochistan",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Arab News","https://quettavoice.com/"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-10-12T07:00:00Z","from":null,"to":1,"report_id":"r-8afdcb3eb5","why":"Arab News reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-f45342b6d6","title":"Quetta Police Checkpoint Attack One Constable Martyred, Four Injured on Joint Road","publisher":"https://quettavoice.com/","url":"https://quettavoice.com/2026/10/12/quetta-police-checkpoint-attack-one-constable-martyred-four-injured-on-joint-road/","via_google":false,"published":"2026-10-12T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"},
+{"id":"r-8afdcb3eb5","title":"Constable among two killed in militant attack on police in southwestern Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/constable-among-two-killed-in-militant-attack-on-police-in-southwestern-pakistan-3003943","via_google":false,"published":"2026-10-12T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png"
+}
+}

@@ -1,0 +1,30 @@
+{
+"id":"inc-20260703-bf89",
+"date":"2026-07-03",
+"date_basis":"published",
+"district":"Mohmand",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":2,
+"low":2,
+"high":2,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"2 deaths: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":2,"sources":2,"publishers":["Arab News","Dawn"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-07-03T07:00:00Z","from":null,"to":2,"report_id":"r-36957e16fa","why":"Dawn reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-7a04cee729","title":"Two policemen killed in gun attack in Pakistan’s northwest","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/two-policemen-killed-in-gun-attack-in-pakistans-northwest-2649519","via_google":false,"published":"2026-07-03T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-36957e16fa","title":"2 cops martyred as police patrol comes under attack in KP's Mohmand","publisher":"Dawn","url":"https://www.dawn.com/news/2012651","via_google":false,"published":"2026-07-03T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png"
+}
+}

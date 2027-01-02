@@ -1,0 +1,118 @@
+{
+ "date": "2026-02-05",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-8bf874fadc",
+   "title": "At least 216 terrorists, 36 civilians and 22 personnel killed in Balochistan: Pakistan Army",
+   "publisher": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/several-terrorists-civilians-personnel-killed-in-balochistan-updates/article70595424.ece",
+   "via_google": false,
+   "published": "2026-02-05T08:00:00Z",
+   "kind": "recap",
+   "toll": 22,
+   "why": "Not counted: a running total of a long operation or campaign, not one event.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Julian Salamat, the gunman in the killing of Central Luzon police officer S/Sgt. Renato Casauay Jr. has surrendered to authorities. A police report on Friday (Feb. 6, 2026) Salamat surrendered to the personnel of Digos City Police Station around 8:44 a.m. on Feb. 4. in Tagum City, Davao del Norte Casauay's body was found with three gunshot wounds inside a septic tank in Malolos City, Bulacan on Jan. 30. CCTV footage showed he was last seen alive with Salamat. He had three gunshot wounds — one to the head and two to the arms. Police have arrested four suspects, including Cpl. Vivencio Abalos, while four others remain at large. | Lloyd Caliwan",
+   "publisher": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc2NSZ0ZYNUxPeDRoUlBCOVZJRG56VDNvV1Y1dVctdGgyd2Nwbmg0NFVuWl9iMFNVOWF1Tm1YcHVYT004OWhlZUFIb19GbkxNRkxoSnc0cThvS0wxUDViRUZqR1d0bTlWMVU3NmpwWDNGaTd6MUYyUnpHb3lwRkEzcTl4dXVRX1UzMnBkZHBxTXpnTkptbVdwSzFtU2J4el9RTVE5SHZjN0NDX1FXZ2dqYjIzTGRRdTdBQkhHamZBc1hhSmRwVUNSbzAwZ0Q4THQ2Y0JUTQ?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Funeral held today for Nassau County police officer killed in DWI crash",
+   "publisher": "News12 | Long Island",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWUVKbmVzU21wZTdsME5sVHRZVnJIMmRDdTFpeWlTY3N6dUMzLTllN0g0VXN2ZDdac0ZnVzgzel8zMlJYT1VDWFZ4Nk9hU0F1aVlDOUtmWXA3UUVtVVp5a0kwRDU0VTNEdkhFa29walJaTTdIR1VKRXpjd3d6WjIydVZJdTVTM0xfMVVNdF9vblNwTFRyZ2paTDVuMWhJOGhpVjlhQmJTZ2N2TWd3MXp0UFFJdTJrUDBfelNuYVBlcFd4Mm1CZ0JrMm81Qmx0bE5pRk5YcQ?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Army ‘successfully’ completes first phase of operation in southwestern Pakistan, kills 216 militants",
+   "publisher": "Anadolu",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR0FqUnozOVRiY1NhVmdpRVlfN2JJcWV0WkFkay1nemVxN25SM0x3VlVVdC1JMUZVNVByZFpiSnZzUWd3RkRHRjA3N2VOR1pWWE94R0ZBYWltZFNvck96S0xFeDl3OUhOMy1vRGp5ZGlJV05WRFIzVmxVRVZDX3NDemZGU1NoOWN3QzNldEFaeHZ5b1d3dEp5TU1BQXkyeVlROFM5cnFhem02SE12bGhySFZIY1BTS2Y0RW16cDV0UjhaYWl2RXh4Vm9WUlVEaWd2eWhKR0Y3ME9LdUE?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani military concludes operation against separatists in Balochistan, 216 killed",
+   "publisher": "Free Malaysia Today",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUpSYWo1dVhVSHFtSXgxNXhLRVVjdnZtNnczSVc0dlBXQkxmZHhaMFJVYXJUWnRiVHpDdmttdUhxT0FldlBFalVUbU4wN19nOE5VNEtrcUVHWjc0NzIxT3gtelZfTWludURld2Q2aS1wR1pQLVVhZ1FTWUZwdHROT1c0bXhRZmtfVjAzaGJqR0plZ2lvdVFUSkVZLXQ5MnBMV0lzandES3psZFNMMjFvVHdMTGl0bVBJZzZkb1RfZ2ZuV1BMT3c2aXptQmJfMmlUVG9MZWtGc01OemRm?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Dead tigress found with gunshot wound after fatal attack on Arunachal cop",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdktGY3NFWTduZlkxWm9McGpOLVBJMWVLYVlFNHFYZ1RZcjlfak4yN25XeTh4QjgyUktabXhTTGJEUVROTWRyTnJzNUVXUFlLMXI5amUzNmNpbDVqUUdzTUMzRFBMMjBXNnFJeml4T1M1M2JDMURLQkt6UGlWZlc3dTVJSThMT0hZVjA0bll1YVNtSU9DSjRsSVlWLWpuU2RoTzhscnNoSnBvTHRKYmpSalMtNmV4VTFRY3Bfb21veEcxUTl3UE9qUHlxaGp0cTEtdUhOaXFBRWh3TXVxcDBZLXAxWdIB6AFBVV95cUxOR0Jiak9Hai1GTFNaM3ZMNVN5YUk1Yk9JOWZsZzlBakdRNXRCUVRPOWpySHJaR2V4LWJTX1JUaEx2ZDhnTDI1bllmSi1pcExSZlZnczVqcks1OWhobTMtSE92Rkw0TXhOdHNBQzVlOGYzR0RNeTFNb0VDcnZEOGY3U2lZUmN6UVc0QWR1VGN6eVZkVldGTjUyeFZrY21wOWNvT01BZVRpVWtTN3FONzNaQVctSmJEMHFhVGV5ZG1NeFF4ZVpCeVhPMkFYTE5ZTGtvZzJ6aUV0QVR4MU0zTTNNTmd4MVJWQ1BP?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "216 terrorists killed as security forces conclude ‘Operation Radd-ul-Fitna-1’ in Balochistan: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TLUhFc0VTNFNjSUN3eHRfSTFVM0t6Y1dyZDNzdkZqQkVDZ0JERGlpalFCbUtYUTVmQ01JUHRLU1JMU3dlUHB6WQ?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Operation Radd-ul-Fitna-1 Concludes: 216 Terrorists Killed in Major Security Sweep Across Balochistan",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbi05V0hzUkxaX0tRZzM0QlF5a0tEUlNvSVQ5SU8tRTdDbzJSMXE3NENELVVYX1ZGRk5MUUlBSk1mcUpSQ0JsZkR4Y2p0ZEMzQTJxVVVvTEhRaU1sRlZ6NXA4Vkl5Q2JmQmJ4OHNtYW9ZbklGcUxuT3pQWVRWd3ljRkV1VGdFX1g0UmtUa2E1bFrSAZABQVVfeXFMUG4tOVdIc1JMWl9LUWczNEJReWtLRFJTb0lUOUlPLUU3Q28yUjFxNzRDRC1VWF9WRkZOTFFJQUpNZnFKUkNCbGZEeGNqdGRDM0EycVVVb0xIUWlNbEZWejVwOFZJeUNiZkJieDhzbWFvWW5JRnFMbk96UFlUVnd5Y0ZFdVRnRV9YNFJrVGthNWxa?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Man killed in Tooele police confrontation identified as shooting suspect",
+   "publisher": "KUTV",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMjZ2YzNncDlpZkhFU2VFM09hR0Zzc2dnWGVIa3JrZHVlSzFnaWxMSG5wLXFDRU0xVXRWb1Q5MzF6VWZkTTFkWG9KeFBfZFFyazVtcTNJR2NHRTJwTVQ4eFBSZ0FpaTA2X2xkdjBiamprb1dJWnJTemNJbnlZNDU2QmUxSWtOeXNzUmtTXzlRWXg5S05YQW40RDRKWk5WWEh4R2c?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani military concludes operation against separatists in Balochistan, 216 killed",
+   "publisher": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNXBGN0dTakhZdnBQeXMxdG0zVDcwT28ybl9BUnQ5NHBOWHgxOUEwTFo2UkhObUp1bW9rZnZjVGw0dWRoNTM1U1NVM3lHQzNxUkoyT0hzMHlfYktxUkdOdEV6YjFrSXA0cFNXdEpCejRWVXkyQUxqSzhueTJvcXdOZEpHSnU4bWVYTjBUZk5zX2d1MndsMHQ5ajc3cnFOYUQ5RDRBU3Nfb1FsVEl4c2pB?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan army says it killed 216 fighters in weeklong Balochistan campaign",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaW81YWp6WDBGYVFSc190aDJzeU1uazNTVDFuLTBUR1BKcnhfdjlRRjA4N1M1WWVZSzdKQ0pfVnpxRWRtTEdIeFFzU3BNaGNTRTV5TFJlejdGU04zRjM4Y0s4YW5meFVuNWE1eENmNXlVZ0hOdmVJNm5jQkZhdFVHNzNSeUJoMXVVdENHMXV1X25admk1Z1hnU1Vrc1VNd3ZOVTBId2l6ZG5BVlhtOUpMRUFnRWPSAboBQVVfeXFMTmJFWHM4a3QzMENad3BBUGdVcGwwR0FjZ3V5OWNjN2pYRlJLQ3M4Yk11R29fOWFJZnhIQ0pPdURZWlNXVnQ4MEx0aDJVN0lqektqeWQ4R0lpY1NlM3hCbExULVJWa0JDMlBUNlk3SFpFcXFzTUJoMVlrMmc3MnVFR1BGM0pwdXh6RUFqRGVqRHh2OHB2S0JNWXBqTW50RW9zc1Z2Y29XVHNHV2J5T2Jvak4xMEpTSlM2UHFn?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan military says Balochistan operation concluded with 216 militants killed",
+   "publisher": "Cyprus Inform",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWlB6Zl8tUDNhWXlPa3dNQmxPSEhZNW1lZGk1d1lJVktxeE55NlIxdjJHZ0lydmFFTVUwdzZLZWtTWV91U0RCNk9Gd25ncXF3N2xlRm80TTYzX28yaDc4U19KRlp4YnN6VElHZklGakJ1ZUFEelFqdFJtc2s4UXdwdk9OdDJ3RnMwcDdkbFNnRVZkQ0Q0azVURFBvMEtUa2NYdWJUa1RpUlVtTEhuMGE1dlVEZE5YeHc?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Las Vegas police: Father, not officers, killed 3-year-old son in hostage situation, video shows",
+   "publisher": "KLAS 8 News Now",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGtPVWdRTUFMZ3JPUnNUM1lhT0tJQV9WUXk5U3dLeTlyUnIyOHlPYVVmV19tYXVJZmw3d0hXNFh3XzFHR0UzdF81cTQyQlVmVUNrQzhoZmFhOWJLYTA3TWhjUGpEV1dhdFhtWmw3RHVKZ21veDBZQ1hrcms4M28xMTZGcWpyd0VNOV80YWFqUndsQzNDMUZHSzVSdjE0am9IVUVpdlBXSXd3dDE0OXUtSlhCNE16ZjjSAbwBQVVfeXFMTVVsSzV2cWpDUndEdVVld0xYRjN1MERiV21iMk1ld2F2dlVlNnl5VXdVODdINlhFcHVtbzFQa09RYjFIZDFSNEg1a293Yk13bkRjb0k2ZDJlcE53eVVzMEhmZjZvVEI4SnZsejBuanMyTk90bW01OWc3Vzh6a01ranJnZVFURm5WSDJ5bWJjbWt5LVQtamI4VXJoWDZwQTB4RUpkMHdxVW5KYjNydTFpVkN4WmxKZ1dXaWotbmY?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Anadolu": "icons/anadolu.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "Free Malaysia Today": "icons/free-malaysia-today.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

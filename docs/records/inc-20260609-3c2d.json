@@ -1,0 +1,30 @@
+{
+"id":"inc-20260609-3c2d",
+"date":"2026-06-09",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"military",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Arab News","Dawn"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-06-09T07:00:00Z","from":null,"to":1,"report_id":"r-b4d46f010d","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-b561bde281","title":"Pakistan army says soldier, 14 militants killed in counterterror operation in southwest","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/pakistan-army-says-soldier-14-militants-killed-in-counterterror-operation-in-southwest-2646558","via_google":false,"published":"2026-06-09T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-b4d46f010d","title":"Soldier martyred, 14 terrorists killed during security operation in Balochistan's Basima: ISPR - Pakistan","publisher":"Dawn","url":"https://www.dawn.com/news/2006398","via_google":false,"published":"2026-06-09T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png"
+}
+}

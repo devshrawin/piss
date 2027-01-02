@@ -1,0 +1,124 @@
+{
+ "date": "2026-01-04",
+ "counted": 3,
+ "incident_ids": [
+  "inc-20260104-1c7a"
+ ],
+ "articles": [
+  {
+   "id": "r-29f1c10f09",
+   "title": "4 Police Officers Killed in Separate Shootings in Khyber Pakhtunkhwa, Pakistan",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/4-police-officers-killed-in-separate-shootings-in-khyber-pakhtunkhwa-pakistan/",
+   "via_google": false,
+   "published": "2026-01-04T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-45b241c259",
+   "title": "Four policemen martyred in two KP gun attacks",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/643137-four-policemen-martyred-in-two-kp-gun-attacks",
+   "via_google": false,
+   "published": "2026-01-04T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d3b9c77d0b",
+   "title": "Four Pakistani Police Killed in Separate Attacks in Khyber Pakhtunkhwa",
+   "publisher": "KabulNow",
+   "url": "https://kabulnow.com/2026/01/four-pakistani-police-killed-in-separate-attacks-in-khyber-pakhtunkhwa/",
+   "via_google": false,
+   "published": "2026-01-04T08:00:00Z",
+   "kind": "rollup",
+   "toll": 4,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-deb07563ca",
+   "title": "3 on-duty traffic policemen martyred in firing by suspected terrorists in KP’s Lakki Marwat",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1965057",
+   "via_google": false,
+   "published": "2026-01-04T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f27278af85",
+   "title": "Gunmen kill three traffic police officers in northwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/gunmen-kill-three-traffic-police-officers-in-northwest-pakistan-2628223",
+   "via_google": false,
+   "published": "2026-01-04T08:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 4 Jan 2026 in Khyber Pakhtunkhwa; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260104-1c7a",
+     "date": "2026-01-04"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Off-duty deputy constable dies in Austin bar parking lot shooting",
+   "publisher": "FOX 7 Austin",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTmtmeDdidWpqclhEaGZQcmExR2xWVWtyS2s0VGFsMXhIWHVQeU9CbjhTVzJWLUhFeGt2UFhzSGNoTWotVGhSam1CWk9XSzF4VHNHTk04dExJUm4ybTZjNkkyeXVqMDk2WG0wdXl2R2FLUkZ5T0RMNXFWdHN0Q1ZRQ3BtaVEzSVNKbmpfQtIBkgFBVV95cUxNWUM0VFdpU2FsTzNLeU9rakJvbVFyaVh3VXZoOHgzQ1pXVEk3QjNmb1NSTnVVbnJjZnRhd1Bvc1JLdVc3djV6V0owbEFrcjlWWGtWb1dkMG4wMVlwQlBRVjMyTWlzNi1ZemdJYUpWM2xyWW1PYldCYjdmQUR0ZkVBMmJydkZVVWVSOGNxRXE5RTljUQ?oc=5",
+   "published": "2026-01-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "US attack on Venezuela: Death toll rises to 80 civilians and military personnel",
+   "publisher": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalg1Sm5UVHZIaDFLZEctejZOcjNBMk1tRmFob05jN3ptSjc4TWhLWDh5dk9qLUl0ZUhpV0k1V3pZUGRIbHFvdkRmYkR0NExpUVZVLXVMMzhzQUdZNmhkU3VRNFBXUzh4LWs5RVViZ2JhbjNvOFY4NGI5cXFLSEkyb0xSWDg0QVEwRlhwdFFreWlDVnJXc2FKaUJiQVZNLXZPbDlzN0xhZkROUjNISnc?oc=5",
+   "published": "2026-01-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man dead, woman injured in Durham drive-by shooting that closed Hillsborough Road, police say",
+   "publisher": "CBS17.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYk9Md1E4MXliRGlHMk1Ma0lFaE9uaWk1UWF1Q2hQWWVNT21rWmNpb2Q1azVrNHppSlhwUTRzeHRfT05NdUVvSnMzNlozN2lpNnFlUzlOWGVVMzVDS3BrQ0RLMldfZHJ0UEZsQ1V0OHRqX0c1amU0NHVmcjhudngxYzR0YUpkVlNPOXg2d3ZEa3M0dldmSmQxMWp2SWxzTnJwbHN3S1VSem5LaXdHQjRDTDU4Ym04UUpmZzZLSDNzZ9IBxAFBVV95cUxNR1V2TUFnam9UNldTM3U4Q295dFBoeEtpVzBaSWd5TWE5c3laejZlcGpqeGNRdmRQNnd4bm9HNU9PVUU0eml0RWNiOHB0djEweDdMNndHOVI2SG9BVHJUVDRLRmdyY0w1YXdUdVRsYjlmR3dBeVZXZGZIQlJnNm5Jb0xuSXVrQXJxNVFtVEE4UEJTY21zNzFxVkFYbUlfSmFtT0twUWFBanNqNlI3Z1p6amZQek5KRnhhLVBhYjlfVU9xb1BQ?oc=5",
+   "published": "2026-01-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260104-1c7a": {
+   "title": "Gunmen kill three traffic police officers in northwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/gunmen-kill-three-traffic-police-officers-in-northwest-pakistan-2628223",
+   "via_google": false,
+   "published": "2026-01-04T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "KabulNow": "icons/kabulnow.png",
+  "Khaama Press": "icons/khaama-press.png"
+ }
+}

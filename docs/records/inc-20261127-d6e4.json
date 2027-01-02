@@ -1,0 +1,29 @@
+{
+"id":"inc-20261127-d6e4",
+"date":"2026-11-27",
+"date_basis":"published",
+"district":"Kech",
+"province":"Balochistan",
+"branch":"military",
+"toll":4,
+"low":4,
+"high":4,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"4 deaths: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":4,"sources":2,"publishers":["IANS LIVE","Organiser"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-11-27T08:00:00Z","from":null,"to":4,"report_id":"r-5a53a7c7e2","why":"IANS LIVE reported 4"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-742fcdc750","title":"Balochistan: Four Pakistani soldiers killed in Kech district, seven injured as Army bombs civilian areas","publisher":"Organiser","url":"https://organiser.org/2026/11/28/429460/world/balochistan-four-pakistani-soldiers-killed-in-kech-district-seven-injured-as-army-bombs-civilian-areas/","via_google":false,"published":"2026-11-28T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-5a53a7c7e2","title":"Four Pakistani soldiers killed, seven injured in attack on military convoy in Balochistan","publisher":"IANS LIVE","url":"https://ianslive.in/four-pakistani-soldiers-killed-seven-injured-in-attack-on-military-convoy-in-balochistan--20261127172841","via_google":false,"published":"2026-11-27T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Organiser":"icons/organiser.png"
+}
+}

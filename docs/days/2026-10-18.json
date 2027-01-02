@@ -1,0 +1,141 @@
+{
+ "date": "2026-10-18",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-21dc5cfd8c",
+   "title": "Fierce clashes along Afghanistan-Pakistan border, seven Pakistani soldiers claimed killed",
+   "publisher": "The Uttam Hindu",
+   "url": "https://www.theuttamhindu.com/world/fierce-clashes-along-560509",
+   "via_google": false,
+   "published": "2026-10-18T04:32:24Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-913e708731",
+   "title": "Seven Pakistani soldiers killed in clashes with Afghan forces along Durand Line",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/at-least-7-pakistani-soldiers-killed-in-fierce-clashes-with-afghan-forces-along-durand-line-3019931-2026-10-18",
+   "via_google": false,
+   "published": "2026-10-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d705f69327",
+   "title": "Pakistan, Afghan Taliban exchange heavy fire along Durand Line; 7 soldiers killed amid fresh tensions",
+   "publisher": "Moneycontrol.com",
+   "url": "https://www.moneycontrol.com/world/2-pakistan-afghan-taliban-exchange-heavy-fire-along-durand-line-7-soldiers-killed-amid-fresh-tensions-article-14054587.html",
+   "via_google": false,
+   "published": "2026-10-18T07:00:00Z",
+   "kind": "claim",
+   "toll": 7,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Several Afghan Taliban personnel killed in alleged retaliatory action along border: Pakistan officials",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObGI1cHpmQzVuQ2d6Z2hQdlhmb3l3OS13UkhtYkcwX2E4Tk9JazBpY2pGbGxGRGRGS3kzVV9ETWx4UjVDMG1TLU9ORTBndnNrT2dmdzFjbHFSZk4zd2NHLWdCVkhxZXBrNmxfYjFfaWNTMy1oTTl2clFvR1NaNGhoOFF6bnEyNktydnRFbGJTam1xMVJmRjA1WTlfVWUySEtGQ3psWWh3ampkYVpsc01pLW1oVU1QS2FwQWxIME1MVWVJQ3FwTEE1NUZWb2J5eWdRbkljb1VDWHBHa2h1NGZiRzhoSU4tOHNQcmh3QXYtS0IySFFuLWlGWtIB_wFBVV95cUxNbGd0Q1A3STZ5Ukp0eGNlXzZIVnlHaEozUjRzdk5oQmxFcklQT2RYWXNZUkEwNjgwT0FYWjlWRV9iR3NfcUh6d0hXc3BHTkdGeklTRk9iN2pfeDNtUklsak1Bc0xJeEpqVUxMbzZsWnZpWUpkZzhBWnR5elN6Y3hrN0pKUWVPSnBzMmppUlRKem9Kc0hXdzFzazFaRFVXcFRVTkM0SDNoR1B3dkdXREk0dHg0cFpIWlVUXy1WNlRYWk9xZmtCOUxOcDZBc1RuN2pxWXpiMkwzWXMwa0JERWxmSkxlRkNXaXB4a3R6aUd6eXV4cWRXWGZaY0JIS0N5Mjg?oc=5",
+   "published": "2026-10-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Off-duty Hammond, Indiana police officer involved in crash that killed another driver, department officials say",
+   "publisher": "ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbFVJZHNEMGZJTW9nZ19KT3dwbG1ybkhEUjNaSmVmR3c5RGFrVE1oZ3pxVkFkMUU5NC1waExDdHZMcWtOVk1zbEpULXBPbW9SMjAzcm1oUy1IQi1qZGlWajFTbnVPQVZUeWtsTFJNblpmU2RQWkRlcHJpTTczVkdkVENxTnM4akJZRk5ra2N2dzJRWlNjaV8xS2JYMmJRWDJKMlBSVzVOb0RWUjBBNlpjSmNYUk05WEhsY3NvLWxfUkxJNjZSYnoxbjcwa3Y4bUtWM2lyZUhkRdIB3AFBVV95cUxOR3BIOEdtWnFtRTktM1VWTkFMWlZlQVprc1ZpRFJUbHNhR2NtamNOalYtOVp4anB6YzhNRDZlek44ekV3N2V4ekVYOVc3Vmt1NE9pa0JSQXR5NzdxZDBoclRkY2xYZkZSeFg1ZVhyT3prTGtoNENmNUJrTnNTUlFTUWZySDktVmRRcGpINW9QUmlnR1NnOHpqMHNGUVJVYnoxRTlpTGFFMmV6UmdmYkg0YlZVaHZfQ2NDXzFrdkVKV3hFSE0zV3JpN3NiaGpsZEg0dUg2S3pXV20yV0ZH?oc=5",
+   "published": "2026-10-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Traffic cop killed as speeding sedan crashes into devotees & police at Saptashrungi",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZTJjNHlZM1c1blRnaTZIbG02a25LNFpHUngxX05VdF9sVklkOFNsamFmd1cxVE9wdHp4Vm5TTE1rMlBIMXl5eHBXYmZrdUhMcjdJa3B5ckkwX3owSkw2OTc4WVRjR015WEpUMlN0ZGI2ckdzTDBuM2xXTFlxT1M3Zl9YNGlyWEhDMTNvaGZhbWFBdXpFZTJYN1pXMDR3Q3ZVR0JvVGloRC16Njh5a2JTZ1R0MVRDdGVXM0dEdHhHbndZd2tuNWlLX1I2Q2U5bXItZFdpNDREZk5VTG15WkZpM19JWXd6MGRJS3Vz0gHwAUFVX3lxTFB1YVhNaUdKWm5JY2hlQ0J6ZG9MOWxfV1UtUk9seEZ5QVRhVzBXQ3NmOFJCbVozTnFXQlRqUVY0SkE0Ql9XVTAxNlloSG1zVjZ4b1R2d05QNHR3WjBhRVNKd0hmcHUzQmF6Qm14d3lJTjM2dVJVT055eXdiZ19lT2pLdEEybjFRTmRhY1kwN3RFWi1aelVDNXVrSUx0UnRETVhFVC1HLW5vZ2lPQ2V6SlNGb093UnNOZmdfR0NsVXpQNlNOYVVDUUl2SFlHVTdCTWhSSmkxbzZIdzgxMWhvdG16NUFKRzIwRHJyU1h3RkVVWA?oc=5",
+   "published": "2026-10-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani forces kill 8 militants in Balochistan, raid hideouts as abductions rise",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZFkxZjMteFZHMzdta0taYXdNWTU1T3Zpb1lYencwMHAwcGdVOTlnejdJVHlfUTB3czdkR1dhblRUMHphTmNtMnJLalRLUjhMWHBITHFfRWJLLTQyS1pJQlJ4Z1hrZDRRR3doQ3hDZExKdlFkMmRjcTVUNXRMbl8ydk8tNnNsd2E0bDh2aEliQjdDOFViZ2QwVEdlSHV6RFFSM1BhMl81U2N4NWV3Vml2V3E4bDdHRzFpeXRscmozNGQwUEtVQTE3NFZ4ODFmSmFUb0cxQVhtOXNkZjVvVHVUYks1SVpSQmp5a0dqRkxvNNIB9AFBVV95cUxNVUNEZ0pfeGxwY0Z2ZHdRNHFjTjkxTGd4R183dGtZYUdxeVdUbHFmQm5zdkhrM0JPQldXcmVjRnJNd2ZzX2FRblcxbHI0MEk2aEQwT2NLMjRpaWRJMGtBeGkzNk43bVdBOVpfanQwdkpVV0pDTXpmZXFoekdSaG83OW43UkJQNkctY1c4bUNSWnhFTTB5SDV5T2lWejRjdHI0MzkzamtybFZyRDFJcUIwUVJkN0daYU1OYlBlSDFtTmlaR2pfamUyYXN4RGxZTWpDaTQyY3piMzZDWmd0LVhxNTFQMS1zQl9VV0hMblladjR5d3pU?oc=5",
+   "published": "2026-10-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Shamokin Police Department: Man shot in leg Sunday morning, suspect identified",
+   "publisher": "The News-Item",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVm9VS3FxMm1LaXEyUlIxQ3NuY3JIeEtRSGNYOG5oVHNsdmNvYWlGZjRreFY4VDYtWndaLTJCaWo3REZ1SEljeFRGc2EtR184UWg2LUM3QlhyN3RnMjNJUDdRVWMzcFgwT3dhbXhGU0ZhV1dOUG8xdmxmTElLMC1CX2h0RFFQYW40OHhVVW1adXMtREktWE5ZdFNpQjZWbExWRVRYal96NTJseHAzSmdaS0NnaTB3QVI3cU53VU9xZWE5UHNrYjFtUVhxZmtobkdYWWtHdWkxWHYxX2d3TE1KZ2liR25Xcy1qN1NoUGhhQmRjZGNz?oc=5",
+   "published": "2026-10-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Four soldiers dead, dozens injured in fire at Canada military base",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VeTNfWm80R1d0VTNnMlQyY3F5dmtxODE3azQxNnVPSVlCYmFmZU9hck03V0xGVGE3MHJ4cVBoVmhYUUJPajVKaA?oc=5",
+   "published": "2026-10-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Kolkata Durga Puja stampede: Death toll rises to 19; police detain 12, including organisers",
+   "publisher": "The Week",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT01fdGRYRi1ONlVrUi1hV0FWWWUxeF9NRWVkdktNeXZ5azBldHB6YTZ2anB5dnFvb2lSclFadlU5aUNNNDVGX0hveFJXSk42ZG9rQXR3X29MSEtQSk8xLXI5THljcDExX25VaDNMMV9mcWJreDdtY3UzeldhdllMTU8tWUQyblZIdnBGc25HeDdLYVNMR2FsU0h30gGfAUFVX3lxTE0zWE9RM2FUZWFYbkg3ZjhycTBpZXN0QmV6azNWQWpBT1pLaG9mbGRDVVBaODd6M3BYR3hDOGZ3LWJOTjJQcS1seHJJUkdIeVJQT3J0aGxSR1dnVHBLUTliVVN1MzJGTDAya19xdG9UZkVVaDV3WWp3cmtBUGdSVlpNUHpzRVlHTEZHTzl0U1p3a3hIUFd1dHQzVl9nTnhKRQ?oc=5",
+   "published": "2026-10-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Nottingham shooting: Police officer shot in city centre as two suspects flee",
+   "publisher": "GB News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTRtTXhXb0FwSElHLW9URWdCallKZXdvVHVmcVppa0x6czhhc1BHSnc2VDJCb2xzSjRKMGZ6dG9ZVnRLUHJtZHpESW9wbWxSVFZYbFRmSG9kNTlxSng0SXZJOHBpVjRjNU4wTHFUOU5CcDY4LTRnSC1UZTd3M3FOUXJTM2NzbmcydTYxMk43UlBGYnh6dkhmWkJXTmt6Zw?oc=5",
+   "published": "2026-10-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill eight militants in Balochistan operatio",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPREZDMDkwVkVFRFdlWTdDclpjUmhxOEN2WndCQTM4ZWM2UzMtVnl0dVg0ODROaVI5Mk5Xc3FCSDRhQWc1Qmpzel9YMnZzMEdEcUVMSEZZeDVmTnVfMGhoRzdjM2dFci1zckRuSnVQanZhOUppS09MRXBibGJoeVpTYlVkalUwTDRGbDk2Vm9OM1NkekgxejV2bGZaS2lURDV4d042MVR0YnJSZw?oc=5",
+   "published": "2026-10-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "8 terrorists killed in security operations in Pakistan's Balochistan",
+   "publisher": "CNBC TV18",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbjRPRThYRDJ5ZDBmQjFpVkZxaWhiNlJWc3pqWVRTbWhWZ05XTm5pNjhYM21vSEpJWk8yc0ZxYTFpUFZFeDJFczVBb3ZZRVo5ZUprRWwzbHM4UjlwNVUwUW9nWnoyd1NWY3dmdkpLRUM4RXdiWjA5WkJwZFR3a0NnbGZaMFNqd002YVNYbUtaeUQ3dU5KSVFfRXlLX2ljUG9QN2hpb0JWQ0RJb2EtelVtbtIBtgFBVV95cUxQUmRWVzlsNmpRQXExVHFLX0tyX3JQZ3FEc1JieUlJLTBnMGI3UDZ6RkdjTXBMdUo5MkJrNUxkYUxEUFNhMjM4T21ZUkxiZ25YSDkzbzFFT3gzTkRXdGRtN1RoTktLNE9rc19HNVR5YWRZc2Rua0NQYU55eHkxbnR1akhDalRLRUUxUjBYU0RhbnY5ZF9fWldhSE5vR3dBdEp4VVpkQVhpQ2lrY0xpS2dfaHdqS2d0dw?oc=5",
+   "published": "2026-10-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill eight terrorists in three operations across Balochistan: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1o5cklzOTBTMWRhdVBSYXA0WVVVcGtXeFpja2Y0cmFqdmVXbWJGNWdpdzdDazhWVkZTYThmRFNlZjBMZlpKNmJScGtjU3NkS0RlblhCNHczcW5POXVIcHhYcDdkc2FIQmVXYlppcEFodlZycWxqNUp4cjhNN1FacGxQVmZPcjdDbVA5cDZNem96ZENsa1dIQjFUY09DaEdsRzhIT2ozRUtCWXhTRC1IWjBMUE9PaHNuamfSAcIBQVVfeXFMTUNCbWpwNVVhVFN1R3NtaGQxLXVfV0gxWEo1clk2VkRsZ1FPVG5ZYW1FanJXbTRxeWk5alVScV9aX0pnNVdHeHBPUHpnN0Rtb09iR2pFQnRndlMyQ1l1c25meExFY3lud1RDY0Z2c0c2dnJmVkFTV2tQekxSVFRFd1lKd1RMRFFaNUJRUi1MbWo4QVRfa3RoUnhpMi1pZGZoS1FFa09QX3JUc1NjR1BMejg2V1BSRGc0RFJPU1Y0cTZHLVE?oc=5",
+   "published": "2026-10-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "India Today": "icons/india-today.png",
+  "Moneycontrol.com": "icons/moneycontrol-com.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Uttam Hindu": "icons/the-uttam-hindu.png",
+  "The Week": "icons/the-week.png"
+ }
+}

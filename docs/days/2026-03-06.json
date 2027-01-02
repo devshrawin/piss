@@ -1,0 +1,114 @@
+{
+ "date": "2026-03-06",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-536a329b9b",
+   "title": "Pakistan and Afghanistan claim killing dozens of the other side's troops in relentless fighting",
+   "publisher": "The Independent",
+   "url": "https://www.independent.co.uk/news/afghanistan-pakistan-islamabad-recep-tayyip-erdogan-kabul-b2933415.html",
+   "via_google": false,
+   "published": "2026-03-06T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-5f562898ec",
+   "title": "Taliban claim 4 Pakistani soldiers killed in latest border clash",
+   "publisher": "Amu TV",
+   "url": "https://amu.tv/229584/",
+   "via_google": false,
+   "published": "2026-03-06T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-6f56375bf1",
+   "title": "Afghanistan says 327 Pakistani soldiers killed in ‘Radd-ul-Zulm’ operation",
+   "publisher": "Ariana News",
+   "url": "https://www.ariananews.af/afghanistan-says-327-pakistani-soldiers-killed-in-radd-ul-zulm-operation/",
+   "via_google": false,
+   "published": "2026-03-06T08:00:00Z",
+   "kind": "claim",
+   "toll": 327,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-92217eef31",
+   "title": "Pakistan and Afghanistan claim killing dozens of the other side’s troops in relentless fighting",
+   "publisher": "Los Angeles Times",
+   "url": "https://www.latimes.com/world-nation/story/2026-03-06/pakistan-afghanistan-claim-killing-dozens-of-other-sides-troops-in-relentless-fighting",
+   "via_google": false,
+   "published": "2026-03-06T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ae205760ab",
+   "title": "Pakistan and Afghanistan Claim Killing Dozens of the Other Sides Troops in Relentless Fighting",
+   "publisher": "TheWire.in",
+   "url": "https://m.thewire.in/article/south-asia/pakistan-afghanistan-claim-killing-dozens-of-other-sides-troops/amp",
+   "via_google": false,
+   "published": "2026-03-06T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Rowdy shot in leg after attacking cop to evade arrest in Coimbatore",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNzlURHRndENzYnU5cXRfMU1xMDljbnJFVHYwdFM5eWU2SFhMVTE0S05DQmdpaDFZVWo1dTNlZVFxQTJiZHc3R3U3azctMnpXajc3aG42RE9zOHd1akd3T3F0SUhaeEpYVHM5TFdMYWFzUEhzMzhobkkzSmxmdUsyc2lhVF9jUzZqRlhFanRYX05RV1JxOUJoeG9ETHZTXzI5R0hJM1RoQk1UbHFsSTRZNmoyUDc0RWtiLU9SSHJ3c1ViVkpGSmZHRi05RGhpVVZyaXU5eEpQVU5yY3FkYkHSAeMBQVVfeXFMTXBRWGxuWWxqNndBRkRqSV9ic3JaeTY5Rm05Zkd1bmszZGN2X0d5azdFXzE0WlZuY3lIZzVBd2w1V1dMSklqQ19HT0tDQW1BUkFhOVpuVks2M2dyMGQwS3MxZHNEOXEwNDBaa2NUc1RWa3NTdTB5RUFfVzV1T2l5bEZnSnRZMkZENWpnQUphbW1WWkRKQWhfZURENTZoNkNybjJKU0NPZF9sV3JZTng2SFlBMURaQ08xeGVIeFNObEZpZVNVaG43V29DRktxNWwyYmZITXoxYmVFdG8zSWRlMTU1U28?oc=5",
+   "published": "2026-03-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Death toll in Kakinada firecrackers unit blast rises to 28, police nab two accused",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcHB4OVBlTUdpdHdadDA5NUllVVpVN2xhRnlxWTEzVFZleDlFaFVVaUlGY09YS05NTWlzTF9VbVRMN2wwbEhUNEpfSF9uWDg2U0RrQUprekJMSHpyamJnUzBvcmtha3pXZEVEbEhDM2VOVVc3U25ZVGVUR1dQQ3h6SEJ1UlZnUDJyUjFSSmo4Zlp0alA4SjZXNEhrVkg1ZWJSLW9BV3RFd1BTZE5JdkhvYjBmQ1FHWXpQcl9Nd0otaVVWMjk4UVgzVGI0Ml9wc2VrUFNtdkFSQ0RQZl9kajE1QndhRVhUOUJBcjUtRXZGbkjSAfYBQVVfeXFMTzdfQ0hoU2F2cmROLUNVcC1ZcW1UU0Vqcmd6S2R3OW04VUNYZHg4YzVmUzdndWtpVlY4ZEZHTXIzTHc2MUFSeTZJWXQ0ak83UXpfbHVVUTdNZkxiNnQ0ZEw2aVRxT19Tcm5ERnEyVU9PVDFtVFBQM0VnR1N0cGw2RTJPX3FlSzFVcDlTbEZBWXUteUo3clhSSTIyX1h5cmFoQTBnMnc5c0w0NS1vaXhOZm5SalVjbnM0LXlnb2RycmFUVnFvenJCX2FtVkJrWTdodlZWc3JsTHlQcldVcXBkaXVvOF9qMDNMUEdpOXRERWRHWExmU2tn?oc=5",
+   "published": "2026-03-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police murder of Ranjit Singh: Kin of slain teen seek CBI probe, refuse to cremate body",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNmhrY25kbUlBdkt3SHlSRExpR200NlVzcG10ZVdpbWgzQzEwbW5iNmhJM3VZVTVwWlpLSjdVRVdHWC1tVGFkOHc2Y2NyNjJRYU9HUXhOMmxRbTBLWDA4VEIwX2FvMjZxSU9WaTZrd283MU10T3NETGZQNEVaMFk0b3otMUlFS1A1NkNKNFlQQ2xpT1hCM2c1RmUtUUlYZTZHY21qb2M5NW9leFhoS3pYbWo0ZTNTWUVsektJMzczdjdBVUgtbk9OVkNwdUQ0RVEtOFRLNFg1ZGFKVnlxaE9OZFdpOThuZ092bVFfZHdnTTRZRFNuT3fSAfsBQVVfeXFMT3N3UUNYZ29UUEw2WG5DNUxDUXhaX3ZITXBOaE1aTWc0WHFZOE52YTBMRWJOa21aNVhpdG5PV3RaajVrNXNlQlM5bUc0VTBnU2QzQkU5X3hTRmhiT09GNW5tR01YNGVPRU1JaWFjcGRUUUExbWlWajdtWXlZazdLZ3NveFNQaHNIOVhINkRsb3dDUmZBTmlnc2kwYkdCZ1dyN09JaFk4WnVteGp2OE1tTnR5cGV1MWpYMkFfWWh6d1o0UUV6RzBiclpYUkVpSjBRZkVCR05ROHYyNTFTT2QtMXNFWk02RkNMQ2Iyd2l2QlBNcUI1bWIxMFVDa0k?oc=5",
+   "published": "2026-03-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "SIU investigating after man shocked with stun gun by Barrie police dies",
+   "publisher": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWt1RFFnRGRsMWxOSHFvX0MySjc0SFRGVUtDcEFqVllOLW9CcDQ3T2JtZTkxOFhJUkM1My1JUmRFaXdRQkVkQ2QtOWNCTDdWR1F1Y3RVaFJ4X2w5Z3h5M2ItdzRUX21vNjRxWU9nMG1ZdEV3M2tncHZrUjdPN3htbklJUEZKQ2JYcmlTeHdSYnFBZUEya3FxeXFEVi0wLWFZWEozY21FVU4zaXFCMllNaA?oc=5",
+   "published": "2026-03-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Amu TV": "icons/amu-tv.png",
+  "Ariana News": "icons/ariana-news.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

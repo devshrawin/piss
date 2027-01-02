@@ -1,0 +1,734 @@
+{
+ "date": "2026-09-18",
+ "counted": 16,
+ "incident_ids": [
+  "inc-20260918-8c5d"
+ ],
+ "articles": [
+  {
+   "id": "r-d5a38b8cd6",
+   "title": "6 soldiers, 10 terrorists killed in northwest Pakistan security operations",
+   "publisher": "TRT World",
+   "url": "https://www.trtworld.com/article/d0e14a49142d",
+   "via_google": false,
+   "published": "2026-09-18T06:36:44Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-187a94ceec",
+   "title": "At least 21 killed in bombing at mosque near police offices in Pakistan",
+   "publisher": "The Irish News",
+   "url": "https://www.irishnews.com/news/world/at-least-21-killed-in-bombing-at-mosque-near-police-offices-in-pakistan-CUAVB2363NL3HJMXKML3WGC5PQ/",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-21d621fd72",
+   "title": "16 Cops Among 21 Killed in Pakistan Mosque Blast",
+   "publisher": "Kashmir Observer",
+   "url": "https://kashmirobserver.net/2026/09/18/16-cops-among-21-killed-in-pakistan-mosque-blast/",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-23603a05e1",
+   "title": "Six soldiers martyred, 10 terrorists killed in K-P IBOs: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2629925/six-soldiers-martyred-10-terrorists-killed-in-k-p-ibos-ispr",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-2aa75265b4",
+   "title": "21 Killed, 78 injured in explosion at police mosque in northwest Pakistan",
+   "publisher": "وكالة سبأ",
+   "url": "https://www.saba.ye/en/news3790917.htm",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-3f327ac46f",
+   "title": "6 Soldiers Killed in Pakistan Bomb Attack; 10 Suspected Militants Dead in Raids",
+   "publisher": "Hamro Patro",
+   "url": "https://www.hamropatro.com/en/news/detail/1909661741344692-6-soldiers-killed-in-pakistan-bomb-attack-10-suspected-militants",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-428d01c0b9",
+   "title": "Roadside bomb kills 6 soldiers in Pakistan as troops kill 10 militants in multiple raids",
+   "publisher": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/09/18/pakistan-soldiers-killed-security-raids-northwest/fce85bf4-b32d-11f1-92c2-5c918f4a6127_story.html",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-441f67898c",
+   "title": "At least 21 killed in Pakistan mosque bombing near police station",
+   "publisher": "CBC",
+   "url": "https://www.cbc.ca/news/world/pakistan-kohat-mosque-bombing-9.7349144",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4495cf6781",
+   "title": "6 civilians, 15 police officers killed in twin suicide bombings near police compound in NW Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/world/6-civilians-15-police-officers-killed-in-twin-suicide-bombings-near-police-compound-in-nw-pakistan/4060946",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Supports the incident on 18 Sep 2026 in Kohat, but it reports 15 where the count is 16; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260918-8c5d",
+     "date": "2026-09-18"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-58d13ab5dd",
+   "title": "Five cops among 16 people martyred in Kohat suicide blast: police",
+   "publisher": "SUCH TV",
+   "url": "https://www.suchtv.pk/pakistan/kp-fata/item/136832-five-cops-among-16-people-martyred-in-kohat-suicide-blast-police.html",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Supports the incident on 18 Sep 2026 in Kohat, but it reports 5 where the count is 16; it is the article that opened the incident.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260918-8c5d",
+     "date": "2026-09-18"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-58f8496944",
+   "title": "Roadside bomb kills 6 soldiers in Pakistan as troops kill 10 militants in multiple raids",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/world/roadside-bomb-kills-6-soldiers-in-pakistan-as-troops-kill-10-militants-in-multiple-raids-3001641",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-5c5e626cd9",
+   "title": "Five cops among 15 martyred in gun-and-bomb attack on Kohat Police Lines",
+   "publisher": "24 News HD",
+   "url": "https://www.24newshd.tv/18-Sep-2026/15-cops-among-21-martyred-34-injured-gun-and-bomb-attack-kohat-police-lines",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Supports the incident on 18 Sep 2026 in Kohat, but it reports 5 where the count is 16; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260918-8c5d",
+     "date": "2026-09-18"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-7de1278df1",
+   "title": "22 including 16 cops martyred in Kohat mosque explosion",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/story/1438056-multiple-people-injured-in-blast-near-kohat-police-lines-police",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 16,
+   "why": "Used for the count: reports 16 deaths, matching the incident on 18 Sep 2026 in Kohat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260918-8c5d",
+     "date": "2026-09-18"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-87887b1b03",
+   "title": "15 cops among 21 martyred in Kohat bomb blast: police",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40440134/15-cops-among-21-martyred-in-kohat-bomb-blast-police",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Supports the incident on 18 Sep 2026 in Kohat, but it reports 15 where the count is 16; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260918-8c5d",
+     "date": "2026-09-18"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-92d6d109fc",
+   "title": "Explosive-laden truck rams into mosque near police offices in Pakistan's Kohat; 21 dead",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/7-killed-over-30-injured-in-blast-at-mosque-in-pakistan-report/articleshow/134331469.cms",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ade18fc5fe",
+   "title": "At least 16 killed in suicide attack targeting police in northwest Pakistan",
+   "publisher": "سانا",
+   "url": "https://sana.sy/en/international/2343789/",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c483b97917",
+   "title": "Six soldiers killed in roadside bomb blast in Pakistan",
+   "publisher": "OnlineKhabar English News",
+   "url": "https://english.onlinekhabar.com/six-soldiers-killed-in-roadside-bomb-blast-in-pakistan.html",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c52eb5271f",
+   "title": "Blast near Pakistan’s Kohat mosque kills 16, five police personnel among killed",
+   "publisher": "Firstpost",
+   "url": "https://www.firstpost.com/world/pakistan-khyber-pakhtunkhwa-kohat-blast-deaths-casualties-14046862.html",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Supports the incident on 18 Sep 2026 in Kohat, but it reports 5 where the count is 16; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260918-8c5d",
+     "date": "2026-09-18"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-c77a889fd7",
+   "title": "10 Indian-sponsored Khwarij killed in KP engagements; six soldiers martyred",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/09/18/10-indian-sponsored-khwarij-killed-in-kp-engagements-six-soldiers-martyred",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ce7cca119a",
+   "title": "16 Killed in Suspected Suicide Bombing Near Police Compound in NW Pakistan",
+   "publisher": "Newsfirst",
+   "url": "https://www.newsfirst.lk/2026/09/18/16-killed-in-suspected-suicide-bombing-near-police-compound-in-nw-pakistan",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d08b807f0b",
+   "title": "BLA claims 43 Pakistani personnel, ‘death squad’ members killed in Balochistan",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/bla-claims-43-pakistani-personnel-death-squad-members-killed-in-balochistan/articleshow/134337631.cms",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d3e6cd5988",
+   "title": "5 Police Officials Among 11 Martyred in Kohat Police Lines Blast; Six Terrorists Killed In Return",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/kohat-police-lines-blast-11-martyred-6-terrorists-killed/",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d4e0d317f8",
+   "title": "Pakistani Military Says 10 TTP Fighters, Six Soldiers Killed in Khyber Pakhtunkhwa Operations",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/pakistani-military-says-10-ttp-fighters-six-soldiers-killed-in-khyber-pakhtunkhwa-operations/",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d95f2fc4eb",
+   "title": "Kohat police lines blast leaves 21 martyred, over 100 injured",
+   "publisher": "Aaj English TV",
+   "url": "https://english.aaj.tv/news/330472932/kohat-police-lines-blast-leaves-16-martyred-50-injured",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-dad4f017a3",
+   "title": "At Least 30 Killed In Suicide Attack On Police Headquarters In Northwestern Pakistan",
+   "publisher": "Radio Free Europe",
+   "url": "https://www.rferl.org/a/pakistan-afghanistan-explosion-police-blast-gunfire/33859034.html",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-e0e271c9f7",
+   "title": "Pakistan Military Says 10 Militants Killed, 6 Soldiers Killed in Separate Attacks",
+   "publisher": "thekabultribune.com",
+   "url": "https://thekabultribune.com/en/0011230",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "rollup",
+   "toll": 6,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ea3a890aba",
+   "title": "6 soldiers, 10 militants killed in northwest Pakistan security operations",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/6-soldiers-10-militants-killed-in-northwest-pakistan-security-operations/4060702",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-eec9b6f8b7",
+   "title": "6 soldiers, 10 terrorists killed in northwest Pakistan security operations",
+   "publisher": "SunOnline International",
+   "url": "https://english.sun.mv/108778",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f011ec9714",
+   "title": "Six soldiers killed in attack on military convoy in northwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/six-soldiers-killed-in-attack-on-military-convoy-in-northwest-pakistan-3001568",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f0e82121d7",
+   "title": "At least 21 killed in suicide attack near police compound in Pakistan | Daily Sabah",
+   "publisher": "Daily Sabah",
+   "url": "https://www.dailysabah.com/world/asia-pacific/at-least-21-killed-in-suicide-attack-near-police-compound-in-pakistan",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f8fe470cdf",
+   "title": "15 cops among 21 martyred in blast at Kohat Police Lines, more than 80 injured",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2030862",
+   "via_google": false,
+   "published": "2026-09-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Supports the incident on 18 Sep 2026 in Kohat, but it reports 15 where the count is 16; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260918-8c5d",
+     "date": "2026-09-18"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-09-19T07:00:00Z",
+   "incident_id": "inc-20260918-8c5d",
+   "type": "revised",
+   "text": "Count revised from 15 to 16: Facebook reported 16."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Pakistan security crisis deepens: Nearly 1,000 forces killed in 9 months",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWYzN3lpZ2tQNVJqOEtGZXlaSmdpNGVqQkR4Q3RQdFh3ZWZQeU5mY04tWUd5YV9iU3pIUEN1U0k5SnpaWEJ2NXd2M05xcWo1Q3Y4MS1ORWdSN0hOSUw0dVdxRFctc21GaXdJajJZeC05dUZZZHJNRTFBZy1fdE9vbXZZN0g5Y2x4SmQ4WVlqMEJ4MTFFUjYxdlNtVHAxQUEtVy1jY21NSFhMR0kyQ3l0cHpVZEJVdFRrYjdrN3g5TTlDajNqYk9MWXYyYnozOHB2TEtmTUVHWjg4ZFdIdW9hcUhJTHFZLXJTdUHSAe8BQVVfeXFMUFdXX1M1LV9LNHNVczdXMkpQUXVIX09ncWhnZlk3QzdWdGhGMm1JcGhSSmY1X29CVGZBXzJfRjRYRzJreVBHaWppTXlfejZCbG80Wk5wTDhRU2dQLWJKWnFxTFdVUno2N0VrWWpBV2U5ZExhYW1uVXl0WEU5OGhrdlVTSjE4WWVDTXBwMk15SjJsdHZHckVPelZUZEpBZmM3NzJINkNDcndiM25qWDlNWHQ5aGZwdHhpbUNndHJ4Mm53ZXY3YUVfVzM1OG14ejZVTEk2SFZqTEhRZjBrT1RaemFsNm9RWWxYTWd3VlM0X0k?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Shocking attack on Khaki: ASI Harjit Singh shot dead while on PCR duty in Punjab",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPY3dveThzRWxieDlpblI2M1BDTUc5VXdpbXh1VXMwU1JmT1FGTVlmTXRDeWozbXByQUlLSUsxMzRCaHo2YmVKSDhsbEEweGFmQlZ2VE5WME1makdpVENhM0IxT3c0X2FGRnhtbHlZVWpuOFd3bUl5aHV2LXFGZTkxbF9TdGVpZk9OdkFEeEloVE1iOExKZzdmUW9oQW1kdEpTUDkwbG9TV2FYcnRhMnlPcU5rY1NKQ0ZyVU83ZThHczd4b3duQ0JMblVFdklxcllDdF9nZGV3ekp6WEUtMkFRM3h2c1M1UjVKR25Z0gHwAUFVX3lxTE9WMHQtOF9sQVQ1V1R4bjJWZWE3OVplQVlBdTRvYkhhSHYzZkFLUUFSVEtJN1pINGZpOXhoRk0yVnlDUzM5MjVzN2FZcHFGWlc0anNGTE1nSlh5ZnJLODhNeldrSlJoUXFwSjhzcFBPelFhNVF3a3IySjhhXzJfaHppQzFlUVhCRTRFbDREU0FTQ0NtVVJuODZ3ZDJxWG5SSHRyd0VGUWpmVUhrQ3NPdUtobjVDSEJvYms3ZWJxLUx4U2pDVmIxdjB2eEg3TjVOTXVEX3M4cklfZWp1dnBnaUJrdFFrZWtOMEVOZ2FkcWhVWg?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan: Kohat mosque blast kills 21, including 16 policemen, during Friday prayers",
+   "publisher": "Telegraph India",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeXlfMDRqT2xrcS1xN1NBOUtWTGNqaDZlR0t1U2J5dlVCT29LQWZSVTVpb0tGZXJ5bndHSmtQR1R4RHhwcUhWcko1Y1RFTVhNbHZFa0hEVGlTeWpmSWd0cTZSVDdaa0M1dnRnZ3RkUndxamdsX2Z6Zmw5SlBCbzNidHJ6R05TTWF6czJmb0xXN2dIdXJXdTRyWjRQZGlSRk5ZUmk5Zk0xNG1KTXlFdDZkWU5ybTZVdUxoSHNJd1ZXdUZyUlprajJRdmVkWWwycTJDQlcyT2dudDRWemh2Tl9GQ0Q4T0xhYVl0bTJvRktVc9IB9AFBVV95cUxOSVBuSnQweGNQZGtSeGppQjBvVC1iaFhJMDU2clBIbDJ0SDB6cjczUGxUcEVXQWFNMkFicHJGOXYzUTduTEUwSTBrZlZOaHktWnZya3UycEllY1pKcHcwWWNES0FaVkNReVJldkhLWXBLdm55bjdZZmhGREl5eWNpY3Q1OVhVdEtvM2hPby1CNTFMU2FZN2J3TTRXVTZkTHR3RVByVEtSMnFjMFJzRkE0Q1pSV2NWZ29hcG5meWNTTXV1aS1mRHNKTjBMaDlzNHdob0xvWVJVc3FaWlZZRzVfMTd5UXFIUXBOX0lWODd1VFdxQVk1?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 7 terrorists in Balochistan IBOs: state media - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wcWFpWEF2T21RNWxIZWkyMHNLRk1RUUhKTWNVdWpQSy1wVEV6Y3N6QzNVamJOM2M2RDFKY19BR3puUDZ0RFdsNg?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suicide Blast Near Police Lines in Pakistan's Kohat Kills 16",
+   "publisher": "thekabultribune.com",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pbWV4b252M3o0ZmFOeklkdEVhaDEzWTZiYkgyLUdaLVdfQnNCdnJsaFVVbmdsTk1qNUh2SURfR1d1TnRfNFZEeGpQWVlKVDg?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suicide attack kills 16 near mosque in northwest Pakistan police compound",
+   "publisher": "Prothom Alo English",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiMnJkWkdpSTJqaEZRQmRCd1ZFajh3THhUNzZVN2FET3ExVElMWFktZk5xLUpOVnhQSG9NdTVuNDBvcmdIZldobmZ1NnhMcFg4QUlEUC1LeHo3THY2cGJKYm9QMU9QRmc2dmZJTzR30gF7QVVfeXFMTmhPUFU2aHAwaDFZd3JhcWlNQWRFVHNmU2dqYTdLdHVab1VlQ2JLaFRJcVZvSHpzZUY0Z1ZaX24zM01BY3JzUHhWNUxBZWJvTHB6MXJSLUx4bkFmRGF1eTNRZEJjZWZMX09aTmQybFhoSURoN3RiazJoWjRJ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Seven Terrorists Killed in Security Forces Operation in Kech",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUw1dTZUNm16a1ZwSWtBRmxYZHNKR19PMERGYVI5b3YtYTFfY3VveUh6dUJ2QkVCZFJvbFpxTFVSdjdVcXFkbzVjd0d2UnNaS0FfMld2RmJfSHJ1VHgyZmROWXhrYWtycTl4WXRINmZCMGdQajlyY05TYnFKWlpPbnN6TDhheGfSAYcBQVVfeXFMTy1MNXU2VDZtemtWcElrQUZsWGRzSkdfTzBERmFSOW92LWExX2N1b3lIenVCdkJFQmRSb2xacUxVUnY3VXFxZG81Y3dHdlJzWktBXzJXdkZiX0hydVR4MmZkTll4a2FrcnE5eFl0SDZmQjBnUGo5cmNOU2JxSlpaT25zekw4YXhn?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Blast Near Police Lines in Kohat Kills 16, Including 5 Policemen",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb05Hc19kOVQ3UEljb1BRMEJBZkZLekFPXzNHV0hTRVlkRFYtekZVa0VKNTRpdy1aWTFWWHJrbW15NEJQRkJKcXNLblNGRnYyaGJMOFBVQURLWEwwV1dSTkZXN3hUTnNjZGF6dDliRGxueW1EaUp3T0szZ3hPdjJRNGg2dDdRR2YyVTNMTG90QjFqMjg?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Kohat Police Lines: Suicide Attack During Friday Prayers Kills 16, Injures Dozens",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFotX1V0Y3hjVU02cWhGQ3FLbWlvanltaE9mVUN2MTVMXzBaQ3ItanJGYnVLaWNKQ2xiYjNPVDNPcjRKcU52VjZvM1NONEl2bFd0S2piYV9Ec1FZZzdzTjhHRGlNdXgyWW1hMklJbXdGZF9peUVLY0hhNzEzT2VqeV9TMl9zN3RFcno3cTZCVnVuUHlpLU1n?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Mosque Bombing Kills 21, Including 15 Police Officers, in Kohat",
+   "publisher": "Khaama Press",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDBhVlhtR1d3bWdreVhvbG9Ub3d6LWdnVzBIQmZRS080R1BZRWlPRTU0WXF1YjV0TG5xdDlmR3I1RVlUbk1STm1zYmNBOHBwNkU1RFBZQmJEY2g5eHh5bWdEQ2J0NGlwYlY1NUpGWUZuUXFpVWZGN0Q0Qk8wNFc2bFptSlp3RzBNVWVEV0hfTTJxaUJYcVBKQlNB?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Death toll from Kohat Police Lines blast rises to 22, over 100 injured",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkc1YUFjTUUxNHQ4cGlnYXo4NjFmT21YbUN2UmpJOXN4eHFPYzRvUkdhaVhoNmNRdzI5cXpqNG94UFFxdzlIZDJfSm56MUlXNWU3T1VQRkI0cGxocHpkdlFqbDV1d0NmcUxrei04UWVCZE9GT0VXbkFGRW9TQ2wtSHh3SFdwOGl5UTVEMl95cEF4TnBtZ3VwcE0zQQ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Death toll from attack at police facility in Pakistan rises to 31: Official",
+   "publisher": "Khaleej Times",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1lUdUpYdEZPLUdTZk4wb1ZTRzg5ZFh6S2ROOXBEZnZfczlNeWNCSl9Qay1ULW9kVmctbENkY3VBMXE4WkVfWm1kQmlZdkxsTElHMnlndzRZbXczMVcxeG54VmpscmJOUVl4V29QVHdlRmJqeXJQakdNUTUybWpNV3hQaWFtOHBEcHp4MW5LN2tRUmdTa0tVZE5Fd3LSAaQBQVVfeXFMTjVFU1JjNllRNVZIc1JCM1dTTHBnWEhiVThpQW1YN1RmNThUYnVQUkZ5bUFEZEQtUjA4bjdOTWY2ejU4VkdkMEJ6NHMxOTJfMWZ0SzQtZkFJRjVaRzdLeU5MeUxJVzFDUHVCQjBDTkxOY2o1T3FuajlaMng1XzEzc1dvX0JaQjNuLTlmdkhORnRnaFJMQW9PZnc1M0lTXzhJekZxVzI?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bombing at mosque near police offices in Pakistan kills at least 21",
+   "publisher": "Stuff",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlhuLUd0OU95X0xibjktQTJVUzdObWdPVU5EWHl6aG5iWWhaWGx6WVpUb0NaM3VpbVhEMUgtUUlfcnc4U2hpbzFVVHhrTTAyTGNQa1RWbTRWbzdCMnJ1eUFzSWphS1liaDJhMXRJNUZIWVB0bktLeVdKMGlxMHpfaUFPZ0lLaGhfd1FPWXZhRWlrU1VIcy1qUUxFbEY?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan security forces kill 17 Fitna al-Khawarij, Hindustan terrorists in KP, Balochistan",
+   "publisher": "ARY News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVlNPUW1oX1lYLXcxU1ZENzk1SmFocHBhVmdSMV9DdV9HaWM0LTA3MEhwVm41YXA3V09DS3JNNE9QRG1UWEdsMmVpbWttZWpSQjdabXNGQ0wwMjVZMHJRUzhfTmsxZzdiZ1k2eDZzaFQtQzM0UHI4QTh6X1ZVZURoTWFhSG8wT1NHQklIVTlBZUpMQ1hSV3N2bWJiYjBmUQ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Kohat Police Lines blast kills 21, including 15 police personnel",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHBUN3VfN1NvaUo5Y3I3YzcybXBfdGt4bFA4ZndHa0xueHkxTVVyc0FZUWU4REpIRzk5cFU1d3JhMmxrTERqZl9rd1JfbzgtSG5PQ0FCWERGTnJsSVRhYVp5MGpGY2ctb3lKbi12bUNjRGxzZFVOcVZuMW5qdVFmVGlYbGFiQXB6enpSVDhXMW1nbU02V0FObEdFbW5ZYVRSdS1V?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bombing at mosque near police offices in Pakistan kills at least 21",
+   "publisher": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd09oLWxnQzRibWRuQ0oxNFkzME13TjlrcFRaampGQ2hMdjJtUkdYUU5BNWpXSHhoUlBjejVrRzA1clJUVnVKUTVFaFg2TVptTnNkY2hYbHk5X00xX205VGdHbmJnVXZmZkpETEx2TU1BOHNMRnVuMzZIUmJLV242Q1A3VlRYWGRCcGR3MGxPdEVRZVc1YmV1NzFJVlh4R2ZjcmdPa1Jn?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suicide attack kills 16 at Pakistani police compound",
+   "publisher": "TimesLIVE",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVQtbnZveFBFUEFiRkF2UkFmaGFHQWdPT21LbmQ5eFBRc0lEYWcxYjhmWjJ1QkJvRmQ5NEdVOG1FQk4zc1RHalh0YzI4WjQ2aEU3WmI3Q3R0SE9NTXMzQWpac0NoNkNoektjcnIwR19KUnBXNng2YjVQRkk1Vy1fNHUyNDJkNHE2YTM0bVdYMHozbURpTVlFcGZFM0pyc0RfakRBYUZB?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "PICS | Death toll from attack at police HQ in Pakistan rises to 31",
+   "publisher": "The Witness | Your compass in the community",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc2F4YmF6cEdkT0dPc2JzTk1zaUNoVUk3SDJ6VXNvR3hhV3NyUmI0N2NMRlJYVWhsU3J1MmdhTndlZm83NE03d0k2TTlGV3Ywa0pnUk1GNGdUSnU3Tk93aEZnaUlNV3ZXMVQ4YnVOYW1yNlJZSUp0cHBBOV9vSTNBSFJNdDZSNEdPTWZjUGpfTE9tdzF6YnBBTVJXbG9rcjdRRkdxZnZB?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Kohat Old Police Lines mosque blast martyrs 22, injures 103",
+   "publisher": "SAMAA TV",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR3hrYzFZbld1UnZ0N1gycUtqaXVDRndSNWgzYlpKbmNRa0JxRUtvak04RnhDZkd4b2lBYVpzZFRFUHE1OGVUdlZjdzNhSGV6MUlEU0dWUlpSRE9aYXpTOWtMbkJtRDh1c2RHR2dfWUNTVk9lTEptMXZaRURuQlFnNng1YkJ5M093NHdTeC0yQmR0c1U2RXQ0Y1gyNVpaTk1sTjFjYm9PYw?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bombing at mosque near police offices in Pakistan kills at least 21",
+   "publisher": "CTV News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdHhSbWZCTDBMYVYwZ0F5N2FJX2FPRlZuVjluVHA3LTdDaG1aZnQ4VkxSN3lkUF9qa2RwbV8yY1pKazdPZWVyREhHazNON2FvUW1VNkNUYlUyT0l0cGN2M0xjWXJYVXBUc01Lc1k4LXd3NDZCRGVlOUdOVEYtRmJUbERLbEVSZ0tUdlpwSTFYTU9wYkZ3VE5hZ20ybWdnMi1xdENtOXF0OHc?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Death toll from attack at Pakistan police HQ rises to 31",
+   "publisher": "The Daily Star",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlYUy1DQUNING1pbUEwYU1RSUlOUXZhNnNEX1FYcTQwZmlTX1dONk9jM3FuSTkwODhrSDNrd3ZSUE9LQkRxdWM5MDhqT3NBV18wd3hYM25mRXFiYkY2V3I0MEx6bGJUbWJmcmo0THp3OW14SC05cTd2aUR4bGJCbUsybERCeHRDNk9YLWp3QkNYSVJIUm9hN1drdEhSbHZjUjJQVEpsSUlmdDJBT25Bc29RQlk?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill seven terrorists in two Balochistan operations: state media",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVXBhTFc1c0lpWWJMcFVVcFN6cXJSSFJDcjRJU2xGVE13cVJKeTVsQzdsbUs5UE9keWZfOTV1WGJPN1QzQjFfUzVyb0NDMktJbHlObnBBaGJfM2VBX3Y0RGl6aHB2U2djcG9ZM1hrbU5Bb1NETVdwcW1XQTJ6eDhWRy1YS2lfLWxubE9oa00tWm12WlhhNUQyZ294eTlUX09KV3c0eXJiVnZNcmo2amMyZlVWczZVNTQ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suicide blast near police lines in Pakistan’s Kohat kills 15, injures dozens",
+   "publisher": "Free Press Kashmir",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS0hXMEhLc0RYVFlMdFlpZXNHakhqR1llbTdGSXI3dHVuUm5wWlM2aFRtMk4wNXA2aF9VaUJ3R1pJU1N6NUtSem5xWGk3Vzdwa1dzVjBMZ0trcWpRaFFYWXU2anA3eGJ0RU9NZlY3RGFJWWV5QkhzSTZVYTA4YW1NSzRyRy13X0Fibm03SmdjT1BMVTNlTzhxWkUxYkdEZW5JTV9tc2d6VVpzVE44b3VCenhxSlNhTVHSAbwBQVVfeXFMTkFIX294Qi1hTndVX3otTVE3cE5KUlRteGF3cEpPZEdKMklvVFBJMkxYT2Q0aTg3Qzk1YUlPQVBjUjUtSTIxOXBlLWppT09IMFc5UXFDZ1BtdjVxZUdOUjV1VVdISTZNbDZkY3Fva2ttX3haNlYyaUl4Nkh1S0tlYjUtcjZ6c0dheFA0aW5SU2ctRTJ1NVgwN2g5LTJaZVMyTjJRX2YyTURvYXdGMU5jZWRFSU1hN211dVJtRkQ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suicide attack kills 16 near mosque in northwest Pakistan police compound",
+   "publisher": "The Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZFZYX3RQNzJ3cUxreTRKREJKUHpMYTkyalZIU0xPa0d4eWYzczZiRm1NRFM1M012WEdueFFfMHRmcVZvY3VaeFZreFdmWVU4WUd3Zmtac2F1cDRvTDJyUHN2ZFRTekpoTC1weFo5TUIwNlNwMkdqRVhHNjJLWHNEOGFXUE5vTXVibTlibUFyRlluaFJxQTZkZHBja2dDNjRlWkVYamd4Z2NRZS16RzBvWFJ6Y2R4RFBzVFhJ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Death toll from attack on Pakistan police complex rises to 21, over 100 wounded",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHp4TDd1eUhfcGZpVDl0WENZSi1xcmMxZ2k3Q0pDOXJ2MEQ5YTVCRXBxQUZOeFozUml5YmlkR0pkUjY1SnpldkRtVUJDQUJkR0dmQV90Ymp5dzBTQThyYkhZVzJFVkhwTWc0WXc2RDNLREFaZkEtNW9EQjVmdnB4VVlmdFlyMS1PVGlOSjhmZFF5NVJaWUJUdGhzRFJnbXRJSVRZNUQxYjFPdmdqRFNWWnk1TUl3eG8tT1pZ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suicide attack kills 16 near mosque in northwest Pakistan police compound",
+   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOVYxYjJMNGR0aDQ5aEdWbkwwT1ZkcVFfYng1eDh5LXRETHhDa2RzRHlzQzdKV0s5NlBGMzRteTNtdU5Cd28xTHVlRVdiZnZCdVVUeTl6MlB1REc0RFFqeXlGRjdjMTBrZU5zNGhJRUxqVV9jTklEZTRPSWFiSnNVUjZNWWYxRGVXS05Wcl85ZzBPeTRRYkR0Z1VxTGtxT3VrWXljMEoyY1VESnkwMUh0djc1dk0xMU5GbndaRDhKVHQ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Another attack on Pakistan's security forces: Car bomb kills 16 near police facility in Khyber Pakhtunkhwa",
+   "publisher": "The Pamphlet",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdkdZN2EzZ0ctdDM5R3MyMnNEN1Z4NFJOXzZJUkwxeWxfTlhyNm14WjJrbWFfY3VKdWl3QWMtdFp3aVJObjBZMDlBdDE4QnpJemk2YXVBVFozd184ZnVKdHJjVXA1eHFqMjVXX1RJMmU2Qk5fQkhLZ1RjZ05NYmdjZTVWVXBQV252S1lTZ0JYbzJvalA1ZnJKdXV4bG5NNzdxOXZIcENzZGZtSV9jSWFtM1dibU01RmJnRWoxVWRqNlRBYXQyT2dF?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "‘Loved like a little brother’: Franklin police mourn 21-year-old officer, new father killed in crash",
+   "publisher": "FOX Carolina News",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOczhOVXlWcHNySVppWGJneGNoVmxrRElMcVdrNEt0dW80REdncDFlX0NEY3VzMGUzSExQQmRHajJxcnZjR3BFUzlVT0Z1U1FiQWxlYXFFdFBmYm9KbGZWN2xlOGg2WndpelhCOXhJaXJzWWN4TzN3QW51azR3QWJSWlhPUU9yOUFXN2l4bkVreEQ2b1hmY1lYWFZESXp2MkV6MDF0WVVsYkZRVWVwWDVDTFR2aldlOTdSLVBZU2hIeTd0YlZCOWNwRTBDNA?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Bombing at mosque near police offices in Pakistan kills at least 21",
+   "publisher": "News4JAX",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmE5WUJSMC1PVTVlOUdJUkRJWTRqRV9wMHVkSjRaYm51cXh3UDhWcUF0MUZ5aHY0OEpCZDJ4RFE3UVdtaEtHSlFUSFBGdFV2ZXI0bzNnalBCNGxidGRKX2drREEwZ0dsckhKakd2b25YVlVqMkxwU1FpR2pzV0FCYTJiQ3pOdU1KUll4MzBTTWpLRXplbUJiX1lHbDIyOThRc3NaR3RteGxBTW8ySzRaVElqNEZEcjZ0T1YzeDg2a1FIMmpKZ3NSOVlnb2E?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan police compound bombing kills 16, wounds more than 50",
+   "publisher": "TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41NHN6NV8xUkJ3MXNNVTFTNndMQWN2R050NGY0b1JvS3Z3SWw4LVpyU0t2YUVvdTg2V21BTmlKdG5wY1gycG1EU1oxWmpFZ2ZReHFqM0dBUDM?oc=5",
+   "published": "2026-09-18T11:32:03Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260918-8c5d": {
+   "title": "DW News. At least 31 people have been killed, including 16 police officers, in a coordinated militant attack on a mosque and a regional police headquarters in Kohat, northwestern Pakistan. #dwnews",
+   "publisher": "Facebook",
+   "url": "https://www.facebook.com/deutschewellenews/videos/at-least-31-people-have-been-killed-including-16-police-officers-in-a-coordinate/4647109008859870/",
+   "via_google": false,
+   "published": "2026-09-19T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "24 News HD": "icons/24-news-hd.png",
+  "ARY News": "icons/ary-news.png",
+  "Aaj English TV": "icons/aaj-english-tv.png",
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dawn": "icons/dawn.png",
+  "Firstpost": "icons/firstpost.png",
+  "Free Press Kashmir": "icons/free-press-kashmir.png",
+  "Geo News": "icons/geo-news.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "Khaleej Times": "icons/khaleej-times.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "Reuters": "icons/reuters.png",
+  "SAMAA TV": "icons/samaa-tv.png",
+  "SUCH TV": "icons/such-tv.png",
+  "TRT World": "icons/trt-world.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "Washington Post": "icons/washington-post.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png",
+  "وكالة سبأ": "icons/saba-ye.png"
+ }
+}

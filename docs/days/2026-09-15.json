@@ -1,0 +1,76 @@
+{
+ "date": "2026-09-15",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-1676c6d3dc",
+   "title": "Policeman, civilian killed in Bannu firing incidents",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2029952",
+   "via_google": false,
+   "published": "2026-09-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Sep 2026 in Bannu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260914-8f49",
+     "date": "2026-09-14"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-f2fdad87a2",
+   "title": "Cop martyred in Bannu firing",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/print/1437461-cop-martyred-in-bannu-firing",
+   "via_google": false,
+   "published": "2026-09-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Sep 2026 in Bannu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260914-8f49",
+     "date": "2026-09-14"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Two civilians killed in Bannu quadcopter attack, police say",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVkc3SWZub2kxQnZSMTd2Tm9JTGlGcGVKblhNaHI1TG14QjF5TVRjY1NibG9rbXdhN2N6eDdWTTRpeTR2d3RfZDdab05keGd5WTh4YV9mX0xEeTZRSF91OG1GRzE2OENUMDVLcDY4aXVZY0dBbWZnMTRCR0wyRnZYRUU5WlFVNWFQSDVmY3RoWDV2Y3pOM3RDY2poQdIBowFBVV95cUxPRW00eW5OT2ZZaHpKZncwRm5LdmRsOHh3S1lPRVNVcG9UTFZPSDUyOHB5dzkycFVHQnVlQy1MWDVoMmJRMWVnMnZ6LW42MmY4NHVYc0Y4UVI3RU9xeEJhNHRMRmViclQ2cmo4ZVZPUS02RHlpVHdIWkk2MXBaUmtfUUNaX1VLa0pDR1JJUzAyOFgwM1BENWJKMWplVTJHRElfUXlz?oc=5",
+   "published": "2026-09-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Constable found dead in pond on way to police station",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmtVMzFRaUQzdzduZmNLSGNrekN2QU5tT051V3BiS0EzTzBVRDJTWGJJMW9PVjk5eE1HQVp6c0ZTT0ZwejBmR0k3cTl2cFVfYlFuMTRVcmVoeVdKcGw5VnZsdEc2ZEpXeWx0VXd0ck5DYnFubWZsazJPc2hRUUZDejVuQjBkUTZRZVJRd3E3b1NicmRZcGJSMm1LOFR1UGNlOGgzWG1tRVNfYnJaZXN1N0ZhSXNWT1RHY1czTkpZZEdmV3BwTWpBM9IBzgFBVV95cUxQU3hwdzZHX0F0akJWQjgyejJWTFhtME5RR1o3ZVBrVmozczN4RDlqcXUtTVRwTWw4d1dQNlhRclZwT3FSdS1panNpMV9IUHZMZXd4bkNVYXNFSU1tTF9vdHo5QVBYLWx6RU91TXlqTzdSbDJjRWlvSEVZSl8tRmFVRHFRWFFmMzZReU1vd0pON3Q3WklGT3ZKcml3YkVZZEJQYVI1QW9XQkNWaTlxckJQWWJKLUs2d0pCT3VuR2FGcUFmNi1Cdkszd0NBOGRUZw?oc=5",
+   "published": "2026-09-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Gym trainer shot dead in south Delhi; cops suspect rivalry that has claimed 2 lives",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeDlYb3hCOWs5dWpfYmtiRzMzRnQ1VFplZzE2WU4tZG9KOXV2T2UySF94ZzM0ZmVrazh6aklUY3NrS0M4eFltZUlTbDZrTjdhUVNsaS05andsM3gxaHlPakNKOFFIR2hWd1F3aGVuakNObzUyeURhVDdCRmE4ZUhHRmFTUExrUGVER09Wc1ZlbUExY2RTTXBRRkltTS1sY2duNmhHbXMwTk8zVnRxX21mOTl5V2lwY2VaY2pGSGk5UG1fTHB3aTZvZFNR0gHPAUFVX3lxTE9yNHNqNmdIT1BUVDFydmV4UmRIX2xVUWxhM0tNR2hvMWxwTWRuUFlKRy1LdmN4TzBPX0ZVNVQ0UTJGTHpyY085Q0JHN2s0Ym51U1ZKQTZFUjhZYWE0Q19hbUpCUHdTWHBHSEJnVkFNd3pzRlM1Yk83RURNUWdxWkZJdUpfb09Zb3k5TXkxUkpEeTJsRUlrbTVfQWRsajB6dXRQMGZDbEdPMDdobS1CeWdUdnNNemk4R2wyZkJhNnRWQUx0X1hucDE4SlE5TkxXYw?oc=5",
+   "published": "2026-09-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

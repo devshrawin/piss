@@ -1,6 +1,6 @@
-import { $, el, state, list, str, num, has, fmt, label, words, plural, plain, formatTime, formatDate, hashLink, dayLink, place, addIcons, issueLink, fetchJson } from './util.js?v=fe25d059';
-import { filterBy, overrideText } from './incidents.js?v=fe25d059';
-import { article } from './article.js?v=fe25d059';
+import { $, el, state, list, str, num, has, fmt, label, words, plural, plain, formatTime, formatDate, hashLink, dayLink, place, addIcons, issueLink, fetchJson } from './util.js?v=f92d620f';
+import { filterBy, overrideText } from './incidents.js?v=f92d620f';
+import { article } from './article.js?v=f92d620f';
 
 const PAGE = 5;
 const STEP = 20;
@@ -23,7 +23,7 @@ function renderCounts(data) {
   const of = (...types) => types.reduce((sum, t) => sum + num(data.review_counts?.[t]), 0);
   const ignored = data.ignored || {};
   const counts = [
-    ['Pending incidents', num(data.totals.pending_incidents), 'Awaiting corroboration; not in the total', () => filterBy({ status: 'pending' })],
+    ['Pending incidents', num(data.totals.pending_incidents) + num(data.earlier?.pending_incidents), 'Awaiting corroboration; not in any total', () => filterBy({ status: 'pending' })],
     ['Attributed claims, not counted', of('claim'), 'Figures only from militants or foreign governments', () => showReview('claim')],
     ['Unclear or unmatched articles', of('ambiguous', 'unmatched'), 'Could not be read or matched reliably', () => showReview('unclear')],
     ['Ignored as recap or opinion', num(ignored.recap) + num(ignored.opinion), 'Summaries, anniversaries, editorials', null],
@@ -40,6 +40,7 @@ function sourceNames(failed) {
 
 function runText(r) {
   const counts = has(r.fetched) ? `${plural(r.fetched, 'article')} checked, ${fmt(r.new_reports)} added.` : '';
+  if (r.backfill) return `Past news collected, ${formatDate(r.since)} to ${formatDate(r.until)}: ${counts}`;
   if (r.ok) return `Update completed: ${counts || 'done.'}`;
   const reason = str(r.reason).trim().replace(/[.\s]+$/, '');
   return `Update did not complete${reason ? `: ${reason}` : ''}.${counts ? ` ${counts}` : ''}`;

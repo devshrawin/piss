@@ -1,0 +1,35 @@
+{
+ "date": "2026-03-25",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "2 ‘most-wanted terrorists’ killed in Tank operation: CTD",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aYnRWeFJVWjhvUkRVdTlYR3Z2SGxTZFhaWkk2dENRVXBtQzJVX3ZseGVxa051ZUFmX1MtdUFMRjB2TXlLeVFDVg?oc=5",
+   "published": "2026-03-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Statement on Charges in Police-Involved Shooting Death of U.S. Citizen",
+   "publisher": "U.S. Embassy in The Bahamas (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFlncWZOTVlINE5SNXBvTXZNRFIzNWpJMEVIUGJfaVYtcHR1YW90a0RQeTc5RDRCOUMzT1NkRVFiakRIdUF0bE52cEp1YW5YTWN6WnlMMDJfVFQyaVEzSVdIMHp5Q0VCWE5NY1htc18yLU5xUXF3cXEtd08wdUNMMEdpQ2hDZkQ3dlJSeHdSV3ozZ0R2TFgtZXktWQ?oc=5",
+   "published": "2026-03-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Rajinikanth praises Dhurandhar 2: When he spoke of army brother who died in 1965 India-Pakistan war | Hindustan Times",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNbUtsUld1S2MxLXVtcmVXYnBpREdOT1BoQ01Eb3FVRHNoRzBxdUpIb25qTTlGaEExVmxjajJUdEd5YlU3RlpiOUxnSG9Yb3VBclljbHNVQ05ISWJlSmxtY0I3c3psdGtDRUFKbnlYbzRtVHJzakJsdWVFUHpCRVNYdjdsdldkQURJdHFEd1RJeVdaenRNMUVTR0EtVWc5dHhCM0xFQklGS2IzT3ZKS0gyUGNQbkQ2YXhxTlVwOW1FZ2stVGpvbG04Zm5tRmtvSFpEQi0tTVhkUFUwbXVtUGkxOFRYeDRyVGhfWXgxQzJYb0g2bUhPUkVkN09vaGF3TnRaS2JMMVRZUzFYZkdnVXQ0S0s0VHhIWjk2QXI1eV9ZdmFqb3QybUHSAasCQVVfeXFMTVhFU1I1WWkxWk1vSXlEcWJ2VW40TVZJaDUyTExVb2dGYnRrZDVRdU5kcGpUMHJoZXBNaS0tTVNfS1JiREZEUHFJTThrdWpmbFpRRVh5NEk0RU5QY25EaXpLNU1mQWFnT0RLaHFzZkFBSElqdV9SZW1tX3AxOE5jVXRVbUNPWkZvcFFmWXUwcmVrVXhiYktWenJDcTFNU3UyanRPeEFIb0s5ZUE2V040YXI3UERuQjFBNkV5Z1lNT0ViWFhvZTVaMGVxb1dmQ1NmSTByOTVFWVFyYnlmWlFCdmhIaHN0aV95a25Gc1FlZGg3OFRSU0J3eTN0ZXJfeTExNlFRRXQzOTY0NmhJOG11WlNqWU5aWFpaRGtPUWRyVWVPNXhrckVqR2xsQVE?oc=5",
+   "published": "2026-03-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Hindustan Times": "icons/hindustan-times.png"
+ }
+}

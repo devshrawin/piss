@@ -1,0 +1,95 @@
+{
+ "date": "2026-03-31",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-5b2f29094f",
+   "title": "Attack on Jhal Magsi Police Station Leaves One Dead",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/03/31/man-martyred-five-injured-in-attack-on-jhal-magsi-police-station",
+   "via_google": false,
+   "published": "2026-03-31T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-aefa118a44",
+   "title": "Three martyred in attacks on security forces in Quetta, Jhal Magsi",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1986991",
+   "via_google": false,
+   "published": "2026-03-31T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "4 Israeli Soldiers killed Amid Urgent Evacuation Orders In South Lebanon",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVVhUNkNtVmtGdHdNYmo3bDF6V0tFWklTY2NpZlI3cWFXU05DV1RBUVFySnVQcWFvZFhCZGEtc3dFbTBOOVpiNllqdk9wbGZjSVcyQTFFUFgwMnFkd1lFbWNiRmhvQlZmZGhBMTF2b3dLMGlBTE81T1FLVHRVMWl2OHlDdHZZN1VIT3BMNENqSDJQOGIta1MtOFFEX3VMSVYxVk9SNTRFUm5hR0N2R2pwckotSm1KZE1lNlM2S1FwblRnZXRGTXZKcnBIM1M1MS0xTWJLS09OdkxhLWU5TzlrTVNXZ2ZlM2dKUXfSAfIBQVVfeXFMTUVyVXJmWDI2U0t0T0RuZm5GcU5jb1ZPYmhvcmhneThYNnVCbXpsYWFENTZfU0s2Z3dOWHRLU3d1bDc4OFRsNzNvd2o1RlUzTnZsR1g0aXNncjlpN0s2LTI4NVE1YWxtT2h2Sl9kRmI4N1ZaWXJLODBpOFc4c0NaeV9ELWpncnF6aVlmMmRCWjRvUGphU21uWEJLUmhfRmZVTGxFRUNUM0tBOTJxU0pnVEpoem5XUnRsUHhJLTAtNHdEelYxbTV2ZjhEVzNGWldzTDljMDh1VGRzOHRSdzU3QlZuZ2JHeF82bktqS0JRNk1WSkE?oc=5",
+   "published": "2026-03-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 10 terrorists after ‘brief school seizure’ in Bara",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDVWdtd29vR0xmb0dJQkZpbXVBWTM0aWZfVEdNR0ZXdTVxaGZaU0h5UWtDTmNSaDlfMENpQlhHVTBYVkJZN09EOQ?oc=5",
+   "published": "2026-03-31T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Teen driver was intoxicated in crash that killed off-duty police officer in Ohio, officials say",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3k1Y0xCRFZPbWRtdTA3eTYtWnd6M2tTMVRRWldSV0lpbnV0SktQM3FxRTNqV3VaSDY3Umt6WDFHMjVlZ3c5VksxRHJiS2F5OVJ4WF9mLVhqM0p1UUtGSHlBRlJxSndvdkNWNnhIU0s2M2ZnS2h4NmhyZy1wOWNQWGZwNA?oc=5",
+   "published": "2026-03-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "4 Israeli soldiers killed in clashes with Hezbollah in Lebanon",
+   "publisher": "Pajhwok Afghan News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT09nS01LUmE3YXNVVThOWnFRLW50RVN4YmQ4b051dnduQ2pQQUxwUTEwWUt1UDBWWWk4Qk10OVFnSUY3UjA2MElwZXVMMmE2WlRxbEt6MVBZdHJGbEQzeGFzVEtMRE5yNy03ckU3eHdDNUI1bUtXbnk5LXo1WWI5bWhSLXZrREJtOVZhaVp5V0oxVVVHdDZKb0dR?oc=5",
+   "published": "2026-03-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Jackson County Teen Charged in Crash That Killed Off-Duty Police Officer",
+   "publisher": "Ohio Attorney General (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdzg0azVzUm9ZSnN2QWFuWFZqV2h3UWk5TDVRUWVQUXB5RFRLWEdFMV91R0VXN0hvVF9fZE9CRVIxLWR2TVFuRVdxcWk3ZUhiV2V6cFhMdDV3SkFHdkNfdVdDOVlpS3NhY3lGOXJuZm54a1AxWHhuVDZmdUlhU3VZOVplTTRvTWMtMk4wVXZHeF85R1R2NjlXaHAwaklCV0V3UmRya1BrM2I4aGFTdFVQOXRqTjVsVGw1?oc=5",
+   "published": "2026-03-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan police use AI, digital surveillance to make swift arrests in Islamabad killing",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUWtlbGhoUjZUSlNvTi12bUsxWllYdWxScEkyNmlNeVdfS2pzbzBaa2tDV1Q4eEstaS03b25jTDJidWNvN0FzR01tM2M1RFFDWVRtQWJsVHAya3RlcWRwRXBMZ0p5N053VkNSd2FDV2g2WXlES1IzcnQxQU1WS0NkNmpmWk5tb1ZtZW1TaGpOOV91WHZaNWpMQXlvY0p0RUk3dHJ0eGhFa2lsWUdweDdtM01UaF9SUjJOTFlRamNNeWFyWUN3cFE?oc=5",
+   "published": "2026-03-31T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Teen charged in crash that killed off-duty Wellston police officer",
+   "publisher": "WSYX",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS3JjY1E3OGRvWUtXbFNIVXByS0RLQWRxSGZKSjRBdjFhaWtwUGNxZjQxQWhPWWhWTGwyUUdfSGFHRnhlMDM5OFRrelBQcnpjZ1Vic0g4dGdycDlkRmprX19oUXI3RWw5eWpXVExPWmtLYlFfZm5CN01tZ0RtWGZZREluUUdXeEtLbmt1dHotRHIxNUZDRjMzTE5qSzktYkxOX01ZakVobll3QnFRVlJpQW55QjR6UmY2eDJ2YUp4cVZMaDhUb2hiWERGdUQ?oc=5",
+   "published": "2026-03-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "NDTV": "icons/ndtv.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "Pakistan Today": "icons/pakistan-today.png"
+ }
+}

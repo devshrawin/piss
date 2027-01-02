@@ -1,0 +1,87 @@
+{
+ "date": "2026-04-15",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260415-a694"
+ ],
+ "articles": [
+  {
+   "id": "r-384fa18fb3",
+   "title": "Constable martyred in Dera Murad Jamali polio attack",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/04/15/constable-martyred-in-firing-on-polio-team-in-dera-murad-jamali",
+   "via_google": false,
+   "published": "2026-04-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-fa9eee93d7",
+   "title": "Constable martyred after unknown assailants open fire on polio team in Balochistan’s Dera Murad Jamali",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1991960",
+   "via_google": false,
+   "published": "2026-04-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Apr 2026 in Balochistan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260415-a694",
+     "date": "2026-04-15"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-fd930c851f",
+   "title": "Policeman killed as militants attack polio camp in Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/policeman-killed-as-militants-attack-polio-camp-in-pakistan-2640037",
+   "via_google": false,
+   "published": "2026-04-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Toronto police officer charged with manslaughter after man killed in Niagara Falls, Ont.",
+   "publisher": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQlZSRGlGOVdpdXBLbzEwSEFxWk9UTXNLRUVCX1lJZWtsclM5WkNudmJ4aGFTUHlNRWZkV0ZOYnJvc1BmYVlldXQ3bWJXS1ExVm5qVmdJQ0RZZ3Y0UXJMTVZ2cEJ4eDY5Ylg5bWREVnh5NDNCRkN1ZW12eGFMVXJiSkdkRWx3U04tS0E?oc=5",
+   "published": "2026-04-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Israel army chief orders 'Hezbollah kill zone' in southern Lebanon",
+   "publisher": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOFd6WGpLRlNlNUxnSTYxbDdfR1lOQVdZVURETkl3b3YxdkFqZUNFWTBsMTY1NS1uZTZ1VjF5OERKNXEtNU1tQzJzTHNzRjVYLXR4SVk5TkQ5eWNKUjAwTUpJc0F0UnMxQzIySmp4Q0dPZ2o0U1lJYVBscHdRUmhCNThqdW9reTMza3Y3bXlnYXJfMXNSeHF2T3hpMzRtNzlGNzk1em1lYVJSck9VajJQVjZJNF80d1FBTjdodmNkelFfRVlDM1JqYWt0Z2xxbEU?oc=5",
+   "published": "2026-04-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260415-a694": {
+   "title": "Policeman martyred, another wounded in Manghopir attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1992418",
+   "via_google": false,
+   "published": "2026-04-17T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Pakistan Today": "icons/pakistan-today.png"
+ }
+}

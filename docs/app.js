@@ -1,17 +1,17 @@
-import { $, el, state, list, str, num, has, fmt, label, plural, place, ago, formatDate, formatTime, hashLink, dayLink, hideTip, addIcons, fetchJson, STALE_HOURS, BRANCHES } from './util.js?v=fe25d059';
-import { renderCharts, renderDailyTable } from './charts.js?v=fe25d059';
-import { renderBreakdown } from './map.js?v=fe25d059';
-import { REGIONS } from './map-data.js?v=fe25d059';
-import { renderLog, openIncident, setupFilters, filterBy, statusTag } from './incidents.js?v=fe25d059';
-import { renderDesk, loadDesk } from './desk.js?v=fe25d059';
-import { article } from './article.js?v=fe25d059';
-import { openDay, closeDay, closeUnavailableDay, setupDayPicker } from './day.js?v=fe25d059';
+import { $, el, state, list, str, num, has, fmt, label, plural, place, ago, formatDate, formatTime, hashLink, dayLink, hideTip, addIcons, fetchJson, STALE_HOURS, BRANCHES } from './util.js?v=f92d620f';
+import { renderCharts, renderDailyTable } from './charts.js?v=f92d620f';
+import { renderBreakdown } from './map.js?v=f92d620f';
+import { REGIONS } from './map-data.js?v=f92d620f';
+import { renderLog, openIncident, setupFilters, filterBy, statusTag } from './incidents.js?v=f92d620f';
+import { renderDesk, loadDesk } from './desk.js?v=f92d620f';
+import { article } from './article.js?v=f92d620f';
+import { openDay, closeDay, closeUnavailableDay, setupDayPicker } from './day.js?v=f92d620f';
 
 const selectDay = (day) => {
   if (location.hash === `#day-${day}`) openDay(day);
   else location.hash = `day-${day}`;
 };
-const selectProvince = (province) => filterBy({ province });
+const selectProvince = (province) => filterBy({ province, period: state.data.earlier ? 'complete' : '' });
 
 const newestRun = (runs) => [...list(runs)].sort((a, b) => str(b.at).localeCompare(str(a.at)))[0];
 
@@ -22,7 +22,7 @@ function setHealth(kind, text) {
 }
 
 function renderStatus(data) {
-  const lastOk = newestRun(list(data.runs).filter((r) => r.ok))?.at;
+  const lastOk = newestRun(list(data.runs).filter((r) => r.ok && !r.backfill))?.at;
   const updated = [data.last_sweep_at, lastOk].filter((t) => !Number.isNaN(Date.parse(t))).sort((a, b) => Date.parse(b) - Date.parse(a))[0];
   const latest = newestRun(data.runs);
   const failed = Boolean(latest) && !latest.ok;
@@ -43,7 +43,7 @@ function renderStatus(data) {
 
 function renderOverview(data) {
   const t = data.totals || {};
-  $('#since').textContent = formatDate(data.tracking_start);
+  $('#since').textContent = formatDate(data.complete_from || data.tracking_start);
   $('#total').textContent = fmt(t.confirmed);
   $('#incident-total').textContent = fmt(t.incidents);
   $('#low').textContent = fmt(t.low);
@@ -54,6 +54,15 @@ function renderOverview(data) {
   $('#pending').textContent = num(t.pending_incidents)
     ? `Not included in the total: ${plural(t.pending_deaths, 'reported death')} in ${plural(t.pending_incidents, 'incident')} awaiting corroboration.`
     : 'No reported deaths are pending corroboration.';
+
+  const old = data.earlier;
+  $('#earlier').hidden = !old;
+  if (old) {
+    $('#breakdown-since').textContent = ` since ${formatDate(data.complete_from)}`;
+    $('#earlier').replaceChildren(el('p', {}, el('strong', { text: 'Earlier record, incomplete. ' }),
+      `At least ${plural(old.confirmed, 'corroborated death')} in ${plural(old.incidents, 'incident')} from ${formatDate(old.first)} to ${formatDate(old.last)}. Collected afterwards, so many are missing, and not included in the total above. `,
+      el('a', { href: 'reports/', text: 'Month by month' })));
+  }
 
   const recent = list(data.incidents).filter((i) => i.status !== 'excluded')
     .sort((a, b) => str(b.date).localeCompare(str(a.date)) || str(b.id).localeCompare(str(a.id))).slice(0, 4);

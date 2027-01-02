@@ -1,0 +1,43 @@
+{
+ "date": "2026-02-14",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "'Highly unjust': High court as Chhattisgarh denies pension to jawan killed in Maoist attack",
+   "publisher": "Telegraph India",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMnppNXlOX3lvOGh6dmFmWE9LU0J4dXN0OFpibHBseHJ2U0RZa1pvc3lSbE1jUENOOEFiX2hBeGRaMXJkaWltaS1tdWoweHVrUy1fUGc0M0taN2ZDVGdGVEt6SVQ1d0VzNWJzN2I3U1hCYW4xOFRCaE5VVUR0a2RHbnJiMHJ6RFotcUNSdXFSV3YzQlFXOGJURE1VREh0Vkh1X0EydXd5NmNkNFF6Vkt1aGlfZEZUaXR0Q3VFelFmTkJrVVMxTEdrNC03S3JSWEVuYl9Z0gHYAUFVX3lxTE1pQlc4dlhoRnpNZ29Gc2tPaS1nT0FQTE1LdGNVcEdlV3BwZXpSeDdSQmFIZmtBUWMwdzRlQ1pTd2E1d21uMVppd0VOdFU0dmNzNlIwbjRhQzNieE9tWjBwRHZWa2hFdTFudFoxV2pIQUY5WFZremZtZFg5ZzRQZmFVLVo0bG16WXN0Ti15Q1BxaDhtVDdtVU5nLXpJV3ZyU1RKYnFUdmE0N1FhLW4wXzFxMzRWUmZfbmpQTG5JdENzanRvNHFnMkh1OTNXRldRS3dOMDE2RFZGQQ?oc=5",
+   "published": "2026-02-14T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "CRPF pays heartfelt homage to soldiers killed in 2019 Pulwama terror attack",
+   "publisher": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbWthTF9uYUxWMUtLOXBrQ3BZOHUxcUxPQjByaTNfWkVHbVFIRmN6LTNaOHdZZmNWN0FEZkg2NzVOemZpejBrc0JUX243VzlJLUt6Rm1qOFliWUFlSUNsNlFFVzdxb1VuaXpYMU5aM0VQWS0tSlU4eTlJMWU1UFhFaE5yLXYyc3lBTFJOa1cxN3dVTi1acXNJYTMwUDNYQks5aXpUdjEtbW9MZTllOVNHUnF0d3ZYaEdKb0pKNUZ4WHlkNnV6S05WeWd2TXo3c3IycHVtcGZKTQ?oc=5",
+   "published": "2026-02-14T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani-American found dead in Washington with blunt-force injuries",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42UlZUNEZ4b1BQOGRVQzRVd3Vjb2E4SUFHRks4QWFKTDk5dTJaSlRKSlowWmhNakZOTGthVldLVFdHN21uNTJuRw?oc=5",
+   "published": "2026-02-14T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Seven years on, Dinanagar pays tribute to Pulwama martyr Constable Maninder Singh",
+   "publisher": "Cityairnews",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ2JqanVKSnNWLWpBZGtIbkI4R2w1eWF0M3M3a29CMEs5aE5yVUNlTnZCVG9jazZKZDIwM0VOc0lfbDJKc3YzS2VaNlpPa29HY1pDRHlqU1o1M2FlMEtXZ2kxY21CMl9BSmczMWxUanMwWXp1ekEwOVR1QW5HejVjWlpLM0ZabG5pdlF6dWdhWnp4VFp5OVA4dHhmRXlzOE5IQzhWeE5wUGxkZWlPN3c2RG1pXzVLclE?oc=5",
+   "published": "2026-02-14T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "Cityairnews": "icons/cityairnews.png",
+  "Dawn": "icons/dawn.png"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "date": "2026-01-20",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "CTD kills five ‘terrorists’ in Mastung operation",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5RE5YeGQwTzNDcHE1VWh5Y3BGTmZqU2tmVTZ0NER1bFI4RWE0RG5iVVZ5cDhtZHFad1I2bl9KUmlqWERGWE8zTw?oc=5",
+   "published": "2026-01-20T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Chicago police brass rejected troubled cop’s move to elite unit before he fatally shot partner",
+   "publisher": "WBEZ Chicago",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTGVtNWkzMmdUdG5WbV9wcXJxVWVYYjB0UDNpT0o0NV9VVWJvRlp4MkpSU0htNjBvUmZpZ0tBcVhSenJXcWxUXzZfRnZHTXVtcF9Nek5yLVA0SDNtQUZRTlFfM1gwLXNZb2pGejNaaUl4QWo1RFRORnFpcmhqYVYwa0JDZXpUSVZrdUpuQ0hkU0xEeG9Ub0VLZXJWVmxhOThlVjJFdHZ4SjNKQ2dpc05wV2JIekpuQQ?oc=5",
+   "published": "2026-01-20T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Special Forces Havildar dies in J&K’s Kishtwar encounter",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFlLVG96dW5qMk1qa29mVUNuTWk4Z2FIenpoRkdRYnBRLURVQzNfTk1sVjZMWXNfREc4T1BKb2lRWFgtMHMyUXRTRUZ2ckhzMkNRNHRsZUtFSVUxNmFkNWRrVXl4emc1MkZsTlhFMG5JX1VpdGVQNFFmTEF5UF9yN3BmVnA4UGtHb2lGOTRkaWRSR3FXVnpfR0hDU2xaTDRmYXA5Vy1kU1hHRURlUUlwZkJiWDFVU0x5ZUlBcGRHVdIBxAFBVV95cUxQWEFDNklPQlFSLTlsTnM3VWM3Ui1sUEVnOU9jVFpvc2hZTjYyOGY3dXc4Y010S3Nkdkx3ZHBtX1YxNWVhQUNfR093ZURNZTFCcFA0c2Z6RGpPQ3MzM19oNmNwVTBmanVHZl9CQ0tUWXBPRmNSc3d4R1pIS3d6Yk5ScHBVencwd3VEb2JXeEdBTWdyOWoxN1prYzF1N01uOWhrVVRvdVh3czFwU3FYdkNxUDA0aE5zdUFiRUVRd3NjZHJpRzM4?oc=5",
+   "published": "2026-01-20T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

@@ -1,0 +1,30 @@
+{
+"id":"inc-20260814-2da5",
+"date":"2026-08-14",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"unspecified",
+"toll":2,
+"low":2,
+"high":2,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":2,"sources":1,"publishers":["News18"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-08-14T07:00:00Z","from":null,"to":2,"report_id":"r-65fe2a1d52","why":"News18 reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-65fe2a1d52","title":"Balochistan Home Minister’s Convoy Attacked On Pakistan I-Day, 2 Security Personnel Killed","publisher":"News18","url":"https://www.news18.com/world/balochistan-home-ministers-convoy-attacked-on-pakistan-i-day-2-security-personnel-killed-ws-l-10273333.html","via_google":false,"published":"2026-08-14T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"News18":"icons/news18.png"
+}
+}

@@ -1,0 +1,35 @@
+{
+"id":"inc-20260924-ebee",
+"date":"2026-09-24",
+"date_basis":"published",
+"district":"Peshawar",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":4,
+"basis":"1 death: the highest figure carried by 4 separately worded articles.",
+"figures":[
+{"toll":1,"sources":4,"publishers":["Dawn","Pakistan Today","The Express Tribune","The News Pakistan"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-09-24T07:00:00Z","from":null,"to":1,"report_id":"r-99eb2711b1","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-7b8050b795","title":"SHO martyred in gunfight with smugglers in Malagori","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2631720/sho-martyred-in-gunfight-with-smugglers-in-malagori","via_google":false,"published":"2026-09-27T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-a48520492c","title":"Cop martyred as CTD foils terror plot in Peshawar","publisher":"The News Pakistan","url":"https://www.thenews.pk/print/1439508-cop-martyred-as-ctd-foils-terror-plot-in-peshawar","via_google":false,"published":"2026-09-26T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-9ffec4d711","title":"Constable martyred in encounter","publisher":"The News Pakistan","url":"https://www.thenews.pk/print/1439225-constable-martyred-in-encounter","via_google":false,"published":"2026-09-25T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"figure_only"},
+{"id":"r-9b48b3f906","title":"Constable Fazal Ahmad martyred after being shot during a rai","publisher":"Pakistan Today","url":"https://www.pakistantoday.com.pk/2026/09/24/punjab-polices-constable-martyred-in-kot-momin-raid","via_google":false,"published":"2026-09-24T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"figure_only"},
+{"id":"r-99eb2711b1","title":"Cop martyred, 3 injured as terrorists open fire on raiding CTD party near Peshawar","publisher":"Dawn","url":"https://www.dawn.com/news/2032346","via_google":false,"published":"2026-09-24T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"Pakistan Today":"icons/pakistan-today.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The News Pakistan":"icons/the-news-pakistan.png"
+}
+}

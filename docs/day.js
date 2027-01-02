@@ -2,9 +2,9 @@
 import {
   $, el, state, list, str, num, has, fmt, label, plural, plain, place, formatDate, formatTime, pktDate, hashLink, dayLink,
   addIcons, issueLink, reportButton, reportNote, BRANCHES,
-} from './util.js?v=fe25d059';
-import { article, firstFew, copyButton, figureText, RULES } from './article.js?v=fe25d059';
-import { statusTag, filterBy } from './incidents.js?v=fe25d059';
+} from './util.js?v=f92d620f';
+import { article, firstFew, copyButton, figureText, RULES } from './article.js?v=f92d620f';
+import { statusTag, filterBy } from './incidents.js?v=f92d620f';
 
 const OUTCOMES = [
   ['counted', 'Used for the count', 'Attached to a corroborated incident and reports the figure used.'],
@@ -196,6 +196,8 @@ function body(date, result) {
       el('p', { class: 'day-sentence' }, el('strong', { text: `${plural(counted, 'death')} counted. ` }), day ? sentence(date, articles) : '')),
     counted ? null : el('p', { class: 'why-zero', text: whyZero(incidents) }),
     el('p', { class: 'muted small', text: 'Incidents are dated by when they happened, articles by when they were published (Pakistan time), so an article from this day can belong to an earlier incident.' }),
+    date < str(state.data.complete_from) ? el('p', { class: 'pending-box partial' }, el('strong', { text: 'Incomplete record. ' }),
+      `News from before ${formatDate(state.data.complete_from)} was collected months later, when much of it could no longer be found. Treat the count as a minimum; the real number is probably much higher.`) : null,
     sweptTo && date >= sweptTo ? el('p', { class: 'muted small', text: 'This day may still be incomplete: the latest update ran during or before it.' }) : null,
   ];
   if (result.problem === 'missing') {

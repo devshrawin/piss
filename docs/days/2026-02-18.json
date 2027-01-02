@@ -1,0 +1,144 @@
+{
+ "date": "2026-02-18",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20260218-9144"
+ ],
+ "articles": [
+  {
+   "id": "r-69a71bef3c",
+   "title": "Attack on DI Khan police station, customs camp leaves two martyred, three injured",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2593209/attack-on-di-khan-police-station-customs-camp-leaves-two-martyred-three-injured",
+   "via_google": false,
+   "published": "2026-02-18T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-9e885dbcb2",
+   "title": "11 personnel martyred in Bajaur checkpost attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1974065",
+   "via_google": false,
+   "published": "2026-02-18T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 17 Feb 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260217-c496",
+     "date": "2026-02-17"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-9eea597310",
+   "title": "Cop martyred as police foil heavy gun attack in DI Khan",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/936062-cop-martyred-as-police-foil-heavy-gun-attack-in-di-khan",
+   "via_google": false,
+   "published": "2026-02-18T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 18 Feb 2026 in Dera Ismail Khan, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260218-9144",
+     "date": "2026-02-18"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "US military strikes three alleged drug-trafficking boats, killing 11 people",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa29GeWNLd2J6YWFFQ01hemhxdkFKczlnUWJxWllBOGNMMWI2bldBRWFXYUdYdnNySGZ4NGJGT3JXNlljV19LaVZKVHZKN0dhaFpiUFE5eXlvMUtmaXRkV1NCeXpUUlVGQU4xaThySllkU09jZG56RmNBR1Bxc0ljZF8tc3gtVHJiY3FnSVlFZjdvMW1MOG0zVjhtaU1Mc1QxdE1YR2o0SFM2SEFIRG96VnBpOWs5c3FwYkpkT2J6Y3NTQTJIRHhXU2xaemc2TDZfaEl0UHJVdVUxb2JQVGfSAeMBQVVfeXFMTncyOXVJeXhhRjBUUGtMOEpNbWN3akYtM1d6M1RGZGE3VVlKZzVIdTFuczk3TXRHTWhRVURVQlZqVF9GU1FydEhOU1NULW80WnhEdUV4RHFyU0hrb3dYQm5vN1poWS14MXRuMzdZMktWYzE3QU8wcjlGbG1lZDYxU2pDOVpnRmpSSk9McWh0U0tWN0RFUWFJU0g4ZENicHd4elFuUXFHME5pN0RTTEp1NDMwTWxDLTlZTGpBMlBoM3VHRmdhRWU3YWV5bWdlTTY1WXIxQzB0RHJkejkzYUNRN0gzX3c?oc=5",
+   "published": "2026-02-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "14 suspected militants killed during CTD operations in Quetta, Barkhan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE40TkZmcUV0UEUyb3ZVRHdQcWYxYzV4MTRfMlV4M0hGS2dpNXlVNkR4SzhGQ2ZzTkZrUmNNdEYtcl95bjJCMVFteg?oc=5",
+   "published": "2026-02-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two officials martyred in militant attack on police station, customs office in Dera Ismail Khan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2RzJrMUZxR0VLcF9Wa3Y4bTBpeko5QlE0Vm9PX2JvUm5BZEJnZ3ZoQVVvb2ZuODlqVy14dWhrYTJ3UVlBTVZLSg?oc=5",
+   "published": "2026-02-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan: Eight terrorists killed in police operation",
+   "publisher": "Peoples Gazette Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcU1hY2UzRDlFWThTeHUyOEtxUHVSTVc2dmg2VnNOQUtpYTlqcU9jRk1PZ3Y3VDJvNGhMR29RM2R2Zk1oS1E2a1YwQk9iM3BHT0RNb3daUVJjNmxha1B6WHB5aUJGVjVBR0ZiYnJ1TC1OWVRNamhUaE5ibTBmSGhrM2h3?oc=5",
+   "published": "2026-02-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "ST ANN MAN ATTACKS COP, KILLED IN DISPUTE OVER WOMAN",
+   "publisher": "North Coast Times Jamaica",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNallCalFGOTk5bnRxb2Ric2RQaTVEdHNoTUVockltUm9tUFhjTFUyZUpLLU01Sk12cUVZbU1ucTRPT0ZwekFaQ1prV0h2Q0kwZ2xzNlFmZWxOTnBTQVFSd01zYUZUT1VQMEJfWm9hc2Z3SU5TMm5CajNBdEtFYTR6bjF2VQ?oc=5",
+   "published": "2026-02-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Did Pakistani Prisoners Kill the Police?",
+   "publisher": "en.youturn.in",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVNnRHFqZXJmN3FNZHpxeTFQVXA1TndzMVVrcXljSmNGMlVZMHNaeHBoemprNElyMkFrMFVjWGtGTF9YQWU3X05fY0dSUGxaNWtpU0pmUlpQV0RQdk9rbENsR3MxYzZTbTBzYU1lQkl0aGZnbTBEc3pJcVpKMXdWMGlHRzA1S1J4?oc=5",
+   "published": "2026-02-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "U.S. military strikes 3 more alleged drug boats in Latin American waters, killing 11 people",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMmRLcXVrQjIybjBWdG51eFVZcGt2UmFwb2FKaGpKZHVRUjdyaTZHaHpiX21hSFBaeTR5TE9VSGtSMEhHaW1idERzN242WTBWYWxsQUpoZTFPYUcxMUZzaHpwanV1c3hvZ3AwaURrOGF5X2N5UlI3aUNkOVlmUThnTFl5aFhVSERVSTdTN0lYTFhsUQ?oc=5",
+   "published": "2026-02-18T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "CTD kills 14 terrorists in Quetta, Barkhan operations",
+   "publisher": "Dunya News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUFNDcTA0RW1ZQ1Nxdi1fQnJyVHUxOEtCZ3I1Nlg5M2VuazFzYkF1R1E3a3ZUQk5CMFliUDNJVGM0emU0YlRyTm1YVW1zaTF5VnptRDl0dlR4QjlBRHhTZDU2dlpfakN2bHVxa1JuMTNtdWpUMFpwVHN4aTVlQTBQZEsyc3l6QUo3M20yWEs3dTEtdE13bUpN0gFWQVVfeXFMUExyeWY2c05PMlpBM3l4b2pLVHkyM2I3MlR3WGhGbktGMFRlYTRZZll1MW1uUXdOV0J0V0FIaW41VzVjazRha2lvWVlkMFlVdDhUQkppTVE?oc=5",
+   "published": "2026-02-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan’s Punjab police kill 900 people in eight months: What’s going on?",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMmQwc3Z0QlNPSkd4QzV2UGRXTktRV1RINUoyLVJzbGhNLUtrbjN4S3AyN3JxeTJkZ2NKSklWMjBQai0xaFNMRGFzcDZ2aGlwUXcwVnlaYTBwcGhTeU1HYlZ1dUhnOHFOd2p4djFBRk1YblUwVDdTRzMyY2tqZTdkLWdrbERBcmVlRWZVQUJwNVRfV1VCQTYycjFEeE44d3dVbTdkcUdST0NmR0NzLXFuOdIBtgFBVV95cUxPZUJXbEI2ZjdQZXQycGZnSWhVbUw3dHBrNklvZVQwbzRxQW05V1QxM2xfZDlkUk1JZlNHT2xVSTFqRnM0SXFHdGJuUTg5YTdIMS0wSUg0SjA5V0FjRU1najBfV0F2ZnZtZHFOU3ZZREd6N0NFWllfemFYMWZ6QjdWTHpmN2lZeHh4ZXl5WjhhZXZFVXFYclhHTFd4a0xwbnJPNXFkbkd0SDEtbEhRUm84cm5VVVFNQQ?oc=5",
+   "published": "2026-02-18T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260218-9144": {
+   "title": "Cop martyred as police foil heavy gun attack in DI Khan",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/936062-cop-martyred-as-police-foil-heavy-gun-attack-in-di-khan",
+   "via_google": false,
+   "published": "2026-02-18T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Peoples Gazette Nigeria": "icons/peoples-gazette-nigeria.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

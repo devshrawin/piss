@@ -1,0 +1,247 @@
+{
+ "date": "2026-02-17",
+ "counted": 14,
+ "incident_ids": [
+  "inc-20260217-9412",
+  "inc-20260217-c496"
+ ],
+ "articles": [
+  {
+   "id": "r-0bdc1a8096",
+   "title": "Militants kill 11 Pakistani security personnel, one child near Afghan border, army says",
+   "publisher": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/eleven-security-personnel-one-child-killed-militant-attack-pakistan-2026-02-17/",
+   "via_google": false,
+   "published": "2026-02-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 17 Feb 2026 in Bajaur; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260217-c496",
+     "date": "2026-02-17"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-543a7a5fcd",
+   "title": "Pakistan: 14 soldiers, three civilians killed in seperate deadly attacks in Khyber Pakhtunkhwa",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-14-soldiers-three-civilians-killed-in-seperate-deadly-attacks-in-khyber-pakhtunkhwa/articleshow/128458354.cms",
+   "via_google": false,
+   "published": "2026-02-17T08:00:00Z",
+   "kind": "rollup",
+   "toll": 14,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-61abbb96a1",
+   "title": "12 India-backed terrorists killed, 11 security personnel martyred in Bajaur attack",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/651328-12-india-backed-terrorists-killed-11-security-personnel-martyred-in-bajaur-attack",
+   "via_google": false,
+   "published": "2026-02-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 17 Feb 2026 in Bajaur; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260217-c496",
+     "date": "2026-02-17"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-8055bc366e",
+   "title": "Military says 11 security forces personnel killed in attack on checkpost in northwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/military-says-11-security-forces-personnel-killed-in-attack-on-checkpost-in-northwest-pakistan-2633287",
+   "via_google": false,
+   "published": "2026-02-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 17 Feb 2026 in Bajaur; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260217-c496",
+     "date": "2026-02-17"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-8abdcfc6e6",
+   "title": "Three cops martyred in Shangla operation",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1973809",
+   "via_google": false,
+   "published": "2026-02-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 17 Feb 2026 in Shangla; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260217-9412",
+     "date": "2026-02-17"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-ab218557bb",
+   "title": "Three terrorists killed, three police personnel martyred in CTD operation in Shangla",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2593030/three-terrorist-killed-three-police-personnel-martyred-in-ctd-operation-in-shangla",
+   "via_google": false,
+   "published": "2026-02-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 17 Feb 2026 in Shangla; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260217-9412",
+     "date": "2026-02-17"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-db8379270a",
+   "title": "11 security personnel, 1 child killed in attack in Pakistan",
+   "publisher": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/pakistan-khyber-pakhtunkhwa-suicide-bombing-attack-deaths-injuries/article70642561.ece",
+   "via_google": false,
+   "published": "2026-02-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 17 Feb 2026 in Bajaur; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260217-c496",
+     "date": "2026-02-17"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-e742526768",
+   "title": "Suicide bomber and gunmen kill 11 soldiers and a child in northwestern Pakistan",
+   "publisher": "CTV News",
+   "url": "https://www.ctvnews.ca/world/article/suicide-bomber-and-gunmen-kill-11-soldiers-and-a-child-in-northwestern-pakistan/",
+   "via_google": false,
+   "published": "2026-02-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 17 Feb 2026 in Bajaur; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260217-c496",
+     "date": "2026-02-17"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-ed688f74ff",
+   "title": "24 Killed, Including 11 Soldiers, in Armed Attack in Northwestern Pakistan",
+   "publisher": "Qatar news agency",
+   "url": "https://qna.org.qa/en/news/news-details?id=24-killed-including-11-soldiers-in-armed-attack-in-northwestern-pakistan&date=17/02/2026",
+   "via_google": false,
+   "published": "2026-02-17T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Used for the count: reports 11 deaths, matching the incident on 17 Feb 2026 in Bajaur; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260217-c496",
+     "date": "2026-02-17"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Local sources say a Taliban fighter was killed on Pakistani soil during a clash with Pakistani security forces. Speaking to the daily newspaper Hasht-e Subh on Tuesday, February 17, sources identified the fighter as Noman, a resident of Sancharak district in Sar-e Pol province. According to the sources, he had been operating for some time alongside Taliban fighters inside Pakistan and was killed by Pakistani forces last night. See more..",
+   "publisher": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN3hiaGpEcDVZeUZSemVLYTdJUEE5WGk5bGFiN2F6V2JfejRzSTI4RVR1N25taWJ5dmRIc3AwVUxOVmhxNkVWNE1TQ29sRmlvbklIWENHSFVVUXU3dkRqUlZJdXdoa3hNNjRZMFFJRFloNlRZUXVOZl9oUFkwaW1ncjMtNW9hUDdvZnRjWU43RDItMzc3MGZUaG9LS2x6QnQxcHNlZVFfRW5USUZmN0w1Ulp4bTQ2NmZ6Y1BPS09tV3FjVkN3NTRxT1BTbEpFcWlYOHhMbw?oc=5",
+   "published": "2026-02-17T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Army jawan, 27, shot dead for ‘honour’; key accused arrested after encounter",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbTl0YURHVmwxZWdMTGp5VkROLU5rU1N2ZHFDNko5OUY2SmFhNW9hZFpfSHd6cWxzcjlQSGp5a25HZ3NqWnRzTmNXalp2eWtZcGtHT0xBT0JmY3hQMWROeVMxczBEZ3BJbl9DOVRIZVVMSk5RWE8taXlOTXFnSXlPMi1CczdSZkRnRWVMSmtveDlJYzAtTm9RNkw1Y1VmY3VPM3lhU2FyZnpqcUtQQ25LZk1QTE9vUGllMHdWVVR2bWYzZktFQ2pjdWNybmJCcVVkbnVkNnFTSlJQTUHSAeABQVVfeXFMTTBQWWxsOEJTX1pVTHRHNW9hSDlKbm9JcXJXWURzV3hnUVBoNTZ2bnZsczdIN2NlS21UelBaMWNhY0ZBZ05ZeTlIT3Z5eE96VVFETVhhYjBMbUFXQ2ZGa3NaN0NXM2NnU2FUVWRNdFc1ZVN1cXRHT0lBb3R6SDhHbXBraHoxb3BfQlFYeDR3SzFNOFdIU0tDRHBaSjZ2Mk5vaDBlblRXWWVOS3FIYVlINFhFZ1pWal9URFVSMFAxMnRVUjJMUDRtNEp4cDJDa2tJbzk2UV81alM3a2sxRXYxMlU?oc=5",
+   "published": "2026-02-17T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Beech Grove, Indiana news: 2 members of police department shot, 1 fatally, in Indianapolis suburb; Kenneth Johnson arrested",
+   "publisher": "ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOXFhZUN5cktwVkVQdFVZc2JTaWdKeVVzdWw4Y2F0dE5FNEptNzlpbDFmQnEwcnl3ZUhudjJLZGpZZDdXLXhrblc0OHJiWTZWVlJ0WUYydDJWY2xubUg1ajF2YWRNOF9wNnJOVFNicjNGY25RZ2Rpd3dqRGtXZW1YbUtJWGN1Rmh6V1U1RG9mdWtDdi1iZjR1SVhTeEFyUzdnOHNaN0M4eWNvclcyM183UHFuWl9HY2pUeWxuN0hWb3otbWlRWUFkSGdhVWRQQkVPY0phbDJzenJNbG1ndzRQVEo3aXc5d9IB6wFBVV95cUxNbllWbXNXWWFxNVBWbHhiZFREa0hyTFFvMVo3RFFPN3ZWMGpKM25sdm1zaHRoZ0ltZm1oc2FxQ3BlMk13TkUxX0FsQXNKM0h0aF9CRXhOTzZlRFF2c1JCYXVReVdvQXpSUVZUbGJfSWRXX0I5RWFqUWxLdU1yaUFTNFhMbVNuSWVjOFo0bHZlVG1UeS1iUjV4bEhQTGg5SGFNVnE0bUNmcFk3UF9hd2h6Ujc4RG4xMHpaQ1gtUFV4ZnM1QmlWZGNRb0wxU200MjBHanhTdWNTSF9XU0dLYkZKam9uOEwwOGk0VUdJ?oc=5",
+   "published": "2026-02-17T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police release identity of Indianapolis officer killed in shooting",
+   "publisher": "WHAS11",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjZhV0hPNF9VbkRyX2N2RmxPd19oMGNaOFpIUzNYSFY3b1RFS05vQ1l2ZDBNeWNDcWZtMmlzcjNvQmF2RENteWFGS3BoOTRXMmxqN2dDZ1NvaHFDRERYQVVfT0I5OHY3d1h6OTFKZFEwc2NMNUh1OXFtWWJRVUU4TERYV0o4NzQzNjB4WTl3OFZjMWZHY2ZNSjFiUHhobFlhRFQ1M25lRWVmOWFTVXBqVTQ2eklLLU9mTFdHSG16RkdSUjFudmZaMTVsTWZNOFFSd0t5MDJLUE5PNjNMbTlmM1EtQVRCTUJWMlE?oc=5",
+   "published": "2026-02-17T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Classmate 'mistreated' Indore MBA student's body after killing her, performed occult rituals, say cops",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOeUI2N1JSeWFFZ0YwMTRCemlQSGQxZVRkN25FN1NlbVBmTWN1LTYwaFZ2Z255dGhETkFOTjZFSzZpNHNzZnNYeWpFS2d6aW9HUmxaOWZfVWVhWDhKU0E5enNGUG9VX21KdUdoSjBFUlZ2WWo0N3hIX1U3TndHQ1hYR3JDWW1UVjVDWjBRbHpjQ3FmaVZZakJZY3Jtc2M2WDktUXFsMHNNTC14bTBrcVdvbFdTSDV0RzlSbXRqR2lvWkM5SjN3LWNLbjNYODhHUjZYWFNrTGRVNDFNLUZobkJRcEpvQmZ4TzBRRHcza2o0OHk4VWV4MXlwZmpVeGU4Sjd50gGGAkFVX3lxTE5nMVVSajlvcU1mM1BtWkNOWTE5SGJLYk8tMF9wM2NEdlM3dkFjVVhIYWVfZUR3NFVZYlZzSUVzTEUyby1fWnJGSGNGaDBvU1RWd3dCR1h6N2NocDlfSUZmTzAwMzQwZ3RGak92SEZaeHd1SkdRckc2TFlKSHdydUlHc2tiTkhRUmVPTndqSEdRTjEwQTNyVC1BdHJkUFc2clhQQUVTcTRWTENfYzh5RFRIQmljQVMxaXZoYmhycTFTeERNdHJZaHIxNzN1dUkzejFoUHBQallNbXlHaW1MdUtoTVZ5VmhfbTF3aTg0Y1BiTUVPQThvOUQzUmF1SnJwUHpQTUQ4b0E?oc=5",
+   "published": "2026-02-17T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "11 killed in US military strikes on 3 alleged drug smuggling boats",
+   "publisher": "WCIV",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQTWVKU0xEMzg1MVNGazZ5TjA4dHdYbGhQekVvdWxTcjRRSnoyZ1RaR2pQbkVZSlZ4X3dPYzdidGE3aGpHa0Z2VktsaGNxT0VTVjE4Y3RyQ0RlZlgzOUYtWTdOVkNhUkhOYzRfTnNVLVlBVzFmcFZTWHV0cmFsT0JwN0tQZjlZb3JlRVRsei02TXZ2MnhTM2VSUUpseTJCX1NEOVIyekxjbFRPak0zd3NXTnFGZEtzWTdUVkR6ank1dW1LWjZKRXhzV3RuWUx2RUhKNHN2MU85QzBQaFVyNXhPU0x6UGwxU2ZiYXZTV2EyR2cyVkNzUUp0U0p2MlkxOVNlYU5teUFNTjZURTNKZEtkODlqY29NbWpaV1BLRUliNndDcWptQ3JIQ1VuWnU3MkFwRFFIeHJJT3h3Q3M?oc=5",
+   "published": "2026-02-17T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260217-9412": {
+   "title": "Three terrorists killed, three police personnel martyred in CTD operation in Shangla",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2593030/three-terrorist-killed-three-police-personnel-martyred-in-ctd-operation-in-shangla",
+   "via_google": false,
+   "published": "2026-02-17T08:00:00Z"
+  },
+  "inc-20260217-c496": {
+   "title": "Pakistan summons Afghan diplomat over attack killing 11 soldiers",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/pakistan-summons-afghan-diplomat-over-attack-killing-11-soldiers/3834760",
+   "via_google": false,
+   "published": "2026-02-19T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Reuters": "icons/reuters.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

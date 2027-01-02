@@ -1,0 +1,30 @@
+{
+"id":"inc-20260223-e9ea",
+"date":"2026-02-23",
+"date_basis":"published",
+"district":null,
+"province":"Khyber Pakhtunkhwa",
+"branch":"unspecified",
+"toll":3,
+"low":3,
+"high":3,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"3 deaths: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":3,"sources":1,"publishers":["Anadolu"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-02-23T08:00:00Z","from":null,"to":3,"report_id":"r-01c942b2a0","why":"Anadolu reported 3"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-01c942b2a0","title":"3 security personnel killed as gunmen ambush ambulances in northwest Pakistan","publisher":"Anadolu","url":"https://www.aa.com.tr/en/asia-pacific/3-security-personnel-killed-as-gunmen-ambush-ambulances-in-northwest-pakistan/3837896","via_google":false,"published":"2026-02-23T08:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Anadolu":"icons/anadolu.png"
+}
+}

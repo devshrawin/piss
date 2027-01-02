@@ -1,0 +1,55 @@
+{
+ "date": "2026-04-17",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-ea34065311",
+   "title": "Policeman martyred, another wounded in Manghopir attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1992418",
+   "via_google": false,
+   "published": "2026-04-17T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Apr 2026 in Balochistan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260415-a694",
+     "date": "2026-04-15"
+    }
+   ],
+   "rule": "figure_only"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "COPA releases body-worn camera video of moment Chicago police say Officer Krystal Rivera was fatally shot by Ofc. Carlos Baker",
+   "publisher": "ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbzJDZWJVNkxzTzdnLWViWUZzVkRnRmgzMzlfUDdDNk1FRHE1NkQyOXpyMFBSTFQzZURXOEgxUVIxQkhzdzlONzNqa0xrcGFncEJOcjhacF83d1c0bkxpd1BORk5yYVF6bDgxaF9zOF9RZDR0LUxkbWlKWU4xS2hnZ0lRMC1XeXdkVGV6UUNrUTFYeEt4V1N3azBkOUkzQzBQSGQ2X3hLdFZaa2pRc0R5TXlxcGZPUWRHZTNwLVNfc0JrRERhRV9BWEo0TGdDZU03dVhSVVZOU3hTaVNrVVNxTFF4VFprWkVkQTZqN1VCc3hXLXfSAfgBQVVfeXFMTmF0MzktWGU5aDUwQS16NTJlaXJmTjZKQjE2QzB3eXNnUXpnM3F0X2REMXVSVDNYZnlTNG52QWtFeGllNElVOGR4ZnBkWVRYWEpvVGtBSWtPRE4wYl9xY21GVTliU3Y3ekhtZm5RdjRXYkxPSXJqamQtbl9RS1pQbUFkcXBiZG9CWEhXaXVmMWVyS2JIaFJ4bklvdFlmazQyRW1PVGQ2c2pwbi1aX19Da2twZXpvME45eEk0VnRfWHpTM0ZfT3NtanNRYldTVDBtamxqaEFvcHp3Sm15OGRyQ2xJMjFtOEc1Y0hWWFl4QXFRblQ0ZzQtQ0E?oc=5",
+   "published": "2026-04-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Frontier Corps repels attack on check post, kills two terrorists in Balochistan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DcDE5djRIZ0F0VXBYcVdtYUQ2WUVEUTRsTjFEZUlNMldONVg2a1MzX2pMU0VqeUgxNXdjX2NBWDlqeGstM0FYOQ?oc=5",
+   "published": "2026-04-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Man killed by Toronto cop had ‘dense’ criminal record",
+   "publisher": "Toronto Star",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNc0tpbExtN1hFM0pzV1NydlRlY2JGTUpGMmMtMDVQNTR0MWVBbzEzX2doWHlhY0YzYk5WTVJIUFM5ZXd0aEVaM1NUa3hvZFQ0aEdYeEc5M2JwVzBmdzk4dnhNQVRCSU8zNHpCMzZ4UDE4Ri1WVW05aE1JblptNEcwbXBlakRGUnR5T3BlVzFUcU9ZNkF2SFVhN2tIdjR5QmswLWNvdXprbXM2RTMxTEZZN2Z5MG9OTDc2UEZYMUxmcU5uZVhjVEhFLXg2aTYzbXE5ZlJ6MlQ5SGhCNkVZTlBtQ2JhT0o3Vi12bi14TURFOW13SmtyaHJqSDVlYk81ZHZnTDJINVFTN01TSHJMc0Yta2I3bFBkOVRiQlBkT2RhTFpqbFFKaWZFMnZ3?oc=5",
+   "published": "2026-04-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Toronto Star": "icons/toronto-star.png"
+ }
+}

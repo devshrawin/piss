@@ -1,0 +1,73 @@
+{
+ "date": "2026-10-04",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-dd2f6a9ac5",
+   "title": "Pakistan says making arrangements to repatriate bodies of sailors killed in Somalia",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-says-making-arrangements-to-repatriate-bodies-of-sailors-killed-in-somalia-3003133",
+   "via_google": false,
+   "published": "2026-10-04T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Security forces kill 8 terrorists in Dera Ismail Khan IBO: state media",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1HRGZzb2FETFVCY2JpQUR3d2JWU1N6b19QNWZIT2JpTTV6b1BIamhMN1h0N2puNUpmZEs1c2lCVk9SUGxicm5OVw?oc=5",
+   "published": "2026-10-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Cop held for killing property dealer in Defence",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS3lMd2VSaEtsbWtCV2hwSzZNcHZBcWRnemFLdjBXcGdZWGt4STNudlgySWVKTHVWY1BGT1pSZ3J4LUNmdFVtRGhSLU01OUQyZ010VGZUVWlZZlA5MlE2cnhPOWxaRmhLVGNnd2ZFX0QtUWlsYzZYXzEyQlNzbWxEaFRIMVJTdTJUbEZLVNIBlAFBVV95cUxPdWxWclpnbHYtaXBENXFVS3JlNElNNmdmRGgzUWo3akpXVlhuaHB6a3VvOXBlSWpqMnIzaklyb0g2NXZfN3R6bjU3eThRTWRJTHVjeG5LOThlQTE1ODVtOE1RUEV3VzV3VEsxMXZ1UzQ0ald3U09nd0RELVVzU2FNRzNkVzV1THpCNjF6REZhNW9Wa1Ru?oc=5",
+   "published": "2026-10-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Memorial to honor Denver police officer killed in the line of duty",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWG50YW5KemtmdWF1TDlWSUZsQUdoRWYtbXltVGJaclNJRjVqaU9yZ1NPUUVhc3ZyRkxHd04zdVpxbnF1aFFYSE9qYXA4c2x1Wmwwc1cxdkUxWmZzQU50YVlWWVJXb2o1VENKWUNLMTRmdE5WODA2QlNiYjI4M1V2OW5VNXhwRHh6WjhJclRXbmY2QQ?oc=5",
+   "published": "2026-10-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Gates police: Woman killed by officer had replica gun",
+   "publisher": "RochesterFirst",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHc5ZWIzSjgwcDRTVVFVQy1Ld0x3NFNhUWtTM0Y1LWljQkhYekJZRVE5VG9IMFdXUEZaTUdMclR3N01jd29KVWRDOTV3SVNhaVBNZEwtRnY5Z280bUhUSm9INFZxWlQtSU9rTXBUMDFXUzh1ZXNPV05xQW53bHctZlJvclQ5VmlMT3lCZlI3Z1FhRnhINzJZ0gGcAUFVX3lxTE40QTBvODFranJ4MC1zXzBYUGN3UUFPYzc0ajhkTEFUWWJCQi14aUYyOWtURVNzTG5sSmsyNl9nTno0a1hmRWMxcFE4amRCd3R0Y0ZFd0IwNHpDeUJfTkxkWUl1dGlRdzhyTGRqb3pDOTFRVlhRbW1jNjNJenJveFJqZ1pnaUtwVHI0aW96Q2xPRy1SN0FyOHFaTko2cQ?oc=5",
+   "published": "2026-10-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Eight India-backed terrorists killed in KP's DI Khan operation: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTlFRclZHcEFUc2otUnR1VUlnRzlwZzY2RXZYUUdVYjBhczlKMmh4cklEbWRkaVhveW9feWxPY0ZZcnFGSjlUSHhFa3FhZEpaOG1VTEduVGFNbzliWE9vSWFBWnlRdUgySmtxdVJtemljR1k1dUJGV2JJRl9scHF2ZTQ4UlE4cGNWLXo3M2NMMDVnRHJCRE80Q0d4dEJ1U3Y0ejFPb2NpX2M0OHp6Z1IwTA?oc=5",
+   "published": "2026-10-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani forces kill eight militants in restive Khyber Pakhtunkhwa province",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcFctOGYzbFRjNFF1eVc0ZzFVcndNNG9DNU5wMEhCWmt4eUJQVVJOLXFaUDNvYlNXeU1TeTlTRVZwT1RickZ6SFZZaDRUYnJKRjJacWg2T0kyNi1nZmNXeDdKNjFveXI0MndBbzZZYVZwUUUySTdfVHRVdnU2TG5Lb2FIZVRKOENiM0ZoLW5hNFRabmd3WlVhVDBoeVl3cVlRdUdzbGpVVF9rNEx1X2UxS3E5RVQxcXds?oc=5",
+   "published": "2026-10-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

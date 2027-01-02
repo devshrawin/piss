@@ -1,0 +1,136 @@
+{
+ "date": "2026-01-19",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260119-e521"
+ ],
+ "articles": [
+  {
+   "id": "r-2e348c63ba",
+   "title": "ASI martyred in Kohat shooting",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2587832/asi-martyred-in-kohat-shooting",
+   "via_google": false,
+   "published": "2026-01-19T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 19 Jan 2026 in Kohat; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260119-e521",
+     "date": "2026-01-19"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Family of slain police officer accuse police of failing them as fugitive Jabulani Moyo remains at large",
+   "publisher": "EWN",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa0lhUjlZSVVqam9UQWNzdTNYWFBzMDNWQVJmMlBKLUtmT1BoRUtUN2hoTUV0b3JPbFowSUF2OWRxeEd0SzdNcG5VZlFVSUpfWGhMM1k5NDhfWFdQTWp1NkVHeDNRcjVGeXhHMHZGeW9SQmpFUGE2VUVEa0Q2VUZmN2ctMmh4YW1jTnVDWVJOblVKVGVTYUJlbk5leUxfcFdRQnNGVmU5bFZkU3ZJaGJvU0FRQ09KUUh1M0c5VnpWejJCRlNmRS05a21wYjVzWU5nNWc?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Operation Trashi-I: Paratrooper killed in encounter with terrorists in J&K’s Kishtwar; 8 Army personnel i",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOazI4WTNlWHY1dTl1NGJ6elFUakZjVGVDSGhlek9WOWJKQWFkNWV2TXF4Q081UF9rQXJUYXk5V3lSenZILVRBOU5pa0o4VkhsWVNkQ2U5bjRBNE5tcFd0Z2VsTTlKLVNoSjFsRXA5ajF0c3BRRXNlZ0Mwb0lhS0Zud1pEWjdydUpjanlxVEZoUlBKTjNadUNJaVh2Vi1adGs3SndZM2RrZ2hfLWttbEdBYl9IT3FHRXEzZ3hBVFJBRjFxblBGOHJkSk1GRWhrbUpBSXBIUTc4ZTNDVzZnZUlCaNIB5gFBVV95cUxQNGR5V2l6ajRjV0ZKcmVxaUhFcW9RaWhuaHBDX0hNY1FXMVA0Ri1uU0lUdDBzcmpiTFJaV2RiMmppZENvVldQLUR4akFEalBuR3lVNERMckp4bjhqS0Z0MDZhaFExd0xkNUluUVQ2U1FaTnRhSzdYdVdmWVNWejVIbHo4RzBwY1h5S0diYXZHMGthVXZKN2NOb2JmcjRkUnp4VDhtaTJ4VHNNTlk1blFwVEhKcFI3UWFWNW5FRjBHN3g4dE1fckQ4TjhRbGtfb1FVR2ZsdkVmQ3M0V3VubmpqOXZBYTZuZw?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Kishtwar gunfight: Indian Army paratrooper critically injured in Operation TRASHI-I succumbs",
+   "publisher": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPT1ZJdTdXN1g2RFgxejhiSW9KMk1Ydkg5aGZab2xxQnRKYW1RZWZHNXBkRzVrcFpmbHFuZnpNTF9CbElmZ3FYdHlRSmdzWXZqM05Zb1JjMUduNGRWM1NyUENOY0o0YXZqaTUySkV3YS1Td1g4WE9yaC1EdG5MYnEwOF90dC1jbjJKY0hkVkVnZ2NDX1dqZ3VuUnBGU1FNbU1ZRzlHUVJoYXlSZGxYYnRuRG1hVWlJcUJ2cFEwSk8xcV9HN1BfRkd6bW9oZGlUNUF4Y0dBQXpiZDB4dTNkVDByTtIB5gFBVV95cUxPdU92bDJTb2g1bzN3MnZVVFIxZ2U5MUZGWFdBVEFxNzU5ZVd2RzVnNlpGVXVKUTVTU1RUR2hWb2dWbUVFcDg4dVQ2ZUt6dWR0eTdhNFpQZEdMa2tmQUh5TlpKanR6V0hKTnQ5aGNpMHZ0Ym9rYzJxcXBQcXVaUTctbEo3MGFxNWVlWGhPaFo2SDJpSEwtbEhrTkNJMXlGWjd0VzdCaUhOb0t4c01jLWpjWWhKckRwb1A2bU5HME8td24wYzI4OHh6UDlMem9rblJXc2pnbjBEcW9XOTdKb1pFWXAyTjBwQQ?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two Nation's Shield Forces Soldiers Killed in IED Explosion in Wadi Hadramout",
+   "publisher": "مركز سوث24",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yQUVrbU1kRWE5bkw1MjNBdGllNGk2YjYwSjVQejZ6OGEyZ1RRb2hsZktzSklGN243QXVJRlVUZ2pmeXB2RG5KV2Fvdy1jcHEzVVg3bG5n?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five BLA militants killed in CTD operation in Mastung",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWZBN0Z4R2oxRllnTHRfQzRBZXFtNlBkM3VvRWMzSHFhTkxfbkVXcW5jSkN0aTRaWHRSMUFvTkdVNV9QUXlkUDdmMURwdzF2aHJia0JwZ3o0cmNfcXZfWVRnTTU4OUtGVW1LVDZXUlh6UGw0eDE4X1BYT0wzZEs4ejhacTlKSmVBMGsw0gGLAUFVX3lxTE81ZkE3RnhHajFGWWdMdF9DNEFlcW02UGQzdW9FYzNIcWFOTF9uRVdxbmNKQ3RpNFpYdFIxQW9OR1U1X1BReWRQN2YxRHB3MXZocmJrQnBnejRyY19xdl9ZVGdNNTg5S0ZVbUtUNldSWHpQbDR4MThfUFhPTDNkSzh6OFpxOUpKZUEwazA?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "1 fatally shot, 1 injured by police officer in Newark, New Jersey, officials say",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaXJBRWZNaDVFTXdDV1RGdzlXN3VPdWd1S0g2QkZyOXF4VVJ2aDR2VGd4R05OLUpRVlVKb1ZhRTdFN1pEMGxQaWtVRzc4b2NLLWkzUTYxWElJU1hZNldhYlJlNlEwSnM1YjhWOVdaV1pLUjBUc2FmcGtfc0FZWTVPVmt6eXhnU29jNmdSQnJEVFM?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Governor KP Heads To Tank To Condole Families Of Police Martyrs",
+   "publisher": "www.dailyindependent.com.pk",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNU5SNUo5ZTdjSklLRXpvaHVtMXRDQVFrQkcwTHRrWFpzZ1lUQ0p3R0lkRl9ocGw1Tjk2a0dtV2dzMTBtZXBTVnFsVVY1WVR2cVNWQXp3ckxHbWVLLVZmU3NHdlhqQ29PWXk4YjhVRzBYSk90dlhSRXZwMmY5eUZZZ2NxY2N6dmo0WHRhVlhHZlg5dEpnZkd6WDBWOEVrSVVPMFE?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bodycam video reveals moment police fatally shoot ex-deputy who killed his 11-year-old son",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHFQYmJveFRQMUcxYUJLQ0Z5enhrN0xZV1lHT1ZhY1AwNGxxOXB1MjhoWnE0X0JyWXdYdGVzTmM4Ti1PLV9LNVczZzlNR29JZmd4bmdFNVE3TXBEZTZDdm5GUXVFcGJ5OHlFc0NoakpxQWNVSHpvWkZRd1N3SDFQdlRuVWY2b0pMUjFwTXZKRUl2eDYyX1c3V1NFMDNEU1prUnlnb2ZmZw?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Army Havildar Killed In Kishtwar, Hunt For Terrorists Intensifies",
+   "publisher": "The Quint",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTVkwbURzOUJPUFZKbnlkbHRadTdkLVBhbWNoTGFPNXhhMWd1cUluOEdGY0gyV2lsSFQ2b21mQkJlSWM3MExhM2E0cW9FNDhQQl8xejlseWlVWlpaNWwzVl93dnE1YU1IUkNJa3h1THdZVnhKTV9Na3FrN2YyZkhXMlREV2h4M3ZzTUowZ0pIWW54Vm13U0Vha2xEN1hZUWgzQTJkUG5ySjFnQdIBtwFBVV95cUxPTGJqTmNDSzk4UkNVdFNTczBCUFVzS0hlSEQ0WWV0b21Qd0JqUC1zMlJvMUlkeWhpWFh1UlZxOWN5UERXNUNITC14OXhTeWpmaGNtN1VERzE4SFpRallLTjh1dWVNMEh1VVJWXzl0TUxDeG1Mcmg1RnltYnVxcHMtSkk4RVc5Vk5qcDdMWExzbS1lanJmY3A3eW9XYUx3ZkVGVVNUeWRwZTBIYm5pNUlrbzZqalJmUkk?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "One Indian Army Soldier Killed in Kishtwar Encounter, At Least Seven Injured",
+   "publisher": "TheWire.in",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUm5wUDRidWdaTHhOQW5GOUxBMWh2cVhkZlVLTXpUTjd1NlVOVmNtajgtODVzclhtWkx6XzQtYXRKRTBjYjB6RzhHeTlSN3NZZk1NcDlBNEtaUU90ejhHZmpqNEdpVkgxN25rQXdEc3FyWHU0Sm04aF8wLWJqd2tDb3BhTkM3NWZET1JqRDJlXzdySFNBU3AxUEVKX0p2MGlZYjVGZ1hCc1dwOHNELUlJRkR0RdIBuAFBVV95cUxPWGItV0RQVVRmS3pnTU5iTlBTVjV5SmlVOFI1RFU2UFZlTkk2RlhxV3VRMHRnT3J3WHppLVBTYlYteVc3VGc2UnJmcG5DdGhOdXMwSVctVGc0bllLNElzY0ZQUERLNTFyd1BPU1ZTMjlZTUxtczA3ZUlJSzlaRThsOHNYY3JlSHY2VmVFQjA2alhsZlIxdlJDa1pmR0VZcjZhMUczX1hhR0lGOVJoLWpzSmd1TUowSFZE?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Newark police shooting: Suspect shot by NJ officers during apparent exchange of gunfire",
+   "publisher": "ABC7 New York",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVVVMUd6Ylc3QXpEX1Z5QlBhX3g1VUJieHdGUkFkcEZDdjA4Q24xZHpvT0dMMzRJVV9ScTlfZjlGN2hWek51bjFVbEotWDNFU3I2SDBoY1d2TUI5dWFBN3M4LV9RVmVRN1FLMkFReEdOSUJJLU50VkFkSTN0MnBrZ04wTDRyM0x0cVRSSnZReDBiMmNnSklXelRIZmtHdXNwX0lJM1h6cS1WWGY4LXV0Uk12S2nSAboBQVVfeXFMTkp2M0ZGUXNMck9lZWZiUVhKSE9CVk1oMHd6RkItdjdrUGdxWm9QUkxYd1NETzVkWHdNTm02SjBPRXdzWWRvX1l2RTNXY0hFakR4YUhBNXpHWmdYWVRaX0VsQ1U2Qnp6eUtMcFhDei1HblBwUllZOGRsYmV3OVhnV1g5anpxWXVBS2JyN2prX1dmRXVqY3JDZzFwYXBFRVhPSHprZUY1cy0tUG5OTVNZZXE3ZG5UOHVFT09n?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Ghotki Police Intensify Operations Against Outlaws; Two Suspects Killed In Riverine Shoot-Out",
+   "publisher": "www.dailyindependent.com.pk",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOE82OTdOTl9BVXRQVUdUX2ZkSTdFYTZuSWpIZTJLaFY2SWx2d2V0OWxDUjhlSGpHaExZYU54NTJFbDFVMmM2cUpXVElaOGQ4a3M2TkZYb1d5YmVMQVE0cWFUcjg1bEdvcm5VZW5JbWVRSHkyMzZUWERrS3JmcE9mX3F6OFVveDhRMldmRjFPVzBIUGQ4UTBNd2NwZjltblBhNElZWFhjMnFadEJIUkZORV96NVB6VDR2NzhDMHJubzJHVk9yc3J1Mw?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Del. trooper’s killing at DMV was ‘deliberate and targeted attack’ on police, investigators say",
+   "publisher": "Police1",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOWZnY1l1clhlSDMxMDhvSFhGY2pzRGxOaldGeEZQQ0RjSWVnc3A5WDRHU2VaOWd6ck9MSEVIcE5hU0RHZkZUMndmR0htR1NtaTdzSU5rYl9HeFQ2dE03eUhXdkNmdmtQTkl1aEJDaUJyZUtINEtaZ2lNNGF3Uzd5NVJ6S0ZfY3BMWFRMUkFvOXZKWVBsdFFxT2UyVktPVGpxYURReEUyMmlOVWppc09qN09tYVpUVFpvS1R6R3J4T1JYaGR2SDdfUw?oc=5",
+   "published": "2026-01-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260119-e521": {
+   "title": "ASI martyred in Kohat shooting",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2587832/asi-martyred-in-kohat-shooting",
+   "via_google": false,
+   "published": "2026-01-19T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

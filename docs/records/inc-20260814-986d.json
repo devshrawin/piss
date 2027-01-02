@@ -1,0 +1,34 @@
+{
+"id":"inc-20260814-986d",
+"date":"2026-08-14",
+"date_basis":"published",
+"district":"Bajaur",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"1 death: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":1,"sources":3,"publishers":["Daily Excelsior","Dawn","Organiser","Telegraph India"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-08-14T07:00:00Z","from":null,"to":1,"report_id":"r-a31422865d","why":"Organiser reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-0aabf10066","title":"Policeman martyred in Bajaur post attack","publisher":"Dawn","url":"https://www.dawn.com/news/2022860","via_google":false,"published":"2026-08-15T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-fb19492bf1","title":"Policeman killed, another injured in targeted attack in northwest Pakistan","publisher":"Telegraph India","url":"https://www.telegraphindia.com/world/policeman-killed-another-injured-in-targeted-attack-in-northwest-pakistan/cid/2174977","via_google":false,"published":"2026-08-14T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":true,"group":1,"rule":"province"},
+{"id":"r-f16ca91a62","title":"Cop martyred, another injured in terrorist attack on police post in Bajaur","publisher":"Dawn","url":"https://www.dawn.com/news/2022779","via_google":false,"published":"2026-08-14T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"seed"},
+{"id":"r-cc9b4ee5a9","title":"Policeman killed, another injured in targeted attack in northwest Pakistan","publisher":"Daily Excelsior","url":"https://www.dailyexcelsior.com/policeman-killed-another-injured-in-targeted-attack-in-northwest-pakistan/","via_google":false,"published":"2026-08-14T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-a31422865d","title":"Balochistan: Rebels attack Home Minister Mir Ziaullah in Mastung; Policeman killed in Bajaur of Khyber Pakhtunkhwa","publisher":"Organiser","url":"https://organiser.org/2026/08/14/375289/world/balochistan-rebels-attack-home-minister-mir-ziaullah-in-mastung-policeman-killed-in-bajaur-of-khyber-pakhtunkhwa/","via_google":false,"published":"2026-08-14T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"figure_only"}
+],
+"publishers":{
+"Daily Excelsior":"icons/daily-excelsior.png",
+"Dawn":"icons/dawn.png",
+"Organiser":"icons/organiser.png"
+}
+}

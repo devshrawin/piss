@@ -1,0 +1,30 @@
+{
+"id":"inc-20260619-0afe",
+"date":"2026-06-19",
+"date_basis":"published",
+"district":"Nushki",
+"province":"Balochistan",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Dawn"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-06-19T07:00:00Z","from":null,"to":1,"report_id":"r-f5d3f04ad7","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-f5d3f04ad7","title":"CTD official shot dead in Noshki","publisher":"Dawn","url":"https://www.dawn.com/news/2009005","via_google":false,"published":"2026-06-19T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png"
+}
+}

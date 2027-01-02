@@ -1,0 +1,106 @@
+{
+ "date": "2026-08-11",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-f8126566a4",
+   "title": "'Pakistan Army GHQ Under Attack': Gunman Opens Fire Near Main Gate, 1 Soldier Killed As Security Forces Res",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/pakistan-army-ghq-under-attack-gunman-opens-fire-near-main-gate-1-soldier-killed-as-security-forces-respond-exclusive-details-10267160.html",
+   "via_google": false,
+   "published": "2026-08-11T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "UK national killed by Pak forces in POK, another in jail since 2 months",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb0VLekViaXU0UWNwZURJNFM1QWxQcFVCempHTlVjRG1nenBtcFN5bDdTX0JRR3NaT1Q2SWluRTdhczBqcng4TlZQY1F1UnBuWGFqVGtnMnpGTjhMOFZJVzlwOEl2aXBtMEVwWGZmT3VqSWY4RFZjdU9pMFJmWjFiM2J4NGhsTVhIS1l1cTl3NENsQzVCekI4QVIzcnpuWDQ0V256X1UtcWpweWV2SjdJVmlwdkhkX0t0c2VQbWJVaXcwOUt5OTFKLU55a3RVNHJFV1A5OGhiY09ieEV1TDl1VGtrckRybzlnWjlsUtIB8gFBVV95cUxQUW9oaUcwMmRsQVlDRnNfZ0N1cWh2QXRldDkza0ktbW9zX0duUXlGaWhpSDQxNkxsdXF0cGJCOHQ0cnRQOWQxLUhwNVEzajVpN0d1d1BTWVVQRm05VjhzQl8taXA1UzlKYUowSWt0WVI3Q3JpbTNZT0JiM2xDYkNCelBhSG9vOTZSTXFnZG1MQVFMYjRGZ1V2c2FnRWs3eGE4aHVLeTBrc1haRmxIekNJbGV5V2lGUnJSdlpPOGVqUXNCOHZiNk1TRHVtTzhwWjc5YTc4SmFxUWQtMEg3RTlkNm0waExYZWctTGNHNlpEUlVwdw?oc=5",
+   "published": "2026-08-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Man shot dead on Rawalpindi's Mall Road after 'opening fire' on security personnel",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3VVEtS0hvczV6aEZuUUozeE5rdER2NnJpYmtqS2RZelR4Q0FfVUFudDlKYjRqanlTdVE4Q3luWmJkZUJxTkRwZQ?oc=5",
+   "published": "2026-08-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Libya’s Military Intelligence Chief Killed in Bomb Blast",
+   "publisher": "ProPakistani",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUFgzUDBQVkxVd040QS1OdjNULTJOTFRFSXJEN1JNV09DSTZKRXVzN0RtNEwzeUNsa0UtX1AxTVhLTW1wdlc3a0tocU9nUnFwOGVwcVFmd25hZ0JRMUN2Q2tlNVcwdVNLXzNrWTVQM3dEcFFaSDgwM2VkZHFtMEUwdHZUd01CUTA1MkJBRElzUWNDR0lQQVHSAZsBQVVfeXFMUHhIblIxNnF4Z1lBdXV2cmIwVVZNaXBwN1pQWjlyMExEZVJjZmlvVmV4SUlpTWxvei1CM095dmZTMk5vbGxDWV9JWnpZT0FlZWxZVG9vMXEzdlJyS1MxUWJ5Q0Nuck41endMWXRPVFduOGJPLWFzVDlwTWJvUkFsVFVYQVNJMWpSVmRPUlFJSHdqNk9JYjg0Uk45YVU?oc=5",
+   "published": "2026-08-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Rawalpindi GHQ security breach attempt thwarted, attacker Killed",
+   "publisher": "Daily Ausaf",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb3BZN3oyU0NBRHVrX2IzV0RILWVTTmNsd1VxYWF2QTJ2eC0zMHpvX2FGVHo4aF9VbGl2UzhIQXJsV2FaRjQwaXRDek1OM1o1N0RKLUQ3eW90TmlCc29GaU5DS3ZYWnBLZVlFTnZqSkFiLWxoX1lINzFhR1A2MXJpQWdmaGtmMnFra2hpWUVRN2RJMnBSN3lvWDk1S1loVjFz0gGmAUFVX3lxTFBZZzFlNVFGUlZrM3BsQmdqTER4aFhyN1l0TGszeFNRUE1PTkFXOUNyOFRoY3VtTkZPMXpSVG9VS205YzJCWjVSQ1V5bExtUGQzSm03dGdtRE1KemRWcVhDLWdQRDRZMkNxZkR6YnNWVHloOXJuanlCb05NYUlFaDNLRXpXYlhRdVViNE5nNmlNNm5pQVpKdXBWR3pheDhNOERqUTBuYkE?oc=5",
+   "published": "2026-08-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan's army kills 5 militants in southwest Balochistan province",
+   "publisher": "A News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkpaSWNQamo0RXZ1YkwwTkVfdGMzNFlDY0Nib1RacUQxVThtQjRjZF8wS1NHZkM4MC1nZmo3OTlUSGF4QjdPcWJ5UzYxX0JlTzFTUFl0SExnT0xnemRZZFFNeXN1WURmN0xHTkZVX0FUNk8yOWhmUjB0YzNzaWR0eHZkZzdDX29DanlfZXRrdDlnWlVVZmNFcjRxQ0FvLVdiV290S3ZKelJ0MHPSAbABQVVfeXFMUC1ZYnB0d2p4OC1yQlRtbUxyemtrNXJEN0NKbGdCNzVzc2tMT2lSS0x6MjRUdFRBamltczRJOC1sREZ1aTd5MUNrX21HZXZ1SS1XcDlrNGRlejAyUVlLUFVOVEUtSFVnVHdCLWR0X2x6VF9FS1VXTTlPNWg2VzBueTVLSURqZHBpSFNhbkU3VWRsWFZZUTJ6ZU0wdUNWUUt6MnNUOGhudF9NVzExeV94ZnQ?oc=5",
+   "published": "2026-08-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan's army kills 5 militants in southwest Balochistan province",
+   "publisher": "Anadolu",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWxxekpfS0d6WjJkS0NtemxXSmdvT3NFOGtWZmlOMnBVbG5aZFN2elBHRVJ5eDNwSklWZlRUcjk5TmlnYXdSZXdxSGhPWnpBT0VkaHBWTW1WQ1BHaWtqbEFkMVctRzFxSERkdS1kWWdYTGhjcUdDNmpkamJGNV9waDJONGxUSVU5bENVcmZWbEN0cVdCUXZJNDI0SGZfczlnbENmOEVmZ25MdGg4SWZNMl9n?oc=5",
+   "published": "2026-08-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "‘PTI worker’ Killed after opening fire on Security Forces near GHQ, Rawalpindi",
+   "publisher": "Daily Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEVfWW1ueUIzR0s1TXpMQ1c3MHJCWXJFeGpqUW1ZeU43Q1cteFFLQWVMVG9LNXBoeWNkdzFza014ZDFPYWU4ajRYTlR2SUVuZERKX0xoak1Dck5VSGlTcE1TRC0yU0JCc04taGpOTTU2UE9mX2NFSjZ2ZkhEUGFqVlU3ejRpYkp2bTUwX2kzWXdZSlhhUFYydmE4eS04c3RUWHNXZVZWSHd0RENUeEljNFd5SFozaDZ2cHlZ?oc=5",
+   "published": "2026-08-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "'PTI worker' shot dead after allegedly firing on security forces in Rawalpindi's Mall Road",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUi0xLWpqaUtrb1BkSEswbGcxbjk5eGpWdlNCNHZsZ09nNktiYW01YW02cGxqUWNsSkU3emxBM1BBU0psdGEya2FMbHpVb01yS1YteVlza1VDcm1MZUxERXlFcUtYNWZSTGplTXR4bTlMQ2tmRlFpQkxMQzVZRXJkcnBiLVc4anFfb0sxbl9zWXZzLTZrdTVUN0J0eHhYbUhRVXVQT2lKZ09pb0xmbWFLanItTGRHSEg3MnE4Uw?oc=5",
+   "published": "2026-08-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Armed man killed after firing on security forces in Rawalpindi's Mall Road, police say",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR0F0eHd5QkszQnNPa2xRUjQ1ek9iZ01ha1RKQWJRR080MjNOSW84enM2T2dlcXR5aHRJRk9ZdEtTaWpJU3JyeGJuTzBoZElTT2pIaENHRGl1SllDYmdYXzN4ZmpFWjk1RGEzQk8zUWpjOXA1RWJfWlUwN2dqakxYRzBVZFdRWlZGMWhYRGVGd2czdVo2YS1IVVhtUnRqSFpGSGhwM21FUzJsWTVXeTYybmlrQ1hiOFpUanlZYUZn?oc=5",
+   "published": "2026-08-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan army says 5 militants killed during counterterror operation in southwest",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbHdMUThuZTNTYXk5dGg0QTRqYzcxNTJHdnhTaVdwX2V3VElqVW1LMVRpeVJ2cHR1UWIzYUxhYkZnbFNvUXRtejVJS204UXJPaHlqeVJRbVk5cWh5czh1N1FyWUxxajNvSlowYS1YTGUtRGxjU3RXY1dYZ2UwOV9uRzNTTjVvNkotODk4T1lROHA1MVlyZy1reW1yYkxqa2U3UDVpeFBHY0ZzdzRnVHFjSGRMOFo5RXdCYXhSWTI4VQ?oc=5",
+   "published": "2026-08-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Daily Ausaf": "icons/daily-ausaf.png",
+  "Daily Pakistan": "icons/daily-pakistan.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "India Today": "icons/india-today.png",
+  "News18": "icons/news18.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

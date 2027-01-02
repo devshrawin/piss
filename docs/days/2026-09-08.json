@@ -1,0 +1,95 @@
+{
+ "date": "2026-09-08",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-883bafbcd3",
+   "title": "52 Pakistani personnel killed across Balochistan province, claims BLA",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/news/international/52-pakistani-personnel-killed-across-balochistan-province-claims-bla-1119593",
+   "via_google": false,
+   "published": "2026-09-08T07:00:00Z",
+   "kind": "claim",
+   "toll": 52,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Former Greensboro police officer killed in Charlotte shooting",
+   "publisher": "wfmynews2.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZFp4cEpRLVUxSFAyNFUtbTJvZ1pGM2pUQXpPZF95MWItTW1Md0hiOU5HTUdFS3ZHYVYyRHhhVWQtNURsaDVmbHNzU2tpZzBiY1BWMHNLd3hWNXFjaG5NdXlISS04Q2R3SFNqdk5Dc3JIRzhSQ2RRemZUMk93dzFPZUxRS01IUlRQT2g4WnJFRnFxdDFvNDJlakRmOUR3X0V2aDJPS1lFaC02R1h0Z05PeTVoRk5va0s0ZXlxSTAxbUk3ZHpudWhPYlF6bUhraTVyS2dWR3FOWUd3a19i?oc=5",
+   "published": "2026-09-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Former Greensboro police officer killed in Charlotte shooting; suspect charged with murder",
+   "publisher": "wfmynews2.com",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa3ZIa1IxMjNVSFJ6NVNqaTVxT0NMa1dOZGFySnpWbjFLQ09YcndYUktqbjgteXh2aFNtZWRBMm9Vd0tfOFozR002ajRjYnhlNTl5b2h1UWxBNl9HcGhDckNsRVpXdWRUNW1taTF2enV3YVQ0d045ZVZrdG5yX2tyTnJVV2tsQlltVEd3Slk0V0dic21WekNDMVRpX2FtQXR2dlNHdE1NYllSU2JxMkl6VGthMGVZa2lOOXZXa296TDU4T3Q1RXhXaklmdUZWM1FGMURUSTlnSlpra0ZRbUJV?oc=5",
+   "published": "2026-09-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "ON CAM: Russia Bombs NATO Weapons Hideout In Ukraine, Troops Killed Inside?",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX0UzZDVGQTd5dFZEcEU2a3A5NzYxVWFLdVhHWjFESkpxb3p5SllWQU1NSGJ0V0FtMFN2dEo1ODlzSHd5WTY5TElzNktZXzhMaFZSc0w5LWJCT1VMQW9vcDlBaWpIUm8ybTRoYWo4TlFKZF9XYWpCVTMtYXlwYnh2S1ZlXzBYUUJ6R3Q1ZVpybVJWZ3V3WGtDMm1ZVHNNdjNZWVRPYUZ3akhIZzl6RWJXb1p5VTE3bzFQMFVaMUVXOTZia1B2LXBxNDJia0NsYzJnSHFkUW1ta05uWGphRy1wTUxuVWxESXhw0gHuAUFVX3lxTE5hbG1xVkdCS3FTVVhUYVhZa1dsQU1WbTVHb05VOXVweEZPbnVEXzE5aDRoN1F1bzBLaHg5X1pvd2JKd1ZFTVdTLUhSNFFhRHpDcmpPZl9WQlJzeHh4SWNTTkszSU5EeHd5N1VoNE82c2NJdjZJdW4tRWZTOTJGSDV0d25EQUlFUVFoNV8td0k2LXdMbUhuTVMxam8taEhSMk1BUy1GeXlxbUtsaGVyZFpiZUROV3JnTEQ2dURlVDhDNzU4LUh4NVVqOXN0Q25EWDlUb1R3OFNfaUtZUzlKeXlaTVhVWDFnWTVEVVdmR3c?oc=5",
+   "published": "2026-09-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Colombia Says Guerrillas Behind Drone Attack That Killed Three Soldiers",
+   "publisher": "The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TOFh5c3NuUWVaRXc0b0FVUDNzNFI3TDBwaEtSZDlPelQybVZiR2lXLUh0b210dkQyYzBteWZkOEUtQjQ2alJtS0V0MWdUc1pQdDRaQmVuQmFVcU1xblhsS3VTMUtGWXh4S2xOdDJMclI1ckhIaklDMFRfTQ?oc=5",
+   "published": "2026-09-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three robbers killed in police encounter in North Karachi",
+   "publisher": "The News Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWjViYUQ0VU5pbEVRNDg1UFFEeVdhSHY4QlZIU3BIYTFSN0M3STE2VGRhQXgxbGNPTmdtQXR0OFFkOWhMWlpFMlBsS0RiU0xweFFzRmtCUXdUV0lScHVDeW5hZ1poUzhiU2w3VlZqOTBXTGZ1dy1Nb3NyVlU5SGVPLVZkRXRWeTdnakxrYkxfVEJBUmc4QkdRYmln?oc=5",
+   "published": "2026-09-08T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Former Greensboro Police Officer shot to death in Charlotte",
+   "publisher": "Greensboro News and Record",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR285ZzdrWGt3Sy0tcHZtS0ZvZV82OXZaNFNxYWpCLVMwY1JXLXlCa2lmR1pxdWpzdkhuYU9OOW4wZnBGTTZPMF8xRXdGUG04VllnakhYeEo2bExRcl9JLUhYU0lTSjBVcVM1VlY3bm40OE5DOU9Ia0R0ZE4wbG51QWhzeFB6UW5HMGdMeW5OMnJVM0tGbVRicmhjdGw?oc=5",
+   "published": "2026-09-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Bolivia military base blasts death toll rises to nine, dozens remain hospitalised",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWWdVYmR1OUhkSzBrV19KVHZfT2VGLWtRYzZ4cTZCREU4S0pVOVFtZTJuVUVWNElncVhZeU84Nzd2a0NTZGJFdVJjNTdHYzZ6NG0wekt4cUV3bm1uSFR5SXNwNzFlNl8xd0NPQmw1TmVSZV9Udm1DT2JoRC1VLU5UNnRQcmF5M3RKU18xcVV4UEkxXzhsUkNfLWV3WmQtdjZ1NWl6TmxUc29BNEZy?oc=5",
+   "published": "2026-09-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Former Greensboro Police Department officer killed in shooting in Charlotte",
+   "publisher": "FOX8 WGHP",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUJJY01nRjJCM3RXcFNxZkdCRVA2anY5TERBWnNxMm53X0RTUERBRHNlUGtqemhBRDhzcEY4SUVtNE1JRDkzRi1sUGhUbERTTHBxY2xDeTczWGdtYkNKVkhPWTVqUDRacFJrcDZKXzJaM2Q4MzY2Nk9SbWdCeTExRFhHT0VOLVZ3MW5BT0tiaUlIcXFUTWNXSHR4SzZJXzdQampXcXJlRjRvM2NiTnZOdmhkcU9oWFpaQXNtYnJtZ9IB0wFBVV95cUxQNDdReVB5TnFQN1JwNUoyVkc2RWs1Yy1RTVdjdFdFSmtkX2JZOU9EQm9CUmU2ZFBGQ2Z0c2FqRmJ0RFMxNEhIeEtMQ2EzMWcydl9hM182aDFWbjkzY1dkT0hVZ0dXcjZnd2lfVnZBMlZhQ29rdTdQS2UzZk95ZnJNZkljRVUtRVVVa2tiSWh0d3ZDRE81N2oxeHVUXzZpM0dzLXE2dkdwRW9GUGN5aUV4a1I5Wk40V0tjalc2c0RlYWtKMUFRTXJORFBSU1J0WHEwVWIw?oc=5",
+   "published": "2026-09-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Hundreds gather to mourn police officer killed in the line of duty",
+   "publisher": "WSB-TV",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaEVUeTVnUS1jZmxIZm02MEp1V1ZmcnJaU05YRi1DUnBtcF9yV0M1OWVneXdkMktUU0NZLXNsRzc4N2dQcFlveGI0dWdLOWlZRWFwZFdtclpEU0pwNnNMYkVsRmtqVWVvbjBrODhLVGhWcS1jYmR3LTl5U2prZnFFZ3VqdXpRYlAxT3lQSGF1T2dZVGhTcGFPdFFBVFZ3djdUOENzQUZ3cEZBNGxKWUk5U2xiSmFjXzdqLXV2Y1VFMmNFQ2MwVEZyNNIB3AFBVV95cUxPa0hkYno4b3pJV1k2UFlzSmxLR2R2QzFoLVBrSV9tZFo5ZTc5T1p0UnFDNXNkbFk5QlhaWTNzMFQ4WFh4LVJPV01lb19KZEYxS3JhZWFjdnBCeUNFQVoyV05qcTl5b2UyTmZ5NGhRdkRfOGVxRllka0MydVdYZVNUampOTzl6WUZCQUg5cVpsbTBzVVhCaER0SDVXU3ZOT3I5TzVqNG1KMHpETU9ZRWlKOC1fcXgzaGZDU2tjclVMcXVtYjBhUWZKUi1hZWlPWXRSNFdyaFh0Tl9VdWY1?oc=5",
+   "published": "2026-09-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Geo News": "icons/geo-news.png",
+  "The Defense Post": "icons/the-defense-post.png",
+  "The Hans India": "icons/the-hans-india.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

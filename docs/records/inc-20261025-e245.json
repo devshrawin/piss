@@ -1,0 +1,46 @@
+{
+"id":"inc-20261025-e245",
+"date":"2026-10-25",
+"date_basis":"published",
+"district":"Dera Ismail Khan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"military",
+"toll":2,
+"low":2,
+"high":2,
+"status":"confirmed",
+"independent_sources":8,
+"basis":"2 deaths: the highest figure carried by 8 separately worded articles.",
+"figures":[
+{"toll":2,"sources":8,"publishers":["ARY News","Arab News","Balochistan Pulse","Business Recorder","Dawn","Geo News","Ratopati","The Express Tribune","azərtac","thekabultribune.com"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-10-25T07:00:00Z","from":null,"to":2,"report_id":"r-3439651033","why":"The Express Tribune reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-f77afa5948","title":"6 Terrorists, 2 Soldiers Killed in Pakistan Operation","publisher":"Ratopati","url":"https://english.ratopati.com/story/84618/military-operation-in-pakistan-6-terrorists-and-2-soldiers-killed","via_google":false,"published":"2026-10-26T10:20:47Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-bb94513f75","title":"Security Forces Killed 6 Terrorists in D.I. Khan IBO; Two Pakistan Army Soldiers Martyred","publisher":"Balochistan Pulse","url":"https://balochistanpulse.com/security-forces-kill-six-terrorists-di-khan-ibo/","via_google":false,"published":"2026-10-26T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-99dbb11b46","title":"6 militants, 2 soldiers killed in operation in NW Pakistan","publisher":"azərtac","url":"https://azertag.az/en/xeber/6_militants_2_soldiers_killed_in_operation_in_nw_pakistan-4479270","via_google":false,"published":"2026-10-26T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"figure_only"},
+{"id":"r-7e7ab5dc02","title":"Samar Bilour Pays Tribute to Two Personnel Martyred in DI Khan Operation","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/samar-bilour-lauds-security-forces-for-di-kha-2277366.html","via_google":false,"published":"2026-10-26T07:00:00Z","toll":2,"kind":"incident","funeral":true,"syndicated":false,"group":8,"rule":"district"},
+{"id":"r-422b4e5e8d","title":"Pakistan says 2 soldiers, 6 militants killed during counterterror operation in northwest","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/pakistan-says-2-soldiers-6-militants-killed-during-counterterror-operation-in-northwest-3005254","via_google":false,"published":"2026-10-26T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"figure_only"},
+{"id":"r-3bf028161b","title":"Six Militants, Two Pakistani Soldiers Killed in Operation in Northwest Pakistan","publisher":"thekabultribune.com","url":"https://thekabultribune.com/en/0011676","via_google":false,"published":"2026-10-26T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"province"},
+{"id":"r-0b3d4ede87","title":"Six terrorists killed, two soldiers martyred in DI Khan operation: ISPR","publisher":"ARY News","url":"https://arynews.tv/six-terrorists-killed-two-soldiers-martyred-in-di-khan-operation-ispr","via_google":false,"published":"2026-10-26T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":true,"group":5,"rule":"district"},
+{"id":"r-f3ca87cbe6","title":"Six terrorists killed, two soldiers martyred in DI Khan operation: ISPR","publisher":"Business Recorder","url":"https://www.brecorder.com/news/40445869/six-terrorists-killed-two-soldiers-martyred-in-di-khan-operation-ispr","via_google":false,"published":"2026-10-25T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":true,"group":5,"rule":"district"},
+{"id":"r-c9c6d9b80b","title":"6 terrorists killed, 2 soldiers martyred during Dera Ismail Khan IBO: ISPR","publisher":"Dawn","url":"https://www.dawn.com/news/2039748","via_google":false,"published":"2026-10-25T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"district"},
+{"id":"r-a13643d29a","title":"Six terrorists killed, two soldiers martyred in DI Khan IBO","publisher":"Geo News","url":"https://www.geo.tv/latest/688240-six-terrorists-killed-two-soldiers-martyred-in-di-khan-ibo","via_google":false,"published":"2026-10-25T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"district"},
+{"id":"r-3439651033","title":"Six terrorists killed, two soldiers martyred in DI Khan operation: ISPR","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2636867/six-terrorists-killed-two-soldiers-martyred-in-di-khan-operation-ispr","via_google":false,"published":"2026-10-25T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"seed"}
+],
+"publishers":{
+"ARY News":"icons/ary-news.png",
+"Arab News":"icons/arab-news.png",
+"Balochistan Pulse":"icons/balochistan-pulse.png",
+"Business Recorder":"icons/business-recorder.png",
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"UrduPoint":"icons/urdupoint.png",
+"thekabultribune.com":"icons/thekabultribune-com.png"
+}
+}

@@ -1,0 +1,30 @@
+{
+"id":"inc-20260104-1c7a",
+"date":"2026-01-04",
+"date_basis":"published",
+"district":null,
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":3,
+"low":3,
+"high":3,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"3 deaths: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":3,"sources":1,"publishers":["Arab News"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-01-04T08:00:00Z","from":null,"to":3,"report_id":"r-f27278af85","why":"Arab News reported 3"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-f27278af85","title":"Gunmen kill three traffic police officers in northwest Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/gunmen-kill-three-traffic-police-officers-in-northwest-pakistan-2628223","via_google":false,"published":"2026-01-04T08:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png"
+}
+}

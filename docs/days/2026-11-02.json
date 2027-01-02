@@ -1,0 +1,155 @@
+{
+ "date": "2026-11-02",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20261103-a245"
+ ],
+ "articles": [
+  {
+   "id": "r-b196eed797",
+   "title": "Suspected militants open fire and kill 2 police officers guarding polio workers in Pakistan",
+   "publisher": "AP",
+   "url": "https://apnews.com/article/pakistan-polio-vaccination-attack-238b69b3202ec07b49be9c3979a43025",
+   "via_google": false,
+   "published": "2026-11-02T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 2 Nov 2026 in Mohmand; it was matched later, when more articles were available.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261103-a245",
+     "date": "2026-11-02"
+    }
+   ],
+   "rule": "late_match"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Madhya Pradesh cop killed while trying to stop truck carrying illegal liquor",
+   "publisher": "Mid-Day",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSS1jT0hnOGJvSzNEaHVfWFUxTElOQWM0eUtsVTJnTUJYM0pWcDdNUUZYYWFLTE9Wc25ZeVIzR1h6N2hReUh6UkN2VzE1bmJQbWVNbkVwTnlzbTRDeVJlUnZaYnkyQlNFcnJza1ptT0V3ZHg3MllUTFRROHM0Q01NUkduelpnYk5VNWFTZ2FVb2tKUVN4SF9pT2lsa0hKMlhqUkE4NDJkdTBGbjJIVkgtanhEbVIzZTFxdmJydXlqOEJJd2htelhGb0R1b3lueDFvN2Y3Y215QQ?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "MP: CM announces Rs 1 crore aid, SI job for wife of cop killed by liquor mafia",
+   "publisher": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdUplSnY3TGtaUlFObDdmakQ4Q2dqYWppa2pCNWZNZmNQY25NV2xQZDhGT0x5ekhkLTQ4R2xEZHZObWRiaGgyLTA4NlBWMG9aWnBCUVZ1SWxqZGhiNEJIVkNmcjJUM19MOW5zeEF0SW80RFRHLVNxcFVWSktoTjkta3dncTU5RUl5UWFhcGVpVUNzb2hpUVhJN0UwZW1DbVR1T1loM1Q2MGdaQ0ctUkF0cjBsY3B3OTMzOTFUajdZTEtSMDRvcGRsNE1wUU5UTngzWHBrb2pOV0s?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "MP: Cop killed in bid to stop Gujarat-bound truck carrying illicit liquor; 3 held, kin demand CBI probe",
+   "publisher": "Press Trust of India",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOV0hKdmpUSTk5b1REeC01dUVtbFpGU3FjOHh6Z2hUaVphM3Y0TzQtcXF4QVJaVFBDdW40OElIY0I3bnVZbm9SLXFiMERQcGl5ZHhZeGE0VHE2bEdfUjhEOXRJdHVSdVN3QmpaXy1mTGJQSVBNM2V1aUMtSTJYTGRONWl2aExfNTRxQ1haNnBxNW1MRlZoMTdnWmNQRV9CN25DZEpDQWJjdVIzR3BURlNRamtWdUJ3M3AxT1lXQ0Nxb1lpSHJzb013OUs1YmhfZ2toVlAybzdGb3hCb0JRRHoxYw?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop killed after illicit liquor-laden truck runs over him in MP's Dewas; hunt on for driver | Hindustan Times",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTUNFUVE1cnVVVVYtZjkwb3NUWXJTdVcxUEN1UHhsTlBZWUxpbDRuaWFXMEJzS2lIZEtJZjNUNl9uUmZvUDVBN05KaVlnSGMwc3c4YVdaeXFqRWdmem1ZZWZFaHBJSmpEcXA4VjNtOWo2U2ROdzl4MTVNNWxpV1g4NWstQU5ja0RmOEtKMUduUHZEcjZ6OURiZVNIdEh4bjZJem9yYUFUUHVQSktpbUVRTVotRk1iLVhySkFVTk1jRnpLY0RqaU02R1ZiZkZHSnhZTmhsa01qMFkxcThYQnA5VERSejlyOTU2X1E2etIB8gFBVV95cUxNMG96WUU5RGhJODMyOWpBcGFsOVZwcUktYTYydHdLTXU5Q1V4THNhR1JhTEZCRjhnUHg0TnFSNlA5VVI0QURyc1RzS252UGx4eThZWjJQOFk3R09VX2lQaFRIZ0FYU1BiLXUyNlpIM0lfczBEYXNMUTlwYzF4YVlzOUNSMHc1eTBvMHJnNnVJcFphcUtvSVFXQVI2S2J6YXdJYlBQTS1QRkZidk1FZW1QRzk3TlJBUGdRUTk4dFVfZzVFZjZuSE1UX0l1cG1GUzlXeEFNT2dtU192eWZiNDdaZ2QzZlRqYlNkX3FTZE9INF8zUQ?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Why Andhra police shot man who attacked class 10 girls with chainsaw: 'We fired shots in the air to warn him'",
+   "publisher": "The Week",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeDZJN181WUg5WU14aTRnVEdLS0tCc2w5N0FXSXFncXA5VGxsTEZwSEcwVm5GZldzcERuNWtfaDZUUVJjQm5aSWJERW15elVsSEk4cFJ0T2FyTEwyYmYwb0Vkcm1HZlZ2Z19xWmw2Q1ZjNFpoQmhZbGozUm5rT2NEWlFUb25uSC1YUmZTM08ydm91ZXJoc0ZIVTBiOVJCQ1FWZVB4SzJOVWtMWHU4UWRkS2NQU1VZN1hpaXVqVVNhNmZwZmtNZ2g4QnlNWUFiT3FJWXF4dG1JUDM3TnJuSkpEVjg1V2gzMnJaZHJqMtIB8gFBVV95cUxOYWpxSW9fbnJDRmRlTFRadGRsLTZ6ZlF2aVpUcjlBbmpSSFdlR1kyQmFBUkNkTVZ4dElRcEdQSVZ6N3Z2NGFCYzFUcmJSZ3dUQ3hrNklJWjFYRGo4aldDUlpvSEJwckJUSWl1R3U1ZVJUbzBUbnlIR0MtOGxtT3pfZUt5SUhIOVExQjVfdVNBMERJelJQSlMzcVFyQUlMYUJEOF82ZTk5UGpuWjVzbFF3dmwzRXktSTVuXzNmeDdsTFJEQVdCbFNsRkN0UzIwT2hGX3Vnakl1RVFVaXA4S0Y3d19vOTM1R0tqU3pfWVFSOEdTdw?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five Palestinian cops among eight killed in Israeli strikes",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuUlhYVVc3NDlIZlBOX01yWmE0eXo4NXZld1prLWtsc3ZGbjFnUzNfdjlpOTdiOEVfZDhvNWxYdGlqQWY5dnlFQw?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "‘Our bombs killed hostages,’ says former Israeli army chief Halevi",
+   "publisher": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQlFuX3hKajM2WnZZYlRoa2VxbEtoTmJTY3RSeWtaRkgzVXNsUjdRQUhMRVNGRDMwRkJtV3NCc052NW9Bem9tU2ZOU0dvZ241cGJTYkpxUzF4NWJUejR4dlNsZ3hhXzBqMEZPTlJsZjRqdzZUbUJ1UHM1ZDZ5bS1FYTZaLUZocHVoa1dULWVieC15WlR0?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "MP: Cop killed trying to stop truck with illicit liquor, 3 held",
+   "publisher": "The Siasat Daily",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVmhQanl1U2xxdXR6Q0dIQW9ER0U5ZUlJNmZlajduaEhPT3Y1R2tENjhJd3diT2FVTjVsWXRQZkwydUptWTI4ME9pRF9QQUxrUF96bUdqMERyeHlEeEl3TzloMTRZTEZoQ1Mtd192alFtWGY0aExZS0tOT19nUkhZR3pVRnFmRXZlNWxmYWVwTVVXVFZrUXF6T9IBngFBVV95cUxPS2JGU25iMTZRa3BvTmpQbnprNFJlalE0d0ZZRnNPSmE2c1lIVzEyRGNTbzFZZlBZczg1VElJekRDSHhfSW95Q0Jmc1Y1dEpqclZReThpYWpVZ2RQR3ZSNGU1SFF4bE9xUFU5ZEdVd21NcUtXWjkxb09mSG5faTAtdjRXOVdYYXBuRUJQcW1YT2JJR3BEdG1FZXhyNmtfQQ?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Four police ranks arrested after Gavin Douglas dies in lock-ups",
+   "publisher": "News Room Guyana",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWmdxa0lMUkxJc0pZMjN1bThLSFpvNklCT2xadFpycjV6bGRMdWVNaVRTRUtEdEVCV09lRm5fdW5ZZ3lDTlFZbXBETmJBeTREOFM0Tlp4aW1NUWk1emNwNHN6TU1IUENsQzFXRU1uNm9zcnNpdjM5eEJTSU9mWFRuY2tTTmlaV1BSUzkweTJpN1E1UnlHcnlodnNmbw?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police identify man killed Sunday in St. Louis County triple shooting",
+   "publisher": "STLtoday.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQemFNb0dnZkFBeVZHOTdfbnZBaHhfd3dzeGVBZTZ1bHBxd1Y1WnhNNlpiRGVEMVc1SEdBU1cyVTZ1X0Rjd2VQX2IxWmtvNUdoMXhZa2tER3pOdzlKNWN5anRGV2xDZ0FFN0JaTENjSWlXRXNmalBOVjU5Z01INlhkSmFHQ2p4NXZSUGxEdHpHQjYyZlloX2ItZllFaDBFNE0?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Madhya Pradesh cop killed during anti-liquor operation; truck carried 1,800 litres of liquor",
+   "publisher": "Mathrubhumi English",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMlFoWl9KU2hDbDEwYVVrakVnZzRxdU5yN1dJYWVSYXY3RnJZa2o1eHZxbkR1bEswSDRBZXJkUWttRFFZRldwX3J1Uk1BY0Y2b24zRVA3eHpaQzBFTzVRUjZ4SkFNN0g3ZHpfWWtsNzdEd0tfc0ItdjdySXphbnNOb2FKd0FnRzVQSnVUTzlpZ0ducE53VlFITTBvT3RENTh4endwbk1ZY9IBrAFBVV95cUxNSXR1QWZXX0ZURnp0S3BZcVFJSzh0eHoxTlpjOW9oX0FobFBWZlJYblloMEFFWWIxM3JHZ1pidzFhbHVKai1oRDNNR3pMZ3BQa2hISVItM1BGVEduclY5Y0NoYnN2d2d5MFJabksxWkNOWG1BWC1YOTFFZGpJMXA1SWY2T0pNc0dGXzhCb1pWdjBEclVxMF9SeGhncE4yMmZkU3gtamhoQjFMSE9p?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man who died in Police custody suffered blunt force trauma to head – autopsy",
+   "publisher": "News Room Guyana",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3RDZ0Z6QkNNeG4ybmZOMTlKRGpYX0tDTUpacWdwSlBxTzhMZVg4NnE2ZnA0dnVUbHdNbXoxYmc5N19IUXB6VkNZVm5Cd1NOYTA3N1hKQndPNlBiQ2lFaUlpZzV0N3hBMW9JNDdnTW1MalNZWmpKbzhOSWpLMENKNi1Xd1RTWUhxZ29QZ1hsT0ZOVlJpX1RPenluUUtQQmlIN3VKVEFhTi1xQQ?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Video | Andhra Chainsaw Attacker Shot At, Cops Say 'Tried To Escape Carrying Knife'",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQempDSWtRY3Vvbm9jU19YRk5fVTRvZmkxU3BISk1JVExJYmhYU1NEMndDdndHUTdSUzBHZkkzaGthOHdfTHV1bUFIYzBUb05PcjVUV3lFZV82V3dJVXo0Rm5EUFYzMWJiZUM4RXZPVlM3RTJSVDNXS2o5WWhyOFBuSVoxR1RTWk9LVTRXOTI4TWMtelBHM2VyYURpUmtIcmplQ3BuMF85WW5hN1U?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Slain MP Cop's Family Demands CBI Probe, Ministerial Job",
+   "publisher": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmVnN1pvZWtvNGFGZ01VS1dVZUNJN2gyU09INm9MdVlHNEpNWTZsTE10aGNMeXhEVkdXb1k4Q29feDQwcy0xOEw4YklLU3ZLQlc1NVJINkZ2dUR0NFYxaGZaSEtqOE5fX05fbE02SU5Ed0NsdFNsLWdNNkN2aXM0SlV5SkxKNkJNRFo5OUUwOTJRcmJJZmJFa1ZYMS16TGo0UnYxMlVRVHZkckVi0gGvAUFVX3lxTFBzV2I0OGIxQXN1VUg1MGZfR1hHQzRwZTRRbF9GaUhwRXlVYy1CT190R0JkSzRuNlJ2azVsNWJPcjZYckxqTl9Rb1F0NHBidFViSUdwOW1kaExXYXBVaTJGRjluWnUxaHVOdkU4b0RDU182SVgycHByYTM0MnRuMjlacXNVc01xeHlKTEVEaDVjaXBRUDRFLUJRU1luMkpQT01WcDRSc0N6ZzdyVEFQeFE?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "At least 19 dead in Venezuela army attack on Colombian rebel camp",
+   "publisher": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRnBSclZDRHhyNlBYWEJKbG1EVW5jSWEwaFZXRlM4R1JRbXpMRVRtT2pKc0pNcjhCbkU4WXJWT0J0X3d3M0RRanpuNmkySjhnb1k1b2piRzJ6MVlieGtEeUJYRmR5OTFEOElrZktEbmZuai1nYXdLUFc2dUpZZUN3QkhhbEx6bFVGTWpPSmZQNWpPOXpCaU1sSnFocDBGZnM2RFFJS3hQbjc2aXVhM2tScmhtLVd0a2_SAcQBQVVfeXFMUFlQRGN2NFdBTnZfVTY2UlZ4dEpVNVYtbEdGX3RlVWlYak1jam11Y2Frc1FfWUVodWNzOEMxS1hlY1pXQ0kyV0N6Sjl3MGVWZ1hLem9la2hMekpTY21PVS1JRC1zdFdUbmtSQVp1cXVrbWxNbExGdHJnZHo5UzZJV01mc200U0hhQVZRMlBnNTZUV2UxdGVLS3U1SlZqQkVJa3lKb0FreUFscHFHUzlNdjJnQnBTaThEQUJFLWJxcUxiZjlZYg?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261103-a245": {
+   "title": "Two police officers guarding polio vaccinators shot dead in Pakistan's Khyber Pakhtunkhwa",
+   "publisher": "The Week",
+   "url": "https://www.theweek.in/news/world/2026/11/04/two-police-officers-guarding-polio-vaccinators-shot-dead-in-northwestern-pakistan.html",
+   "via_google": false,
+   "published": "2026-11-04T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "Dawn": "icons/dawn.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "Mathrubhumi English": "icons/mathrubhumi-english.png",
+  "NDTV": "icons/ndtv.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "The New Indian Express": "icons/the-new-indian-express.png",
+  "The Week": "icons/the-week.png"
+ }
+}

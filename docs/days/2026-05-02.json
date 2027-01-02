@@ -1,0 +1,43 @@
+{
+ "date": "2026-05-02",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Gujarat Cop Killed As Overspeeding Car Rams Bus, Gets Crushed on Delhi-Mumbai Expressway",
+   "publisher": "Times Now",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOThVZTB5QW1KdklJQ0Y0MHkxTGdXN2stSU1RR2NWRElidDBnWklCcG5FTHBKajF2dU9weHctTnlyZUh1RlIwVmdSU183RlZ5WU0wRUFlUnhGbkRmeENXTG9oS2lOU0FZbU80WVkzMERDT2d1V3VNRUwyb1F2N2lzZmhSWTVrYmRsTllPZlZPVV9MZTNQMmgxLUFJVm1BRkZlUm5nTFRISkswQ0RsMGxEeVdCN1VhRHkwbzN0YzQ4UEJCYy1LS0R2TVVTdE5hSWlFWF8waTF30gHbAUFVX3lxTE1PajB5MGxNWEdlTmljZ2NOcVhzd3ptSFgxeENHS1B1VXJSLU1lcTdhZlRVZElHc3VhZDlmV0NpaThWN1hzenlkRlcySXBSZ3Rwd3BiQndNdXRUWnhvZHdHWmNHa2RPM2k0Rk92YXRiTThzXzl2eElqUXRfXzRGTDFJSERRc3p2WkY1Y1VQTTA4WE94djFsWHAwZllkNlpNTGtmQlpQdHR6YjRQdXNvQ3ZkWkhIUWlCQmtlTDVGdVpXQjJDNUViS1VLdUh6S21FVlZuWkdWcDZ4UWlEWQ?oc=5",
+   "published": "2026-05-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Funeral service for Ontario Provincial Police officer killed in crash while on duty",
+   "publisher": "Global News",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02Rll2TkJseUF1NWZ6UmZxcDdyV1ZidG5oMzhpZFJLNDNlVm9UVzBYVHdjSTR3QTFFMGhIeHdLcl84U1RtME5ONXdLSVk4UnkwR3JYNTFOVk0yUzlBeW5uQ180T0syUXh5Zlg2UUxsbjVCLVVhT0FB?oc=5",
+   "published": "2026-05-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three officers killed as gunmen attack police base in Kwara",
+   "publisher": "TheCable",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTEotM2JHemdOQkJaUlBtV243WWMtWHFvV1k5NWtMeXlCOG9abDBrZXk2YV9jaEZWZE5jTWoyVEZrbU1idUFpd1pIZVE0U0Ywc29VRHJ0YmZSNkRHd1dPU3d4Z0VYaTNqaVoxUzlhT05oYm9hOFNGWEtWNHVrOXBkYk5JSTJhbjBMN211eg?oc=5",
+   "published": "2026-05-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "IED Blast In Chhattisgarh: Four DRG Jawans Killed, CM Sai Expresses Grief",
+   "publisher": "ETV Bharat",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS2ZYQmVGNzBVU19kQkRlbXZZblNmX0VHTnQzWFhmTHUtQnFEVVNfT3ZNZkxoZXNEQU5wZkhnMEIwYWwwMTJMVnJ4SWdpRlphWklQWjM1X2hNc0l1NGpaeTRvWW1HZENsaFRWYWw5eTlKR3VoV3YzSnB2Tm5OdDNpS2d5SjVBMmVxTjVSTTV1RWdYcUQ1c0xucmxLS0pobGc1eU5Ob2w1RzdZYTZzODhwTFRn0gG3AUFVX3lxTE94NWV0VzZBYndobTZuOElrTk9jaGZjNnRtVlhNN1diZEVac0V3cHBkeV9xWlptVWdFZlVuM0hmTkRPT09lNlh0NWp0cTczX19rUDhpc3E4LUFDT2NVRXJjTlNJaUNNcExib3o5aFg1NGg4NS03MnNOVG1pRmdxX0tJSzhJaFhEVnlPRzZHdmxLS1ItUFNjb0s2enNiN1V5TzRIY19QYkUwU0lrb3ZkUjAxV3RLdGdSQQ?oc=5",
+   "published": "2026-05-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ETV Bharat": "icons/etv-bharat.png",
+  "Global News": "icons/global-news.png",
+  "Times Now": "icons/times-now.png"
+ }
+}

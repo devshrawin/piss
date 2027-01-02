@@ -1,0 +1,30 @@
+{
+"id":"inc-20261019-626a",
+"date":"2026-10-19",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"military",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["The Hindu","The Times of India"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-10-19T07:00:00Z","from":null,"to":1,"report_id":"r-02b225c98c","why":"The Times of India reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-c10216b5bc","title":"Pakistan Army officer killed in IED blast","publisher":"The Hindu","url":"https://www.thehindu.com/news/international/pakistan-army-officer-killed-in-ied-blast/article71602199.ece","via_google":false,"published":"2026-10-19T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-02b225c98c","title":"Pakistan army officer killed in IED blast during Balochistan operation","publisher":"The Times of India","url":"https://timesofindia.indiatimes.com/world/pakistan/pakistan-army-officer-killed-in-ied-blast-during-balochistan-operation/articleshow/135041355.cms","via_google":false,"published":"2026-10-19T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"The Hindu":"icons/the-hindu.png",
+"The Times of India":"icons/the-times-of-india.png"
+}
+}

@@ -1,0 +1,30 @@
+{
+"id":"inc-20260711-3c6e",
+"date":"2026-07-11",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"unspecified",
+"toll":11,
+"low":11,
+"high":11,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":11,"sources":1,"publishers":["KabulNow"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-07-11T07:00:00Z","from":null,"to":11,"report_id":"r-06c5abdcdc","why":"KabulNow reported 11"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-06c5abdcdc","title":"11 Pakistani Security Personnel Killed in Clash With Militants in Balochistan","publisher":"KabulNow","url":"https://kabulnow.com/2026/07/11-pakistani-security-personnel-killed-in-clash-with-militants-in-balochistan/","via_google":false,"published":"2026-07-11T07:00:00Z","toll":11,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"KabulNow":"icons/kabulnow.png"
+}
+}

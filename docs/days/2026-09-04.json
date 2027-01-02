@@ -1,0 +1,134 @@
+{
+ "date": "2026-09-04",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-9b4dfc2de2",
+   "title": "Is Pakistan Army losing Balochistan? 25 soldiers killed in Ziarat Cross attack; BLA claims responsibility",
+   "publisher": "DNA India",
+   "url": "https://www.dnaindia.com/world/report-is-pakistan-army-losing-balochistan-25-soldiers-killed-in-ziarat-cross-attack-bla-claims-responsibility-3219817",
+   "via_google": false,
+   "published": "2026-09-04T07:00:00Z",
+   "kind": "opinion",
+   "toll": 25,
+   "why": "Not counted: opinion, explainer or fact-check.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f8a0ec6335",
+   "title": "25 Pakistani military personnel killed in Balochistan attacks, BLA claims",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/25-pakistani-military-personnel-killed-in-balochistan-attacks-bla-claims/articleshow/133749977.cms",
+   "via_google": false,
+   "published": "2026-09-04T07:00:00Z",
+   "kind": "claim",
+   "toll": 25,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan army says 48 terrorists killed in Balochistan operations",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRlhVbHpxei1GaDV6WXdjdDdxZm14MXZLZi1Ia1VwU2pUclVPbFRwNDhGaHVINDZFODI1bTE0NGdyb2Q5UWNrcEVuUm9xVWY3RlZ2Y1hOYkNfTElESXFoUm1HbXZZV19kVlVud056WTlGVDJ4WExrSmR5RXh5WnJJQ2E5OTJBSU1NRjI4R3JfZlNGRTRvbndubkJlWjkxMm9JQl9tS0pWT2JiT2NwUFRxNDh3ZF80Rm9qSzd3M0lzS1hHSnFsRXcxRl9ydkdKTzZ3MkHSAdcBQVVfeXFMTWdWajZ2dWZMNmlQYWx3RFVyVXQ0X2pjaF82ZUNBdHlKbnJIcEp2Yk5ESlZodTFnZnpVRGEyNlc3S2RwRFVaV0pFVGd4XzlhNlRqaGZWRVY1S2lzTDItYUJXN0syMmQyTWdIZnRYWVdSOGxScE9TUUE3Y2w2TTZtNUM4RTNBTG01RTZaamtHTTFNd21XS0E1cmd1MWdmUHE3SFpsRjBUQkRjdHpQYnJhQkxYeVViZ3E2QVhnbk5tV0M0dEN0eXpYRk9WSWoxSWhpTVB5QnRkZk0?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan military says 48 militants killed in multiple raids in southwest",
+   "publisher": "Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc3NEMUFuZ0Rjd0JrZHJWLVpSTmU0RG82MjhxQmpRUUFHLVpsYkx0NEFIYzJBc2E4Ukd0MnBLSVFuOGR0LVNWQ1NxNHhZTUExSGdIYUp0QXkyczUtZXluZGMzVko4MHlWT0ZzN1IyVW1nQnN0Vkx6RlNiNjZPNld1dl9sVkt0QkpOaXQwRUpMM0tGMjhUSXdVY1gxRWRJc3FYeEk2QmIwaDZFb0htNEVRekpMdFVsNXFIblhHN2xVSjJoM2lOMDJJc1Q4SzZHZGdXbFZ5M3JXMDVKb0ZHa1luN2Rn?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 48 terrorists in 'high-tempo' Balochistan operations over 72 hours: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IbUU5dG9USjFTSjBYZk1oZGNjUVdzdFFQWW9vemlZU0l2X0NRUkNiQlVmMmRTc25LT2RXU3FyNmIxWkswV1gtRQ?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Dozens hurt, at least 10 dead in explosion at Bolivian military barracks",
+   "publisher": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSG1ZNnZ3WXFWWEhFLXhPM1lIZjFNLVM3TlB2Rk5oQmlhOFAtQU1jT01Bemd0TnpOTHJHQ1VnVVpQeVVjVjdiUC1SYWQ2bFlFeHkteTg4akJjTzZBREVaSThaUTkxZUNHQnlkRFNOdWFTaTVOUFlkejZ6bEhueGZrVg?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security Forces Kill 12 Terrorists in Kalat Intelligence-Based Operation: ISPR",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUE1RMXhsT2laalBsZktlQkxsTUFXYmh6MkM5VFhxbHdnTTVfMGxwV1F1ZC1wRU1NOVgyTU9IeS1SNHIxZU1zdHZWZjlFZ3owR1Z3LWktQ3ZqYmtYbkpBRE1HOHlNbUlTUHozVnJPQ0tOZG9SZ1FORi1zY0lpR1JBdkRjek7SAYQBQVVfeXFMT1BNUTF4bE9pWmpQbGZLZUJMbE1BV2JoejJDOVRYcWx3Z001XzBscFdRdWQtcEVNTTlYMk1PSHktUjRyMWVNc3R2VmY5RWd6MEdWdy1pLUN2amJrWG5KQURNRzh5TW1JU1B6M1ZyT0NLTmRvUmdRTkYtc2NJaUdSQXZEY3pO?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 12 India-backed terrorists in Kalat IBO",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWpXcjJyZlJZOFhGY29DekJhOTB2OEM1WHZsRWgtRjJzRDdtZy1wYWczWUJucUM4cG44aFpOWFI0TnRhYWZ3MklpUkVvOHg1WUFTc2ZyRVF2QXBCRS1VcEVsSE94eFJfbjJoR0FBZmFCS0o2eG1YS1BkMmNHZUpVdGVTRTZQeWp6a1FZRQ?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Balochistan: Police Thwart Terror Attack in Bhag, 3 Terrorists Killed",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOVNCMldDNlE2SVpWRk9YMThuMFJhci1pbTdIWEJrZ0ctNUlDcGFYTmc2N2FuUFdfYmJGS3ZCb0pSWWcwMmp5SGpNM3pjYTBpdW1CUjc1bDYtUU4tMUlqeFQ1Z20tRlVPN2NsM0w5aDA0NEF1b3UtZk5SdkxvYVpBaXFVRE1LNmpTLVB1VG9nRFR1MUdDUjZEem9VMFJsd9IBngFBVV95cUxOOVNCMldDNlE2SVpWRk9YMThuMFJhci1pbTdIWEJrZ0ctNUlDcGFYTmc2N2FuUFdfYmJGS3ZCb0pSWWcwMmp5SGpNM3pjYTBpdW1CUjc1bDYtUU4tMUlqeFQ1Z20tRlVPN2NsM0w5aDA0NEF1b3UtZk5SdkxvYVpBaXFVRE1LNmpTLVB1VG9nRFR1MUdDUjZEem9VMFJsdw?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Army kills 36 militants in operations across Balochistan",
+   "publisher": "Minute Mirror",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMFBVUHF1SWx6LTJPYlNuWnFySEoxbU51X25hOXAwODI5UXRqbWdpZDlQUEZDMnN3T3VrdncyY1JQREJiRHBLSHQxUkpQd1g0Q0lWLUllWFRuLUhDOHFUSkVlVWR5VW5QUHBVOGoyT3V0bDVZQ1hKTW8zMjBZblpqOFZ3RUNPd25lSmhBTHYwaDAyc0ZkLXZzXzZKQnFkY2k2OE9R?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Georgia cop Trenton Garner reveals why he killed baby donkey HeeHaw",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRWxsVm13Zm85TlRIbHl4ZFlJOG5UNnN3YnhPMWdaUWxTdVBZRExoMVFVYlE0c3o3MnBHek9SVEE2SU1jdHc1b0pDODItRmF4b3RPMU43bm41SDZxcDFDbURYeVcta19LeTFaN2JLdUdLZ3JFUmVzZGdPVDktVXJ5V3F3a1QzQ1k4NHZXZVc1Yjg2R05PZkt1RmVSYjk0d01iUlJHYnJ0NExTZw?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Baloch Liberation Army Claims It Killed 25 Pak Soldiers In Separate Attacks",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaUhQTEFGc1lRMHdSeV93bS1Vd285VlhNVF9BQTUzS2Y2QV9ZQWhJRXVOc3ZyY2NUTGxnemkwOXc0U0NsZXVKdy0wZm9YVktOV0dJbkE1dVJOWTZ1OGtMZ09PMTRhVlBmQlJ3VzM5Mi1EYi1CaHQ4ZW9SZ1lyYmxRb0hRclQxLVlBY1BTcmc4Qm1UelNYUC1rZmx6MmJjbXNuM1RBakNIUHgyTHQ0SG9qTDFEdTJscVnSAb8BQVVfeXFMT0NzTWZsVWtJVUFxTjU4UjdWYzdQMDRnYnBaMFBqWlE3UWUtTG80ZFJSdnV3dnJLNXpJbUktRkVZdU00dnMtMFhrOF9LYW9oaEpHT2ZkSjhNbEJkcGRjX2VybmJmdUFFaC1EQzAwakg4clBLV05jQ3ZRUURiUmkyb2FlWjRycUFORG5fQWh0ODdQSGhrQXZiRl9RdUd6dVNXUDNOcnNtUW52bGU0VHJyUjFRNzVBRm9BQ295NGhiUUU?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 48 terrorists in multiple operations across Balochistan: ISPR",
+   "publisher": "RADIO PAKISTAN",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkhkSl9xLXhMRms5YW1TX0puTXAyU3k5XzlBQUhMaWlXaE1nTVVLeVQ3dHNBNmQtRVFMbUtTdGFlQzNXU2Y1b0ZYZW94T0xmZ1h2Z3VmVzl0UVFsSmowUFpUWk5LTlkwQnQtU2hPRmRzVGgxeHJfYnlpdkRzdDhmZjF4U3NtUi01dVdaV3k4aTFFaVc4eFhaMHFVVnBicExMUGV5NUg0ekZPNTB4aFBKb3NrOVJ1MG00?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani military announces killing of 48 militants in Balochistan operations",
+   "publisher": "The Peninsula Qatar",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc3hUZkpERVlyNW9zanNkU0tpNXVVbS1GUmdSR09pbVYwVlRGVk1EWkZnY3VDVDhVdFMtVWpSZUx2WnZ3UVAtd1dsMTF3SWotdlpzaFhHOW9XS3pYTHhXMmdPVlF3a2RkMER3WGZWRThkbWptaklKazZOeXkyeW1iSk92a056eHhUQVd4UHhqVmE5cFF0dlFEaDRia2Jnbm9GM2p1N2lUR2JNMzBscllidlRsblA4TEc2YURBVEVpT2ZhZFhHNWc?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "DNA India": "icons/dna-india.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "India Today": "icons/india-today.png",
+  "Minute Mirror": "icons/minute-mirror.png",
+  "NDTV": "icons/ndtv.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Washington Post": "icons/washington-post.png"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "date": "2026-09-30",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-3d9bff14f4",
+   "title": "Pakistan: Baloch women take up arms, 9 soldiers killed in BLF ambush in Balochistan",
+   "publisher": "DNA India",
+   "url": "https://www.dnaindia.com/world/report-pakistan-baloch-women-take-up-arms-9-soldiers-killed-in-blf-ambush-in-balochistan-3221443",
+   "via_google": false,
+   "published": "2026-09-30T07:00:00Z",
+   "kind": "incident",
+   "toll": 9,
+   "why": "Not yet counted: it belongs to the incident on 29 Sep 2026 in Dera Bugti, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260929-d776",
+     "date": "2026-09-29"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-819cd9b3f4",
+   "title": "Baloch rebels claim 9 Pakistani soldiers killed in ‘first attack by all-female unit’",
+   "publisher": "bdnews24.com",
+   "url": "https://bdnews24.com/neighbours/d36cohuxs9",
+   "via_google": false,
+   "published": "2026-09-30T07:00:00Z",
+   "kind": "claim",
+   "toll": 9,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-09-30T07:00:00Z",
+   "incident_id": "inc-20260929-d776",
+   "type": "revised",
+   "text": "Count revised from 8 to 9: DNA India reported 9."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Jawan Who Killed 4 Colleagues In J&K Had Argued Over Bringing Child To Office",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdFVfckRRU3l2bWgxeGlXUjVZVldtTEh5d0FMam5EcFVOTEs2YXNZRk9TY2xBVmd1S0lUZ0pGSVQtVG9VajVzc1FBamtMMFJHUm5IVWxpeVFRRlJSQ2YtTkQ0eHE0UVQ2bU9IOXhkYUNPS3FWb0hFZ0NSWkgwWXlDeGxCSGFmZ1ZGOXFaenp0RW56VWQwWmNkMngtRDl6QjNvNFZfcnk2MjJyTzlIcVJwazNZN1c3NmtEZElvMlRVekhGZ1pXZVNMd3JxQmVuTlVIR0HSAdoBQVVfeXFMTjlWMUREbkxiaXVJa3BmWnRGQnVJd3g0T2VXSEVSbWNqTTBwaHFUWnFBRzhYTzJkTzMwOTdzUlN1Vi0tV2U3M1Azc2Uta0hZOXppN2l4V0ttV1dER1F2UW8zNnI4VVduajZhU19RLWszeUNqU1VBWEltSFhwRVUwWU9YUGxGZGNIcFV1SmpscGFlOG5ONlYzTXJ6X2hod3V3Y3Q0M0d0Y2ZfZGJybVFVeFl4Ri1qU29GbEpkV0F6ZlM2bkhWbGMtMFpGQzhzVWhlZmtYa3BfelRxaFE?oc=5",
+   "published": "2026-09-30T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "‘Unimaginable hole’ left by cop’s death",
+   "publisher": "News.com.au",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZ2FxUWpid0h3LWNQdVVLWDFFQnAwTE5PY0M2aTV1MDBsWHNKZ2hoT0pjaHFwR29POFFWYVlYSVN3dkE4b2cwaXRwdUNETXRRQjdWTXEwdnpHSnRvT2ZBdTVvSGNDZG1fdWdpT2JsYWVESDJQT1pMWjVGdjRKNTRtak93eXRjS1lkS0R1MzlSWUhPaVpuOWxmVnZFZlhJWm5hNmRabC1kSE8zbWxpeFlJbUJXdFlTQVIycnJXNk53c3JYaFhNcmF4anpwSzBwVXNHbkJhTUQyLTRJSUpMU2IxNk5sSUNVSjJMQ2FFOHlrN2NqRHdPZzdZcGp5dERsRDFyV0pV0gGIAkFVX3lxTFBKTkRvRnk2MnVveU9KMTF1N3UwSGh0eHdIdmhweEdjT1B5X0Y0Y0RhQkRaUW1LRjdlYUlpbV81V2xkQjNGWE92WEt5emZCNDBJaWJaZ0JlcWtFN1FHNzhLRUdGODNxTXdRY1prTElzWkZveU5zN0RKRHVGVUtCcXFRTlRhVmxjVDd2bFVYbDNQSGg4V0V6OUpfUUdKTXBDSDlwOXVob2hoaTBUSXRBWmlIYzE0T2wtdzkxdHMyVmsyd3Z1b09URTdZNWJmUWtGS3NMdkY5OXFGNGJ1YWdlOWpFaU5uamJPNDZOb1RGYnRvRy1UTlF2UHp3WkphSmR1RlNUVHJsWTlUeQ?oc=5",
+   "published": "2026-09-30T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Ore. K-9 killed during OIS was struck by police gunfire",
+   "publisher": "Police1",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUjhIU2NLRTF1RjB1eG9GRWFfbDAwTU9hQXE5a01ubDJxb01OQVUxaVU3blc5c2M1N3NpWDdnbnFlOF9XMDV0UlQ4OS1yYnVId01Lb2JXN2ZRQV93ODgxdk4xMnc3QURhVWJ4NzRwZ1d3YjZTbkl2Z2x6OGI0VTJzZmJBOUQ2Mk12clE?oc=5",
+   "published": "2026-09-30T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill three terrorists in Mir Ali operation: state media",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNmlPZjhKckd5RWJMMjM1OURHZmp3VzJlM0dKa2J3OVJfbktzRk9jNksxbDlVbkU3VnRmRUZodkppV0NvNEQ4bkN0bkRvNG5adHZkeTF5SkRKOTh6bThSeUdBMzhOcWZCcWNBQVRpR0ZmWEl2SE9RQl9TdkxTWmJjSnhsV0Q1ODh6ZU1GVjQtbVZHRF9GaXYzYk1OUUlrMjB4Tk11dmhkOUlPVGM?oc=5",
+   "published": "2026-09-30T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "CISF jawan kills colleagues: Inside the high-stress life of paramilitary and armed forces",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdnBRbldlTWsyVnZ0MkhhVDlmS1BSdkFEUHBxT2g2WnAyV0Zyd21yZEgzVnBHN0JDRlJBLVRvMWVWNG9nWEFLb0drVzh2QkFZaFd3bDJ0S1ktRjBpX29zaW5sU0p0RHVqdEhuZkVfVnVuQVdDWVRDNDJPSXA0UkJvdGVuWkp3dDhReFNTSFhsUC1pMWtGTE1UMlVySmhlbDd6eHpKRzVnb2dFWXMtVm5TeVVHRU7SAbsBQVVfeXFMTTBsRkNycm40NDJRRmZTVFdJeTVheG1TNURZbVpPMmwwbTI1QmdLTlgtR29qeEVwMXA3MmE0dERVYXpvNjlMcW9aTktLU0dGRFptN0dVT3RidFV5MTE3dXdBbUNxZVFxTFpROWMxY2tPNWZCcnhHbFo4OGMzdDZCVm5VMTk5WnhTaVZNa29Kd0s0TkxBcGhNMElhRlpOR1dCdTJzelBlTjF2SlpqSUxnYzRWazQzTG1MSkJCVQ?oc=5",
+   "published": "2026-09-30T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "CISF jawan kills 4 colleagues at Kathua hydel plant",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaV96a3lQT1dTdW1NVVFTVnM0YUxhV1pVWnU2MndUVTlwSU4xWmQyTUxxVE9xTW9kcWNnWko2S2VDYUpmNlBIcnlidnd5QjRndUFHOFRlZ3RjZmdoWEYyWC04Y0hvQ1B0bUJEbm5rNGN1WXBVNmFkaFdoeW0xTmpMNFpSOG80d2RGOGl1MXlqaDJHelRiQVlzdEltNDV4YURYbDZwdGl5dk56MVpCVDVEMmVqSFVfRDNwZzAw0gHAAUFVX3lxTFBSdmE5WFVGVDUzM2diaDUwU0dSOEVkS2FaX1pjQnVLZ3Z3a3VsenZvUGJTRkJGQmtHekZRd19GWVBCQldmQzBvZHhHR2t2SmVFOGx1eWVXaGRPcmRKX2VNTDZxbjNTa0ZFQWZOb004VEk3NkRpMkctMldHYmdMeXFRZ1RCMGdVb0gycEpjRzZURUJmaFZKSHk5ZnJfTkhFSlVod3BVQTYzZHI1UWxFajJpSFdrM0ViM3I5TEh5R0t2Nw?oc=5",
+   "published": "2026-09-30T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "DNA India": "icons/dna-india.png",
+  "NDTV": "icons/ndtv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "bdnews24.com": "icons/bdnews24-com.png"
+ }
+}

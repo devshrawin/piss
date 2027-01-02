@@ -1,0 +1,166 @@
+{
+ "date": "2026-10-11",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-661b1ac830",
+   "title": "Soldier martyred, 12 terrorists killed as security forces foil infiltration attempt in Kurram: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2036382",
+   "via_google": false,
+   "published": "2026-10-11T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 10 Oct 2026 in Kurram; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261010-5c24",
+     "date": "2026-10-10"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-7a3030b49c",
+   "title": "Pakistan Says 12 Militants, Soldier Killed in Border Clashes With Afghan Taliban",
+   "publisher": "thekabultribune.com",
+   "url": "https://thekabultribune.com/en/0011497",
+   "via_google": false,
+   "published": "2026-10-11T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 10 Oct 2026 in Kurram; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261010-5c24",
+     "date": "2026-10-10"
+    }
+   ],
+   "rule": "figure_only"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Police officer fatally shot while responding to call in West Philadelphia; DA announces charges",
+   "publisher": "WHYY",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1Y0pmVVpzQ1dyZ2xvVFk2MzM4UVpyanVaZFNsdUVraW9PclNzUHpNSXIyR1dIUzFmMWRYc2VqWVBYVkVObVlrWE1Wb3hjYTlieTh3WWVJZnYtX2JlYmpGM3ZDLTlpaHdfRWlDRUw1VkoweWR2QTl1Yg?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pentagon raises US troop death toll in Iran war to 21",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFM2ZGxZY0RJUGQtdTlKYXU2a1NhSWp0alNia25COFBkeTB4REhaaUM5SlgtOWlVb19HYThDOGF2RGlZN3JOSWFBR21KajE3aHBtbWVpOEs5NXBMM2xUMHg3dXQwSmdVSk1ucTJDbE5FLV9rVndMc0NrRE5qNWZpRlc4bzNhNkkzd0tMMkc0RzNMYW9F0gGcAUFVX3lxTE1QWmlrdGpkZUtQMG5paTdlX1dzSF9sWWZlSzFKT2NFWWtkUWJXcnNRZ2owQjZUbE9SczlFbkNtSHBudXpGNklpNmNWRFJwQmhxTHB4TGlRaFdHdGVqbTBpVzZBQjg2OUFYekpxUVNoZzNTVENuanRMb2picUdzeWZ5V0ltUzlrbGZwZEw1OGYyc0R0WnJVazV1VUZsLQ?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Gunman charged after 1 Philadelphia police officer killed, another wounded in shooting",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFVteGhhajIyWUlFMzZMWjM4eWNxOG9ELXZEbjhSYlpTelctVkszcUNTLWtqZXczd29Uc0MtZTBKd2xfcEJGSEZlVnpGTUgyS21pX2RybUhpazk4d3g1QWlnb05odGxhYTNQNDRMcDZvMUlIeWxXQWlfdXlwLTA1T3FURW5Uc2RWWHFSWlBMdjVaWTFpcDQ2QVF3?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police officers injured, suspect killed in shooting in southern Colorado",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzB6eFJldUgyOTBHdUtBc3czaVNTbUI1aUlUblByd0FXQUhEcVd4V2liT09PNmk2Z0dWbUhjTThtOW5UMlRnVHZDQk9WUG04bWJuSkJrNUVIRVJUUktBS0plVEZzVXM2TDY5QzVYZnJsWUtUbERJUUU0UEQtWHgtRWw3ekthWm50QlBzbjZLd0VrdVJEQjFKTkdXVWozR3V3UF9ZUGJXYw?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "What we know about the shooting in West Philadelphia that killed a police officer",
+   "publisher": "Inquirer.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWFVDMV9JWVJGOWdEdEh5U0d2M2pvdGhxNkZFb2dfYWJBYWFNazdGb1lLbms1Ql9YQUZnWk5ray1qUjhXa2o5emR4TXNFRE9fUnVHTUR2a2F2QW55aVcxUWw5dkpuRms4eW1jYzlHaVBjc3FvWjRyMF9HN3lWc215OGx4TEw3RDJ4M1RkVmMxLUF5X1A3bW1sOWtydTlGcnFzZTFxTWZKdzBBYmpwR2c?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Philly cop killed in weekend ‘ambush’ was a married father of two young kids",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWE9nclZzb2EyX1JHWFh3amo3N0FKNHBpMWtrZlNpZnUyWE9YVjVoOEx0MFRYWjhETXNhNTdmNlZTeTJYbFNGeWNzYUtZakhKU015cVo4Rm94OXFabzA2NkhrY0hVRUlNODlNWUs1VDFFY2VfOVc2SmYybTRETnFLUXExU21WU2VFNUdET3YwZmVnNlpyOTk5VmNXZHZMWTFpMDE0ZG5waVVCMTdWR3g2dGxuYw?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Declares Emergency in Khyber Pakhtunkhwa as Border Clashes Kill 12, Army Says",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQenlPaFdsZVZ0VFRkSV9xX2lvbWhBWExyM0NaRmRFaHh3Z3VQY1o5ZWRjWWUwVUtZYllQMl9WNi1ZWTI0TTByU3pJUktVTUJ4b1F5cTkxN1B0V0xOVVFEaUZ6UjRmQ1g4ODRydDZmd3dTUzNmeUc3YlFIalZZMGNjd2dxbmtqdC1MOGZkUXRCd0ZWV056TndqcUdOUkRVRFFDeU44R2wxTUQ1bW9fZmViaUozdU9vZw?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Lebanon death toll from Israeli military attacks since 2 March rises to 4,386",
+   "publisher": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNjduYlE5dm5KTXFEUTNYeWsyWHBTbGs5TUhIUFI3ZjFKWkk5TnhzNVYxdGFfZ3J3NzVXOEZqWDc3R09HdGJQNGxjWHk3STZKdF9BTnRnZXNhMThDbmVVSHdHc3hDMF94Q1h6X1Riendwa0UtSk5ONzE1YlRBSlprTDQ1dTBTdmoyY0l0M3M0Mnd2UmQ2NlFGWEJnbm1ZZXpDam1sYTJxM0xIMFBUb3lBdXEwdzlVMFRkSWRz?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "ASI shot dead in Tarn Taran in 5th targeted attack on Punjab cops this year; foreign-based gangsters claim responsibility",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDdPS0E5bXpYTFBkZmJXbG1iai1tTTFzVFpVdFRSVF8tUkF1UE9vNlVXc3A4TUJPc0N3WFN6UktFLXdfWG1mVWljbVZzRWN0ODFtX1dHczBQaGRfMlFqdXI0UjNNUDFQN1lzdHlnbjVZS3EtdWZ3dDZNVWdGek9uczJ4MEZpNDJXOVl1cWlCSGdCWjJicE56bHZId1Z3U0FrX0dWV1VIS2tFZDI5aWsyWUpQWkxyMHN1UEhF0gG_AUFVX3lxTE41U0F6WDRScUp5blRkVHRVcWN2NWtLbUJZUkZWOXAtbFlvUXlEcE81bFBhU0dXZHROdENCZ1lzdzB3N1hvVk1fanJMcXZlbFlmX1d0a044LXI2c1JUcmlpTnFpaVpPbzM5cC1CRUttQVpEem10RmJjenhkZzMxWUduUnZ0Skh1QlBsRWR1Z2hKdVR5YnM1TVhFYWplQXd1ZThUTTVXemxsRHNNbDUzcHUtNHFUaGFrYWljUnR2WUFJ?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Twelve militants, Afghan Taliban personnel killed in Kurram infiltration bid",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRldVVmNORmJQTmFDd29fNjZhLW5oaHIyRGExdlhWV2xIOEhpMXNzZzF6UkNuWVFCRkM4cXJGSWJHcXo0RVBMOU5xUWRub2pEMlE4NTVOeUoxZEpiUDVURTRoTTZwNE9SelZxYzBFMl80a21fSjA0NlQ0bHkzb1l0U2p4RnNpRlU5NllybTZPZUNMN0dFWUF1VDJCWDlTamVLMmRGejk2MDVRUFpjUnktWF9xRlhLUG5PWjdr?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Chengalpattu police constable killed by drunk driver while inspecting accident spot",
+   "publisher": "DT Next",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDdzc0lKMTBsZFFRcFU3dUh1cWVRY3d2LVowdUtNZXgtdF9YQzNMMl9ncVlrUm8xWlhKTURkZ2xpc1NTRXBsNjBwWGFRclNraklPSzc2TkEwZFRpNkcycFczRnhUY3VVOF9oSk5hMVl4RWRZQlhHeEZaVTlOTmJuS0NCMGNfRW5YeDN1ck54S0E1VUpyVDI1U1UyTVl3NnRrM2NUSzBONTBFbk16REhIcXBRUklyeFhKVFdSLdIBygFBVV95cUxNSHZZcTFGd0VqMkNSTHVoNjhVXy1HSDJFMjJQR3hjOVA1VGZlV09HaWNvWnoxcWZudVFqcGV0OHVUdFV4QlpDRWNhNC1uWGdXR1cyNHhlczQ5Y2hOckhBZS1OcmR3cXBIclJYUy15Q3FfbXVSZ2lzTS0tMkdVcjdZbVZfaWJUeUwwa1FtMEpqbFZWeUFJSmxLU0UtM3BQR1BWYnB1V2E4X0ZKMUFwSG0zRnBwa25oRXRBeUxQbU84TWx2Y3c5a1RoME9B?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "12 terrorists, Afghan Taliban personnel killed as security forces foil infiltration bid in Kurram",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNREJxZmEwOHd0SXRPZ25RSzAzejlDR25JMGR3RHBJT1JUYjJVc0FjeWZFVm9GT05KVHNXZWl1Q2lMTGRGRnZmUDRPbWNXRXpkbjZaVEFjSjJjSHhGaEQtMVRMclRWT0VmR19qT2xURW5OZ0xWaG1HWURzQXBLejdjSUlXVzZYczNsYWU4TEN6N2hyblY2THVrd0EtTDhrS0VBdnM5aXZOeHlHLWdDYjlXc1Z6ZDJfV25QQWFMQ0VNX2ZVRmtJd0U5OQ?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "12 Khwarij, Afghan Taliban personnel killed as Pakistan foils border infiltration attempt in Kurram",
+   "publisher": "The Nation",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS2JPZ2xzVWV6WllOV0gyeGlDNlpwLUVhb3RSLTY4RjhxMV9FV1V6T1VBZDEtcnpNSy1yVWFNYjVMcElGZHZ6MXByamhrSjczdU5IM196aXlLckw5TnEtaVR5WTd0ZEtpbGJJYjVEQWJ0bm5MU3R6WXY4MzlhQk9ucmcwbndPS1VNeVBHY21GSWhlNkJMM1RWZU1WbTh5bnNDLVJycU9OLXpTQlEyckxlaXhSNHQ5NTk4ZVFfbmV2MDNUUE5ZQzhkemdn?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan says thwarted infiltration attempt, killing 12 militants and Afghan Taliban forces",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZHpmVkJEcmFWNXRzV0NJdVpUd2NEQWxKbVk5S3BqamN0ZElLRzdPOTFCTWRoMG5fenZjZHVlQkdQWmg0bThpalZUSi1kc09OaVdjNkNRd0xFZDkxZWNjckQ1X1E1cjdEMkduNEVjTmpPcWRwbWozTFh5bW5md1h1RjNvQnhkTWI2VGZWbWdFWGFxa1ZEdnJJWjd4SWVQUE1PVFNCWWo3VXdsRWN3MVUyZTg1Rlkxdm9TRmhPcUdaVVVEaW5pNTJCMWVkVQ?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Punjab cop shot dead by unknown gunmen; nephew killed in similar attack last month",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdGNKaDB3Qmo4MTFVVW1XQlczdkpsOS14QzF2VlpBSjQwV3JqZGROSk5SSDJuaTJVMWt2Q3l1SDdqdjhfTjNXdDBzRUk0aVA4YnFmMkFRVkdMQ3UzX3I4RXV0SlVWcG5ra2VDbGFZeS0xU0h1T0ZnaEJEbmNrZVlJOVdKU0t6TGdyckhodXFJVFhQczA2d1JlR1YwYTAtanR4T19aUjJDQTF5aUtpTndQSnFVc3A0d0RINVdPb0VYV2xPZFE5TUdrNkpMNlZtUdIB0wFBVV95cUxQX1pQU0ZLeU9pSVVNVEhfWFQ3cWZoV29WMG9PLXlYNlMxRnEwSk5DLXkzcDhqQ3NpOGdLMllXeVE1RUtrTnRpNWdsZmZ0aDZ0WkIwdU9RZ3JhNy1HNTI3bUpIaUZ1S0l6cUs5ZFB6dElURFNoMi1HZFFlTlN6UkwzTFVoZGxLV3AzcjBERUZ4S0VYUUZWbEVGYzZ1eGQwSlB6UmVxSDNvaUNwaHRLOWtKc0gwR0NTckluS25QcUdCeTBkT2lyRVF6U1ZiVktiVGJvRnVr?oc=5",
+   "published": "2026-10-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "India Today": "icons/india-today.png",
+  "KabulNow": "icons/kabulnow.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Nation": "icons/the-nation.png",
+  "The Tribune": "icons/the-tribune.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png"
+ }
+}

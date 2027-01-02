@@ -1,0 +1,393 @@
+{
+ "date": "2026-10-12",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261012-3763"
+ ],
+ "articles": [
+  {
+   "id": "r-118abd52b9",
+   "title": "Two pilots killed as Pakistan Army training aircraft crashes near Quetta",
+   "publisher": "KalingaTV",
+   "url": "https://kalingatv.com/world/two-pilots-killed-as-pakistan-army-training-aircraft-crashes-near-quetta/",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-25ddd6f56c",
+   "title": "Two Pakistan Army pilots martyred in trainer aircraft crash incident in Quetta",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/686143-two-pakistan-army-pilots-martyred-in-trainer-aircraft-crash-incident-near-quetta",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4b16299bd0",
+   "title": "Two Pakistan Army pilots killed in training aircraft crash due to technical fault",
+   "publisher": "Telegraph India",
+   "url": "https://www.telegraphindia.com/world/two-pakistan-army-pilots-killed-in-training-aircraft-crash-due-to-technical-fault/cid/2184345",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-649aca7f53",
+   "title": "Pakistan Military Aircraft Crashes Near Quetta, 2 Pilots Dead",
+   "publisher": "News Arena India",
+   "url": "https://newsarenaindia.com/international/pakistan-military-aircraft-crashes-near-quetta-2-pilots-dead/85191",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-82a245ae81",
+   "title": "Two Pakistan Army pilots martyred in trainer aircraft crash near Quetta",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/10/12/two-pakistan-army-pilots-martyred-in-trainer-aircraft-crash-near-quetta",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-86b597e2b1",
+   "title": "Pakistan Army Training Aircraft Crashes Near Quetta, 2 Pilots Martyred",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/pakistan-army-training-aircraft-crashes-near-quetta-2269879.html",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8afdcb3eb5",
+   "title": "Constable among two killed in militant attack on police in southwestern Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/constable-among-two-killed-in-militant-attack-on-police-in-southwestern-pakistan-3003943",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 12 Oct 2026 in Quetta; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261012-3763",
+     "date": "2026-10-12"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-8cfdc54232",
+   "title": "Two Pakistan Army Pilots Martyred as Training Aircraft Crashes in Quetta",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/two-pakistan-army-pilots-martyred-as-training-aircraft-crashes-in-quetta/",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-98c2d10207",
+   "title": "Two Pakistan Army pilots martyred after training aircraft crashes near Quetta: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2634414/two-pakistan-army-pilots-martyred-after-training-aircraft-crashes-near-quetta-ispr",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a2a375d055",
+   "title": "Pakistani Military Aircraft Crashes In Balochistan, Both Pilots Killed",
+   "publisher": "NDTV",
+   "url": "https://www.ndtv.com/world-news/pakistani-military-aircraft-crashes-in-balochistan-both-pilots-killed-12174411",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a89303be02",
+   "title": "2 Pakistan Army pilots martyred as training aircraft crashes in Quetta: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2036611",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b879e30488",
+   "title": "Pakistan Army aircraft crashes in Quetta, pilots martyred",
+   "publisher": "SAMAA TV",
+   "url": "https://www.samaa.tv/2087358359-pakistan-army-aircraft-crashes-in-quetta-pilots-martyred",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c3b5f76b3e",
+   "title": "2 pilots killed in Pakistani military training aircraft crash in Quetta",
+   "publisher": "Pajhwok Afghan News",
+   "url": "https://pajhwok.com/2026/10/12/2-pilots-killed-in-pakistani-military-training-aircraft-crash-in-quetta/",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-cf2d15f439",
+   "title": "Two Pakistan Army aviation pilots martyred in training aircraft crash near Quetta: ISPR",
+   "publisher": "Associated Press of Pakistan",
+   "url": "https://www.app.com.pk/national/two-pakistan-army-aviation-pilots-martyred-in-training-aircraft-crash-near-quetta-ispr/",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-e20938eb10",
+   "title": "Baloch Liberation Army claims attack on two Pakistan Coast Guard vessels; 13 killed",
+   "publisher": "The Pioneer",
+   "url": "https://dailypioneer.com/world/bla-claims-attack-pakistan-coast-guard-boats-13-killed",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f45342b6d6",
+   "title": "Quetta Police Checkpoint Attack One Constable Martyred, Four Injured on Joint Road",
+   "publisher": "https://quettavoice.com/",
+   "url": "https://quettavoice.com/2026/10/12/quetta-police-checkpoint-attack-one-constable-martyred-four-injured-on-joint-road/",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 12 Oct 2026 in Quetta; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261012-3763",
+     "date": "2026-10-12"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-fd5dafb99b",
+   "title": "Two pilots martyred as Pakistan Army’s training aircraft crashes in Quetta",
+   "publisher": "24 News HD",
+   "url": "https://www.24newshd.tv/12-Oct-2026/two-pilots-martyred-pakistan-army-s-training-aircraft-crashes-quetta",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Four PoK residents killed in IED blast; security heightened in J&K's Poonch",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVWNqRGFVRWhXVno0WWI2RjNtVDVwZFFidjlxQ1JHYjFWZHBFamZCdk4tSFlVWHA5R1pHVUhWeC1iX210NmVXUUM4Tlg4SGY2RThvYTlycy1RYzhWbTBYOFBiVmJPeTN3QXdvdGhSVnhYbWJrNkJoQ29aQkY2TExfZk5yZkd2Z0dEdFMxWkFnc3RJUmVaaUh0WkFLQlZuNG0wNUdYYWxBMlJLNlVoWjdfbXZaUTZMa2lhbDhBbndXaGVlOElnRkFwdUhmamI3cDJEYzJNTERlWEM0bHdtVDRV0gHkAUFVX3lxTE1MNzFGVFRiY1JvY3JrMUFvanhfUk9CY3B2MFo2OTdOaEZNN2locUxiRDlGbU80SU50YmtLZWpjamFaaTNQeExhUUZQN3VjMUxmdE9kS1QxSURaSmhfSkN6UTZiOVFpclpJTkI1SnJQYUNqVGNIYk0ycjFnS0pJNTY3Ulo2Ty1uTExOdFlHbDM3X2UtLXRFQ0RXUElGTzRVM2c3b0laWWZaTFhtdm1QenlPNUN0ZGhPMTJnUUVsdV9BQTlzWXdsal94NVFXZ3FONHNHRHUtbXk1YWNRa0piMG5MdEdjTA?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Army Pilots Martyred in Quetta Crash",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbktTV1NsTVlPN2VrYWx0REVjeVpLY3dVdnVxUi1NQ1dPQ0ZtNzJsT0VKQ2RWZVl1YkhPVkIzbEttSEd3TEphYzY5ekVtUzdxSVd4d25qY1lIYlhlVVVMYkhJYUhEbjR6UFFLa05ub0VmOFh4NmVJRHc0N0N4d2VrTnFSd2tjR2JXSDRia1J2dVl1TnR3ZnlvcG5IbzRiRlJOTmxFRFAtZXJicVlZNk8zS1VJTlJQSWg3TFhocnFYdnJmLVNRb0toTDdwbUpDeVNNYTF3THZqdTBsLWpEQ2p3eWxB?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Friends mourn retired San Francisco Police Dept. Deputy Chief Ann Mannix, daughter killed in double murder-suicide in Marin County",
+   "publisher": "ABC7 Bay Area",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUElKenhvamdncTBWTzJZSUxJYzF3U0pnLVVjbUFIdFpZY0RyclpENnhEM3dtcGtSSXFKbmVoMVdITk1FdEdOb01KcUl4NXVkSkZZa2NsRDlTVlo0NjRRRzNOcnpPM2Y1bER2Vm1ESXFDSVBUTlllSko5LXJxYWprNVZla0YxVU5rbV95azF0bFZEdkFsUjh1M2R2NldtXzRIVU1IWW5kNjd4TmNiaFk5WDc0cnRQQVJSSE13bkFiVGRSbGdNR05VNF82ZzVNZjFqaElmUncwam9wWGhPRGwya3BBcnc3MUZFcGlQZDhDMNIB9AFBVV95cUxQeGtvbXZXS25EaHRHRENRc1h2WVFYdzVGZHFxOWZNTXhMdC1YNmpCMVRETnVfX1FiSEtqNUdpd2FRd1FPeVRBZldiRjNXaTlCdmEyalMwTTIxb3Y5ODN3M2ZnWVBIYkhSRTBEdGk3UzNDR054MGFVOUY0dW5VMzRXWkRWQUl5XzVVSVdlNHZheUVqMVdjbVVxM0xMVV9YVHBIT19HNldTUXR4cHZDQzNlSFgtd3NoSWNkT2NRRWdrcmlpZW43S0loZ2s0VnRWZ2NudzRiT096S1Z3VldtNmZWVXZ5V0dBMFg5R3l5N0R6YW95MC1P?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Punjab Policemen Killed: Another ASI Shot Dead in Tarn Taran",
+   "publisher": "https://northdesk.in/",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaa2xSTzAxbk1WV3JzUjVldTJyaERmOXRMdnk4b3h0LU16N1JzLTlIcnBqa2s4RzEwUnBZVmNUVlZ0UVVuWm91ek9wbDluXzNrcW1RelVFYkFwcFV5enpadm1wWkE3akN1VUdtdldNNFg5Mml5V3c?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suspect fleeing on scooter killed in S.F. police chase on Mission St.",
+   "publisher": "Mission Local",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMS05VG1xQnU4WTVXWk1MX19qWHJuNVN1R3VSRk14NklqRjk3WWdWWURfcmh2U2pnbHViX3d4UENyaXdxQjFjUXJWYmprV2dVeTlGNFJ6S0VQcTZzNXdIQXNMby16a1NQNEphRFE3MkVObkVEaG41aUZUZXFtRkpWcDZQR3pOQQ?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "ASI shot dead in Punjabs Tarn Taran district",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMDNfakxtb1NDVTB6dzQ4bGFOdmsxR3JpOUV6MnZsNHBGZnBwM0RiV0w3bDAwRFk4R2dnMDV1OUZOYndVMWJfZkZYOFR0bUgtZFFUajBKeTlRMVhkMTVqSk9lYWtndGNGeUZOS2NtR0ZBQWxPWDFWaXBFR0k3Z2JoaVhkVGZYdDhYR3R1YUJ3Z9IBkwFBVV95cUxQVl81MVNVbU5tY0VMeHYzNDcteU4xNWZTTEZmb1pRSWozQmlRRDR1TS1BamZhUEJuc2cxVFIyUXFCMTV0aEwwNDJmRWlTS3g5SVNza0FQV3dRQXNWU0FkaTRrX3F6YVlkenRPSmhHakh6WVpHaE9uQ3RTeUxJekFrU2ctMEFRak1JZkY0VmhYemhybm8?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Former San Francisco police deputy chief killed by husband in Marin County shooting",
+   "publisher": "San Francisco Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORGktOGJvblNrN1JHRl9GbDBUWEdWMktWQmJqZjBhc3BCVGl2TWJ0a1ZDSHlRYTN3YXltVG1lRERZcUdoTkRhbHhNMmMtMkJza0RKWmJXWjFEbzg5dDViOWxIMlRVaVFsLTFoZFd0QWhTYTdXZDRGbHAtNVZtNjY0dXZsRjFOaGVmdHVINmlxUHFQWVk?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Former Top Female San Francisco Cop and Daughter, 24, Found Shot Dead in Suspected Murder-Suicide Involving Husband",
+   "publisher": "International Business Times UK",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMUtuOFYwY1p5UlVKNU5uMWRudE0zbzhyUDZ6SHdRb2xqbTJvck1STlNydm56QlRvRGhOSjB3dG53bmRwa3JMUHhVazduODlMc3FLZ21HWjlUMERtdzhfaThPQjRiblktUm9vRmJ4VGdKZ1NFSEdvTl9zUENmdmZCckZfalNaQnpBR3M2cTJfOXhTdzZMbUVZ?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Retired Police Sergeant Husband Kills Officer Wife and Daughter in Murder-Suicide",
+   "publisher": "Us Weekly",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY0VlODFBR1Fvd2czNFBGWHk4Y2c3V1loN0tBS3o1NUhUd2pqVGhybDBtRjBHTUZmSDRaT3h0ZEhtRURGbXlhdXEyQkdja0JhTVByOXVsdUxfekJMY01Yc1BLUXNJeVI0VE5wVzdJYzNzX3hvNzI4eGV6Ymh4WThtSEdkVVBzTjJjTGJQV2NfbHBBcVYtc2QwUzhaQ29NdFhIVXJJ?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Punjab Police ASI shot dead by bike-borne assailants in Tarn Taran",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN2FZbHRERjR6RmRrTGtHaE5LdHA1X2xtcDJsSmlyOEZMOVROQlJDcDJtaXo1cXlRdzNwR3B6RFB2OWFrc0VibXZSNTR0Z3E2S0NkbV8tV1FYbk1IVnJoX2ZoSDk2eUVkS3hxRnpxSGZsQVRmSVE1aFhZREthMGVzaEVrU2J1Z01GeDVEMkpfZ0k2a0VaQzlxS0RqcVNrOEZWWjB4TlJyVHM2VTRN0gGzAUFVX3lxTFB4Tzh4bnl0MDA5M21DSTFka0NYbHB5aGpYQkNrZ1hjdmhHaEpJblVZNUZRRTd2Z2NDY2V1X3huSmhEcnlYd3p5d1k5b3F6azJqalBSalRDSHBNeXdLbGwwaUdlZnUyTUdSbjZLM2QxNTljUTJsOURTSUUtbU9faEN2b3l5c1lDV3JaTGFkMFZJemdWUkl1SXhCZnY1WlpZaV9iUDR4aWF6TnJyTDVudG04bkFB?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "ASI shot dead in Tarn Taran; 5th Punjab cop killed this year in border districts",
+   "publisher": "ThePrint",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSGdxX2traS1qdmViX3h1Rlg3OTJDdUQ3aUpSV3Z2WGVWSUkyTGVKZ1hxVThZdW1qQ09qVDRGQlFPWU9sUzBRR29QTFZlSTlOVWROUkxXLXNLLUt6SXpsZVJfdDd2eTVxQWNPbnh4MDBvd0FoYkJieEVOUF8weVhyU2xLTWdvQ2hQZXVrWEhfLUo2MGFtM1BqYWhDanpYYU1ZWkF5NmNBNTBkVm00N3VLelk0VmjSAboBQVVfeXFMTjhsLUZtMGQ4R1QxVVp0bE8weDFiS3lNTmZkRkhVMmNWOS1SVzZMNnctdl9PLTJaMmRBZkVVNGItak12TjRtNFdjWHVHb3JqUnMzUm9CdjFHemJFT3h6LVlHcExjd29tYzVLdHpENk8tWTl2OU5LWERwaC1zUG5kdVBxSVRVekxDWUlrNVpIRmxLd3MzeDgwblVjTm1WZGdtTWh6Q3RjS3VhSUNiZGlKdlkwRWxrdmo3ZGVR?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Riyadh Airport attack death toll and details of military esc",
+   "publisher": "جريدة القدس",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRHdsR2xnMTVQZlBhelVtMWZ0UHl4M2ZhU1E3R2JraDkwN1d2bmU4RzBvSlRmbHhHNC10emJrdEpfRzZIYlA0a2JLMXMyM2hiUjI2alowWERFWnZDVVhGdEdYMXAzcnNCSi1nQXJzQjRJY005ckZYMmdzRWxHUV9raEFQSXNKRzJ1aDlWWW9zQmQwZ3Vud2l6bjFaajNjZ0M2SkVnQ3c5RWZfOWYwSXV5Z01FZXo?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Kevin and Ann Mannix: Former San Francisco police sergeant kills wife, daughter in double-murder suicide at Marin Co. home",
+   "publisher": "ABC7 Bay Area",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSF9xaVBmeVlHWFZIdjBxNzJSZjdIWUE3X1U3U2MwUWp2eURZZURYVmZjeWhtQm9iLTZ5dE5SelhRSGEwaExCT3NIclpiaHM1d2JfdnNhbW14LV8xdTJlenU4UGo3ZXV6dXQzQ2hXX3Z3MGJiallqYnIyb2JYaFN1RTNQU0xQMkpZd1VNTHp4Vl9DN3N6Q0dzaENKUV9NTnJ1SkdxWXBKcXVxMmxjSUhwd0RJcV9GSUXSAbwBQVVfeXFMTTFNR0M4LU9nNzl3Q21ERGZ1QXhmTEdPWDBoVlJyMlJDcXVidHNENWtJNHNoS1ByOG1zaEtJN1BaSFl4Q1JCWmcwRVowZWR6dDdkRnNpcXIxNHBkbk94TjVrVE9tcVZRZkFXN0Zva3dzRGx0MjBfcWxheUo0cTJCQ05OY0FGZi12Nkx1WXVzYXFpMW1DQzZVSlVYYjBET3JIcmd3RFdYdXNDR0J2V0RRM1MyRjQ3U0dUZ1FENjU?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "San Francisco’s former top female cop and daughter shot dead by police sergeant husband in posh California county",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMW9renF5RW51WGYyNDUyVHNQSUExQUo3YXMtSFpYZzBYcUNKTDE1SmNQclhMNjR0ODBUWks0c1Z0Z0wyMWwydXhKS0I1SHB6a21nV3lkSkVnNlR6WDZDbElMT0M5T1BrMXdrcncyemlCZl9WcFhGWV9vTnBaMF9vaDdkOTMzeVk2a0NGY18zTEQ5ZldaeG5NOFE2SHZtMHQwNzA2T01yamFqcWQzeWIxVFZJOExsbTQ?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Former police officers, daughter killed in suspected murder-suicide in upscale California neighborhood",
+   "publisher": "Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUGJYYjRhNlVYLTNnLWFqX1FiSGVQNDJ5OVpLQjI3elBNeUgyQ2c3cmx6d0RiSWlUY3pVTlVIbTNKQ0xfcGc0WTRieVFKSFZ6aXhwUGhiRUZXalRwTjVqUW1QWlFGQ2hJZ0FaVmZ1X29RZEVHWHg3SXNMQzVSTFplWkh5M25OWTdlNHZMN1hBUlJtUEVGdHdRSW5sOGxGek9YLUNKZS1nQXNVSGtIdHdWTVRjZTBoYVk5Mnc?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261012-3763": {
+   "title": "Quetta Police Checkpoint Attack One Constable Martyred, Four Injured on Joint Road",
+   "publisher": "https://quettavoice.com/",
+   "url": "https://quettavoice.com/2026/10/12/quetta-police-checkpoint-attack-one-constable-martyred-four-injured-on-joint-road/",
+   "via_google": false,
+   "published": "2026-10-12T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "24 News HD": "icons/24-news-hd.png",
+  "Arab News": "icons/arab-news.png",
+  "Associated Press of Pakistan": "icons/associated-press-of-pakistan.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "KalingaTV": "icons/kalingatv.png",
+  "NDTV": "icons/ndtv.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "SAMAA TV": "icons/samaa-tv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Pioneer": "icons/the-pioneer.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Tribune": "icons/the-tribune.png",
+  "ThePrint": "icons/theprint.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
+}

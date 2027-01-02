@@ -1,0 +1,164 @@
+{
+ "date": "2026-08-24",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260824-75a0"
+ ],
+ "articles": [
+  {
+   "id": "r-30a32da695",
+   "title": "Two security personnel killed in terrorist attack in Pakistan",
+   "publisher": "The Siasat Daily",
+   "url": "https://www.siasat.com/two-security-personnel-killed-in-terrorist-attack-in-pakistan-3529601/",
+   "via_google": false,
+   "published": "2026-08-24T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "A combined total of 2, linked to the incident on 23 Aug 2026 in Mastung and the incident on 24 Aug 2026 in Peshawar; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20260823-3de9",
+     "date": "2026-08-23"
+    },
+    {
+     "id": "inc-20260824-75a0",
+     "date": "2026-08-24"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-3702deeeb8",
+   "title": "CTD official martyred in Peshawar attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2024890",
+   "via_google": false,
+   "published": "2026-08-24T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 24 Aug 2026 in Peshawar; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260824-75a0",
+     "date": "2026-08-24"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-5c259445d7",
+   "title": "Baloch Liberation Army: 13 Pakistani soldiers killed in attack in Mastung",
+   "publisher": "تلویزیون سفیر",
+   "url": "https://safir.af/en/2026/08/24/baloch-liberation-army-13-pakistani-soldiers-killed-in-attack-in-mastung/",
+   "via_google": false,
+   "published": "2026-08-24T07:00:00Z",
+   "kind": "claim",
+   "toll": 13,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8be08364e4",
+   "title": "Baloch Liberation Army ambush military convoy, kills 13 Pakistani soldiers, 10 injured, 2 armoured vehicles destroyed",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/08/24/376727/world/baloch-liberation-army-ambush-military-convoy-kills-13-pakistani-soldiers-10-injured-2-armoured-vehicles-destroyed/",
+   "via_google": false,
+   "published": "2026-08-24T07:00:00Z",
+   "kind": "incident",
+   "toll": 13,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ab4f65a95c",
+   "title": "Security official killed, several injuredin roadside explosion in Balochistan",
+   "publisher": "The Hitavada",
+   "url": "https://www.thehitavada.com/Encyc/2026/8/24/security-official-killed-several-injured-in-roadside-explosion-in-balochistan.html",
+   "via_google": false,
+   "published": "2026-08-24T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 23 Aug 2026 in Mastung; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260823-3de9",
+     "date": "2026-08-23"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-c40dfd440b",
+   "title": "Suspect wanted by Sindh Police killed in Rahim Yar Khan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2024796",
+   "via_google": false,
+   "published": "2026-08-24T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Family speaks after 22-year-old fatally shot by Pennsylvania police: 'He ended up at the wrong house'",
+   "publisher": "ABC7 New York",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGpNYUlYYi02Y2s3T3pLTXpxRHFFaEtTRGJSZ1BXM2RlTE5XNnVRT09yaW00STk1ZV9uWHZVLXdlOXU2bWRKYVRRVjlDTEd1b0pob3BXX2xyLUk0bllPbG80anNiN2RSNVlOR1Aybml5NVJlN1RISXFWc05URThkcXd6S0haRzh0QTlZN3pVQWxfQjNGYUU3UGJpUnRScjRfZGFjUUlRQzJZSzBLcFNQb0NKVllKV3QxRFdHbklrWjZROXF5WG9DUGktYUU5dkFC?oc=5",
+   "published": "2026-08-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Sean Grayson, Cop Who Shot & Killed Sonya Massey, Dies In Prison",
+   "publisher": "Hip-Hop Wired",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aMTRkck1fNnplZVFleHZNd2VnMUhHOWF5dDR1dEV1Y2NEbGVscFd5RDdidEQ0eHlMVng2bXRFb24xX3NpLXpKZDJTcGl6ampoZFp6QWJWeXE3UlkxX1lNUUlaS2I5TUVXS3dVT251Ry1DNi1ITm1Yd2puNmgxaWs?oc=5",
+   "published": "2026-08-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Karen Solomon, wife wanted in connection with Worcester police officer's death, found dead",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEoyMjZJTWx1ZTlsck5FY2RYeGhMVHZHaVFMS3hYZTU2bzljRzBrWFRqSlBaVkg0WHlydTItTXJiSDNvcWlkbWNKRURTMGVXTEFfbU9WR1RQTk5NYzRQeVplZ2h2bi04SUZNUGdrdlU1YWFPdUxwSHh0TG13ekJ5c180T19iTWc?oc=5",
+   "published": "2026-08-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Family of 'beloved' cop killed in horror car crash release heartbreaking tribute to 'devoted' dad",
+   "publisher": "Daily Star",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWtmTnhsRkNtaFRDU0k4QU55cHBsOVdMc3UxRmVlX3BXZ0FsOXVVYU1zZ2ljZE9OeExUSkQwcC05alp0YjJ5eF9DakpVR216TG5tSXFFQ1N0Q3I1NzhaYUJ1YnR0a3piUHQ3OTRSeUFlaXk1UEpOeUpoVDgzaVBSVnRjcHVzc1lEWUY1bVk2b2NTUQ?oc=5",
+   "published": "2026-08-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "UK police arrest 12 after linking crash that killed seven to organised crime",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnJEZ19OSWNJNEZtWGRvaTZORVFicVVZRW1TX2ZCR293Z2pwM1FjYTRkdHc3OWxLVFBNTU45anR4cUFKUm9NTklscHpiUWZCU1lvS19VT2FURHpkVU9RTWxwcFZXQVhNWGUxOFlvX1lHY1VnYV8zNXk5ZFdoZnR0NHRjb3U3YXM1bDZvd2RlYWdKNjl1cng1U2lDM2JuTHZlNmlCNlVJVWd1czRkNzJEeTVQMNIBuwFBVV95cUxOczdDSVpOank4Y1JpLVI0X3phRm84WXJLV01YcTNJdzZJbWN2OFhrczZHbF9KNXptb1BDb3VYaU1VZ25mOUFHbHRYSnVWMjZoY2MyUVhMbi1BQmNYWm9oNFFOOWJ2OXc5T3lJWU5hNENkVWlJUkRLclctQWVhWjhCMmJqOGZWZlEyaHMtVnBVSGdtU0NaaEhONFZtWlUzRGtMMWZOZHhUeGF4MnVxZEpIMXZZY290OTNNWWs4?oc=5",
+   "published": "2026-08-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260824-75a0": {
+   "title": "CTD official martyred in Peshawar attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2024890",
+   "via_google": false,
+   "published": "2026-08-24T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Organiser": "icons/organiser.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

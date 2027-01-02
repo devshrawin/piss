@@ -1,0 +1,73 @@
+{
+ "date": "2026-03-07",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20260307-e39e"
+ ],
+ "articles": [
+  {
+   "id": "r-84054144c9",
+   "title": "Four people, including two policemen, killed in twin blasts in northwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/four-people-including-two-policemen-killed-in-twin-blasts-in-northwest-pakistan-2635593",
+   "via_google": false,
+   "published": "2026-03-07T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 7 Mar 2026 in Khyber Pakhtunkhwa; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260307-e39e",
+     "date": "2026-03-07"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan Army Kills 15 Terrorists in Balochistan Intelligence Operations",
+   "publisher": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTTFla3l1eVpRTUhITVFPVUdmblFBNEZXN2NrblRhYkRqakM2WTRqelBhZ0JnazRjZ2dpVFZuZEJWUnFxcEJXaGxVZjJqUTdLOTlFcXRDMmhKbmR0Q1JqQmYzREdTaEVpcWhUV19jZGJ6MjNxMVNDNUZVb3hadGFuYnQtZ1N2YjBqbVlDT1dXWnRmQjZGWVNCa1N30gGcAUFVX3lxTE9hS3VkcE5JbUNxMXhjRUpfbEdTaFpLQlZwa3NZV1Btcmc5c0RlcG8zOGJBazBtN3p5eHNiT1dQNEx2VUh6TUhnYXFybTJaU21FLVlYZE53WmZlRXZidGYySFk4X05PS0FaNXV2YjV5X0docmM1OV9uSXROVXVleFpHVHlnLXZqWDFOcGF3dGRVTHIydjB1Wm5NVExMQw?oc=5",
+   "published": "2026-03-07T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Stamford settles lawsuit with family of pastor killed in police crash, court filing says",
+   "publisher": "Stamford Advocate",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3B3ZFJWNHMyQTBSS0hlTjhoQ2QwNzBhVndFSnRMdzNwNEFpWEJNQUUyTTQxQ3lvUkpadVpjaUx3WlIwXzFSNEV4eW9MWWp5YlZVREhoeGZQN2p3bUFZcDNEREFodWhhUVNJcHEtLUtJbDg5eGpyeW1tSmc5UU40Y1VNY2QxOHdHMk83di1oRW5MSXNlblJTM1h5ejNteDhSYnJLMHFHQWpiR28?oc=5",
+   "published": "2026-03-07T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Punjab Police Constable Killed In Clashes Over Family Dispute In Amritsar",
+   "publisher": "ETV Bharat",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTGtwRnFKal9fX201em5MLTJhdThKV2NFcEhmZEpJZ2I2cGJhOFRPOE9VYjZnUWZZWUxCYlczVWUyS05BWWtkVkVIQ0xsbGhtZHlvaGJtMVVYdkhjdlpiMlhpczF5ZzBJNzU3aURsUXpLX1FEV1hFMkJldm91U2M3VjlFY0w2Wm90WnlzTzVSakVoMVlIdnVKc0Q4NVZBbmdVZnVyM21Zbl8yVkJCeXZUQlNiRU1xeEx3SmtqQVZVRErSAcYBQVVfeXFMTmJaMGxCeFcydFJtTklHTmRtZGZ1b0J4amZrVGxRWHZfX3IyMkpEX2xld1lZM1d6Q29rS3NvT3lDNzdPUk5XVmMzS2I2azN4RVBMVXpfdmFyZFktaU83Qk94LXB1X0lKbmxzblZZT09FdW05WnFrb0FXMjBPajY1cHJGelFsbW0xbk40Q3N6NEw2aUJzaXpIelRkazF1N1hFdE1TYk0zdW9kTWNjV3NnZmJxUEhaRWZhR0hyS3hjclRfR1ppWDVB?oc=5",
+   "published": "2026-03-07T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan suicide bombing kills one in northwest, army says 15 militants killed in Balochistan",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLXJtcFoxMjRJNTFmU01NT2w3QmIzMHF3c2w5emRIRndXUndCSmh2TUFVdDdhOThWOFhFQXVPOUZURXF3VUZLdDBucWg3cUhjT2lpOWpEenhJSnUtWEZyaWxuY1g0TWxvLU5QMUtjay1VTFUyMVd4X0RCR3daQmlIM0dYYkVGQUJiVEg4WHpPS3BDOHdYOXdPcExla3VCTzQ0TFZuZEx2VzZNWEg0cXV6TEw5cFRDLUpodC03NWRqaHJ1ekJKS1dnZ1luWWNKZw?oc=5",
+   "published": "2026-03-07T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260307-e39e": {
+   "title": "Four people, including two policemen, killed in twin blasts in northwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/four-people-including-two-policemen-killed-in-twin-blasts-in-northwest-pakistan-2635593",
+   "via_google": false,
+   "published": "2026-03-07T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "ETV Bharat": "icons/etv-bharat.png",
+  "Rediff.com": "icons/rediff-com.png"
+ }
+}

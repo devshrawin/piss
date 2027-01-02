@@ -1,21 +1,220 @@
 {
  "date": "2026-11-30",
- "counted": 0,
+ "counted": 2,
  "incident_ids": [
-  "inc-20261201-d3a3"
+  "inc-20261130-6fbe"
  ],
- "articles": [],
+ "articles": [
+  {
+   "id": "r-0894d5a21d",
+   "title": "BLA claims killing 6 security personnel, 4 of them former military men, in Balochistan | The Daily Guardian - newspaper",
+   "publisher": "Magzter",
+   "url": "https://www.magzter.com/stories/newspaper/The-Daily-Guardian/BLA-CLAIMS-KILLING-6-SECURITY-PERSONNEL-4-OF-THEM-FORMER-MILITARY-MEN-IN-BALOCHISTAN",
+   "via_google": false,
+   "published": "2026-11-30T08:00:00Z",
+   "kind": "claim",
+   "toll": 6,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-1b8baccefb",
+   "title": "Two Policemen Killed In Attack On Balochistan Police Station",
+   "publisher": "Rediff.com",
+   "url": "https://www.rediff.com/news/report/two-policemen-killed-in-balochistan-attack/20261130.htm",
+   "via_google": false,
+   "published": "2026-11-30T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 30 Nov 2026 in Musakhel; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261130-6fbe",
+     "date": "2026-11-30"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-1fbe6927e9",
+   "title": "2 cops martyred as armed men attack police station in Balochistan's Musakhel: official",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2048102",
+   "via_google": false,
+   "published": "2026-11-30T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 30 Nov 2026 in Musakhel; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261130-6fbe",
+     "date": "2026-11-30"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-b672c9760b",
+   "title": "Two policemen martyred in terrorist attack on Musakhel police station in Balochistan",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643147/two-policemen-martyred-in-terrorist-attack-on-musakhel-police-station-in-balochistan",
+   "via_google": false,
+   "published": "2026-11-30T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 30 Nov 2026 in Musakhel; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261130-6fbe",
+     "date": "2026-11-30"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
  "changes": [
   {
    "at": "2027-01-01T20:57:35Z",
-   "incident_id": "inc-20261201-d3a3",
+   "incident_id": "inc-20261130-6fbe",
    "type": "manual",
-   "text": "Manual correction (set_date 2026-11-30): Daily Times (dated 1 December) says the two police personnel were killed on Monday, which was 30 November, before tracking began. https://dailytimes.com.pk/1589424/two-cops-martyred-in-musakhel-terror-attack/."
+   "text": "Manual correction (set_date 2026-11-30): Daily Times (dated 1 December) says the two police personnel were killed on Monday, which was 30 November. https://dailytimes.com.pk/1589424/two-cops-martyred-in-musakhel-terror-attack/."
   }
  ],
- "discarded": [],
+ "discarded": [
+  {
+   "title": "7-year-old girl killed, two injured in blast near police mobile in Bannu",
+   "publisher": "Tribal News Network",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjRLMDNqei1SWVN1dVNKbEZwVENWT1ZQYUZ0d3dkT3U1dElaNndVU3dvWVBiQzJXZjR2OFkxX0JGVElUY3owcjc5NmpTUEJKZWVkUzBMZU4xbm0wM0FNdWxXSXRhX3QzMzhYb3A5TFl6VnlVT2dmMXZSVjhaSHFfU3hfNm9ydjlJU0Y4eUlSa283OWRjSU5UVGR3?oc=5",
+   "published": "2026-11-30T06:46:45Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Wanted drug peddler snatches cop’s pistol, fires twice; shot in leg",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUUlTOC1mb2V5TDhwcFBnazFnNl8yODRJWnNWVHRiNnNLN0tZUzN3MVBYMTFiX2lOdWdfTXhHSm5nS2VubDZrY0VsQjdILW5ISEFxQWZIaExJMDdSRnZQZDB5VTQ0MERXcGdoR0s2d1N3NjgxU083S3N4cTZISTVid25iUjUzOTlMdnBiTFM0dU9OQUhEVlpSekZsdzJYZmJLV3Z0Y1hhQnVsQy0weWhWR21kbUZBS2RZWjRTSS1oRVVTTk5xMG5SODdvZ2ZLTGZXV2JoatIB2gFBVV95cUxNcUNtMHZJQzdzZ1AtUU5ab0ZzYUxlUHRSZURqb1JqaUNVTGhudGg2N3IzdzlRR1hMVkRZSWJCdndOUDRnQzdaWERCWDUtSnNsay1GVkFRN2NyUTc2TnAycmYzV0o4YmdKa2JDdTRpYUF1UDIzX1YwTW13MUpQVUxwaG81TDQwOWx2VVJXRkpZYnJMWFEtbnVzNnp3UDBraXFwUVhBdVE3cmEzNzZSdnBhbGRudmwtSjVDRFNMVkZOWS1LS3dHZ05EME40bWM1Z0U1YkFKMXpmZVByUQ?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan police hunt gunmen after 11 miners killed in Balochistan",
+   "publisher": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZWR4UlBCNURySDBtcFFoc3ZiMTVpTkMwdmJJR2syc1hLVnRqUW12RVdmdFV3NXQ1ZGtHYk5jX04yQnotX0VDcFYyczRsOHBBVnBGMVBNS05nbnpFbGdqZmw1QkJTeWJHMDQ3T0NrMWotTVE1bnN4YXFxaDZ0UE9aRkx1ZklrVlcwS2ZoeXRmM2Z3Zy03bjgwMlpDbUxjRWxQaUZYcTE3SG1OOERUZU5KTjhCbTF0TFFHVkZ1SExEaXR0MjJuUURvd2VGeUFLRGxtdG9RU2xnMzYyd9IB2gFBVV95cUxNc0Zxa0JlNHAzVzREODVqYnQ3S2dFVHI1Y3hjX05icDYySWYtRDR4WHMtRlhBM1ZOaGNoTEhWYWV2R0l0dHJJMmdnNTZWNktZMmtucVc5Z1F4ckpBQ19FYTFXenpLXzBHWHNpZWkteDZTbUhWemVyN0dKU29PQ2NNQ1BIMHhPYmtheEhyOWlCNGZpWkZnZkJsbnctOTdEeGZPeWpBY096b3pzZ09OTFdqSTl3UGtSRlpoV3JnaHVUaHdfVS1iNmZOd2YybVYyaGlLOHF3eVl5Ql91dw?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Tribunal awards Rs 1.1 crore to kin of Thane cop killed in 2022 road accident",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd0xGQ2dDYkE4N2g4NjdmWndTLUd5YjV2djF0OG5HMVlGVVJucEhuWl9PZjR1LVRDMVNjY3l4dl9YSXhCRnJrNk9CT2ZITlBzYzNJb1BCd3FLc21TeFB5WUtpLXJscXBnQ0E2YTJNcnZKMG96RGJUQ3RxSW1mRmVTendEXzJsakpHZ1Btc0RtUHpJUEZkbHY4NkdLSnNpRlp0RVVDcEppUzVHOEgzMEFteVVVM3BIT2J2WVhxdHo2OVp1VTMwQjFYdmlnV2J6WDIyMWNrZ2lfSlVUTmhVamticnFjSVQ0UdIB6wFBVV95cUxOVmkwYXFhTG9DVkZFS0IxczZYRDZHZ3RKUkxVVGhaT1JsckxjVzVtMG5IckdNLUFIZHFlU01KaFJqbDBydGRqVWxldE9RVVl5T0s1LUZtZS04eFo0TGY1NnMxLU5TRlJUQXZwRnNiazNWd2FDVmJSM2YxOGNBNXdkeWU5WThFRDl4VjhaRndPcG5NbXBCRnh5MVNRTFJUU2dTSXBENUpHT0gteU8wUkpkVEsyMERzb2JYOFZLMW5udkJBcGFyM2xIalZCQ0FZNkZhS0tiaHQ0N2NLSkJLUi01RlYzNnRzNmUtNlM0?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man who shot police officer sentenced to 10 years’ probation",
+   "publisher": "WFMZ.com",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNN09rd0U4bXdaOEhVNDh6azZnZ0c3RURTRGh5czM2T2QxSC03SnhCRFNjM3YwT3NlZkVUVXVkanJUYVREdXRrNUV2eVBXb3ZQRC1jUzRyUG85LU5PbVpIb2RFM21SdnBYQVczdVJwcHRuY1BmcUQ5YndYd2MydW9ia2tkMzdqUDYzWExUR096V1hEUDY1c2pZd3ZGS29GV0tISXNwakFtYjA5bDRFemZRLV91ZnE0eFl5VzlBV3Q3enNmWWx6LTVNYnlQWnEzUFZ6czc4Z2RYME5yejVVLVZuMV9Uc3dMekJj?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 children killed, man injured in Bannu blast targeting police vehicle",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3THBjM3phRG5jYVkwTkFaRzdMZUd3dlI4cDVVZmVCME5MQzdBak5WaXNMZWtndjNRbDk4RDhVU3JJa2E0bmFmYQ?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two Children Killed in Bomb Blast near Police Vehicle in Pakistan’s Bannu",
+   "publisher": "thekabultribune.com",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrZjZQNGhGcmRCRk1xSDFTdDVVenlzczdKRVo1Y19IUTR4QkducVhTTFFNcjM0Z1pGS2dsTVZ5S3RxVE5DbHF4QV92RjRjSlE?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Myanmar Airstrikes: Over 70 Killed as Military Jets Hit Wedding Venue, School and Homes",
+   "publisher": "theopenpress.in",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWVBfUk1IaU5TQWQ4WGgzRjJTa0tEdEZXSy1YQ29ETWhqQV9wWnExQmFiZklTajFaX2kwT3B5bXRCZnphMGFnZ2pJb1I5LUpMZkVLMGlQYXRuenBNUkJjYTl2UnRFdGZsUFVZbWhrUmZwb2xHa29aLW9kTlRDcWg0Qg?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "11 Workers Killed in Kohlu: BLA Attacks Are Increasingly Hitting Balochistan’s Own Labour Force",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcHZnNldoWjVuSklqaDViMFcwcnY5WlZxbVlTclZDQU5kMFNFY0R5ZTJVRVg1UlFKYV9tWkpCMDBGcWwyYTJibXFLOENGT3BXNU5RWDNjTlozZldPN0Ziamlkd1FVQ19QSm1ZdnVXMTNWcnpZVVRnUlR1ZU5LMGlSenNFOXPSAYQBQVVfeXFMT3B2ZzZXaFo1bkpJamg1YjBXMHJ2OVpWcW1ZU3JWQ0FOZDBTRWNEeWUyVUVYNVJRSmFfbVpKQjAwRnFsMmEyYm1xSzhDRk9wVzVOUVgzY05aM2ZXTzdGYmppZHdRVUNfUEptWXZ1VzEzVnJ6WVVUZ1JUdWVOSzBpUnpzRTlz?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "U.S. Military Kills 6 in Latest Caribbean Boat Strike",
+   "publisher": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM25vRTFBa2UzWkNLUUVpLVRrM0tiaE9nYk1lMVRhV0NSSHo1VjljRFlNODVlZUV5ZjhCZUVsVmJxZ0tJUkFyZDZ4ckUxMmVEOUtrcmNZWG1CSVJybElwYWZRYlF6bGNucWVqYWN3dkN3ZE4yWDFWcVFfLW1HOWdhN2ZoVE94Zw?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Florida cop killed in Thanksgiving crash by migrant with green card: DHS",
+   "publisher": "AOL.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY3ZOZHZkX1c0MDdVR2ZmaHBCQ25aTnlaRHA3UHdtTUVwTlVodjNmSXEtYTlHSzU1VG9pcWNlUkFfdjVfS29FZU5YN1dYUjI5c3otS2FWS19xWDZVMjlqTTFkRzhDR3N4czRPMXJEM0p3elI1Tm1CdFVGLWxYSno3d0J4SlhaSlRhS0tZ?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Jigawa Police Inspector Killed By Gunmen In Taura Checkpoint Attack",
+   "publisher": "Arise News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdHZBOGp6SWE3d1JnbnhMd0szT090eDFFVFBSQTA3VzFtM3pKVjVaMnQ4SFhjbmVIUFVlNWtrLWlzcHJfcXZONld3R0NlWnJRRHlIdzNUNkpJV3d4Z0pjc3dYUURPZGRrVDhZYmQ0OVdXQkN6MFd1ZjNYbVUycXBJNjJTSGltTFZhZTJScU8zMk1Va0k?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two children die, one person injured in Bannu IED blast: police",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSmRDRHBUQnZiM3ZNQTFlc1N5QUhVY2FkTDZKQ1RoLVBzZmp2U1o3QXZZakFubnl3OWZrd2VrSmdJWDk0RUZwbW5LQlM0RXM3UVJrenIxOW1iQ1hicU5jOTEwUHFYWU9CcXF3cm5wTV9YTV9QZXpJWW14dGp4TDhGX2tEcGh5c3ZSd1owbVM0eVpLT2NQQmYyczNB?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "St. Louis police identify man shot, killed by officer",
+   "publisher": "STLtoday.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ2Yzay14MzktUy1UcDM5aV9MMDROVkdsSFBzTGNhMWdaRlpuVWpvR2RLTDFreDdwLUgxckRMVVBJRW5lSDRPUC1PbkVUR2dvRkR6LUdpZnNoeVJ5cjExTFBfUzNoV00tMU9idWtpTmx4aUk3MlI5UmQzTjUtUnJHOEliTVBHRzNTZnc4dXBGS1JlVVQ5eWVkM0tBSlBJOGc?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Florida Cop Killed in Thanksgiving Crash by Migrant With Green Card: DHS",
+   "publisher": "Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb2lvRGxNNXM3Y3h1azlkcEtFcERFc2hBcUk5ckNDSHhuZHlPM0tvaThhOTFRTDM3WURFRkxwbEd5dzVXX3Y2ODRaUHRMZU1TNVBaNWNGUXlENk5SY0t2OXJlY29ndFNpZUhNV2sxN19tOFVUNzdJa1RTVGZoaDctcVAzSW4talp6blNuX3p3Y21QYTQ4NEltd2hZRzRESzEtRXRncHpaX2E?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "No One Accepted Maulana Sahib’s Position, His Statements on Martyrs and Military Leadership Were National Red Lines, Says Rana Sanaullah",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmpRUkxveXkwVTZNT3pfWXEwajFuRllRR0VQWlFUWWo0RTlUa2RycjJscWdlNEk0UlUyaVUwek42eTZuQ3MtY1o5Xy1xYWtYTmVkWnllUktfQXplQTFOY29aV3hmLWhhVmxoMEgyd1ZIV1JyVVZhdV9ERVBBLVVzTTAzTnRZMDVXY21iZC1henRUcDdFMzM5NXFwX0lzZDl6YmdxbDVzb1d5UzQ?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two children killed in IED attack targeting police van in Bannu",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVE5FWmFDbnJfQXVlcG83NlpjWG81UEw3NG9BV0tjX1V5VFpLcnRJMWhKT1Y2M1ZyQVNMVW8zWGpFY0phRzFha1lsQXVYUUdjSzZySXBxV0NGMHg1NS05dEFQTjBCYjA5ZDRMV1lJUWs2WEdXUURhMXZyVG5XS3ZvX0J4cHViR1hVWVYyRDJsc0NpUzRtT3JFa1BfLVV0Uk4zQ2JpYVpicnNhZVBI0gG0AUFVX3lxTE96WG1JVzRCRFJrWFRicDBza0MzZHZ6XzNvZkxKZFlaWDNkTkJaYVBPMmFOdHl6eWl6RzVWLUd1UWNUanc0T3lmcnZtWUpSLVNxLVZjN0NnZGItS3Q4Rm16ZkROR194amZiUHY2QnJFSFFTcTVNS1l6QjNnSTBGcm04LWtZclktRGprNkVaM0NJOUs4eDc0a09JVER5S01rMDc4NzJ1SllXQkc0NHZsZnM1S3NvNg?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Daughter finds mother fatally shot after getting call to come home on Thanksgiving, cops say",
+   "publisher": "NJ.com",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUEVwZWRZbkNvQm5BNlg0OTdOZ0NJUkpQQW8xSlVIQTdOcUN5N2VIVUxvRWNTWmtWWWU5TlNybVlGbTNCaHVLSUF1SF85M1M3T0sxWGYwSUJ2TXNDeE4wWWo1RFgxSDJzZ1pKdjhLVkw5cllGRG1hS2RJdUhWejZwdER4RDEzOTQzN2RLbVBfQW8tMm9ZVjNabGtET1U2UlJLWmdCY2dvcGdpX0dnUlNTelVUYVRXLUVia09NMUxtWjBHQ2lEWTM4TkpieDBydw?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
  "leads": {
-  "inc-20261201-d3a3": {
+  "inc-20261130-6fbe": {
    "title": "Two cops martyred in Musakhel terror attack",
    "publisher": "Daily Times",
    "url": "https://dailytimes.com.pk/1589424/two-cops-martyred-in-musakhel-terror-attack/",
@@ -24,6 +223,16 @@
   }
  },
  "publishers": {
-  "Daily Times": "icons/daily-times.png"
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Daily Times": "icons/daily-times.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "South China Morning Post": "icons/south-china-morning-post.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Tribal News Network": "icons/tribal-news-network.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png"
  }
 }

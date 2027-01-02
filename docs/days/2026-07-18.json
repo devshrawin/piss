@@ -1,0 +1,136 @@
+{
+ "date": "2026-07-18",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-7ffc692a12",
+   "title": "Families of martyred policemen end Quetta sit-in after 10 days as agreement reached with govt",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2016456",
+   "via_google": false,
+   "published": "2026-07-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b35b8eef4e",
+   "title": "Martyred cops’ families agree to end Quetta sit-in",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2016374",
+   "via_google": false,
+   "published": "2026-07-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b7550bd756",
+   "title": "Cop killed as police vehicle in AJK PM's convoy plunges into ravine",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/963285-cop-killed-as-police-vehicle-in-ajk-pms-convoy-plunges-into-ravine",
+   "via_google": false,
+   "published": "2026-07-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": 1,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Two US soldiers killed as Mojtaba Khamenei vows 'unforgettable lessons' while Iran war rattles Middle East",
+   "publisher": "India TV News",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMmtNTDhQTmlaVDZCVXhxQ3NLLWNFUXhHVWxyQXFQV2FTS3lpMzVJY0otSTNBeEJ3ellORjl1STZUNmdBU293TVA3ZldyUW1FRnRNLW5DV1lzYzAwdXpjRTBIYzV2SUpVcmlTWTM1NnBPNjIwN3U1aHY0ZmhHRW5mc2t4dS00MFB5X3E5WnBNb1hZcTZwQ0wxa1IyQWd1OE4ya2tmOTQ1WjFxN2RqaEV2N250akRwY2ZxcjQyUkluMEtRelZ2clpPaW5QOXpGNTFuY2RmMWUxQVBuR19NY09FYTVpVnQ0ZDV1SmxKTGJiUVRvTFd6S0hRcmJn0gH_AUFVX3lxTE90cEdGamgwVlRRMjByTjhQbDlmMEdaMVdQX28zNEduX1ZQcUVmaDdQaFJMQUVPSXE2NFRVWm1kZ1RVbTY1ZlRSTmRfS19OZGhsbHRUaWFTMkhBWk9teGM3WWs0WXctWm9pTnI5bFYzRzlqSUtRYTBNS2ZXRzd2Skp0eUVIUlhSdGUwSWRic2loXzJDQW90VG9WaXZSenE5M1lfNHE2VkVpX2hTcGhvaXl5ZHRPajZWcGktMFozUlQ5Nzl4ckg1djNaV0c5LXdFNDZaYWNPVG1nTDBteGpaWWRyRjFNZF9zNnJ6cC1tZ1h5LWwwUVVoRDlRRDg5bFc1cw?oc=5",
+   "published": "2026-07-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Families of slain cops call off Quetta sit-in after government assures of probing recent attacks",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeWNjN2hQUjdhdzRBWWdnSmk0SXYxd002YnZmTERlRVhSNHB6UVg5WTg1RWZXR0ZGUTZqcjU5TWZ2WEJ3bURYVXAzWVBOSllCbGhXaGFBeFNpNHFCTlZSdklrVkhEOTI5ODhiRWw2UUd2V2l2bkZuX1EtZXJVVFZfVFdKRnd2M1NpclY2aEM2NTU4R3JTWl9pcXgwc1pUbHJyU2NDdi1mdkFuM01GdWdxNDNzdFVhUnZuMmpneGtMa3JPY2ZSdGROWXhWajEzTjJvLW93?oc=5",
+   "published": "2026-07-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Terrorist killed as security forces destroy explosive-laden vehicle intended for suicide attack in Wana: state media",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEMWF0Y0FPTVlpeGlpbU0wdUtqZnVNVXJkM0lMa0RSVzUxUFFySERYTEZIOHJNUHVjcE02TENzWXZoT1R5aGJVOQ?oc=5",
+   "published": "2026-07-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Wanted terrorist killed in intelligence-based operation in Dera Ismail Khan: CTD",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqS2dNTHJWZ29vUHp0OWhZc05Xal8yUFd1SFFmTlVYdUJKb3luRXVqd1hydUhuWTJXSFJ6RHI1YkF6c2hqZFYzaQ?oc=5",
+   "published": "2026-07-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "NYPD cop killed in mass shooting at Park Ave. building honored with Bronx street renaming",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52RUNMb0k2TW91YXJ2M3JXSmh2NjdqYWNPUEdsTWl1Y1lrYmlYbjRrRVJOUHNicHlJWW05ZDNrbnZBQWZ1Q0dsQXNMSkh5QXBZUFNOdG94THh3MHNXUGhyMFFNcDBkbEE5dXlmTzRjazRZNlFBaWs4WG5hWThQZw?oc=5",
+   "published": "2026-07-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "BLA claims responsibility for the death of 45 Pakistani soldiers",
+   "publisher": "Daily Times Of Bangladesh",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORGZwMlRkeWFCaDNoRFZKS0g1LVhndldvMnVZdnpkZjVNVGRkSHViMC1LRHZMQWo2SGVrMTUzRE5rQ2o2SE91TGxHY01uZm14UkswVkE1NmRVMkQzcEk5YkVoc2FJYW1KQVlLQUtJdVBpZXlGRWFkanRKTDNuSENlRXZZOC1kWFpPQlE?oc=5",
+   "published": "2026-07-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two US soldiers killed with third missing as Iran strikes base in Jordan",
+   "publisher": "LBC",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLVY2YzNXNDhBY19RYTYzS3RSVmhRZXlvU1BTNW9aby1HUENEbUlGel9TQXhoNWMxV0V4VVh4MWVneFVYa1FtY3JlUmU5LTZlajRaUkpZSHVNRVpjY0RHSFhPZ1IzMUk5dGFPdWk5UU51WHAzY28zQkw5U21hWFFxNmZ0WkJJc1VyRERn?oc=5",
+   "published": "2026-07-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Former top UK cop killed dad-of-two in horror crash after 'blackout' at wheel",
+   "publisher": "The Mirror",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY2FBcnhSYjhfeVFDNzJ3Mzl6blVFaTNHa1h1WXF4bFk1VGpyUHB6NldYbTZBNnd4aXEyQ2k4a0FqdExEMmhUbHhMb3Z1SXF0S1FIbVdZQkd3SDZtYlc4VkVQdi1SbnNZN3VVRlF3cEhOZnE3WTBlazhfR3Y1WXdveFdMZGVWX2NjUW56S0xn0gGTAUFVX3lxTE13WTVPRng2T0tOc2NzZm1oMGhwdEZabThhQ0tiOC1qSmY4M3lNMDJVdklRRGYzUGpnY1NVVXczbnIzM3lDYVJBWmlhQlQydTVKNjk0Vzd6TklGRk5Sd0h2YnkwRG1sLWRSbk5lVmpFc1QzM0ItY3ZLeHkzU1NiT0wzRUhjTElIa2RjeGo2WW1wWHlUcw?oc=5",
+   "published": "2026-07-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mali rebels ambush an army convoy, killing or capturing scores of soldiers",
+   "publisher": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQmxpVUlQaHg2bFhpS05hbzAtWVZabXFsNGt5aFVleU4wVElPZ2hsY1RaSF81WGtrUFlYcFJLVnlyaXRuUDA5UE1tSEJ0b1ZvZ2pjWGI1RUpUOUVRZy1oQzJZYW0tMVZlel9ReXZBZGMxZEczdTdPUVRweHhTczVTZ1FjZ0toV2xTeUdQRzRab0M?oc=5",
+   "published": "2026-07-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill TTP militant in northwest Pakistan",
+   "publisher": "Deccan Herald",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2NnTFhZbWZERVB4QnVyTmFwS3l0QXZlSUVlMXpHSV9VSHVGVGh2MXhlMFFVejNHa1dEYkUwYnR2WmtkdFNqNFotVGVYbS1ITmRRSjNqLVNRYUFoZnNTN255eWd4NEJXX09xa0ZDSnlFVFRCeElLNjV3dG4tVFdOZ3ZCYWQwWG1UNHNleTNyQl9yaGNIQ1pvY3NxaHo5T2hZVkpPRndEMS04RW8?oc=5",
+   "published": "2026-07-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Blood oozing from nose, UP cop found dead inside car",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbTJZaFJDdy1CZExveGlONHpvUHg1UXFSb3NBUlJoX1FMZFVPT1g2NXpPLTVJMURUbDFmbjIyUU5VSFo2QUxEY1Vrc3I1ajdNalB3ci1Za2d5cWc4WmVreHFycG1JUVVKT29iRERmM216UzQ2cVJEZXBTcGxOS1ZyZUtXZTVPbklOZVlHQ3JBd1hsYVJHZ21VNVhCMlloRnJLcjFCQVphYXNqLW4zd3fSAbMBQVVfeXFMUE1ZV2p1ZnF4ZFVYb0Y5d2ZkYVpUNVNwTGx1MTdUSENKTVVuUlJ4dDlLTW15Q2tLbGpNQWFCMEtFMDhDdUdvV09hYmtHNG0wS253VU9rVnN6ZzBFRXFFWVlmT3ZKbkdVY0FLZUFPeDU5dTRNQ0ozS2dVYjdtR2pSLWp1aDU3WnIwejkzVm5sM2RCanI4VTZuTlptcnpaWkhGUnhtZlNCLUE0THZXMENwZGFmY2M?oc=5",
+   "published": "2026-07-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

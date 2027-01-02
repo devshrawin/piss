@@ -1,0 +1,514 @@
+{
+ "date": "2026-11-14",
+ "counted": 4,
+ "incident_ids": [
+  "inc-20261114-0fd2",
+  "inc-20261114-6d66"
+ ],
+ "articles": [
+  {
+   "id": "r-0d7c39f6e2",
+   "title": "ISPR: 16 militants killed in North Waziristan operations; two soldiers martyred",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/security-forces-kill-16-khwarij-in-kp-two-se-2289753.html",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 14 Nov 2026 in North Waziristan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-1c13fc7908",
+   "title": "Army officer and soldier martyred, 8 terrorists killed in ongoing Balochistan IBOs: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2640301/army-officer-and-soldier-martyred-8-terrorists-killed-in-ongoing-balochistan-ibos-ispr",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 14 Nov 2026 in Balochistan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261114-6d66",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-2ee73b2083",
+   "title": "16 Terrorists Killed in North Waziristan Operations; Two Soldiers Martyred",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/16-terrorists-killed-in-north-waziristan-operations-two-soldiers-martyred/",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 14 Nov 2026 in North Waziristan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-3eccf01099",
+   "title": "Major among 4 troops martyred, 24 terrorists killed during operations in KP and Balochistan: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2044488",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "rollup",
+   "toll": 4,
+   "why": "A combined total of 4, linked to the incident on 14 Nov 2026 in North Waziristan and the incident on 14 Nov 2026 in Balochistan; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    },
+    {
+     "id": "inc-20261114-6d66",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-54f7029d65",
+   "title": "16 militants, two soldiers killed in Pakistan's Khyber Pakhtunkhwa",
+   "publisher": "The New Indian Express",
+   "url": "https://www.newindianexpress.com/world/2026/Nov/14/16-militants-two-soldiers-killed-in-pakistans-khyber-pakhtunkhwa",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 14 Nov 2026 in North Waziristan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-5c922718b4",
+   "title": "Maryam Nawaz Pays Tribute to Two Soldiers Killed in North Waziristan Operation",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/cm-lauds-security-forces-for-killing-12-terro-2289805.html",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 14 Nov 2026 in North Waziristan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-5e7710f50e",
+   "title": "24 Militants, 4 Pakistani Soldiers Killed In Separate Operations in Balochistan and Khyber Pakhtunkhwa",
+   "publisher": "thekabultribune.com",
+   "url": "https://thekabultribune.com/en/0011908",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "rollup",
+   "toll": 4,
+   "why": "A combined total of 4, linked to the incident on 14 Nov 2026 in North Waziristan and the incident on 14 Nov 2026 in Balochistan; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    },
+    {
+     "id": "inc-20261114-6d66",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-72eec3f360",
+   "title": "Two soldiers martyred, 16 terrorists killed in K-P operations: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2640285/16-terrorists-killed-two-soldiers-martyred-in-k-p-operations-ispr",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 14 Nov 2026 in North Waziristan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-7d8493e41c",
+   "title": "Pakistan military says 24 militants, four soldiers killed in western provinces",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-military-says-24-militants-four-soldiers-killed-in-western-provinces-3007029",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-80a0b49343",
+   "title": "Major among four soldiers martyred, 24 terrorists killed in Balochistan, KP operations: ISPR",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40448908",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "rollup",
+   "toll": 4,
+   "why": "A combined total of 4, linked to the incident on 14 Nov 2026 in North Waziristan and the incident on 14 Nov 2026 in Balochistan; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    },
+    {
+     "id": "inc-20261114-6d66",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-867d83daa9",
+   "title": "Major among 4 martyred, 24 terrorists killed in KP, Balochistan operations: ISPR",
+   "publisher": "Mashriq TV",
+   "url": "https://mashriqtv.pk/en/2026/11/14/major-among-4-martyred-24-terrorists-killed-in-kp-balochistan-operations-ispr/",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "rollup",
+   "toll": 4,
+   "why": "A combined total of 4, linked to the incident on 14 Nov 2026 in North Waziristan and the incident on 14 Nov 2026 in Balochistan; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    },
+    {
+     "id": "inc-20261114-6d66",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-8736409f70",
+   "title": "Pakistan Army Major among two Martyred in Balochistan Drone Attack: ISPR",
+   "publisher": "Daily Pakistan",
+   "url": "https://en.dailypakistan.com.pk/14-Nov-2026/pakistan-army-major-among-two-martyred-in-balochistan-drone-attack-ispr",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 14 Nov 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261114-6d66",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-8f073d11cd",
+   "title": "8 Terrorists Killed in Kolpur Operation; Major, Havildar Martyred in Balochistan",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/8-terrorists-killed-in-kolpur-operation-major-havildar-martyred-in-balochistan/",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 14 Nov 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261114-6d66",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-a141b104d2",
+   "title": "Eight militants neutralized in security operation in Balochistan, 2 soldiers martyred: ISPR",
+   "publisher": "ARY News",
+   "url": "https://arynews.tv/eight-militants-neutralized-in-security-operation-in-balochistan-2-soldiers-martyred-ispr",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 14 Nov 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261114-6d66",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-b939293a49",
+   "title": "Two soldiers martyred, 16 terrorists slain in North Waziristan operations",
+   "publisher": "24 News HD",
+   "url": "https://www.24newshd.tv/14-Nov-2026/24-terrorists-killed-balochistan-north-waziristan-operations-ispr",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 14 Nov 2026 in North Waziristan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-be084847e9",
+   "title": "24 terrorists, 4 Pakistani soldiers killed in Balochistan, Khyber Pakhtunkhwa",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/pakistan-anti-terror-operations-kill-24-terrorists-four-soldiers-balochistan-khyber-pakhtunkhwa-ptag-3039135-2026-11-14",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "rollup",
+   "toll": 4,
+   "why": "A combined total of 4, linked to the incident on 14 Nov 2026 in North Waziristan and the incident on 14 Nov 2026 in Balochistan; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    },
+    {
+     "id": "inc-20261114-6d66",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-cdc7fccd7b",
+   "title": "Major Omer Minhas among Two Brave Sons of Pak Army Martyred in BLA Drone Attack",
+   "publisher": "Pakistan Observer",
+   "url": "https://pakobserver.net/major-omer-minhas-among-two-brave-sons-of-pak-army-martyred-in-bla-drone-attack/",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d9aa169958",
+   "title": "ISPR says eight terrorists killed in Kolpur; Major and Havildar martyred in drone attack",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/eight-terrorists-killed-in-kolpur-major-hav-2289972.html",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-dd7e366578",
+   "title": "Two Pak Army troops Martyred, over dozen Terrorists eliminated in Waziristan operation: ISPR",
+   "publisher": "Pakistan Observer",
+   "url": "https://pakobserver.net/two-pak-army-troops-martyred-over-dozen-terrorists-eliminated-in-waziristan-operation-ispr/",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 14 Nov 2026 in North Waziristan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-dd8ae8af09",
+   "title": "Major among four army soldiers martyred, 24 terrorists killed in Balochistan, KP IBOs",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/691071-two-army-soldiers-martyred-16-terrorists-killed-in-kp-operations-ispr",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "rollup",
+   "toll": 4,
+   "why": "A combined total of 4, linked to the incident on 14 Nov 2026 in North Waziristan and the incident on 14 Nov 2026 in Balochistan; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20261114-0fd2",
+     "date": "2026-11-14"
+    },
+    {
+     "id": "inc-20261114-6d66",
+     "date": "2026-11-14"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-ed6e652ca1",
+   "title": "Pakistan says 2 soldiers, 16 militants killed in counterterror operations in northwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-says-2-soldiers-16-militants-killed-in-counterterror-operations-in-northwest-3007012",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Raipur School Teacher Found Dead, Police Probe Suspected Suicide",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbk1oa1pWZV9SUkxqakwxOTdwTzhUTTZxenNyUkMxM0FfaFBWSVAzM2hGOVZPYUM1LWZYNkh1YjFrblVaalZ6T3NJSlFNRnVqS2x6ei1BN0ExSDlLMzYxZGQ2cm0weU5NeHNGWWhmWkluYWZNTVNoWlZFME5GRHpDZ2Fla0s2dHNHZkZGcVFrckk5WHBvUFVyQm1wRE1DMHFMS25uVXJjSHFMZ3kydUZURTlvMnF6Tzk1Z2s1Q0JUYVJpQkpTNVV3OVQtOWRXb29rdjZz0gHYAUFVX3lxTE9LQ2lCYjhEMmlLaG1YQy1Sb3Job21Wa1otMEdEM0hRbzhqYk1fSU1kSDhvMnhxZHo4eHAyVjN5ZEFwa1BLUlRrVGlvQjlmOHpVeTJYRTlJSkFaUHM0bnZKdHhweG1yWXl2N2h0VmpJVERtbWVOWGdDbHNGY21pLUltS0hIMmZxMzVjYjZlOWFsN2YtbmxwdXhyRnB2elZPQUh6b3hIZ3lOVHV4X1dSUjhhQlhCVFFibmdWTURvZzhkeDFMMUVvTVA4dC1Ic3N3M19jRl9DLWEwUg?oc=5",
+   "published": "2026-11-14T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Bihar cop’s wife shot dead at home in Khagaria; domestic dispute suspected",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa3pOTThpYzRGSTVfdVRQYkdDdFZ6VS1IWXlXYmVaZ3prMlhjNHV6ZUVac3NkV29MSHFkUmVPRzhwSlJTS1c2NnluQlRDZ1lfTjh3NWJqamtwRjRrVlM5dGNrV3NCdl9LOVAtdUJRTzFfN05xTjEwUXdDUjhUQUV6UjFhbGlpSVcyVXhtZGo4b2ZuSk5lMW1ZaDdhdmx2NUVEaFpvbklTSnYxNWFrUHRERDk4cVVhdmFqWG5iUUZEdXlXU195SE5ONE9BbVlCbkpYc2NTcG1PNnFUdkxrNWfSAeMBQVVfeXFMT3o0dlR0OGtZUWtSWXhXUEhaZ2xhM25VNlBSbklQbVVCaG04RGhmcTlWdGtjcDExYzl1ZmpLdkZDeFUyYjc3Sjc5cEJvTXo3WVo0eEVleFZmN1ZNaE1ueE5yU0ROa3RzUmVjOG1lNzY0NFJKT04ybWxZT2RvVzNBdEFab3pkaGQ2S3UwOWVHSWlyaEVoRHJfZFQ3ZVU0U2tNdlpGM1UyeDZNNVVKeFRNZk5NV24xNkxJRHNZamU4SDZsbldMVUthZ0V6S2x1VmdRdGZJd2taODhZSVhvckhoWDlQS3c?oc=5",
+   "published": "2026-11-14T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan police foil attack in Khyber Pakhtunkhwa, kill four terrorists",
+   "publisher": "Latest news from Azerbaijan",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWjJILUVoVEgydmlpVVE2a2tDS0RlcUdwUXRIcDNKNElqZThEVEg3cmE0c1FWdUFzSEVHYmNKbHAzU21DQ1c0d3F4WEl1MDZTYk5JTEpDc09PdVF2Smw5M3FXdUtINENlT1p3YTF2U2NjejZsVkJEVVdXcWtBQWFvVVA2N3FDcy1LT0hHUUI5YUdIMDhUWFE?oc=5",
+   "published": "2026-11-14T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces report 74 militants killed in KP and Balochistan operations",
+   "publisher": "PakTribune",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeFUxTzRfUy1LTzBjLUJIdUtNZ3JyMjEtZGpnRG03RzBkUGFSMlR5VVMydF9KMThrVUt1aXdjTzBXQUFtY3NzMWJqaHpMaVNVRGUzaGNabVBkemFYVWJQZWJ5Y21mUk02WmZZRjhCYW9vc25vekZpenJWS2Z1am1Pa2VBRGRDblJYWG5sMVQ3Q1NORmEzZHotZ0QzZTh2MWtM?oc=5",
+   "published": "2026-11-14T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 74 militants in KP and Balochistan sinc",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNmNPMFoxOEVjVWxkRU5FdXo4Ymh3NDFRNVExMTkyTU8xRVpocXo4TGl0Q1lNSzNWWXNIUDR4aDNqdjJvSUp4eHBOb2JqcC15NHZfZDQwUWlucTNiUUU1Mm83dmt1UUxRa3F3RVFjanlKc2swcUJWbUZDNGxVOTNYQ09UVWt0My00dm16RXBXRTRvTWZEYzlCT0hnZ2pabElwWlhPVDBvNDM2dnc?oc=5",
+   "published": "2026-11-14T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "‘Such a tremendous loss’: 3 killed, including 2 police officers following rollover crash",
+   "publisher": "KBTX News 3",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUZFQWwwVXloX2hlQVJQQkhmbDM2TTZGMWFIanc1SlRCMEhoenVtRHliQ08yYloyM0twNG5XM0FvZVByT3pLdlcydFVXb2oyYzVubjhxRzBPcHo0a2dYTGRLX1NnSC0xcWZSTndRQUtVM1pBdXkydGxDZ1lVWkczWW5sNElvVDlIRkpFVlJibktfZkdvX3p4eWh2UDdQWGpPckprcnBLUmhjLW1mY2V0d1BLUm03d9IBygFBVV95cUxPT2RpV1JyNEI0ZkZoT2ZscmNwR3FmXzhSZFl1U0NTZ3pOMEFvVUpFbXdsdTdOM3dhV1VBc1VrZlNTbG5jVm9oRVR3YmR3ZG91ZHJyN29jMkdCdkpEQnNMdFRLb2Jubk1yOXVrU1N3WU9naWhoZXRxZEZ4Z2VtcXZYRW5sOHBXUFVIOHVVNHRIMTkwdndETkhMU2U0MFFLbTE0WkpzQ3Foa2R3TWc3SVZpZGJXYVU5SEk5Xzk4N0FqWl9zUnNoUTRUTXRB?oc=5",
+   "published": "2026-11-14T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police name suspected kidnapper shot and killed along Belt Parkway in Brooklyn",
+   "publisher": "NBC New York",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd21nR2xfWXFqRnJpRzZWdk1BWkN2VVdjYUs2U3E1Y3FuX0dKcHB5YkRldjNCVUZpSnVBelpSaHV3YWFBRy0yM3dBSzdPaTJnTHBCSmF1SC1UZmdFb2kzUkxHZU5JZl9xNGsxVlY5QXJuY0RXTVB3ako3aHprZU5vUk9ZRG5oWmY2OGRIUlhKeXd3R3FOUFZaazZQRVo1Z1NhN0ZOeVpsU2loYXo5YzcyeEszRHNwb2Ji0gHAAUFVX3lxTE9fcGZlRURkZTZiMjJZMlQ3WVJESWRkN2M4VFpzTnItRzRQRGh3Nk5lY3I0dHNfdHRhUXllYmtadWQta2VMdUtlUTF2b2Y2NWNWd3ptWHJjM3B1Sk9UNVBZZ1ZQM1I2akF6d1MxdzUxVmJpeDdYMFd3TWJ3Xy1OWGxCTkFoMTNRMUhtS0xVN2M0SVgtdThnNG9LUkx3VVU4MWczUmZTWnh0R2JBNEhBdmxBVnFXWWp5c1lYblVHOWl4Tw?oc=5",
+   "published": "2026-11-14T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Gunshots & drowning, 3 Punjab cops dead in a day",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLTY0bHo3ZmxkR1JXdElNVXVXS0N1ZjVZeHdBaWRzd003c2gxZV9UUjFMTUN0OUNCMXNXWVlhbE9wUlVzbWtfQmdrdFYxX0phSGo2TS1KdWltQ3FCNmEtVzVqYU1aSUxfc2VwMEpzNGlMRjlHSm5SRzZ6ZmxRR2RYUjBaRTRoNlA2bmZPem1zaEc4MlY2cU9IM243a1U5OUhaWjZUSnRORTl1VWhPOGR1WVh5U2dqOFltNjZmd3hVRlnSAcYBQVVfeXFMTkZxdklFTllXYmtaSWtTdmVjb2xucFZ1ZlpuUGdvNnIyeThKVHBYOE05LTdEUzZsdVpDV3k1OGZWMUoxTUE1TzhidWRUZWx2NVdIblo0SmpmaENTZnFnMEhtX05aMnYtT1NfWGxRSDFOa1VWTjNZNkdDZ2p1UkE1UmFqYTJvQktqNnFSR2F2UER1RDBjN0NGQjA5bGR3cjVDaDc4WWlCRHQtdV9MR1NTdmUyeV9WZ1MxZlAxYWNkQk1UTnhkT3dR?oc=5",
+   "published": "2026-11-14T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man killed by tiger during TikTok stunt, say police",
+   "publisher": "WKRC",
+   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNYjlDNm40czNGSE9OS2RBcVdLQUtfWkU4QnZtQU8tR3ltRFFGSDI3RllsRnBlUjI3bjNheC1fY1lpR2Eya1llblZSZFNiYU9POUN0TU9vRzR0aFVRNUkwOEJYeWZvZDFlcDRURjl2eERsN2VkR3doSW1mT3dOMHYzcTRIM19ORkFLMjBmeWNabTJkRnBNanZZWGo1UzJ5bmg0T3RJODFHQjRHdVN6aTRkb0EyRmFhRnlxcVptNXA2OEJ1ZHktZFJGSkJFRjlTeVVSS3c5T2d6Y24tN0RkVDNlaWlfeXE5RmNOaGFFOFZsLXI4T0lOZXc2eDB5bHJ3bDhOck9ad0VNZzhIUHNzMS1YZzBhZlpmQUpjWTNQOHpPVGIyQURHQTBWcTBhSzRuUWJwRlQ1NFVLandWZWw4dTgtcUhIU3k3eHdsSGlRSVBvaw?oc=5",
+   "published": "2026-11-14T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261114-0fd2": {
+   "title": "Two Pak Army troops Martyred, over dozen Terrorists eliminated in Waziristan operation: ISPR",
+   "publisher": "Pakistan Observer",
+   "url": "https://pakobserver.net/two-pak-army-troops-martyred-over-dozen-terrorists-eliminated-in-waziristan-operation-ispr/",
+   "via_google": false,
+   "published": "2026-11-14T08:00:00Z"
+  },
+  "inc-20261114-6d66": {
+   "title": "Security Forces Kill Eight Terrorists in Kalpur IBO in Balochistan; Two Soldiers Martyred : ISPR",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/security-forces-kill-eight-terrorists-in-kalpur-ibo-in-balochistan-two-soldiers-martyred-ispr/",
+   "via_google": false,
+   "published": "2026-11-16T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "24 News HD": "icons/24-news-hd.png",
+  "ARY News": "icons/ary-news.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Daily Pakistan": "icons/daily-pakistan.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "India Today": "icons/india-today.png",
+  "Latest news from Azerbaijan": "icons/latest-news-from-azerbaijan.png",
+  "Pakistan Observer": "icons/pakistan-observer.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The New Indian Express": "icons/the-new-indian-express.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png"
+ }
+}

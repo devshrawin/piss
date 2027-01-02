@@ -1,0 +1,136 @@
+{
+ "date": "2026-04-18",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20260418-8fef",
+  "inc-20260418-b756"
+ ],
+ "articles": [
+  {
+   "id": "r-0a0864f8e2",
+   "title": "Policeman killed after alleged smugglers’ car hits him during Karachi checking",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/04/18/policeman-killed-after-alleged-smugglers-car-hits-him-during-karachi-checking",
+   "via_google": false,
+   "published": "2026-04-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 18 Apr 2026 in Karachi; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260418-b756",
+     "date": "2026-04-18"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-2957896e8f",
+   "title": "Karachi policeman dies after being hit by alleged smugglers’ vehicle during checking",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1992960",
+   "via_google": false,
+   "published": "2026-04-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 18 Apr 2026 in Karachi; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260418-b756",
+     "date": "2026-04-18"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-daf9bbf795",
+   "title": "Nine terrorists killed, policeman martyred in Hangu operation",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1992691",
+   "via_google": false,
+   "published": "2026-04-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 18 Apr 2026 in Hangu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260418-8fef",
+     "date": "2026-04-18"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Macron: French soldier was killed in Lebanon",
+   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQk1QNldCVjNKN3RMQXg0VUlWVWlDMEtSTGNkRjFHcWdpVTk4aG84aUNhdThROTZSWDdNM2tCMnV0dGE5ckVheVpkRWdaM0psM055Z2dTVmJEU3NQLTRVTFBVd01MN2EtOE5LWUY3V2lnLUxRaDVhWXpqVEpjTVR6NFNCcjRZajI1YXpadmFDV0ctbzQ?oc=5",
+   "published": "2026-04-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man riding an e-bike killed in a crash with a Coral Springs police vehicle, officers say",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWF6dnRkRzFxMEtmUDY0SFJuWXk0ZUFESHJpUkpMRmstbC1wSUF2SGpkbVJHVXVZRzZzMlRrQ0xVQUVoV0xrckdXUmp0UUVSYnNPTWhoaTUzZmlHNTdzRmpGM0hWSlgyQUdlX0R3LTVjR0dNTzl6SkVoQW5NMExabURvWUJQdHFVZ2sxalVVVEFXSWF6WXRZWQ?oc=5",
+   "published": "2026-04-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Jaden Pierre: 5 things about teen shot dead in Queens; chilling video emerges, cops release suspect pics | Hindustan Times",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSndzaEFlVnp2aUJzQnFVOFNjM3FNaDEtZTlKbG5tajYxbklSTGVxWFBRNmVhUjFNQjlydlF5OF9hNGNWandrYnJEMk5WNlc3ZjZ6emlTd2hJQkJ2VklQdkZrc3JidFJhWnlOSGx1clFyZUJwSXlaRndVRHdDU0t5bnlUWmdia2lYMTJYMW81c091TGV3WUw4VnFNRlFIUU80dXpmalVnVm5ZQ252UVM0b21uMnVtNUtaNmtLWkdJbEpuVGlYUm1PSkN0dVNYSl9neXdrWS1YZWdmaU5WcmlVM0pmQldSMlBidWdyRURUd2VNVlJkaUlNZ1lsWlJYRlQzZ25MMHNLaXdHUGFiZlVxNFU4Vm1remhT0gGeAkFVX3lxTE81WTZxOFF4ZjJZMUNELURjWUFMczBISG5DMUtYeGtsWmpOWnY5SXhrT1A1d3BCYXVtdDlYNXprS1dCbmo4ZnU0M09vNU8yY255WHVmZWlFT3NzMXR3MllUYjJtTTN0NVJrM050LUZIQzdnRm5NenNWZ0JTRjdMYnI3TXJBSnNRcVJrdWZJaExWdmdXT2Z5VXRhUnR1QU1DaGRZeC0wbTh6Y3JOS29kcUIyeTJMczlBaU8xX3hoYjhBTDJNUU5aM01nRjIyVWZsa3Z1VXFXblJHcFk0RHU3akdkNFI3eFNqcEtRRWpBRE1rV21rdXF5a1hNOTNqOHlOM3dqX3lrS2JtTmJQQUhTaUx0OGNiektMTnBrM0tYeVE?oc=5",
+   "published": "2026-04-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "French soldier serving with UNIFIL killed in Lebanon attack",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa1Y4TnNYQWhRdlZOcWJ5bkJpd3pfVzVNYmFvdmNWd2NHR2I1Q09idXR6U0twNjZOSHFkQllUU0JCLXVsaWNZVVpuWWpfRTM2a0hZbnBubkg1dDFvcWh4cFVBbXR1Yi1zclEyQndmN1IxNTIzLUtrZ1ItM1pfQ29BUDBYRmJWZWczdzBGTENGT1Zmb19EQUtGOGYxQ2w4R3VBaVHSAacBQVVfeXFMT3AyWURmQnVuYWZTR1RnMjZqYVZObEtaaWk3Sl9qTDZtSmFZMlpfT1hyUldnR1JMcUV2M0ZSbHZlLVg4OUlULWFQT1ZmU0NOdFkyMnprMF9xcnFBMHFETl9TeWEzMVdST2gzWExwb25MRVRMaC1tMmI2T3ctYUxWRjNGMVhuOW9xT1NpNFRxbExxaXZ4OFo0TGpjS29BamZLZzNPTURDekU?oc=5",
+   "published": "2026-04-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "French soldier killed in attack on UN mission in southern Lebanon, officials say",
+   "publisher": "Al Arabiya English",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVY5Umk1bVcyeld3cXNJV01kdDJGeUxHeVBJa3QzUV9ZODEwTXppcGJRdzhIVEhfUjBwQW9VUmdKT1NwdUdLUkEzc2ZKUlc4VlZENFBuR2o5UjMxeXZJNHNCZ2docTdvTkVGUUJmaXg5VE10V25RS05SMG1aODhSUzduTnRFUVVMaVJoS1l3djFETzdYSldPU3UwNkJhNjFIV1ZUcWZxM0Z3UU5oeS1UbtIBtgFBVV95cUxQZVZ6cURFMm1ESWotNVNneDRYbFlJb3VXZTVTQ2F4a2VRUjM3aUs1RFVQS1czS0QtUndNQWhuN3Ffb2VYVmVodTdaYWFwRU9GQ3NHTDR0NE45VFlSaV83RmhpeGJZRjJHbVM4bFJsY0tiOFItTDJDWHVYMU5mb21RT1VReTU2RTJxd2RZbHAyRDNSZlNEZGh3WGFKZkdjbVVaY0ZvUllyMG9leE9TazZjUDU3ZGkzdw?oc=5",
+   "published": "2026-04-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "E-bike rider killed in Coral Springs crash involving police vehicle",
+   "publisher": "WPLG Local 10",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMkx3YXJXSTFpeldMOEw1U0t1OHA1YWtxSXhPbnVqcWstVXpXaW5IamtlY2VxOEFDZXR4dzlnNlhyMjFJdFFGaS1XTjIxQ21PN21SaHF1VThmSTdzY1I2WGp3QmZENEUzcHBqNU5YeEdTR05qREs1aTNJd3o4aktjSU9iY3I2QlRQS1JkVUJUY0pPdVA5Q1B6TGkwbzhvNG1QSXpVbWdMY1pDV04xNnVFWUx2NEE?oc=5",
+   "published": "2026-04-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260418-8fef": {
+   "title": "Nine terrorists killed, policeman martyred in Hangu operation",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1992691",
+   "via_google": false,
+   "published": "2026-04-18T07:00:00Z"
+  },
+  "inc-20260418-b756": {
+   "title": "Karachi policeman dies after being hit by alleged smugglers’ vehicle during checking",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1992960",
+   "via_google": false,
+   "published": "2026-04-18T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Al Arabiya English": "icons/al-arabiya-english.png",
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Dawn": "icons/dawn.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "Reuters": "icons/reuters.png"
+ }
+}

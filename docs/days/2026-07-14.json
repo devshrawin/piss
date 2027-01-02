@@ -1,0 +1,134 @@
+{
+ "date": "2026-07-14",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-1262b77012",
+   "title": "Khawaja Asif rebukes Fazlur Rehman over remarks on martyred soldiers",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/962555-khawaja-asif-rebukes-fazlur-rehman-over-remarks-on-martyred-soldiers",
+   "via_google": false,
+   "published": "2026-07-14T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-2ea9ea2dcd",
+   "title": "Rangers personnel martyred in Rawalakot attack by banned JAAC armed groups",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2618182/rangers-personnel-martyred-in-rawalakot-attack-by-banned-jaac-armed-groups",
+   "via_google": false,
+   "published": "2026-07-14T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c9ebe882f3",
+   "title": "Pakistan says mastermind behind Karachi Rangers camp attack arrested",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-says-mastermind-behind-karachi-rangers-camp-attack-arrested-2650821",
+   "via_google": false,
+   "published": "2026-07-14T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Refers to an earlier killing.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "8 protesters killed in Pakistan Rangers' firing in PoK ahead of Muzaffarabad march",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGNQemlaVFFKZFAyaEd2VnRnZEdVNjZTZmswS19keF94bVFvM2FKeHE4T1dvcTFndmt6TDFUcUJ0NUpVWWpEcHpvQjFyc0t2VGY0T1pHNnJzYkhfZENDMi1MMk9vUXc2NUZSOUFjRWNhTkpJUndjWUMteGVySUJNVTgwY2UwaXRvX3RxTzVEc1NJRTJ6Z2NzeFF3a21KaF8zOFdnbTBiX0RNdHJfM05LRDFod045c200VUFtLUtueVNjOGo5LUFpZHQ0ZF9iaXcwaXZHeEhn?oc=5",
+   "published": "2026-07-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Hazaribag cop killed, 3 injured as police vehicle crashes into trailer in Dhanbad",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMEN2TG0yRXVhdnBubHFobGtqRTBfZG4zclJuOG5HeE1kNXJGd1htbWRhdWhjMm1EMnVqd3NTVVJaQ2w3Rm40TU11VGE0LUNqVGpMTDdzWUljSEgwY1JsSHFWX0xrVWF5TzBCZUctY1pMREV6cnktckhUS2lzUTFicXJCSklWNWQzX00wTE5kOUhWWWI2NF9iVDIzNFlicFlMY1ZuX3FoRml1NTJHRXNnUmhncG95SkNUZERLMmxHaWdoWUZlT0YtbVRRZzBtQ2JMR1g4TjkwSVotMXpzX3ZmWnNhWjhoRlhVX0HSAe8BQVVfeXFMTkV4OGZSclBMNVJ5WjBhTTVvRERycjVuRnlXSmpQanhTWGt1a1dLckVGNnZrLUJRNUhKRzRkeGoybS16WnBuT0tjVGJTNjBmZERJREN5LW1PNEJDaWctTnNGVEd2LWp2N0p5ekNkUHZGQl9TMFRUcVJDZ1J2UnR6WEd1RkpFaWZVQjNleFpxckExYkw1SHRTM3A1elVZTGR1cDRJekUzOU02Sk5XSWF4M1ZIWDk0VzA5RmtHZDBESkVnMjRuVXktSXdFc0h5TEhQTHpQUGRyclZ6b0tJNXU2c0l3MUFiMExMcnhrYXdSOFk?oc=5",
+   "published": "2026-07-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'Diminished martyrs' sacrifices': Ministers rebuke Fazl over 'insensitive' remarks about military personnel",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NRVJtMkVMczZVXzZ2YUVVeVkzRjhtamgxLVVFaERHaDQ4Wk56eWFRampGQjhGMVNxNTBtOG0wZGc2bTIwZ2JYbA?oc=5",
+   "published": "2026-07-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bomb Disposal Unit official martyred in IED explosion in KP's Peshawar district: police - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoM3gxdTltZ2UzRDh3N1VsREJFbW9US1NyZmMyek1WVmFOQ3JiNDY3WFJUaFdHV2RJNm4yRlZCcHlIQTlmdHdfdQ?oc=5",
+   "published": "2026-07-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Off-Duty Bridgeport Police Officer, Passenger Mom Of 3 Killed In Danbury Motorcycle Crash",
+   "publisher": "DailyVoice.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNHJ6QUxfbms1U1JWek5DSFRGN0RmcFZCdWxfVVU2MlVCTTlwcFNuS2RsOXV0d2hFRVRwa2R1ZDRpNXV1c3V5TmxHYjV2dXhQNEk2WE0wUmdwS2k5YVAzMW5feC1PTDFnU2o2WmpHSjhpc0tpWDRPcnNMSWNGMlkwM1BGSjVndG1Ebzd5amtVbDlMeTdq?oc=5",
+   "published": "2026-07-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Martyred Mir Siraj Khan Raisani sacrificed his life for security, peace, & development of country: Zehri",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRjVidE1CQzNQZ1NMTDltSjNOUmZDWk9CS0xXQ0tPaUh4Z0t1dk1wZzZDQkg3R1Bjb3hRVUV4SXZ5VXFlT1llemJ5NkRsaDA4X0NQVktCa1J2X3U5UVlEV3BsRlhwZUJLWXpnWDZuVFdGYmxhNWNHUWlSSmdMR0RPdTRzZDd4NmZXUFZMeW9yMmhDNExQSnVnOGJjYTk?oc=5",
+   "published": "2026-07-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "6 more terrorists killed in ongoing Operation Shaban: security sources",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd2xGVUhqQ29NSnVYUjQzRnpJenplM2E1aFZhTVJBMDNERXRwcnZBWlU2aHhjSUNMQXJuY3AtV3l5Q2dTT3o2eGdHb1l4enVQRGhyRVZHZFZiTHZhUHpBaERPQmhpX01SN0E0RmszMld3V1JXSDZabHV5MmVPWmt5V1pvVzZzRjdTUno5eGs4U0lWeUQwbWtDelZXQm5kUVFVa0MwZDJ5eV9HLXowaVE?oc=5",
+   "published": "2026-07-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Operation Shaban: Security forces kill four more terrorists in Balochistan",
+   "publisher": "Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVThlNTExUnpNYmExLXRyUGJ5SHFWNmN2amt6bjRJekJjN2VLNW4xZWVCMnRuWG8xdUU1ckFFT0t3VC15enNWUlJ4YzlzbUJaSXcydnBMMHExWHFTYkNaQlJiMDNxbFd0Z3E4LW1DT081MjgtVjN4ejUzaFo5YkRsU0t6QkNMTjJOdlJHUWFKcUFCMW9XLUdTa3EtUkt5dkhFelFnbXBuQ2xOZmxTUHNVaHhqVdIBVkFVX3lxTFB2d1UxczAwTnAweWJVZzlZT19UcEFoNzJTMTBsNkkxQUxEakhCTTFQbkQ1UDl1ZjNFOWV4NWk0bmhhbTNsOEZlcnY2NFVIM0xybk5JOXdB?oc=5",
+   "published": "2026-07-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Iran War: US Military Death Count Rises To 14, Over 400 Injured",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMTlPTEEza1Z3S1FFcVR0WjB1aGg2VElrSndacDRrY1RxMWlISUtNMkZVNVhqUW02SEVUWXFBN1hBNHpDVDhuTzZYWVZtZVhibkZlZFFNZVFtOWYzLWpLbjVCZ1VEUjc2SXl6WkM2N1gxeFkxNXU1S1JIX0diRXlZTEsxam9WVHZuWHQ3R1EtSjNvalhSdkZqWEFlZGtLdGhoTWJCWTYzSW9nWVR5UDJjaEtPSjdmRHFudUlQMk1B0gHGAUFVX3lxTE41cVFUMXpNVHVDaXBvYXV5azJlckhnNnBVY2JNWlVrYnAtQmY2NXpzQ0lqS2hIVE1uUzI2REVkV1RKRS1YUVNaOXk0eHRvSzVCRWtnWUxySmxGSzZyNEkwWFAwMFlNVlMxVURaVGlLWWdzM3V1RFNKbXR6dG4wbm9KdnprQ2IzVzJ0dnE0TWEyZGJldkJ2TTJTOUdKYzJla2doMktIRmR3VmZhSTlsTGtoUTEyd09xNVRSbEtwSTJRc1JjdHVSUQ?oc=5",
+   "published": "2026-07-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Off-duty CT police officer, woman killed, another seriously injured in crash in Danbury",
+   "publisher": "Hartford Courant",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGc3VVE5eU51YUhtSDZORjlqQzA4M1dTODdjcFdJRk5wWDJmcEthYy1aSHBwRjBwbjNERnlaVmI2RFFwd1l1S25yTFJodkREdC1CSFJVU05Nenl6VVlhay1pZ1ZIVG1xVS14NkpKTTFfVjRsbzBsbXNRNEJHWEUtVHByN0ZwbEdmd2tpNklIc3RTMVU2VUhfeGh0V0cwbHgxN0NiWExoN2NTT1phMG1PLXNfSmNuVWMzRUlTYU53?oc=5",
+   "published": "2026-07-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "India Today": "icons/india-today.png",
+  "NDTV": "icons/ndtv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "date": "2026-04-14",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-05abf9063e",
+   "title": "3 Pakistan Coast Guard Personnel Killed After Militants Open Fire On Patrol Boat In Arabian Sea",
+   "publisher": "Marine Insight",
+   "url": "https://www.marineinsight.com/3-pakistan-coast-guard-personnel-killed-after-militants-open-fire-on-patrol-boat-in-arabian-sea/",
+   "via_google": false,
+   "published": "2026-04-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 12 Apr 2026 in Balochistan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260412-edd2",
+     "date": "2026-04-12"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-bbc1e0b4fe",
+   "title": "Cop martyred as polio security team ambushed in Hangu",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1991498",
+   "via_google": false,
+   "published": "2026-04-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 13 Apr 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260413-0dd4",
+     "date": "2026-04-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-bc54dd7b97",
+   "title": "Policeman kidnapped, martyred in Hassankhel",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1991585",
+   "via_google": false,
+   "published": "2026-04-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 13 Apr 2026 in Hangu; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260413-0dd4",
+     "date": "2026-04-13"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-d9c37c19b6",
+   "title": "Video: In first naval operation, Baloch rebels kill Pak soldiers off Gwadar coast",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/baloch-liberation-army-first-naval-operation-maritime-attack-jiwani-gwadar-pakistan-2896165-2026-04-14",
+   "via_google": false,
+   "published": "2026-04-14T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Cop who killed drug suspect with Igloo cooler appeals conviction that made him an example",
+   "publisher": "Fox News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajFBZmRSeXZQbWRIN1RvY2huQmIyR3IzeElMUUwwWWswTmhDU3k5bzllOFRKQmp5dUdld2VpT3RWdEJKcnBLdkRSX3RyQVEybEF1eGJtc2F4dTc3bmR0U05vdjc0dVdhWTl3eDZESW5nRU5uOEhqVWtUMTBtN1hrRi0xdFdhOUc0S0hlUFFyZTQ2YlRkN01ZOFhGVdIBoAFBVV95cUxPb0JXVGEwSm5VVXFubGVMc2pXT2hoVExYcDBPNnpPdEVaREhFN1VQOGxfdmR1OC1RaUFIeE9UYUhyTC12dlk1WkxjN202S2ZrdXlIU2otdGduT1N6TUJyVFE1Smh1dmhZenQyY2NMX3dqWUZobFNxVFRTVXdTOHo3eXhCWTZUT3BUNk1tYzBkVHpjTDVHakZzNmxGckZDTnI1?oc=5",
+   "published": "2026-04-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Can't walk: Indian-origin man Kishan Patel, shot by off-duty cop in road rage incident, returns to New Je",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNd2RjaUkyWTlLbmlHWmJEY1U4clJzMHhsOHZTYU1ZMnk2cDM5VGlTU1UtZURYZjFnR0x4bC1CdXBvRU96X1VUbFkySk1mZmVzTzJxRXo3c0dyaEZZMUhzZnZaeHhBMURVUnNVUGlBM3BUNjd4WGJLdk40WllnVUpkcG5BRXhhNl9oMnpIMmFPLXVNel9aWmUyRmdod3lEb0lJTUF0TjNsaEc5T2hCa2RncGRRZnVJVFVsbDFIZXBYalU1S1JXTjhkTG5HVVczOEs5WHp0S2pDbV95Nm96Tmx0cTRQQ1c5Z2FsTkFHRDFpVVZ0QUg5NmdzUnRISDN3dG5uNDktdHUzejJ4V084X2RmcTJkckVEMHhLWmM0bWpaQdIBpAJBVV95cUxOUUVpUTBlZlhhS2Z4eFoyZUxDbEg0dTZPbVFLSkVET1duLTVMcVhuRDNBT29WR2pwS25wNFFEaHFWeW4tQnl6WUJCODIwMkNMUXZUQndoSGo4RndLM3dZUWFKMjR1WjNjVlNwYllndnBPTmRCaFMwbmhTUVM4U0NRczJxQkszLV9YUWZOdTNqWHNkMnE5bXBYM0t6VzRwRjVzU2FCNlBaTHk5VHJkWVBIcENTVkJBbkxPdG1SaFUzUFZTdUpjZFEzbHF5Q2w3eUk0REtyeTJ1ZU5XRkJpX2RBNEFaSEkyZVpYaVNBeTVJdlBzNXdxUzBXYVhHaTM4QnE1RERISjQ3dkRkczJzNWd5VC0tSmFxZUNOVEtnTkphRHVfQ2xM?oc=5",
+   "published": "2026-04-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "India Today": "icons/india-today.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

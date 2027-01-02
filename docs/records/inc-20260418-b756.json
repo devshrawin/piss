@@ -1,0 +1,30 @@
+{
+"id":"inc-20260418-b756",
+"date":"2026-04-18",
+"date_basis":"published",
+"district":"Karachi",
+"province":"Sindh",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Dawn","Pakistan Today"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-04-18T07:00:00Z","from":null,"to":1,"report_id":"r-0a0864f8e2","why":"Pakistan Today reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-2957896e8f","title":"Karachi policeman dies after being hit by alleged smugglers’ vehicle during checking","publisher":"Dawn","url":"https://www.dawn.com/news/1992960","via_google":false,"published":"2026-04-18T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-0a0864f8e2","title":"Policeman killed after alleged smugglers’ car hits him during Karachi checking","publisher":"Pakistan Today","url":"https://www.pakistantoday.com.pk/2026/04/18/policeman-killed-after-alleged-smugglers-car-hits-him-during-karachi-checking","via_google":false,"published":"2026-04-18T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"Pakistan Today":"icons/pakistan-today.png"
+}
+}

@@ -1,0 +1,145 @@
+{
+ "date": "2026-09-27",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-3837606276",
+   "title": "DW News. A suicide bombing at a police checkpoint in Pakistan killed at least 12 people and wounded dozens more, with the Pakistani Taliban (TTP) claiming responsibility. A local emergency services spokesman warned the death toll is likely to rise. #dwnews",
+   "publisher": "Facebook",
+   "url": "https://www.facebook.com/deutschewellenews/videos/a-suicide-bombing-at-a-police-checkpoint-in-pakistan-killed-at-least-12-people-a/1896940631281653/",
+   "via_google": false,
+   "published": "2026-09-27T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-7b8050b795",
+   "title": "SHO martyred in gunfight with smugglers in Malagori",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2631720/sho-martyred-in-gunfight-with-smugglers-in-malagori",
+   "via_google": false,
+   "published": "2026-09-27T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 24 Sep 2026 in Peshawar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260924-ebee",
+     "date": "2026-09-24"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-d4a9d37c1d",
+   "title": "28 'fighters', mostly former Afghan security personnel, killed after crossing from Pakistan: Kabul",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/south-asia/28-fighters-mostly-former-afghan-security-personnel-killed-after-crossing-from-pakistan-kabul/articleshow/134517813.cms",
+   "via_google": false,
+   "published": "2026-09-27T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-e12292a707",
+   "title": "At least 13 dead in suicide bomb blast near police post in northwestern Pakistan",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/at-least-12-dead-in-suicide-bomb-blast-near-police-post-in-northwestern-pakistan/articleshow/134503303.cms",
+   "via_google": false,
+   "published": "2026-09-27T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan army says 73 terrorists killed in 96-hour operations across Balochistan",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTjJRSzloNlNVd1B2YXJfeGdFNzNqY0NqRTcyS1RJUVhzR0lha3pVc203YUFpaF9GSG0xb0lXXzNfbHZROFVDUVBTbklqZmxYOEU2dWxiaGs3WUpRXzlpejhVQWtGNmJhSlZZWUtseFlvXzZIOEVuSTRiTjVSdHVwWkdVdlFnbFJqdlotbzMyMHZxaXp1ZzlUTlNYYlFEaGNqT21aQm4tMlNKVy0wQ3NFSmlMOVFCS1MyNXBsVWVSVnFPVzN0YkY2OU1KSDBwRldCTGNfOEVR0gHbAUFVX3lxTE1Ka0k1aS1wMUZCQi1RSHl4ZXpZQlZGNXVkblE4eUhWZmpZMmVTWFZBN2JtT3VMWHZ3SFlFcGZydExVZGxyaURnZTJ5bGFhcEp2MWE2TERNZm1RY0hHMlRiTm5UMUxWOEtqTnNpOHB1MS1MWnRUWlJZOFlILXZGSHhVem1sa0UzZElhODljSmM3Q3hqUW1xbXRVN3l0MDE1TGtNR08yLXFMOFQ0M2M2N25VLUtva28waHZSd1AwMjZPR2tnMC14NTVsT3M0eTA1T1gtNkJJa0dhSDJxSQ?oc=5",
+   "published": "2026-09-27T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "DR Congo plane crash kills 17 in Kenge; two senior military justice officials among victims",
+   "publisher": "The Statesman",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTEFONUNiRkNJdldubEFBbWNlYmJrNkN6TW5PcXBrZW45bHlmOWpSbmpQcWU3eFc4bEhBbHpKbjFEUm5BQ2RnQUNlazkxSWpmZEZHU0oxc1ZsY2NUWnRrR1IyWnNnQ3R5Y1lkZjBxdmxzZTFsd3MyZGRDNExaU2VnSER2ZV80Z1ZZSGdmNGFLTktmM244SmdwSlE3QXdWVEc2UThNNld4U2lULTRCRU9WeDRCZkJjaVhKa0thMnZkcHlrQWZYRTFKc0ZsQ2dPdjEzaEYtdWJMUU_SAd4BQVVfeXFMUHE5bUt4TjZVdTVYYXJUZ2RzVW5TTVhGYlpFVm9ZUTJxRUxoTjVmWEZHZlM5ZWhyLWhXRmR4VHJaYUpoblE4Y3FmcUV4bU40YTVFOTNkQ0lfZEF2eU95dXNIU0tUb21EZ0pwcWlLRlJYZ012c1RjdjYyMVJ6a2paTlRuYzVBeU10Y2p2WTF0eWxXV2RSaVBwU0NhSFJNei1sVkFpWGlnN1hRcG9GZ1ZVdFl2UWR1UFdfTzZEN3UwN25abElVRFRXcDR3OFp2cFM4QkRKQ2JlVzlIYzJHUW5B?oc=5",
+   "published": "2026-09-27T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Eight terrorists killed in Dera Bugti clash, police claim",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1SX1EybmFqRC1nV0szVUpfQVVQMHNRNkY4aEdVMXN3T25heU9xbGduWG1kUXltWUhZdGlJSkxsbTloQ2MyWHpWRw?oc=5",
+   "published": "2026-09-27T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Kazakhstan’s defence minister fired days after 14 troops died in Caspian drills",
+   "publisher": "Kursiv Media Узбекистан",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVVWQTZYZk1vNWVXNVZNWF9IbUh3cklvN2p4YVVOZ3dWbEFuMkQzLXpmQk13Z251TmV2U2lGQ0RmczhZSXktQ3ZGY2tHODR6T29uWmFtV0hBQmRSV05zbUV2bk54ZDNhdmx6ZWhReUptQ0ZXTTNhS3ZmNDV6LTJLc3cwc3hzdUlCaXJsdQ?oc=5",
+   "published": "2026-09-27T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan: Suicide Attack at Police Stop Kills at Least 11",
+   "publisher": "Tempo.co English",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSU9USWl5bWIycEF2dlhQcF92cXJNVXlPS01pNURISm1YZ05leFoyaVZxZmhUdENMd2MwSWx3TVgxenFuY0psVjBLSWl0OWtBbTlIdkpkYW9VLWNVZnViaXp6cUtNbzM0M0xOaV9PcmlKcmRZOEVyOXh2ZXc3SEFWeVU2VTE0SnE3V3ZxZ3drM2NoX3M?oc=5",
+   "published": "2026-09-27T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Army Says 71 Militants Killed in Balochistan Operation Amid Rising Violence",
+   "publisher": "ABNA English",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNmlkOUNDNFh2NU1JWG1BTk83UGZGeGRTQkdGMy1IMWF3bFI4b2hkUTkzMVJxQjZWUVRPODdPQzBoMjBTSzctU3pvbDlrVnlQdF9EY2hxU2NNTllBVnMxMFVFTFByZlhJMEtOeHZ0YnhwODdNcWlrNzZRb21OTXdZU2FTOFNDZVZyNndXQ2x4SjhxQU9fdGowOHEwQ2NiNkk?oc=5",
+   "published": "2026-09-27T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Army Says 71 Militants Killed in Four Days of Operations in Balochistan",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQenhVd2lQWElvQ2xQLUstZF9ETnc3Y2Fna0VHOGU3aTFCOGd2MW5ROURkV0hVNWE5QmFLVE5zblcybjdUNUJ0NzJGem5DdWNicWZDZmZRR2lYMXJMMGZoVDdjenY1bHo5VzI4d1luUHl5ckRRMzhkWTBUdjlJWjhVRnRueWN6bkhSMjF2a2Z1RVNKdFRycU12WGgyQjNMZG84WklqZXRVZjZtOHlsR2Ew?oc=5",
+   "published": "2026-09-27T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill over 70 India-backed terrorists in Balochistan operations: ISPR",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenhSQzU3SFloYUZ5Qno2SF9kcTRsb0pVZTFuY2ZNSHhBNFVDWHMtMDR3X2NaT1VWVEx2aWl2WlFWWnlaYWI3eVlUb2ZUb0gzc2ZPdWxtU3MyRTBCdnVzVUllQU5aZFdPRXNRNUt6THNoUVBSVWRkV1RfR0RVQm8wUGc0LWhSV2FXUXBKRW1WRUZVSlYtdnlkei15QjcxN3R3UjJrZTRNd09TU2J2RGNOME4tTV9kWlE?oc=5",
+   "published": "2026-09-27T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan army says 73 terrorists killed in 96-hour Balochistan crackdown",
+   "publisher": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzk2UVZvUHVaZW0wWGdXYXYwaXd1MTNGRk1VUU54d1dfbWMzYlE5ODZ0MnBOb3RSaXpiZmxJNEM1VmhkNmZTSWRrRUNJdmo5LW1pM3FKTjdRMHpuN3JXMFN5YlhtaTJnWnpvTUxLTFJoUVRHS0o3b3c0Ni1EblBrSEt4MTg1c0VOeFNTdEJBVFdGaU1YcjNwM2ZfdVZ3ZHExb2lpTk16NkZGRlptLW9lLXdlS1gtNDVWb1FlbF9jeGvSAc4BQVVfeXFMTjB1T05FdVhkbGF5UnFWeHgyUUlnd3QxMTRvOV9xaEZBek5la09zT1FrN1VUOVFSN1Y4ZWk2UHZ5RFhmb1FqSHdkaTJRSjNIa0NLNE5YNWhyTVBXQmF2V1daLTVFWmd4RWN6ZmZsM0tpaXl5UnBLT3d0Qnc3a05DaS1RN0pyMlptNlllRm1WVWNjbDdBVnBwQWo0Wm13OTk5a0pKcDh4UjR2Tlg1TGY3ODNGWDY1VVZ0WXhSNm1PZGZIX3lMUTF2c0FCdzRJTlE?oc=5",
+   "published": "2026-09-27T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ABNA English": "icons/abna-english.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "India Today": "icons/india-today.png",
+  "KabulNow": "icons/kabulnow.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The New Indian Express": "icons/the-new-indian-express.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

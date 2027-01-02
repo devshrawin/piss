@@ -1,0 +1,220 @@
+{
+ "date": "2026-09-21",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-2978b9ff11",
+   "title": "Six soldiers martyred in Hangu, funeral prayers held in Peshawar",
+   "publisher": "Minute Mirror",
+   "url": "https://minutemirror.com.pk/six-soldiers-martyred-in-hangu-funeral-prayers-held-in-peshawar-633072/",
+   "via_google": false,
+   "published": "2026-09-21T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-2d4713dddb",
+   "title": "Funeral Prayers Held in Peshawar for Six Pakistan Army Personnel Martyred in Hangu",
+   "publisher": "Daily Independent",
+   "url": "https://www.dailyindependent.com.pk/2026/09/21/funeral-prayers-held-in-peshawar-for-six-pakistan-army-personnel-martyred-in-hangu/",
+   "via_google": false,
+   "published": "2026-09-21T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-3583ed4031",
+   "title": "Six Pakistani soldiers killed amid escalating violence",
+   "publisher": "A News",
+   "url": "https://www.anews.com.tr/world/2026/09/20/six-pakistani-soldiers-killed-amid-escalating-violence",
+   "via_google": false,
+   "published": "2026-09-21T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-4b5077f6ff",
+   "title": "Hangu Security Forces Operation Kills 8 Militants, 6 Soldiers Martyred",
+   "publisher": "Khyber News",
+   "url": "https://khybernews.tv/hangu-security-forces-operation-kills-8-militants-6-soldiers-martyred/",
+   "via_google": false,
+   "published": "2026-09-21T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-5a48bec1b6",
+   "title": "2 officers among 6 servicemen martyred in Hangu ambush",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2630464/2-officers-among-6-servicemen-martyred-in-hangu-ambush",
+   "via_google": false,
+   "published": "2026-09-21T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-bf1744c4b0",
+   "title": "Pakistan: Two Army officers among six soldiers killed in Hangu district of Khyber Pakhtunkhwa in TTP attack",
+   "publisher": "Organiser",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNWR3R0k0Q0tMbkszRkFWSGFxanFOTXctbmktV1BmOEJndkF0M3NZb0NOaWRmNng1dGtsdUg0QnhkUmk2WlBvUTFQb2E4c0FIWkUyM1I4QWE0ZnA1WUV5MWtmRzhXZTh6V3hxa0JoQkRYdDhmTG9fRjI4TWRLV3RoRDVXMHl5N1dGWmFqanBZbjFpc21tOGpJWTNISmxidUQzSUVHNHBmSmM5cHUtcWM5NFBSRUVqNXBDSXdFYjhhdm1NY2dER2RVaktNNEFKU1pYYk1laEtvSW9JTTdTM3J1UDNuTDBLcGM50gHuAUFVX3lxTE1TSEJWOUhqUDNoalpTSTl2ZTVtaEVZc3A0cVhvMUh3NTZCeGJmdHk3SWV5d3VDWGJSVWVINXJ3RS1QZXhyRFVDUHlEVWdackFyT281Q0ptM1AzR3hCRkdnaXJnY1ZOZDBUUTEzZk5CSjIza2RkSzFkRUhmOFBXTjdKbFVOdFJoTTFoaWMzbU56bzh0Wkw2eHBnekZieFI3WWJiWTEwNFFtcUVFX213dmxaVVJ4cFdiZWpKM2dTaTNXZ3VKcVVwcWFpNUdqQUh1TkVVcGFGbk85emNieWhsRy1GLWFQN29fV1Q2cjNHT1E?oc=5",
+   "via_google": true,
+   "published": "2026-09-21T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-d804df2d74",
+   "title": "Naqvi visits residence of martyred Captain Hamza",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40440416/naqvi-visits-residence-of-martyred-captain-hamza",
+   "via_google": false,
+   "published": "2026-09-21T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ebdf6d3109",
+   "title": "Funeral prayers offered for soldiers martyred in Hangu",
+   "publisher": "Aaj English TV",
+   "url": "https://english.aaj.tv/news/330473254/funeral-prayers-offered-for-soldiers-martyred-in-hangu",
+   "via_google": false,
+   "published": "2026-09-21T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "JAAC Accuses Pakistan Army Of Ruining Peace In PoK, Says Public Shot For Demanding Rights",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQVpyaHppZ0ZOak9pN0hKTUZ4Y2FPT2MxOVQ0NHpyTFBkVERwNVRXQUxITzJKUjJyd2FKTGRqS0M5YzdBRkgxMEU2dVI2TnQ2X1NOMk5Ya09Kei1Lejg3WUozLUthQjYweDVndEZyUDh4MXl3QjNkekp2TmlzUEhzODZ2WWNOVlo3a0sxM1UyQjhnZkJnVk1oMV9mTWYxQ1hmSkJidjc0bDBVaXgwajhBUm5lM2VQZGh0eW9DRlRSdHFTajFaUmluaHRiS2VwRXVKWWfSAdcBQVVfeXFMTUxaa01wZzJpTWtfbXZWMFdRSmZKLThjX2VVVTF4WkRObmNFMTVnXzRjQWZlejhMbWxUNUVSUUcydmtyQlpLSVplWlA1VENlTk5JdUF1NnF6UHc2Q1BucEc4TEtJNXJObDJUeVZ6NjFCVlcwc2N4ZHNyRWdoR1FMMjZTMEIyZmRLbFl2TTNScUNjNm1yZU9XSUZyMDFoajdpRDF3N2FmMFEtdHF5RlJEd3ZmOWg3MU1HbVNPWXFvSF8wVktibVNWdDRjMUlCcXdrVWN3XzBtS00?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Longtime Georgia law enforcement officer, brother of Carrollton Police chief, killed in crash",
+   "publisher": "11Alive.com",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNc2E3S2NXVVB6Z3R1OGpXNnFlRHoxeXFpbGtrZ0hvU3RUSGJib2JaUU1qMlZuOHJoejF6YjRCc2JOd1FoV3RZLXQ3S21lSjNJeHJBaENUYlQ4WTY5aXBvbW9DMzFidE4wWmZFQXNpa096eWJ1WGhDOER4ekRPMlhPVGVYRVQ1anFMWkJkVUh4SGFhMUhqbGx5SHZ2ZFBkZGhucFNGLXF3QW1vRUNvekVIM0VFekZvTUd6VEVScG5ycTBWd3JzQThFaXJreGJ1TG4zWnlJanlwbWpBdDEyUFIzZnM1eVVYVXpkMlZLVzdMQkcwWWdwbEFhNW1YV1NSY0I3ZzYxZERn?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Death toll rises to 31 after attack on Pakistan police HQ",
+   "publisher": "Khmer Times",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNODhvZmdSSndTb01YMEptZUVzSWU2OVVrNEhzV25YNzF3REljWU9tY0E2T0RVODQxc2sxZ0gxTVU2TW5fRGFnWVdCYjVZWldjU3c3eUJhci12Z0JxX2hVbklpV09rMmJYMWY4VF9VbDJHQ0NmYTh6RDNCN2lEOHRFeGg2RTJIbWpVRHNCQllYZkRaYk5vREJEVFpOS0U5Zw?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani army says it killed 28 militants in Afghanistan",
+   "publisher": "vijesti.me",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnRQQ1h4SmxhVV9pcUU4TWkzaHFhNDVfUlpyWFBGNTdPMUJiMkhQb0pFQTh4ZVVGeVBnUEpRWmJSMFRBRDF5UFJITEUzR0l2MzJjeC1TNUtNUFBHMkkwYVFmdEMwcmZQNjVYbVVhSENZQlFpcjZQMnhQaHgzYml6MUVXZDBoZGJRdzNvYmFteDhfcnVwdTZiOVVBYzdKSWtiMDVV0gGUAUFVX3lxTFA0MUdqbW9FOVZjSEpVTm05eUg0N2lvMXR2RVBfd0YtZE1nTGVlendDYmZHeERhUFB0MUtIZkpwNWJwaFdVeW5rWUF2a0RtYlNMZU1nc2xEV2tmMmY3eFVBRWxzUkdwdTFkMG91TFYtSXhXX2ltOXBpTzdxY0hGTzQ2ZjFCVWpGeThQaUtzdGszMmVYWEw?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "2 security personnel found dead after abduction in northwest Pakistan",
+   "publisher": "Daily Excelsior",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcFcwLWNsSVgxYzFORV96c1hlQnRYSFY2czA5Mm1YaFY2a0lxV2xJeVRIdE5vQXdSLUhSUXpZZUVBLURPclJFUF9DLTJyNVU0a09TV3c2LWlWdkdjb3ZHQW5pVlJtTjJTclRxcElQWXpJdU5jVFlOanBaQmNkVzVfSjBENS1zcGRpQVpjSzBBN09wS01WQndybEhjbVpuOEd3SVgw0gGnAUFVX3lxTFBiVkxZWWhuQXgzS09fcFpDSXNRRVU2S2NDQkM0SFlQWGhvVnVfWG90WEd1Z1BPYkpQcXNJRXlpalQ1WE1zX2hRZktNQk01Zk9pSHQ5WFp3bktwTlJxdVh0V2Etek4tWXI2aGhJZXYwcjdpRVBkSFZaS28wN0U0eHN1NndpMHIyT21Tc0dXeEFqWnluM0VySDkxbUFUdFdlRjRMdWoxenlV?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bombing at mosque near police offices in Pakistan kills at least 21",
+   "publisher": "Religion News Service",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXExYTQ2c0NVYmhKMk1PZlpUZVVrUVpYT3R5TUtEcW9sblpvaXhFYllJaDdpOGxlY2RReGlwQTJJbkE1NzhBcWJYb1NRemhtTWhiYWREcnh1SWU5R0hLYlRVMFJhSDc4akxMMWZKVVEzdTJPaFVMRVdGeDBxY1ZTeXVVb3R0M3hQazJfcTktQVR3T3owOTdQZWVzUlMwdGw4SEdJR1BLdw?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Funeral prayers offered for Pakistan Army martyrs of Hangu attack",
+   "publisher": "RADIO PAKISTAN",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREtGZmdZTHh6MHM1dExmNVNCQi1YSjA0dXNHSUR4TEFWcG1kVDd1aHluRTJBeDljQ2hweGxrOHJmUk5ZZ2o5blAyXzJrand2Y2xVMDNLa3Iwd2cxOVNaaEEzb2szb0VXWGJDQ1B1T044by1BZmhuZzJZZmJmR1k4X1lHMkUzVFJJZGdHSHVQdlUxZVBQTXhweG9kWXYwYmt5SW16SlRoclB1a0JoVEhCOU5acw?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Four India-backed terrorists killed in Balochistan's Panjgur district: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY2Z2TzFaN1RIR2gzUkRGRlN4R0tldXktZGFxcWlaZzVCdlRmZW5Bc1VfcjVSbkFxaTg5c3QxbVdvX0w3bFFTMXBxMWotcjVKUW9aaVRaYl9uWjhjd3NHLW1YOVZIb1lQdnlNV2pwRFVnN3FsVEpEbWZNNFpXeTZLcG4tMmlqa3BTZVAyVFg0dEl0Z2JhX3kzcmFfby0wM2s5Q09KTXloZHdrYnFxOXpiVndvemsxaTI3eHc?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Aaj English TV": "icons/aaj-english-tv.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Daily Excelsior": "icons/daily-excelsior.png",
+  "Daily Independent": "icons/daily-independent.png",
+  "Geo News": "icons/geo-news.png",
+  "Minute Mirror": "icons/minute-mirror.png",
+  "News18": "icons/news18.png",
+  "Organiser": "icons/organiser.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

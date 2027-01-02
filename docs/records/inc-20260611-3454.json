@@ -1,0 +1,30 @@
+{
+"id":"inc-20260611-3454",
+"date":"2026-06-11",
+"date_basis":"published",
+"district":"Quetta",
+"province":"Balochistan",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Dawn"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-06-11T07:00:00Z","from":null,"to":1,"report_id":"r-f5fc7d3af7","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-f5fc7d3af7","title":"Cop martyred as police post, stations come under attack in Quetta","publisher":"Dawn","url":"https://www.dawn.com/news/2006771","via_google":false,"published":"2026-06-11T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png"
+}
+}

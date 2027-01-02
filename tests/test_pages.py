@@ -233,3 +233,27 @@ def test_a_sweep_generates_the_pages(project, monkeypatch):
     assert cli.sweep(Namespace(since=None, until=None, if_stale=None), datetime(2026, 12, 10, 12, tzinfo=timezone.utc)) == 0
     assert list((project / "docs/incident").glob("*/index.html"))
     assert (project / "docs/day/2026-12-10/index.html").is_file()
+
+
+def test_incomplete_earlier_period_stays_out_of_the_headline_total(tmp_path, monkeypatch):
+    from pipeline.common import config
+    monkeypatch.setitem(config(), "complete_from", "2026-12-14")
+    run = {**RUN, "at": "2026-12-22T06:00:00Z"}
+    runs = [run, {**RUN, "at": "2026-12-22T09:00:00Z", "backfill": True}]
+    reports = [report(1, 5, day=2), report(2, 3, day=9, publisher="BBC"), report(3, 2, district="Kurram", day=16)]
+    docs, data = render(tmp_path, reports, runs=runs)
+    later = sum(i["toll"] for i in data["incidents"] if i["date"] >= "2026-12-14")
+    everything = sum(i["toll"] for i in data["incidents"])
+    assert 0 < later < everything
+    assert data["totals"]["confirmed"] == later == sum(data["by_branch"].values()) == data["daily"][-1]["cumulative"]
+    assert data["earlier"]["confirmed"] == everything - later and data["earlier"]["last"] == "2026-12-13"
+    assert sum(d["deaths"] for d in data["daily"]) == everything and data["daily"][0]["cumulative"] is None
+    assert data["last_sweep_at"] == run["at"]  # a backfill is not an update
+    summary = json.loads((docs / "summary.json").read_text())  # the embeds
+    assert summary["tracking_start"] == summary["daily"][0][0] == "2026-12-14" and summary["updated"] == run["at"]
+    text = lambda p: " ".join(Page(docs / p / "index.html").text)
+    assert "Incomplete record." in text("day/2026-12-02") and "Incomplete record." not in text("day/2026-12-16")
+    assert "Incomplete record." in text("week/2026-W49") and "Incomplete record." not in text("week/2026-W51")
+    assert "previous week is incomplete" in text("week/2026-W51")
+    rows = (docs / "incidents.csv").read_text().splitlines()
+    assert sorted(r.rsplit(",", 1)[1] for r in rows[1:]) == ["complete", "incomplete period", "incomplete period"]

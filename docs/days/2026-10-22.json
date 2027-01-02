@@ -1,0 +1,290 @@
+{
+ "date": "2026-10-22",
+ "counted": 4,
+ "incident_ids": [
+  "inc-20261022-4133"
+ ],
+ "articles": [
+  {
+   "id": "r-02148a2de8",
+   "title": "DSP among four policemen martyred, two terrorists killed in Karak operation",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/979128-dsp-among-four-policemen-martyred-two-terrorists-killed-in-karak-oper",
+   "via_google": false,
+   "published": "2026-10-22T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 22 Oct 2026 in Karak; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261022-4133",
+     "date": "2026-10-22"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-0d1eec0a9b",
+   "title": "Four police officers, two militants killed in northwest Pakistan gunbattle",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/four-police-officers-two-militants-killed-in-northwest-pakistan-gunbattle-3004992",
+   "via_google": false,
+   "published": "2026-10-22T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 22 Oct 2026 in Karak; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261022-4133",
+     "date": "2026-10-22"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-24c5e4e079",
+   "title": "Four policemen, including DSP CTD, martyred in Karak terrorist attack",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/687843-four-policemen-including-dsp-ctd-martyred-in-karak-terrorist-attack",
+   "via_google": false,
+   "published": "2026-10-22T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 22 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261022-4133",
+     "date": "2026-10-22"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-2a7a515eaa",
+   "title": "Four police personnel martyred, two terrorists killed in Karak operation",
+   "publisher": "24 News HD",
+   "url": "https://www.24newshd.tv/22-Oct-2026/four-police-personnel-martyred-two-terrorists-killed-karak-operation",
+   "via_google": false,
+   "published": "2026-10-22T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 22 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261022-4133",
+     "date": "2026-10-22"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-6078aa8643",
+   "title": "DSP CTD among four police personnel martyred in Karak attack",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/dsp-ctd-among-four-police-personnel-martyred-2274591.html",
+   "via_google": false,
+   "published": "2026-10-22T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 22 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261022-4133",
+     "date": "2026-10-22"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-a2d9ebedf1",
+   "title": "Four Police Personnel, Including CTD DSP and SHO, Martyred in Karak KP",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/karak-police-attack-four-personnel-martyred/",
+   "via_google": false,
+   "published": "2026-10-22T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 22 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261022-4133",
+     "date": "2026-10-22"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-c786181041",
+   "title": "4 cops including DSP martyred, 2 terrorists killed during exchange of fire in KP's Karak: police",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2039039",
+   "via_google": false,
+   "published": "2026-10-22T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 22 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261022-4133",
+     "date": "2026-10-22"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-cfa2d417ce",
+   "title": "Four Police Personnel, Including CTD DSP, Martyred in Karak Gun Battle",
+   "publisher": "The Nation",
+   "url": "https://www.nation.com.pk/22-Oct-2026/four-police-personnel-including-ctd-dsp-martyred-karak-gun-battle",
+   "via_google": false,
+   "published": "2026-10-22T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 22 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261022-4133",
+     "date": "2026-10-22"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-d58de6676e",
+   "title": "Funeral prayers held for Jhelum police personnel martyred in traffic accident",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/funeral-prayers-held-for-jhelum-police-person-2274747.html",
+   "via_google": false,
+   "published": "2026-10-22T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d9f20443f2",
+   "title": "Four Police Personnel, Including CTD DSP, Martyred In Karak Attack; Two Militants Killed",
+   "publisher": "Daily Independent",
+   "url": "https://www.dailyindependent.com.pk/four-police-personnel-including-ctd-dsp-martyred-in-karak-attack-two-militants-killed/",
+   "via_google": false,
+   "published": "2026-10-22T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 22 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261022-4133",
+     "date": "2026-10-22"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Off-duty Hammond, IN police officer Alonso Jose Lopez charged with driving while intoxicated in crash that killed Thomas Hunt Jr.",
+   "publisher": "ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd0pIQmJ1ZU9SajhBMUtISUk3MU5lMk5wMjBJd3d4TmJGYV9zdnJ0T1RsRXd6S2ZWUnY5b3lHdm91VFVpdGIwRzR2TUh2TkVzdlhobkhxU1VreEprRG5IOGRlTlE5VWJZZFd6czJDNnBfUGNGeGZsWGJKVkROdkZncy1kRFJpVHRnY1YtblVpSmVSQXVRR1ltckhwRGdxOWtCemoyNF9CV0hiWExBOV9HNEJJa29lOVA2SEJkSDFSU0l5VW9sNERSOHpwaGR0TUpHaVNQa2x1SWFBYTdn0gHiAUFVX3lxTFB1ZGFaUHJEU0pvWnhhVGJKbE9pMWZXUFNYVTY2eldMVmJyckZDRUZSczhrV255ZjBHdUc3MlIxWXE0d3J1S25pQWdXZ01OaG5GVERNd1pTbUxjYlBPd0w3c1FXU1pGZERQVS1fQ2JjWEt1NHFSb181aHdIUlBtT3R5SFVHZEZTdFM2X2RoT0dLRm15Z19DWmlPNW1sYnhKQnBrbTlzNEpnaUlSS2xPd0ZPWm1WTEkyUld5a0ZyZTZNNGxhakdSb190Umx0M1pTNE1OdWdRZ3l1d1VGdkdDQTBrR2c?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suspect who killed policewoman with car in Lichtenburg mall parking lot back in court next week",
+   "publisher": "The Citizen",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2pyb3Y4QXUxQjY2YWg2emE0Y1ZSSW5QSzJlRGFRRUUxYndDc0Z2MjYyTWQ3akdtT1U4LVA3eUFHS3NGNEd0Q0Q0Z0hycE9yTjJjZmU2dDhCOEpqYzBMQVNwS21WNUZHZ0ZWRUJxaFBKRFRpb1VBRVJDQ2FtUlhxb0lDM2V6eUtPNW5HV1RfbG1zMDlQOGlmSzA2Tzd6QlhoY2JrRzhnVnhMbV9ETTYyZWwyZFg5aUItSmMydW5XS3lZZDFITnZRVWt1eVRUVGpKM0F5ZXpNQWJnOF9Ua0otVw?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police recruit from Brooklyn killed after crashing his motorcycle on Van Wyck Expressway in Briarwood: PBA",
+   "publisher": "QNS.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEQlRBZk9Lb20tUkQ3blIyX0Jqa3pDcE5QdXZMYlVSc1Fma3BmUk13Y3M4Y3pkdFhhYWFGNmRrb25nX1V3QTZKWEVLeVA4SjhmYVpwSm44TGY3OWtwU2htOHVMWHI0WWJIYTVHVzAxcHRKeUtyUXZpSWxCOA?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Woman charged after police officer shot in Nottingham city centre",
+   "publisher": "The Telegraph",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcENhd0RwMXdzdmJmZnJkbEEzQ0RFT1loV1pmTXRIbDNOVDhHd3l0STAwN0F6R0dDWE1wN3czZHQ3d3hfSUJScU5ObHJKeTRfZHNXcmw1MTRPT3hxa2FnY2E1OHZlUjBTQ0RkZ2NSVDh0WUlfMV9WQXdfSEFIMlBzM19rV1JsZEloanI4SjFlMFAwQVpGQzE5Mk93?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security Forces Killed Three TTP Terrorist in Mir Ali Operation, Sources",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEJxaWJFUlotQzRBQmxOTjFucnRDWTgtQ1RZQXl1eWtOc3lNdGlERjBNREVNX1VVVW9YSS1aQmdKeDZEV01aNE9tSUtrMThKbEUwQlhGT1lXYnBVT2ZuZnlnVkRUQlFFekV5bFlqX2Y4Y2s5YVYyRUFIM2o5ZV95NE4waU9zSDNwVE42ZGpzZVhxNXJ5YlMxWWFBRi1qNjh2dmxJ0gGjAUFVX3lxTFB4QnFpYkVSWi1DNEFCbE5OMW5ydENZOC1DVFlBeXV5a05zeU10aURGME1ERU1fVVVVb1hJLVpCZ0p4NkRXTVo0T21JS2sxOEpsRTBCWEZPWVdicFVPZm5meWdWRFRCUUV6RXlsWWpfZjhjazlhVjJFQUgzajllX3k0TjBpT3NIM3BUTjZkanNlWHE1cnliUzFZYUFGLWo2OHZ2bEk?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "North West policewoman dies after being struck by SUV, suspect charged",
+   "publisher": "Cape Town ETC",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbW02RFJvYnUxQzBQSzBtMUJrRzNUSDJSSmlTaWtMNzRXTHJjcnE3bnJpUVJXbDNqU0lHbTI3Y1VSWTRZeTItLWl5cjhtMjd4Mk9YaTY4dTRCa1dPR0F5RXIzcy1FeHRRbEJBTU9LR2J5YzdjMlg4MG5OR3Fua2JHNm1DQUpqZ2Y3OGhDdXZEcTBtdXhNRTRGVzJhMjBLSElvMUxzOXdR?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Woman, 27, charged after police officer shot in Nottingham city centre",
+   "publisher": "Sky News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeFlDUElUM0FlZ2x1VFdIdW9Pek14YUhOaW10SWhfMjBxYTcyN0ZwQ2taWWFFQnZNWTJtZTJjQkx4UmdKcllMMzQ3X1FBNk55ZEhGeGRaUXhyM1U0ODNJYjRMS1ExQWx3MkRiVnMxdC01N1NQVXdKTlhySy12NXBza2V0YUNIODN1R1VudHVLSVZXSlNYN1R6WnQ4SHBLbElzODhwSFRnZw?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Four KP policemen, including a CTD DSP and SHO, were martyre",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNelhiX1B5NEJvWXhlNE0yOTFORFI1SnNMbzk0MUJtS3I2NkVJWHFyT2M2RUlsZEJGaWdDX1Z6ZUtucFU4TURnb1ltRHBSQmFNRDdBdHFvSHlFTGNBdF8xRnl6SC1pN2lNVTZBZGdPamR0Q1BrZTBuaWpYTTdkOVdVZERxUXZKcGZhMWN6OURKVmktbE9TWlA0OW9Ka3ZFWEh1UFBwdm8wek1tVk1hWFRsbFJ1Nm9oak5Ed1BzenpyUU9lSVE?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Three terrorists killed as security forces foil attack on Gwadar camp",
+   "publisher": "SUCH TV",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOXZtV2Fwejg3Ni1tdWl3RUxraklZbDlTc1V0X25BX3hmOFBSS19OaExJYWJ3bFFhWTdFeEVzUS1UNjA3VDQwSmY0SlgxOVowNEN4MmFXTE9JbWlNVGxEa3Z1WmF0OFFpVktNcnpFMUpUa1NYemRGTjNrWVBrcUVoQnktN3FvR2pYdnJZSjVMMUE4a3dwY2tGYzJZWW1JMUZ4WHNfYVZMV2tIVHlvVElUZVB3WVRBRGQxYTNqTVprdGhfeWJFdnd0Mg?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "3 terrorists killed as security forces foil attack on construction camp in Gwadar: state media",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZUxiTU9SMC1RS1g4ekt0YlFYbHJKblItTWJURUNNM18xVm5tc09ZdGgtMVNxTmNQYmZUQ29NeFV5TW1RR1gxdTlSMDJoWFZrbDlGck51eTQ5SjBhZnpIN0xCckRVb19WQlkxdHdLXzVwNEFPY1VqdDAwVzZQZ2EtQy1MTHpCSmxaT2pQTzZucks3VTBKb1QySWFKdmxKU3dENFRQOExYVHZCdUxYUTQxVnQyU1lBVFhUUC1EV0prNFVfQndnbGlVNDVB0gHSAUFVX3lxTE5yXy0zRXM1VWNWWUdPd05hcDVXWEIwYUxlRzJoRFVlNUlLbHFHNjRiSXJhTzBfX0ZEVVpTRHdnNHFBNXR0bXBCOF83YWlXSTJDazhqXy1VUGxkSW9RangwdXgxRXRENkk2NTRDWC1CTUFkaEFDZHd0ZWhjcG1fRzl4ZFBDMzZSTGtWeGMyWDJPOUdPTFlRQm1FOFA2OHRGSDgxaTBhTks3OVZidFpOeHhVQ1hrcmNoZ2JzTFpZcnp4cjdYMUlvNndzZ3ozbGZwcXZEZw?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20261022-4133": {
+   "title": "DSP among 4 CTD, police personnel martyred in Karak attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2636373/dsp-among-4-ctd-police-personnel-martyred-in-karak-attack",
+   "via_google": false,
+   "published": "2026-10-23T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "24 News HD": "icons/24-news-hd.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Daily Independent": "icons/daily-independent.png",
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Geo News": "icons/geo-news.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "SUCH TV": "icons/such-tv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Nation": "icons/the-nation.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
+}

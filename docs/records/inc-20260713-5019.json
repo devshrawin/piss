@@ -1,0 +1,32 @@
+{
+"id":"inc-20260713-5019",
+"date":"2026-07-13",
+"date_basis":"published",
+"district":"Tank",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":2,
+"low":2,
+"high":2,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"2 deaths: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":2,"sources":3,"publishers":["Arab News","Dawn","Organiser"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-07-13T07:00:00Z","from":null,"to":2,"report_id":"r-3252102161","why":"Dawn reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-a8e6db1e67","title":"Pakistan: IED blast targets APC Vehicle on patrol; Two policemen killed, 2 injured","publisher":"Organiser","url":"https://organiser.org/2026/07/15/369890/world/pakistan-two-policemen-killed-2-injured-in-ied-explosion-targeting-apc-vehicle-on-patrol/","via_google":false,"published":"2026-07-15T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-b629c9b5c1","title":"Two policemen killed, two others injured in roadside blast in Pakistan’s northwest","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/two-policemen-killed-two-others-injured-in-roadside-blast-in-pakistans-northwest-2650741","via_google":false,"published":"2026-07-13T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-3252102161","title":"2 cops martyred, as many injured in suspected IED attack in KP's Tank: police sources","publisher":"Dawn","url":"https://www.dawn.com/news/2015111","via_google":false,"published":"2026-07-13T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png",
+"Organiser":"icons/organiser.png"
+}
+}

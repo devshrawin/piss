@@ -1,0 +1,30 @@
+{
+"id":"inc-20260804-0cf9",
+"date":"2026-08-04",
+"date_basis":"published",
+"district":"Karachi",
+"province":"Sindh",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Dawn"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-08-04T07:00:00Z","from":null,"to":1,"report_id":"r-151bddb856","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-151bddb856","title":"Policeman martyred in armed attack on Superhighway in Karachi","publisher":"Dawn","url":"https://www.dawn.com/news/2020450","via_google":false,"published":"2026-08-04T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png"
+}
+}

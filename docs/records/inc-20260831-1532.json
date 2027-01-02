@@ -1,0 +1,33 @@
+{
+"id":"inc-20260831-1532",
+"date":"2026-08-31",
+"date_basis":"published",
+"district":"Karak",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"1 death: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":1,"sources":3,"publishers":["Dawn","Pakistan Today","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-08-31T07:00:00Z","from":null,"to":1,"report_id":"r-0e3df6205f","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-6c7da47530","title":"Sub-Inspector Adnan Ghayoor embraces martyrdom after being s","publisher":"Pakistan Today","url":"https://www.pakistantoday.com.pk/2026/09/03/ccd-cop-martyred-in-rawalpindi-shootout-with-most-wanted-offender","via_google":false,"published":"2026-09-03T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-d16f8bc8db","title":"Policeman martyred, six injured in Karak IED blast","publisher":"Dawn","url":"https://www.dawn.com/news/2026488","via_google":false,"published":"2026-09-01T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-4d50c4afbc","title":"Policeman martyred in Karak IED blast","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2626809/policeman-martyred-in-karak-ied-blast","via_google":false,"published":"2026-09-01T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-0e3df6205f","title":"Police constable martyred in IED attack on police van in KP's Karak","publisher":"Dawn","url":"https://www.dawn.com/news/2026396","via_google":false,"published":"2026-08-31T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"Pakistan Today":"icons/pakistan-today.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

@@ -1,0 +1,195 @@
+{
+ "date": "2026-02-23",
+ "counted": 5,
+ "incident_ids": [
+  "inc-20260223-9909",
+  "inc-20260223-e9ea"
+ ],
+ "articles": [
+  {
+   "id": "r-01c942b2a0",
+   "title": "3 security personnel killed as gunmen ambush ambulances in northwest Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/3-security-personnel-killed-as-gunmen-ambush-ambulances-in-northwest-pakistan/3837896",
+   "via_google": false,
+   "published": "2026-02-23T08:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 23 Feb 2026 in Khyber Pakhtunkhwa; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260223-e9ea",
+     "date": "2026-02-23"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-044fcabdec",
+   "title": "2 Punjab cops shot dead inside police outpost near Pakistan border; 'Tehreek-e-Taliban Hindustan' claims",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/city/ludhiana/punjab-shocker-two-cops-shot-dead-inside-police-outpost-next-to-pakistan-border-6-casings-recovered/articleshow/128693320.cms",
+   "via_google": false,
+   "published": "2026-02-23T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 23 Feb 2026 in Bhakkar; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260223-9909",
+     "date": "2026-02-23"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-102c7307d1",
+   "title": "Bannu attack martyrs Lt Col Shahzada Gul Faraz, Sepoy Karamat Shah laid to rest with full military honours",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/937015-bannu-attack-martyrs-lt-col-shahzada-gul-faraz-sepoy-karamat-shah-lai",
+   "via_google": false,
+   "published": "2026-02-23T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Supports the incident on 21 Feb 2026 in Bannu, but it reports 1 where the count is 2; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260221-59ea",
+     "date": "2026-02-21"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-b1e7057f02",
+   "title": "3 Federal Constabulary personnel martyred in terror attack in K-P’s Karak district: police",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2594152/3-federal-constabulary-personnel-martyred-in-terror-attack-in-kps-karak-district-police",
+   "via_google": false,
+   "published": "2026-02-23T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-bcbd65a50a",
+   "title": "3 Federal Constabulary men martyred in terrorist attack in KP’s Karak",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1975204",
+   "via_google": false,
+   "published": "2026-02-23T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "2 cops found dead with gunshot injuries near Pakistan border in Punjab | Hindustan Times",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjMtUnk1SFpnMXJDYnFCd0NoMkIxUnBUYjhYRFpocmZYMUtTNE1kaFRGYVhuYnNFM3hrNEZ0ZWkwX0lsMXZsSFZCc245Ym9ldndnLWVZWmNrNFJhcUNoMDY2aldmR0pMUk92Wmo0ZXRvaWFtbDFKTHBPLWFueVdydllnVjBabktWVVFzOElzVHJ3UU9XaE1BNVkyb2Q0ZlNNcUo3UnZtOE1aRUdBQTZUWTFWenBVV1dXV1E0bFBBNUdxb2wyTEdkVDdMb1kwUGI0RzVv0gHYAUFVX3lxTFBoMWZIVGl2VkpjZG56dTBJQ2J0MlEwX1YxTVFBT0pRcFFaWEpaNU03ZFo0T1NFcFcxNkI3WVM5cHhJQ2hZWGpOX0FBMHQxYVJFNDdWd0tla2NLdGxyQ3V3a1FaSzlTTFMyclNpM1IxM0RZQWNRTGlRcGFYNnNzaE1ybUpuVVNwbEVSVzlFVmducWtlV1BnZ2lFbUg3WmZaaXN1MXRJM1I1TzhORzU1aDJIdjkweUNSOTV2eUlROW42MURTSjVkeUNPN2FKbWp0S1RzNWZmMkNneA?oc=5",
+   "published": "2026-02-23T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Posters Surface Linking 'Tehreek-e-Taliban Hindustan' To Punjab Cops’ Killing, Police Deny Claim",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMVlqdllGRFZVNVU1eFZfV2ZhTF9UTnBMREs0Zk16TmxXZV9tU0tpeERvMjFoMjZEVy13WkdTeTBUdmh0UXYzRzFNTFZ1QVVHaXpDblJfa1JOeUtlNWFCaFpkazlnSm9oR01lb2ZmYmdkU0RCLVhyNkRLRUM1TGZBYW1teUZMMjI0ajQwaXJlcUhlQzRKc3MtLXhZUjd2b2hSNzllRlY3STZHaVE1X2hjRVRlTFZ6ODlXMjJkM2E3NzRROWhNYzF2ZllpLVgtVFlGem9sUUxn0gHbAUFVX3lxTE01bjJmdkx5VWVEckhQbW5QcW43T1VKZzNhbU5pM19JamgxUjA1X3I3dmJQODlwUktRNlowbms1TUJtcExlWEp6NmJzNTNZb3ZGLWhtdERrdWtwUGlLNkk2V1hSclhKdHpMU0lxVDVoSzY1ODNLQ0plbTBSQzZfdHNfVjEyUkk4UTU3cjFjVWtUNVhsRjllbmZtcExuQUIzV2IxNlBTZVF3bS1mMXFET2pEWmN4MmF4bkFoZlFwWEp5UG5YTE9uanhUaW93NE42QmF5Nkp1ZlZFVnYyWQ?oc=5",
+   "published": "2026-02-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Punjab shocker: Two cops shot dead inside police post next to Pak border",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOa0hWTE9XcXpVckQxQ2JLV3oyVm41NHgxNjFwYld6YllxUmZ0bjhPN1BzZmkzUjVlZFVTVFN2cXg1UHFxWXRPSDczak1IRnJmOHRGNHF2V3FxSjZTM2ZOb1JQRmxwX3lSd1dtWFBfMFlTUEs2STE2c3pneXdTc1BZaDB5RmJ1aTliQnJJV0xjY3JIZU53ajBzWUdvT2tSbFZ6ZTZtZU5LV1JCX0JDdWdFN0pVd0FfNkJwRE1UU09yLWp4UWZyRnM0bVJqdjM3UlRlTlNLa3hTcEpCV0FyT3Boam91WdIB6AFBVV95cUxPUGl6bkJOdDNBTnAyUmUzWjFleFdJa1YtUHdySHFTYzBvcFc1dnR1bXhmWHlwU0FEVTktbDlkSmV4RVlzbV80bThZTHVTVkVoYzlwenBrNF96Q2dJajlXaVk1U1Y4QnB5OFRLQUdLeWV5OVVlTWEtdHY5UWtfdDhLTHVzZVlLbkkyVEVMM082dXlVVVM3MnpvdlRtcHNaMEVGa0t6Z1JJNFNpQzc5WXNlVWV1WXVZRG8wb1F0WXpnem9kdGQyMWpoSnlLa1dBb2tHdWd2ZGZSMTVDaVJtZjh2eWJIcWxPX2tt?oc=5",
+   "published": "2026-02-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "CM terms killing of civilians in Tirah ‘incompetence’ of security forces",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RVmhXZ2g1OWdRaS1pblBnSGhzRjU3dXV4RmdhYm1ESlpSelVqenBpVzZJWE1KajlrOGpleWs5V19sRU01bmE4Mg?oc=5",
+   "published": "2026-02-23T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 9 terrorists during intelligence-based operations in Balochistan, KP - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92Y2JPS291SWVWQWpULTc5X0I4YXNZa193TnBPeHBCN0lYUnBDUkVRd3ppVVhMd0M1UC1JR1hUNGpxZVVrRmZvMg?oc=5",
+   "published": "2026-02-23T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Indian Forces Kill Three Suspected Rebels in Kashmir: Army",
+   "publisher": "The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KN1BMY2k2UG92UnJMbzBmcmVJTGFvc0hkVWNmc3BMZXlQUGkzb1lHcGtJYVRBWW5PcjRFbEJ3UGhWSEVZazB4VEtKeGR5MTJtTDZiOTRTZ0NuWERsRVBfeUlmRUFmZzZ1NFRZ?oc=5",
+   "published": "2026-02-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 5 terrorists, foil attack plot in Pishin",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDZmOE9ZUzE3eUMxWU9DU1Y5OWFwM3JQb3ZBTWZtbWl0b3NWVERsd1BGeUt2eFhBY2JyZVpQWEwxZmdaNFQxTWxuYzRyQTU2QWJ6ZWRpN3RwakV5SnFMUXhTLTFobmxFeFpfWVZhMmJ2ZF92dzJEUERNcjZiMC1Ub0JYZ2NQbkRtbWc0dtIBlAFBVV95cUxOdk1la1F1MTlBdmpLM3lETGlMTVJNVmVaM0p5SnphWjBPY284aXBoaDRJaE9GbjZ4U2ZMT3hsbFpMLXdzWWsyV0ZjUDFCQVk1YWI5WDNoUnNJc0JZc3hVLWkta1doTmNRRkpYQ2RZREFVRjF2SjBKTThTdE9FMGdGRTdlc0R6VlpXTmdhTWxQcHpESVd5?oc=5",
+   "published": "2026-02-23T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "The Lawrence Bishnoi gang has once again issued an open threat. A message claiming to be from members of the gang was posted on Facebook. In the post, Hari Boxer and Tyson Bishnoi expressed anger over the killing of two police personnel in Gurdaspu",
+   "publisher": "News Arena India",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkVJc25LTkJ5Ml9yNnJIRGNKQUxlZU92T3F1ODIxZ0UtWnpJeHdZNE53QXdSWnJnQ1V1YjY1enRpeVRBT2VGYmwwNndCejctZU5tb1dFQW9RM0tkWE5ZbU9PVHFVcWc0cl9yQi1Zc0sxVGp4d1A1bU12MDQwdHRHOVNFSkFsd0M0OFpiOW5lbElGZDRsS1lhRExUQk5Hc2ZxQUZDcg?oc=5",
+   "published": "2026-02-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man suspected in Minneapolis killings shot by police in Brooklyn Center",
+   "publisher": "MPR News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUVNT3lfbk1FU3FTTGVWQ0hrdzZlNGw1U2ljRldyTnBlLXBOOVBBai1McjlLQ0NsV2ZVdmkyUUJFcTJlc1FJOEEzWmFzWVpERWNVc2RuWnJjSnpaNTZYYVZmaDZaTmV0V2RQTHZyVTdRU01EdGdDN0E3TWFjeWtRWXQzODhCa1E3cmFZOFE5ZWVqNGpFTnN4V1pVNFl2NE5sWTNna2JuU2pfcmdPUk9QX3ZtZXBydw?oc=5",
+   "published": "2026-02-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "ASI among 2 cops shot in Gurdaspur; Pak-linked outfit claims role in social media post",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdDE4MnB4U1YwSTBCSTBjR1VwOVBBLUVRR3A0SnRvd0N0WE1WOWw3ckZNVXd4WGRlMjhNY2hXYUEwNHdFM1dkVjZMM2pWYlN2VHY1MFZaZXNvS2F3N0t1U3dlTEdMTjZlZEF4RzBENVZ0Yl93cWZROVhTUWhvcDVwYU5xVjBXemtfTEtfODdPNF9IZ3VJM3U1WWt3aUpnTDYtSTdjZU5xYm4tZlZUN25mVlI1aWIzb2g4X2ZuQnNTZ2lmLUtJWkRROdIBzAFBVV95cUxQNTM1b2N4QXVROFRVWjJ5V1BiTWFTZ0RZT2pDX3hiVWtEOHhvajNlUnZFUVlJVEREV1IzVmw5dDBvbWZSUnVpc3EtTFl2MWlWM2hPVlNsT1lzWlQxb2JxM2FYaE1paVRpUnhmZnZZYUx6RTA2cVZlMm5CWkZjN2YzN2pfLWVFSGtBdjhNRWZkR3ZKM0F6YTBuQWh0MVMtc1FYY211R3VkZUFKSmtYRkE4cU5Ec3ctQzN3ZktMVmRpNGwxcTZhZ1B0aW8tTGY?oc=5",
+   "published": "2026-02-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260223-9909": {
+   "title": "44 Afghan Taliban operatives killed, 2 Pakistan security personnel martyred during ongoing border clashes: Attaullah Tarar",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1975921",
+   "via_google": false,
+   "published": "2026-02-26T08:00:00Z"
+  },
+  "inc-20260223-e9ea": {
+   "title": "3 security personnel killed as gunmen ambush ambulances in northwest Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/3-security-personnel-killed-as-gunmen-ambush-ambulances-in-northwest-pakistan/3837896",
+   "via_google": false,
+   "published": "2026-02-23T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "News18": "icons/news18.png",
+  "The Defense Post": "icons/the-defense-post.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

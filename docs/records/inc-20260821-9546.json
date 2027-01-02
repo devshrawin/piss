@@ -1,0 +1,30 @@
+{
+"id":"inc-20260821-9546",
+"date":"2026-08-21",
+"date_basis":"published",
+"district":"Mardan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Tribal News Network"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-08-21T07:16:06Z","from":null,"to":1,"report_id":"r-3480ea8312","why":"Tribal News Network reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-3480ea8312","title":"Mardan: ASI Dost Muhammad martyred in targeted gun attack","publisher":"Tribal News Network","url":"https://tnnenglish.com/mardan-asi-dost-muhammad-martyred-in-targeted-gun-attack","via_google":false,"published":"2026-08-21T07:16:06Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Tribal News Network":"icons/tribal-news-network.png"
+}
+}

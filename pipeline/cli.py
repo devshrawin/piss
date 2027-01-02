@@ -3,12 +3,13 @@ import argparse
 import json
 import re
 import sys
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from statistics import median
 
 import yaml
 
-from . import build, days, fetch, icons, links, overrides as corrections
+from . import aliases, build, dates, days, fetch, icons, links, overrides as corrections
 from .common import (ROOT, canonical_publisher, config, digest, iso, norm_title, parse_iso, pkt_date, read_json,
                      read_jsonl, write_atomic, write_jsonl)
 from .extract import ABROAD, NOT_PAKISTAN, classify, discard_reason
@@ -17,6 +18,7 @@ ACTIONS = corrections.ACTIONS
 # exit status of a sweep whose failed or degraded run was recorded: publish the files, then fail the job
 RECORDED_FAILURE = 3
 MAX_LOOKBACK = 30  # days
+DISCARDED_PER_DAY = 40
 # discard reasons that a headline read on its own must never overturn; older logs used the second pair
 NEVER_PROMOTE = (NOT_PAKISTAN, ABROAD, "The story does not appear to be about Pakistan.",
                  "It is about strikes or attacks outside Pakistan.")
@@ -49,6 +51,7 @@ def rebuild(reports, runs, now=None):
         if item["type"] == "override_problem":
             print(f"::error::Correction not applied: {item['title']}: {item['why']}", file=sys.stderr)
     build.write(data, paths()["docs"], records)
+    aliases.record(paths()["reports"].parent, data["incidents"])
     return data
 
 
@@ -129,13 +132,25 @@ def wants_body(a, known_urls):
                           r"militant|terror", a["title"], re.I))
 
 
+def cap_discarded(rows, per_day=DISCARDED_PER_DAY):
+    """At most `per_day` entries for each publication day, so a year of news cannot swell the log. Entries that a
+    better rule could still read are kept before those rejected as foreign; order is otherwise kept."""
+    kept, count = set(), Counter()
+    for d in sorted(rows, key=lambda d: (d["why"] in NEVER_PROMOTE, d["published"], d["url"])):
+        day = pkt_date(d["published"])
+        if count[day] < per_day:
+            count[day] += 1
+            kept.add(d["url"])
+    return [d for d in rows if d["url"] in kept]
+
+
 def record_discarded(found):
     """Append to the log of rejected articles, one entry per URL."""
     rows = read_jsonl(paths()["discarded"])
     seen = {d["url"] for d in rows}
     new = [d for d in found if not (d["url"] in seen or seen.add(d["url"]))]
     if new:
-        write_jsonl(paths()["discarded"], rows + new)
+        write_jsonl(paths()["discarded"], cap_discarded(rows + new))
 
 
 def promote_discarded(reports, now):
@@ -195,7 +210,8 @@ def record_run(runs, now, fetched, added, failed, reason=None):
 def sweep(args, now=None):
     now = now or datetime.now(timezone.utc)
     reports, runs = read_jsonl(paths()["reports"]), read_jsonl(paths()["runs"])
-    good = [r for r in runs if r["ok"]]  # failed and degraded runs never reset the freshness clock
+    # failed, degraded and backfill runs never reset the freshness clock
+    good = [r for r in runs if r["ok"] and not r.get("backfill")]
     if args.if_stale and good and now - parse_iso(good[-1]["at"]) < timedelta(hours=args.if_stale):
         print("data is fresh; nothing to do")
         return 0
@@ -222,6 +238,7 @@ def sweep(args, now=None):
     added += promote_discarded(reports, now)
     try:
         links.resolve_links(reports)
+        dates.check(reports, lambda url: fetch.get(url, tries=1))
     except Exception as e:  # links and icons are extras; they never stop the numbers being published
         print(f"warning: link lookups failed ({type(e).__name__})", file=sys.stderr)
     update_icons(reports, now)
@@ -244,7 +261,7 @@ def reclassify():
         changed += name != r["publisher"]
         r["publisher"] = name
         claim = classify(r["title"], r.get("excerpt", ""), r["published"], r["publisher"])
-        new = {f: claim[f] for f in FIELDS} if claim else {"kind": "none", "toll": None}
+        new = {f: dates.apply(claim, r)[f] for f in FIELDS} if claim else {"kind": "none", "toll": None}
         if claim:
             new["excerpt"] = r.get("excerpt", "")
         changed += any(r.get(k) != v for k, v in new.items())

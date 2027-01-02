@@ -1,0 +1,30 @@
+{
+"id":"inc-20261108-d1ea",
+"date":"2026-11-08",
+"date_basis":"published",
+"district":"Karachi",
+"province":"Sindh",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["ARY News"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-11-08T08:00:00Z","from":null,"to":1,"report_id":"r-6b0fd17606","why":"ARY News reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-6b0fd17606","title":"Police officer Javed Abro martyred in firing at Karachi home","publisher":"ARY News","url":"https://arynews.tv/police-officer-javed-abro-martyred-in-firing-at-karachi-home","via_google":false,"published":"2026-11-08T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"ARY News":"icons/ary-news.png"
+}
+}

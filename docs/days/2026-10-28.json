@@ -1,0 +1,221 @@
+{
+ "date": "2026-10-28",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261028-4070"
+ ],
+ "articles": [
+  {
+   "id": "r-14c5f86859",
+   "title": "Gwadar Operation Almas: Baloch Liberation Front Claims Over 80 Pakistani Personnel Killed, Figures Remain Disputed",
+   "publisher": "theopenpress.in",
+   "url": "https://theopenpress.in/article/gwadar-operation-almas-blf-claims-pakistan-casualties-2026",
+   "via_google": false,
+   "published": "2026-10-28T07:00:00Z",
+   "kind": "claim",
+   "toll": 80,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-480406f8b7",
+   "title": "Policeman martyred in North Waziristan attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2040286",
+   "via_google": false,
+   "published": "2026-10-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 28 Oct 2026 in North Waziristan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261028-4070",
+     "date": "2026-10-28"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-502655feb1",
+   "title": "Dying for the Nation, Not for God: Inside the Doctrine of the Balochistan Liberation Army’s Suicide Wing",
+   "publisher": "Combating Terrorism Center at West Point",
+   "url": "https://ctc.westpoint.edu/dying-for-the-nation-not-for-god-inside-the-doctrine-of-the-balochistan-liberation-armys-suicide-wing/",
+   "via_google": false,
+   "published": "2026-10-28T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-6287435f11",
+   "title": "Several Pakistani soldiers killed and wounded in retaliatory strikes in Paktika: Defense Ministry",
+   "publisher": "Ariana News",
+   "url": "https://www.ariananews.af/ministry-of-defense-several-pakistani-soldiers-killed-and-wounded-in-paktika-clashes/",
+   "via_google": false,
+   "published": "2026-10-28T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b213e6fdc0",
+   "title": "Operation Almas: Balochistan Liberation Front claims 80 Pakistani troops killed in coastal strikes",
+   "publisher": "Mathrubhumi English",
+   "url": "https://english.mathrubhumi.com/news/world/operation-almas-blf-claims-80-pakistani-troops-killed-gwadar-strikes-gkqbrt6b",
+   "via_google": false,
+   "published": "2026-10-28T07:00:00Z",
+   "kind": "claim",
+   "toll": 80,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d13815c704",
+   "title": "Afghan forces react to aggression on hypothetical line; Seven Pakistani soldiers killed, several others wounded",
+   "publisher": "خبرگزاری صدای افغان(آوا)",
+   "url": "https://www.avapress.com/en/news/369166/afghan-forces-react-to-aggression-on-hypothetical-line-seven-pakistani-soldiers-_killed-several-others-wounded",
+   "via_google": false,
+   "published": "2026-10-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-dc7c618d90",
+   "title": "80 Pakistani personnel killed in Operation Almas, says Baloch Liberation Front",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/baloch-liberation-front-claims-over-80-pakistani-personnel-killed-gwadar-operation-almas-3026587-2026-10-28",
+   "via_google": false,
+   "published": "2026-10-28T07:00:00Z",
+   "kind": "claim",
+   "toll": 80,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Policeman kills knife attacker outside Israeli embassy in Serbia",
+   "publisher": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeThqTHlzcktuM0lRRm5zalF3eFVxazM1MkZ2Umd4aUhtcWw4dzVoYUZRT3ZTdFdfWVNjOHVCV3AyX0tLam9MOTVqMFl6eXB6d29TTVpNdjlrd0hoT0hDTUxmRkhIaVhBMWwzQVZpVmdBVGtOaGZEWmxXV3NIVG8wNWozdEREZVVCVXJZT0wzUHduUG5JOVlKMWc5Yk9xN2hZc0RiX2VjSXhBcUNNZGtac0JBSGNVdkhDalZxbTNfQlptS2V4Q0dzdnp0bm5qbG5WcTBaRW0waTNHQVpfdkkyLWlR0gHnAUFVX3lxTE13YUVUcHhJdmpmSUw5UE1BemUxLXozTldaeHdlOVlXVnFsVHNHa1V4bmhINThZZUZZWFQyWU05UW1rd1hsemRjTXc4QVlUYXZ0NjRJVXk4TjQxXzdVd19DNXJEaVl6RzRlb0paSzdLbVBNdlNSTFNneWZSVHVFYWJVREJWVFVKRWpkOFY2MHVIUzFfX1gwMkE0VlJtN2p2eEJvdHRDdTJOblpmTHBSbUI5c2hCSnJEWENvcDFkY1JnUVJ6Z2RqS0dibHNBT1NHOFVHbWtBd3RvR1J4cUJSaURoRWtaTmM4WQ?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Sherman police ID man shot by officer after struggle for gun | Texas Headline",
+   "publisher": "KTEN",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbVRfc1Y3NTlpYmlVZFJMTGllckhZTDVIZEdNWGJ4ZEdQQ1JnbmJzLTVHNDllVGxzWGc1dUhtb1U2MUFFeFowY3VzbnBIRUVZcldRdjhXOEVlRWt0ZE0xX3NYVGw1T3AzQjktWFNkUjhpa2tTY0FHVENzS1VCaWNZNHlONHJOS1hwcDR0dk1jZmR1VTRacURFS0FUVVhEOXFWbWdGR1lmRkwxMV9fclR6MWtlcHBvTDI0MHg0VXZtaUFQNE8zcGRiUmpBdWRGenY1eEx4eW8yTjM4ejhHQUFBYk9TdWRmUDg?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Woman fatally shot by police in Firle",
+   "publisher": "7NEWS",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdWFnYjVMVE8wbDRISi1IcW1vdVRFczNHTTVwdkpPRGh1SkxaUXRZdDFPZDdVY1VRejBuVHJ3RXBjTU9lNXVCdy1PdmduWHZZazlsNWc1V3piOEtOeFVta3dHV2JQR25KNmk5dkJ0LTdkbmsySVc5bHRMRkFRWmszYWhIaGQyVmpfYzBSLUVRdw?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Nine Militants Killed in Security Operations in Balochistan",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHgzQnRUUDRaTGx6R3pIcjFzTVFZN0dodWEzNjR1SlZDUXdBLTRtaDBYSHhyeVRhQ01DOGZQQlNqbE5qck5jaGtsc2taQk94b01wYnpqaTVHTVYtSFB1bXdtMGdZNTNpdVJOaE1ENEQzOGVEaTVCMlFkNnVtN1RWRXhwYVBMWUI0Ri04alpFeFZvRkM0?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Islamic militants kill at least 20 Somali soldiers in ambush",
+   "publisher": "The Siasat Daily",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNmljd1hhZDRldVRwN2hzQ2FjbVVSQ0pkT1dmanVfZGRKSE5vUl9kbFRIQ1VPdW1IZ0cyVXFoVUg1UXRXenR4VzFjeUVxVU9mZkRNbklqeEhzYkt6aDB3ZHF3SlhsQ0FxSkh5MUoxSlJJaHd3ZWN3X1FmNjk5X01kUHBIRWs3dTFIdTR6MXVPTzdUS2tWRTFR0gGcAUFVX3lxTFBsSTBKLVAtMDBIak9ENVJUZGxUdzV0ejN6N1p2VzFzWjM0aHVHQUVkaWhFQ2h6T0xOUjBabGp4QmFZVWRJeDdFc2dHZEU2QkF0UmhIZ2hsZE5Db0dvZDB0MHJpTVc4WURBbE5tSEVtN1NONjFzSVV6UVBwdTlha01MODJjdzFydUZiWGFnYU5FY1YyYURZRy1ESjdONQ?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "A Frankford gang leader, whose members killed a Philly police officer, was sentenced to life in prison",
+   "publisher": "Inquirer.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnkxSmo3VnlQNG9GQko5UUJIdmxUT01fZS1QSG41Q2J1V29EaTdZZXVUSDJxbjZtdXRNNVpPT1lfYk5lRDNkdEVHUmZGd0tldlN2eW5veGZoN0tKbnpONHc0ZTlwU3dPeDhvb1MtVnFtN21YNDJvUEF5RlR6LTFJOEFibXhxVDlyNk1YUjMwY0dLcFJjdzRjckZR?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Army Says Nine Militants Killed in Operations in Balochistan",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb281X3I1anlVMzVHM1RxdG1BZFNJaFdtOWFrUkRKMFNaOWR0ME1xYTdOMzNIRjQ3dk95R0FkTlkxZ0hHRnVfR0JGSDBIVm5VdENpRWx0LS1OV3luQVc5dUNmaUVyeXFYSnJOWmpEQmR4LTZxNklwRWlpR0RPdEo1Mko1YUtEekxUWVRoVElRUVl5aHQ4ZzAtdXF1V25veE1o?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill nine India-sponsored terrorists in Balochistan IBOs: ISPR",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlZRckRCTmFmX3ppWXo1S3Y5VHhycGlta0dSbkYtQnExWjg3amY3eXZEd0NnS1g5dGFPRkN2c2tBQ19rb09WQkI3XzhPRUZ2bHdoaGI5OERfcXNxb2tNcWI5R3JWbENlUVZhVmQ1REw3V3dhMzBoNUs2MVVKM19pWVVwSXZDcUZQbFd1S0UwWDZndlhTSHFoU3p4cWhtb1RSZnN1LU5SYzZqcGVzdDVR?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Afghan Defense Ministry: Pakistani soldiers killed, wounded in Paktika clashes",
+   "publisher": "امید رادیو",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3VTaXo4SmdndzRHWHZObXduQkgzSEJYeUlXNUhhTm9Uc2JPUXQxWk1mdUJyYXhtZHR3ekhISzJTbThMczhlSllfeklTNUxWNF8yQ3dzNW96SG9DaV9UcTBNdE9RcGFYcHZJUG5mMlFQZ0t6aWlRX3JBNDZ0dVZmb3g1d1gyNWdmbUlrUHVocGU0VVR0Y005WWk2S1FQck9POExhMGxnaTJzR21OWG9wcU9PNA?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Spain Train Accident Death Toll | At least 68 people dead in Spain's second major train crash this year",
+   "publisher": "The Daily Star",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOWNuSGw0SjJBTDEyTlJuT3RUZnJ6OUdrSVRGM3Q5THNSV2ZsZVhSaUl6ajdnSUYyb1RERzA2UUdOUm5YelBMYlNlNEM5endEY0dMZ2RLbnJvZ01nVTZMeWpQOWhiWmhRNGtwaHZEcnh2ZThWVGNYNi1rbEdBbnIyY2lFNmVmQUt6Vi16VEFGbm1wRFNqNWdIQmRmaVRtb09ZRXMyRDFNQU0wTkNMM0lzMWtxUkV3MF9F?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five terrorists killed in joint security operation in Balochistan’s Khuzdar",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTHZLNnEwbWE3cDk2SWszdjh3RGRyVGhzcEI0cTdjZy1SN2ZyUUk4WlZrZHYzbUdra3dJcTJIbkRsWDl0bnZxSU5NU19pZFZiYXlsSHhQenRKMk5zM25LZjV0X29JeF9UU0ZENmdFMkR0X29lSWtwclJJMlVYYmVFdWkwMnJPMVFkTEp0UXhKWkV6dlVuTjBJbnBEd01Yd1hNQi1FNmJLVHZlTXhfbGR1VmNCT0EzM2thVGc?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Army destroys Afghan border check posts after 5 of a family injured, one killed in Angoor Adda: official",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObnZRNXNWS0dpajdORUw1N2swOTExSHFsSy1Pb1lUUEdNUG5rRXEtd1hBWUVlR0dqM3VERGJPZkdnc2x3TEVBVXM4UmlGV0djU0dTMF9QYWxTQ0FZTDRITlhxQVZfNEFTOE9rbWd2MHJEV2tDc0pCQ041U0hycUY0dnJDSWRHWW0zbnM4YUcwSGRHRGV6TlJrZWVvTFVGR2pPYXF0aFluX0FYbzdBWHFNalI3UFlIMG1xRUp0YklmcllKU09yVC1ncXRR?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261028-4070": {
+   "title": "Policeman martyred in North Waziristan attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2040286",
+   "via_google": false,
+   "published": "2026-10-28T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Ariana News": "icons/ariana-news.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "India Today": "icons/india-today.png",
+  "KabulNow": "icons/kabulnow.png",
+  "Mathrubhumi English": "icons/mathrubhumi-english.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Economic Times": "icons/the-economic-times.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "امید رادیو": "icons/omidradio-com.png",
+  "خبرگزاری صدای افغان(آوا)": "icons/avapress-com.png"
+ }
+}

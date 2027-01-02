@@ -1,0 +1,30 @@
+{
+"id":"inc-20260420-ddfa",
+"date":"2026-04-20",
+"date_basis":"published",
+"district":"Khuzdar",
+"province":"Balochistan",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Balochistan Pulse"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-04-20T07:00:00Z","from":null,"to":1,"report_id":"r-61c55d1244","why":"Balochistan Pulse reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-61c55d1244","title":"Balochistan’s First Female Police Officer Malik Naz Martyred Fighting Terrorists in Khuzdar","publisher":"Balochistan Pulse","url":"https://balochistanpulse.com/balochistan-female-police-officer-malik-naz-martyred-khuzdar/","via_google":false,"published":"2026-04-20T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Balochistan Pulse":"icons/balochistan-pulse.png"
+}
+}

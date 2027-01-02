@@ -1,0 +1,143 @@
+{
+ "date": "2026-07-13",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20260713-5019"
+ ],
+ "articles": [
+  {
+   "id": "r-3252102161",
+   "title": "2 cops martyred, as many injured in suspected IED attack in KP's Tank: police sources",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2015111",
+   "via_google": false,
+   "published": "2026-07-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 13 Jul 2026 in Tank; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260713-5019",
+     "date": "2026-07-13"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-b629c9b5c1",
+   "title": "Two policemen killed, two others injured in roadside blast in Pakistan’s northwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/two-policemen-killed-two-others-injured-in-roadside-blast-in-pakistans-northwest-2650741",
+   "via_google": false,
+   "published": "2026-07-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 13 Jul 2026 in Tank; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260713-5019",
+     "date": "2026-07-13"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-b99ffb0e4d",
+   "title": "Protest by relatives of martyred cops continues in Quetta",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2014931",
+   "via_google": false,
+   "published": "2026-07-13T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Delhi Police constable shoots wife dead on her birthday after heated argument; family alleges dowry haras",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZkk0MVRmV2V5VWRBTzdRN3RNeGpFMDN1a3lnQVA0cVN4Tnc5ZXo5WG1qZ3d0LTFRVXlGaUhtWmpuZWl2ck9adEdTajdNQnd1RU9qYXFVdU9kQV9FdlF2Mnk0NWpjU181UUdER0Y4MkpxMHpiY3NyNDRUQTd1YUNGdXlSc0Y2OUVmcGtIX1dzLU5heU5HUXFwMmxNamJHNXJvYkFiU1hjOFRzM2N5V2xUajNmVGUyT1lMeGY2MWtkaFdFbUVzejdQanV0bnd3SmpWbWoyajBQNFp2TDFqUVdmZ0J4RVJYX2ZxTUHSAe8BQVVfeXFMTzhSOUdjeGFOSTdwREpVTjJYMEplUEl2Njd4NG1La3h6MVBjeEY4MHFreDFISnhyall2eS0wbTJxOVpIWEdhQWpteWtZR0E2UnBKcDlReTRTWjBLZzZhUWxWTjRoN0NDUE9HN3RHVThXZzZRSDJWeVFlMDRkUGoxX2psSFpyMGZWVWpTS1hsN0d5NVBSOHpURnVmZEJBeTcxM1dGUmZRWXFHUjBVTURaZFBVSTAwQzRrSWQtakI1VXl4c0ZfSWRweUlHaDRvZF9LalBNT3ZiLWcxdl83bGpmb2tYeVhuSFo5UFVXcnBhdlk?oc=5",
+   "published": "2026-07-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "IED attack on Assam Rifles convoy in Nagaland; One soldier martyred, four injured; CM Rio terms it cowardly act",
+   "publisher": "Organiser",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWmhzMy1XUEVLdDJ6WFUtNXcwMG5pQ012czNMYXE2ZHBuUndKbUpWdnp1ekhmM2dfck1uUmREdXVDNGhRcHhsLWFkT084SEVlY19nTHU1UnhFVkJaV2xXMm1ES0U2MUM5aXd1YTdQTE9jd1JlaU5rdTFLS0dZZ3U1YWJvNXlYTEtzZDRPS3dHYmdueWNWNTN1M2lLVVplcUV3dmhtM0hxb3dNSWgtc1FZT2tSamg3YnJHeS1MaXo4MFNZNWRJZUZnQVZRbmRMQ09yc2dWbUZ0WE4yWEJ3OXMtWFhzNWNRdEdQNVpKeNIB8gFBVV95cUxNdzZnLVJhWTd2ZW9wMTU2cWg2MUFoekZOMTFPUzA4YkdqRnk1a3Jzd1BLaWlRUWM1MkRBV1RrbzAyOHh1OTQ3Y09wcWllV2Zfa3RWaVZaZmx0dEhmY3hob0tFOWJtUUNwbTZHLW03bTF2cHJHLTZUdHEtTV9FcjlxUUctRGJna0doc2VTRmJSanJoQTcyWlk0UEFVYVdmcS1IRWtVdnJHLUE1UGVFc1RBMDJQbTNDbTZrT1ZVay1DXzJfbGFWdHd5aGNTM1lHMmx0S3lVQ1d3Mk5GUFJuYzlfdnhJd05uR0ZKWVFEWjdoWjZoQQ?oc=5",
+   "published": "2026-07-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Young doctor shot dead in robbery near Karachi's Teen Talwar: police",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41NWprNDVWWUlZNktiLUIwaHVYYXJobWVlcVVKOXhRbzctdDhuQVpCY0puWEE4SE5nRnh1WG9QX3cyQlhzQVRyXw?oc=5",
+   "published": "2026-07-13T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Operation Sindoor: Did Rajnath Singh claim no soldiers were killed?",
+   "publisher": "Alt News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSUdoMXAtdk9EaHlELThRbE9SZkpnY2RKUmh0ajdrdlMzUmRtYktYdHRRS1UxT0FIUFk3M1kyaW5sZHV0bWlzNDl2MzFRemNsZEFjY1RuV2FWLXg1TndKbzRjbmJTTnl4c2ZEang1VXBrOEZDUE5TcHFMc0lsUTItYXhZczNReWxtbmxjSy1GMF82UQ?oc=5",
+   "published": "2026-07-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police officer topped 100 mph before he slammed into woman, killing 6-year-old girl: Cops",
+   "publisher": "Law and Crime News",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOTDNHSEhuX3B4bU9xOGRsR3pTdVBQcU1SN3llRTB1V2ZDZHlqVnpLdkc0eTd0UDNSMVdSZFVCODZ4YVlDMktBSkpxdkwwakxWd1ZnRVMyX3BMMXdwS3ZEUXIzSGxqNkR3UkI1QnNGQ3pnQVpEZGFQUkxGUFF5OF9CTi10bFg3R2FBOUFpRzByWXc3T2RrWE5lbUktREJibVB5RTdLcU1KWnBBa1lEallMMFZEM0I4S3JtRlp3U1hkYUF5YlpuNVFETHdpSHVnNHpSNThNY0RvRmV1WW90cGZWU3Y3TzJ6ODQxbHRVSVJUZmtrSkdDa0RZMndKQm5FSXQtLUttSmZxc2dwT0RvcmF6T0pjSVlBaWc?oc=5",
+   "published": "2026-07-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 people killed in Danbury crash near Ridgefield line that closed road for hours, police say",
+   "publisher": "News-Times",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNekhENWpPQUpXd1hzMHdrRGlGaFQ4ZXVuNVJOeGgyN0l6WXBLUkZwSjFiLWtzQkVQdS01eXI0N2VkOVNmNzE3bURkdDdoVEJ3SHFFQjdELWhHOGV5ckZya2VFN3VORnZLOW1xLUZNWXFlZnVtTWVmTlhzR0l4WHpJVGd1ZEpEamVvWGZ1MGQxSDk3ZXRIRWttMHRYV1MzQQ?oc=5",
+   "published": "2026-07-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Off-duty Bridgeport police officer, passenger killed in Danbury crash, police say",
+   "publisher": "CTPost",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdVd6TUNlbW1PVVZsX0RpU3ZUT3NnRW1rTlVULS1PdHVJWmJMYVFCZzdvODJzN0NaZTU1THliS3pCb0l2WWliVkxyeFF4bFRBc1lPbHotNk5ndEhqSzJUVWdwSGl4YlZmTUFvLTFDejNFM2VvRFZIVWlvUFBxNUZrcGt6ODlUbjdKaDdQS0poRTZRYWo0aDdPTWNsNHZCZw?oc=5",
+   "published": "2026-07-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five more terrorists killed in ongoing Operation Shaban: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNnMwZVduZHpwemxPV2RiVmk5VHZNb3hDZ2dsVkRWYW1waHh3Rm41SDl0QnZqVjRmNGpFVUczNkhWcW42bXMtcjI3UjR4VFFZQTBVVl9sTm0xV1JWR3oxYjVOSGdhbHZMWEhReDRuNmMtQ19vYWtVNjJhdXJnT0RORm5qVE9JU2VFNlN0ZnlqbFR1bjJ5dXhmMk5XT1JQaWR5cFpoS1lUdlA?oc=5",
+   "published": "2026-07-13T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Delhi police constable shoots wife dead hours after her birthday, flees",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWxrclVZV0FsLVd3RW8wc1lra01RLXZGWlJhTlZHTjhYTjkwczctc3k0dGNSZThSZ3pFZ0M4Vk9sbWJ3YWwwNURKVG5DMVpxZXBmV1d5SUxPajdSczFKLXhWNm1ZRk1VaTYzUjJGMmNTQVdMM0xxZTQ1aGlNclBFSDhydmdzaDVsdkg5SWV5OVYzUm54d1pyNVFRVzNyQzJaQkJVbzloWkExb3lKMzd2VG1rSdIBugFBVV95cUxPRXRENFJJNXhDbVdwbUcxYlBLSDJmWjF0VUNTc1R1OFpMc2NrNTVaN08zMW5fckYzb2hHaEZWQ3NYOWZxdXhqbnJLWm1tWG1BYWV3X1BXbllEZkFDSjl0UUtmNDV4QkxqZHJyX0drZkFySUZ1VEFxRFJHOURqOHVMdWsyMUNlaHdZd3o4R2lZekh4akJsMU5lWnZvNWJTTWpabWlNbmt1RXNkYWFEZ1l6OVI4Qm5GRjF3V1E?oc=5",
+   "published": "2026-07-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260713-5019": {
+   "title": "Pakistan: IED blast targets APC Vehicle on patrol; Two policemen killed, 2 injured",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/07/15/369890/world/pakistan-two-policemen-killed-2-injured-in-ied-explosion-targeting-apc-vehicle-on-patrol/",
+   "via_google": false,
+   "published": "2026-07-15T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Organiser": "icons/organiser.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

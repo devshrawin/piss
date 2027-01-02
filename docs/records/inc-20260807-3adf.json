@@ -1,0 +1,28 @@
+{
+"id":"inc-20260807-3adf",
+"date":"2026-08-07",
+"date_basis":"published",
+"district":"Kachhi",
+"province":"Balochistan",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["https://quettavoice.com/"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-08-07T07:00:00Z","from":null,"to":1,"report_id":"r-ff5ff8a924","why":"https://quettavoice.com/ reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-ff5ff8a924","title":"Bolan Terror Attack: Balochistan Police Constable Martyred in Armed Assault on Dosa Cross Checkpost","publisher":"https://quettavoice.com/","url":"https://quettavoice.com/2026/08/07/bolan-terror-attack-balochistan-police-constable-martyred-in-armed-assault-on-dosa-cross-checkpost/","via_google":false,"published":"2026-08-07T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{}
+}

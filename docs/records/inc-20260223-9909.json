@@ -1,0 +1,31 @@
+{
+"id":"inc-20260223-9909",
+"date":"2026-02-23",
+"date_basis":"published",
+"district":"Bhakkar",
+"province":"Punjab",
+"branch":"police",
+"toll":2,
+"low":2,
+"high":2,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"2 deaths: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":2,"sources":2,"publishers":["Dawn","The Times of India"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-02-23T08:00:00Z","from":null,"to":2,"report_id":"r-044fcabdec","why":"The Times of India reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-fdc4f45dac","title":"44 Afghan Taliban operatives killed, 2 Pakistan security personnel martyred during ongoing border clashes: Attaullah Tarar","publisher":"Dawn","url":"https://www.dawn.com/news/1975921","via_google":false,"published":"2026-02-26T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-edda7ee1e2","title":"2 policemen martyred as suicide bomber targets checkpost in Bhakkar","publisher":"Dawn","url":"https://www.dawn.com/news/1975479","via_google":false,"published":"2026-02-24T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-044fcabdec","title":"2 Punjab cops shot dead inside police outpost near Pakistan border; 'Tehreek-e-Taliban Hindustan' claims","publisher":"The Times of India","url":"https://timesofindia.indiatimes.com/city/ludhiana/punjab-shocker-two-cops-shot-dead-inside-police-outpost-next-to-pakistan-border-6-casings-recovered/articleshow/128693320.cms","via_google":false,"published":"2026-02-23T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"The Times of India":"icons/the-times-of-india.png"
+}
+}

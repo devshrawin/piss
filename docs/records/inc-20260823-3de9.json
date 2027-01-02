@@ -1,0 +1,32 @@
+{
+"id":"inc-20260823-3de9",
+"date":"2026-08-23",
+"date_basis":"published",
+"district":"Mastung",
+"province":"Balochistan",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"1 death: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":1,"sources":3,"publishers":["Dawn","Organiser","The Hitavada"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-08-23T07:00:00Z","from":null,"to":1,"report_id":"r-525de5bbb6","why":"Organiser reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-ab4f65a95c","title":"Security official killed, several injuredin roadside explosion in Balochistan","publisher":"The Hitavada","url":"https://www.thehitavada.com/Encyc/2026/8/24/security-official-killed-several-injured-in-roadside-explosion-in-balochistan.html","via_google":false,"published":"2026-08-24T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-30a32da695","title":"Two security personnel killed in terrorist attack in Pakistan","publisher":"The Siasat Daily","url":"https://www.siasat.com/two-security-personnel-killed-in-terrorist-attack-in-pakistan-3529601/","via_google":false,"published":"2026-08-24T07:00:00Z","toll":2,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-c76adb10f7","title":"Security man martyred in Mastung attack","publisher":"Dawn","url":"https://www.dawn.com/news/2024657","via_google":false,"published":"2026-08-23T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"},
+{"id":"r-525de5bbb6","title":"Balochistan: Hindu trader shot dead in Noshki; Policeman killed, 6 injured in IED blast in Mastung","publisher":"Organiser","url":"https://organiser.org/2026/08/23/376583/world/balochistan-hindu-trader-shot-dead-in-noshki-policeman-killed-6-injured-in-ied-blast-in-mastung/","via_google":false,"published":"2026-08-23T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"Organiser":"icons/organiser.png"
+}
+}

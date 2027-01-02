@@ -1,0 +1,32 @@
+{
+"id":"inc-20260224-2e9d",
+"date":"2026-02-24",
+"date_basis":"published",
+"district":"South Waziristan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Dawn"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-02-24T08:00:00Z","from":null,"to":1,"report_id":"r-683153424a","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-24c7984e2a","title":"Five police personnel martyred in two separate incidents in KP","publisher":"Geo News","url":"https://www.geo.tv/latest/652908-four-police-personnel-martyred-two-injured-in-bajaur-attack","via_google":false,"published":"2026-02-25T08:00:00Z","toll":5,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-683153424a","title":"Police constable martyred as unidentified assailants open fire in Wana","publisher":"Dawn","url":"https://www.dawn.com/news/1975431","via_google":false,"published":"2026-02-24T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png"
+}
+}

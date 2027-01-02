@@ -1,0 +1,179 @@
+{
+ "date": "2026-05-12",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20260512-df13"
+ ],
+ "articles": [
+  {
+   "id": "r-1b618b05d7",
+   "title": "Ten killed in blast in northwest Pakistan market, police say",
+   "publisher": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/seven-killed-blast-northwest-pakistan-market-police-say-2026-05-12/",
+   "via_google": false,
+   "published": "2026-05-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4d079b531a",
+   "title": "Pakistan issues demarche to Afghanistan after 15 police personnel martyred in suicide attack",
+   "publisher": "Asia News Network",
+   "url": "https://asianews.network/pakistan-issues-demarche-to-afghanistan-after-15-police-personnel-martyred-in-suicide-attack/",
+   "via_google": false,
+   "published": "2026-05-12T07:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Used for the count: reports 15 deaths, matching the incident on 9 May 2026 in Bannu; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260509-c50e",
+     "date": "2026-05-09"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-983e51db75",
+   "title": "Two police officers among nine killed in blast at market in northwestern Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/two-police-officers-among-nine-killed-in-blast-at-market-in-northwestern-pakistan-2643236",
+   "via_google": false,
+   "published": "2026-05-12T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 12 May 2026 in Lakki Marwat; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260512-df13",
+     "date": "2026-05-12"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-cc131443af",
+   "title": "International media have reported that seven people, including two police officers, were killed in an explosion in northwestern Pakistan. Al Jazeera reported on Tuesday, May 12, citing Pakistani security sources, that the blast occurred in the Lakki Marwat district of Khyber Pakhtunkhwa province. Further details about the explosion have not yet been released. Read more..",
+   "publisher": "Facebook",
+   "url": "https://www.facebook.com/8am.media/posts/international-media-have-reported-that-seven-people-including-two-police-officer/1452482706921441/",
+   "via_google": false,
+   "published": "2026-05-12T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 12 May 2026 in Lakki Marwat; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260512-df13",
+     "date": "2026-05-12"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Indian army intercepts militants along Line of Control in in Jammu and Kashmir, intruder killed",
+   "publisher": "Telegraph India",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWEQ1SVFWSDZFVkc0d3Q0eW5QU3NaNUMzSlpKNjVBcF9qYXp3MmJiYWFmRVVlTWR0eXRjQ1lFRnJieWVKRnEwTDRlTjdZLWNmcEFkS3lDQTNFMlBRT2VtOEgyRHhpbVNaT3NaNGNZNlhod1JXZHJrX0wxT0ZRYTlUdUxIS0F0QXZfT3BUZUthTW9ZdEZLRUdzNl9UUE9hVi10MVdkTHM1ejF0UXlDTXZZY21Ud28wS1BqTk1qYno4S2l2bTAtaS1qenVvR2VabERtdWF3aDlONklHOFnSAeABQVVfeXFMTTE4b01mOWRLa3ZCdkYxZzNoN2FVQzdBRHE2alJDT29yZEFWYVlSR1E4eWh1RXNuMFlIOS1JUzI4VWdOLUJxYXZ1NmFnWHA2UWVSOEkxMGFYaUFELVJtdGQtS29QaDQxR3gyOHhRZ0ZQem1ZX21kb1NyWGFsU2J1em85NC1obHVuSjNFNTViVEZHYzkwMkRraFU1MFh5cnRBVUgybjFhMUxwdjR4eWRGVkRqMHd5bEZiSzR4STE2OW53SklPNk1OVjMxU0FUTXF5Y203WENWWjA4bEtENncwalc?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan summons Afghan diplomat after 15 policemen killed near border",
+   "publisher": "SunOnline International",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9kUWI2NnAtdjRGS2c5ZURfMXJsX1FxLUNPaXkwTklQd2tZcVNRUkstc213TDNhZ2I0TjN1NHNWRHppODQ?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Sindh Assembly unanimously praises armed forces, martyrs of Marka-i-Haq",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IY1ZJVGh4ajlGUlByTGQtbjZCRFVTVlROc2ZSTFBjc01fTjd3ZGJjMmoxVVF4MWJacThLYnUzV1dTX2o2dGpMNA?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Death toll hits nine in deadly Lakki Marwat blast: police",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdkVnemF2bmZNSTlHOUlsWTZRZEM4OFBNYzJuM3labU0tOFpEa2I5dExndEl6QlJsR3BsVEdvMHQ2dFVhV0RrODhIMXREX3RHS3A1d2F4dFhxOFNGclppY2xhRnlaQ19XZDRvZXNvLURWeHVrdkdjbGMycmYxY1hZOFlDZnFGUUQxVGhN?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Community pays respects to S.C. cop killed in high-speed chase",
+   "publisher": "WRDW",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUDZUbkYwQzdQV183eDl4c2VtUzk5TDByMjZ4Sml2QllueXVjem5aYWtyaHBMd3BvcWIwN1dYY3hFV3N1OTdoT1VUcVpVY25Ca2NQSllqLTZtbkVvX2dtVUxMY3REbG1rY2Y2TEdZYkd5R0loZDlSN29yMXRodDNBbTN2U3NlVWR6NFlOaXQ1WEjSAaQBQVVfeXFMUFo4VUF0RGk3a1JFeHdDenNpUmhyS1JQRnVpUENKVEhsaGp0d1B0bzlyd2lGVHgyN3hlNTJwUlpoTDJ0S2JQWW9MVTJhMU53STBWVk92MkdLaFBOWVFxS1FfeXBOY2NVSlp5WE5LOHNJc0RJSDZYZ29PeXdjTm42cVpzN3NGQTlLRlR5OGgzSjllUl9VNlhrV2dMRnlraGg0bDZmZzk?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan suicide bombing kills nine: police",
+   "publisher": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcGRnLXNseUluRklmTVJWMVVRQXozWXp1VDFGYVRrc19Gd3l6Q0xwdEM3MWl6RzdZdHJRSUxqUllCdi1nVHZ3SWdGOWhqcmR3MjZieldoTFRfM3ZILXhIVnpNdFhYUF9Mc3NSdVQ0aWEwUExlSDhjUkotRUpsV3FrZUpMLXVnQzVYbzZQZUxDQzRXWEJUUnRfOXQxc9IBsAFBVV95cUxPZU1QU1o0aDJuQ3Jmbl9SOTljTzFQRER4aEJoc3lPVjFQNnpSdURTVERjQjg3N251UDYxUG5zTEZPRDhIX2VsdWF2LTJEM1ozR21DUTlHcDFvcU55ZXhxdkxGaW1BWnF0YnhzZ2pHWDB4S2laeXNWYVdIWGdmWm50Ml9hUkNxYjJPR0oyaFV2VDNiWDAwZldRT0l3TXN3RS1zYVF3VmJDU1k5S1ZjWkRGVg?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Greenwood police officer killed in crash identified: What we know",
+   "publisher": "FOX Carolina News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOempXT3FVb0lTVTdJSjZBNjRvNGxIaXpLYXVkV1FXTWdaZVpmNnJmeW5WekFObWRMR01UVkw2THZZRjdTTXJrU0hvSndOMXFRR0pScjZvOWpLUjFPNkJSLVJBdGJGYy1XWXlVUnhDbEZZMDB6V3ZRSGEzQnpYNHdTUV9uM05LSGlwQzJuZjg2bFhpWnZDc2ZhVW5wQlRPNkltcXVB?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop killed in Negros drug bust hailed as hero; 2 other policemen hurt",
+   "publisher": "Inquirer.net",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObXZJSUgwV2t1aWEzYXRxZDVMUDZMUVhHYktoeUo2WDFoQ0ZyYUp0aER2STVaSmtoazVQclR0ZkxrTnVQcHBteXF3VVdlUEZFY1dMdzRNV2VQTDNZLUtvWWNkXzFHZk1VTEpnTFlsTTRuR1dOTEw5bG41YVVneUtFRlNCeTM3LW0wOG1xYWwxZ2hCZE1ESlEycUIyUHJpY0o5Zk11Z3pxcl9hZ9IBrwFBVV95cUxPMC1zZk9kMldiS05laExxNVlNNmFrNmR0eTdvalZMUmJERWpHNmZBbmo3UWlOb29RS05OMjYwR0Zvc0pBNG5FOHJySVZkVDh1LUhMSTlFbVdSVjJnRW90cTBIdTFoaGQ4blQ3NlNOM29QOTFJNG41Uk5iN3VpcGEta2RVWll3ZEdSbHZqS3VtNGxQSEdEUEotWThJdExtOFFLWnJ6alkwendXLUNzNnZn?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Army foils infiltration bid in J&K’s KG sector, militant killed",
+   "publisher": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzAyMVZUY1NwYzM4YkZKZzZ1RFpEVlZQUGZJR09xNHJqSExybzAzRVFMcFhDZXVmTHNOLXprM1kxVUhOemhCenZyTTNHVS0yZXprYnllWjN0SGJqSE1fNGhFQWtCa3A4YWtlNHlnbXNYNWN3aTh6a3BuOWNIZFIwLTRqUFhZSkw4RFRQdG9qcFBwT1ROT29VcGl1TWYzOHRRUmFQWFBNd3U5U2N5WGZnQdIBvgFBVV95cUxNYU5UN2xTY1ZqVWU0T1RaV2VDQmJNOUFJc1drNExIc0tFaWthUEFRb3lVS3o3Qm1iZ2hFNnBjbnd0YXIzTHRTbEFhVDEwU2dQa3hVMmtWb2FPMjByWkVvLW9ibEUzVUwzVDE3bnlUY1ZsbVRJSmw0MGl5UFVLQWxHclFVYngyYW95ZlhWQlRnNk9FV3d5OUhqQlFIcG5EdEJEb3VvQ0JjcUJsa09wYkwzZ0dJVFFQS2hUQW5faFlB?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "At Least 5 Former Security Personnel Killed in Afghanistan in Three Months, UN Says",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTU1nb0JyU3hYamtUaWZEd29iR09UUXdOaEhRNHd5N1R3T1NiRklHbTdnQ2loMzR1ZVBET2xWOExNVlZvZkduaUJ5dnhlbHFNeE9DYU9ZeVhxdXlLRktYY2VGcDEzRWNveFMtQ2R2bVpNN2FUa1libS1KSWR1dkEtbWVFcnJTR2E5UlZKd0tuUC1tejk0RVJKY0s4dEd0MVhROXFZSzdjWDA2d0t4NGpzaG5B?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Lashkar terrorist killed as Army foils infiltration bid along LoC in J&K",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUEY3VzdJSGlqU29BeEE3bFlyN0JFdVdqUHJnajF1QzliTHdFR2Z3U0FMbGdBa2lkTTJfLUswTFRmdHByb19vMHhEQUVrV3VOZmtCeDRuRVRycVJRcFBCLTk1ZVBDTndHZmtVbGhWN0Ywc1JNMjNfQ0NGVmJ0cFBfTG5JS1dEUkd2ZGp5ay04WVFQYk5PZm9PU1QyMjZOUjdBUk9XMVowd3NNOUVtZnJoTUNCMUxDeXVQWExrcHRBNHJ0cE9NUkkxb212V1_SAdIBQVVfeXFMTXF6elZMLWo1TzJiMjlCcHNwQW50a3pZUXdRYlBDQU1KaGt4YTR5bmVrX1B3U1Vjandxb1JKamtkQUlHbGUyUE4xUjVndVJ2RnJ3bnRVeVplbkg5cGNfRmlyV3FmYXZJd2FoRHZLYzkxMXhWalUxalRySWF2UjRGQzZlUjl6TGk0eFROVWVWWlg4R0hrNldJeUJuMXh2cWJwZG84QmVDbkUtNmZCOWNWaGY2eWVGQ1AwOVZWU1cyZ3dySzZlaWl0QzVLX01TT2JZeEZB?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260512-df13": {
+   "title": "International media have reported that seven people, including two police officers, were killed in an explosion in northwestern Pakistan. Al Jazeera reported on Tuesday, May 12, citing Pakistani security sources, that the blast occurred in the Lakki Marwat district of Khyber Pakhtunkhwa province. Further details about the explosion have not yet been released. Read more..",
+   "publisher": "Facebook",
+   "url": "https://www.facebook.com/8am.media/posts/international-media-have-reported-that-seven-people-including-two-police-officer/1452482706921441/",
+   "via_google": false,
+   "published": "2026-05-12T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Gulf News": "icons/gulf-news.png",
+  "India Today": "icons/india-today.png",
+  "KabulNow": "icons/kabulnow.png",
+  "Reuters": "icons/reuters.png",
+  "The New Indian Express": "icons/the-new-indian-express.png"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "date": "2026-07-12",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20260712-fe98"
+ ],
+ "articles": [
+  {
+   "id": "r-cd87fee99d",
+   "title": "Five workers killed by India-backed terrorists in Balochistan's Mashkel: security sources",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/672744-five-labourers-shot-dead-in-balochistans-mashkel-police",
+   "via_google": false,
+   "published": "2026-07-12T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-2c90367e3d",
+   "title": "Cop martyred in Buner terrorist attack",
+   "publisher": "Associated Press of Pakistan",
+   "url": "https://www.app.com.pk/kp/cop-martyred-in-buner-terrorist-attack/",
+   "via_google": false,
+   "published": "2026-07-12T10:47:39Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 12 Jul 2026 in Buner, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260712-fe98",
+     "date": "2026-07-12"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Andhra: Constable killed, three injured after car rams multiple vehicles in Ongole",
+   "publisher": "Telangana Today",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU053cHN6SS0yQmlkQ2NZWW1pRjh2QzhhcWREZDdzNWJKNGRLVkw4SEpLbFdXbW9tdkVaajhSdkwyYTJrX2w4SXpQNENMUFpqaExpWnUxUUw0ZllsMnYzY2M2SUdDYmNjcUNQdnNUNDF6QnRQVzFYbzd2Q0w2eXJ4cTRMZnhXQi03dUtfZEJ5S0dhLVc2Z1AtSU44U3NOTEpQaFc5WTVKbDN2OW8?oc=5",
+   "published": "2026-07-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five barbers from Punjab shot dead in Pakistan’s Balochistan, police say",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUFU2Q29sMUE5bzRxSzlUOU5ScmZZa0hqTk5VNzU1eWNzVFJsQU1EcmtIV19RU0VnYXd4X05mNWhQalg0Yk9FZk9CLVJDVjcyanUxUWM1dkxPc0k2OWxDZzdCc0dndDV2UWlHQkVfSTB2TnNTUWI5NW1OUkhfV3FPTkdBbkdDSFU4TDZiV2puRzY4dW1uZXdoZlBXYV9pM3BTYmpiRWZBWnBSWFlVZDRVVg?oc=5",
+   "published": "2026-07-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260712-fe98": {
+   "title": "Cop martyred in Buner terrorist attack",
+   "publisher": "Associated Press of Pakistan",
+   "url": "https://www.app.com.pk/kp/cop-martyred-in-buner-terrorist-attack/",
+   "via_google": false,
+   "published": "2026-07-12T10:47:39Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Associated Press of Pakistan": "icons/associated-press-of-pakistan.png",
+  "Geo News": "icons/geo-news.png"
+ }
+}

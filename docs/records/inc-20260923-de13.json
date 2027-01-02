@@ -1,0 +1,30 @@
+{
+"id":"inc-20260923-de13",
+"date":"2026-09-23",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"military",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Arab News","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-09-23T07:00:00Z","from":null,"to":1,"report_id":"r-0b8da074eb","why":"Arab News reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-1fcc779761","title":"19 terrorists killed, subedar martyred in Balochistan IBOs: ISPR","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2630980/nine-terrorists-killed-as-forces-foil-attack-on-checkpost-in-mastung-security-sources","via_google":false,"published":"2026-09-23T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"},
+{"id":"r-0b8da074eb","title":"One soldier, 19 militants killed in multiple operations in Pakistan's volatile southwest","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/one-soldier-19-militants-killed-in-multiple-operations-in-pakistans-volatile-southwest-3002126","via_google":false,"published":"2026-09-23T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"figure_only"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

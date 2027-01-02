@@ -1,0 +1,48 @@
+{
+"id":"inc-20260918-8c5d",
+"date":"2026-09-18",
+"date_basis":"published",
+"district":"Kohat",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":16,
+"low":5,
+"high":16,
+"status":"confirmed",
+"independent_sources":9,
+"basis":"16 deaths: the highest figure carried by 2 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":16,"sources":2,"publishers":["Facebook","The News Pakistan"]},
+{"toll":15,"sources":4,"publishers":["Anadolu","Business Recorder","Dawn","The Nation"]},
+{"toll":5,"sources":3,"publishers":["24 News HD","Firstpost","SUCH TV"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-09-18T07:00:00Z","from":null,"to":15,"report_id":"r-4495cf6781","why":"Anadolu reported 15"},
+{"at":"2026-09-19T07:00:00Z","from":15,"to":16,"report_id":"r-d7d35c5a6e","why":"Facebook reported 16"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-d7d35c5a6e","title":"DW News. At least 31 people have been killed, including 16 police officers, in a coordinated militant attack on a mosque and a regional police headquarters in Kohat, northwestern Pakistan. #dwnews","publisher":"Facebook","url":"https://www.facebook.com/deutschewellenews/videos/at-least-31-people-have-been-killed-including-16-police-officers-in-a-coordinate/4647109008859870/","via_google":false,"published":"2026-09-19T07:00:00Z","toll":16,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-ae76896542","title":"15 policemen among 22 martyred as blast hits Kohat mosque","publisher":"The Nation","url":"https://www.nation.com.pk/19-Sep-2026/15-policemen-among-22-martyred-blast-hits-kohat-mosque","via_google":false,"published":"2026-09-19T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-f8fe470cdf","title":"15 cops among 21 martyred in blast at Kohat Police Lines, more than 80 injured","publisher":"Dawn","url":"https://www.dawn.com/news/2030862","via_google":false,"published":"2026-09-18T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-c52eb5271f","title":"Blast near Pakistan’s Kohat mosque kills 16, five police personnel among killed","publisher":"Firstpost","url":"https://www.firstpost.com/world/pakistan-khyber-pakhtunkhwa-kohat-blast-deaths-casualties-14046862.html","via_google":false,"published":"2026-09-18T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-87887b1b03","title":"15 cops among 21 martyred in Kohat bomb blast: police","publisher":"Business Recorder","url":"https://www.brecorder.com/news/40440134/15-cops-among-21-martyred-in-kohat-bomb-blast-police","via_google":false,"published":"2026-09-18T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"district"},
+{"id":"r-7de1278df1","title":"22 including 16 cops martyred in Kohat mosque explosion","publisher":"The News Pakistan","url":"https://www.thenews.pk/story/1438056-multiple-people-injured-in-blast-near-kohat-police-lines-police","via_google":false,"published":"2026-09-18T07:00:00Z","toll":16,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"district"},
+{"id":"r-5c5e626cd9","title":"Five cops among 15 martyred in gun-and-bomb attack on Kohat Police Lines","publisher":"24 News HD","url":"https://www.24newshd.tv/18-Sep-2026/15-cops-among-21-martyred-34-injured-gun-and-bomb-attack-kohat-police-lines","via_google":false,"published":"2026-09-18T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"district"},
+{"id":"r-58d13ab5dd","title":"Five cops among 16 people martyred in Kohat suicide blast: police","publisher":"SUCH TV","url":"https://www.suchtv.pk/pakistan/kp-fata/item/136832-five-cops-among-16-people-martyred-in-kohat-suicide-blast-police.html","via_google":false,"published":"2026-09-18T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"seed"},
+{"id":"r-4495cf6781","title":"6 civilians, 15 police officers killed in twin suicide bombings near police compound in NW Pakistan","publisher":"Anadolu","url":"https://www.aa.com.tr/en/world/6-civilians-15-police-officers-killed-in-twin-suicide-bombings-near-police-compound-in-nw-pakistan/4060946","via_google":false,"published":"2026-09-18T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"figure_only"}
+],
+"publishers":{
+"24 News HD":"icons/24-news-hd.png",
+"Anadolu":"icons/anadolu.png",
+"Business Recorder":"icons/business-recorder.png",
+"Dawn":"icons/dawn.png",
+"Firstpost":"icons/firstpost.png",
+"SUCH TV":"icons/such-tv.png",
+"The Nation":"icons/the-nation.png",
+"The News Pakistan":"icons/the-news-pakistan.png"
+}
+}

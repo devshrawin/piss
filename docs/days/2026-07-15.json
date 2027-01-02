@@ -1,0 +1,169 @@
+{
+ "date": "2026-07-15",
+ "counted": 4,
+ "incident_ids": [
+  "inc-20260715-03b1",
+  "inc-20260715-17b2"
+ ],
+ "articles": [
+  {
+   "id": "r-0f157aeb15",
+   "title": "Twin attacks by militants kill 3 police officers, wound 20 in restive northwest Pakistan",
+   "publisher": "AP",
+   "url": "https://apnews.com/article/pakistan-twin-militant-attacks-northwest-afghanistan-b22a0c1ba54d8925ab93eaf20fa5a710",
+   "via_google": false,
+   "published": "2026-07-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 15 Jul 2026 in Lower Dir; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260715-03b1",
+     "date": "2026-07-15"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-982b39a37c",
+   "title": "AJK signals crackdown after Rangers Naik martyred",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2618312/ajk-signals-crackdown-after-rangers-naik-martyred",
+   "via_google": false,
+   "published": "2026-07-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Jul 2026 in Azad Jammu and Kashmir; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260715-17b2",
+     "date": "2026-07-15"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-a8e6db1e67",
+   "title": "Pakistan: IED blast targets APC Vehicle on patrol; Two policemen killed, 2 injured",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/07/15/369890/world/pakistan-two-policemen-killed-2-injured-in-ied-explosion-targeting-apc-vehicle-on-patrol/",
+   "via_google": false,
+   "published": "2026-07-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 13 Jul 2026 in Tank; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260713-5019",
+     "date": "2026-07-13"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-da6af89923",
+   "title": "Twin attacks by militants kill 3 police officers, wound 20 in restive northwest Pakistan",
+   "publisher": "CTV News",
+   "url": "https://www.ctvnews.ca/world/article/twin-attacks-by-militants-kill-3-police-officers-wound-20-in-restive-northwest-pakistan/",
+   "via_google": false,
+   "published": "2026-07-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 15 Jul 2026 in Lower Dir; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260715-03b1",
+     "date": "2026-07-15"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "POK on edge as showdown looms: 12 killed, 4,000 Rangers deployed, media blacked out",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRVF5bWtZVmRJVVpYOERyQncyN0R1QVZSR25BeEMwVEYtREJCRTVvUjRIbGdUb2RPT0RPdVZDS1hHVE5aM2toV05LdkpyRi1NM0ZveTMyb01wTHdraE5mZmdOQ010RjBLMkJRYWRxY3Iwbnh6dlNwTlllZVhOd09lTTdCYlNSMS00aHRwMjdwQlRMNnpEcUxGRnVObWtaUk42RmNEdUJXUWdPd3p6cGR1V1MtTTBfa0tHOGtmQmxWVXlXZTRPZXl3TFEyVk91dDZaZlA0T3c4T0xpeWRp0gHiAUFVX3lxTFBFX0U5Y2Z4Zk1UeVJNeEJYSkx0cTdXbmZJSEc3Sy1XNHptYVlLam5ac1RCUWl4UjRITzBhVk85aFBEamxROGJlNlpqWUNLejJfTENrSVhhVGFvSFliM3AxMlU5N2U4NzBqdy1RRnFQcG9pX3ZnSEw3Z21MNHNVdF9tTDF2Qmc4ZkN4Q05PUVdvSE5mcEo1WmNRR0J3cUp6OWZHV3IzaXFBMktQUVlrS05YZkg0TTFIX1NVLThobVVtTTd0UzZRNjhrUGhwZi0tMG1wU053WkdtX1hGeVRVeGE1TlE?oc=5",
+   "published": "2026-07-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man fleeing immigration officers in Florida struck and killed by tractor trailer, cops say.",
+   "publisher": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQjJlWjBHU0NpWFFKcTE2MDBreUw2N1c3ekpHS2l4SHF6bXFra3liTHFZblZzekt1aUYwSXNDY1g1QTdIYnExckVlVjEtNU5MSkhxUHRMMXVUWm5FOVRrc0hLcUwtNHdYd2l5NzMwOVFCdF9JeFI4TVFoQUdEWkphZU5hMXUxOVcxWmVPcWZQUlJJOG9naVUweE5fUXgzRmF0Yk1oNG9QTkFLZS1Hb0tWazd5RUVpRHlGb0FTVlYxdDhmSXVRMXBrNklqakVLeVNXZHZtWld6d1QxTHlmMmRZ?oc=5",
+   "published": "2026-07-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "UP Dalit woman murder: Probe reveals cop 'conspired' with brother to kill Lalita Gautam",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa3NxOTNvYjhHYUJ0MG1RZjJoZXBYaWI4VHdKRVZlbjRzWWlfdmpZODlrdWlLckU0ZVU3S2xZQ0ZzTkxmNGIxWVpRRE1LY3RfTkc4M09FendsWktMUTd2LVhWWHh6Z04zNEZPcDA4X1g4azMxQ0UwRTdlY2dseHg5emFQRjhOQjVpMVRkeEpzdjVuSWVseGw1UEo4ekdVN0hfeHE0NmNZT0xfZVpwTVFZY0tSWjRnbktKelZBZ0pjNnN2R3RrUGJfQy1OcHFRcUY5X3ZwY0p0bUw0QWl4VzNYYV9aNVpIbXJNWlhnZGsyZ9IB9AFBVV95cUxNVnBWQjA2T2FsaTczZHlSN3hIQzA4ZFNIcF9VQjFBdjRUZXR6blh2enR6VVMwZ3Joek1ZbUFIb2sxS2hxZmxmdzVkVnRyNEVIbTNGekJnc3U4SzJZcndiSy01bEtpLW51WGgxX05EX0tZOWpNOHpGQlVubllha19naHFDU3FPTktETjZCUi01NXMweHpacXhJWk9DNE1ZYi1hVVFrT3A4UzA5Yk9qc2lPVXRKU2xWSnF6X2toR1JOZ0xQS2ctY2RMa09fUGlqbnBITkNFVEQwR3RqQkV0QVlsbGtvUzg0UXkyeWtaalZjbWxkaHB6?oc=5",
+   "published": "2026-07-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Delhi Police constable on the run after allegedly killing wife found dead, suicide suspected",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVUpycDFlZGNqOHRDTDZkYTMzcEdpUDFfS2ZTME1nRklnOFlDQXdPNjZMeUd0dEVTMEVWdG00NUE0TzlhSWFxaVN0bzVVQ3ZpZjFVd3dXSnNBU19ldkpvZWtJMlZ3ZW1RS09uUzRsOWFCWWZsd1NWbWw4WWpaeWpqTDB5VDJsNE5VWVgwMWRlUzEyaGpZcDFXWWs0S2l4VHNrcVU1eEpIRks0X1F3V1lVRkx1T1NNZlctczZELUpvSXoyLU1fV2NHWElqN011ek9RYk1fUVAxZnJzb0xJM3B1TmFDUTVDMjAweU1hUFl0UzJGQ1dyWEcw0gH8AUFVX3lxTE9Pd0d2M3hTTF9INEZwTk9xZ0ZSeUZtaHZHTnp0R2hTMWRma3RpZ2VVS1pOXzRCcTJhQ1paWThIcFVwTERlMDg0Y0VJckJsZmpsWUp5LURRTkUyV1FacmN6dXNoalJOSG5FZHJVaG1MVGgtZkZMUENwQ3ozaXQ0eFBCOFdTS29MQjhrV0xteTRPYlJNT2puWDlybFVaNXBLYTZ4bE1xWWZxdkJjcjYwaDdzRm52bHVCZlA4amxjSE5pY2h0Rk1GREVYeXA0dE13b0ZzSlBuZkNsREREd1NWUVJCaWROdm41VVFfR01aZlM1MDgyT1hqZVRlbXRoeA?oc=5",
+   "published": "2026-07-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Iran says over 30 civilians, seven soldiers killed as US strikes hit civilian and military sites",
+   "publisher": "TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15OTcyMjNVRTk3QmV1cDlDdHZsem5JbUo5SkJzdWJFdl9sWEl0NUpjZE54SnVZQ0VJcHptYnhNX3dkRlZmQ2hqb2pHcGd3N2VBaFBReTRUNjU?oc=5",
+   "published": "2026-07-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Danbury native killed in motorcycle crash had landed dream job as Bridgeport cop",
+   "publisher": "News-Times",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUnl6am9ySTJkTlVPeXh0TndqUzRiWUhvbTNFUEVSRzNtZVdnSjg0c1dHbkZJYjBrUmIxazJ1bzRmQjAtRlA3bnk0eFZXZTRfSmgtS1p1eU1SOGZJWERoOE1CUjZxNXdac0ZpVkt0RmxQS2d4UUNfT2RKS2ZQeTZWX2dBdTRfRVhBX1RrUzZEWnBvU3E1bEszb3EzU3BSdlNJ?oc=5",
+   "published": "2026-07-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Iran says 7 soldiers killed, 13 others in 1st direct US strike on army",
+   "publisher": "Anadolu",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd2RnUWF5ZDZtMTFBTXNzbWFXbWhYMVhZVWx3ZnBSNFQ1Mk44UktPeXpVWXJpMTJjdWt3RHlNZkZLXzB5VjBvWmhYWVo3dERqdGdOcEpXUnlzRUdjNHkxX1duTDM4QXF6VUtjeVFqMF9sVXZMbHA2OFA1ejR3bzJ3UXdETUJUZjNCYlFoYlo1a2l2dVlYTjAxN0RhVUw3WmxlWElFNXMzTEFWVHJ3US1oaE8tM2w?oc=5",
+   "published": "2026-07-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Delhi traffic cop killed after speeding car hits him on duty, driver absconds",
+   "publisher": "India TV News",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXkwUm9DOUtTeFYyVWs5MHkweHVCU2tEeExHRzA1UTNVNnhtZE1GTmtld3kwWVJ0UUJWc3M0TzB1S2dRbWE1TkxOeHg0S201cFRFbVlGRk5jMENXYkRoSll5RHpvYUI0N2plcXVkSG5PWnc0bVoyNzBSS0QyNVVTWGh2SUp4M2xDYlBtNTZpcE9rUl9IOC1uc0VfRWZld21tLVhZb0RYejR3bVczOUYwQ1dNb2FiUVBvZUVZVHJ3V2JJUjhCc3FRVtIBzgFBVV95cUxOaGhXSnVWTnpuMnpqaXdBT2QyV1poYXZEZkZjai1LMzVnZXRVMXN6eThIRzlmd3REZVBBbXhwbE4wbk9OeHItdnN2VXhua0dEbTVaRE1wZXd4SS1HUW0xRFpkNjBjNXRoaWZMcDBWdUJXdTZDTFhjWDdVcjJjazVrbmJjSEZ1WlFJN0xuZXljN2s5Z2VnRnNjMGdMTTJ5cFhKYjAtYW41NXppbUhkSVZScHRQT0psajlIWXRNRDJ2NlBtc0RqNWVYUV9IckpyUQ?oc=5",
+   "published": "2026-07-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260715-03b1": {
+   "title": "Three cops martyred as police foil terrorist attack in Lower Dir: K-P police chief",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2618567/three-cops-martyred-as-police-foil-terrorist-attack-in-lower-dir-k-p-police-chief",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z"
+  },
+  "inc-20260715-17b2": {
+   "title": "AJK signals crackdown after Rangers Naik martyred",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2618312/ajk-signals-crackdown-after-rangers-naik-martyred",
+   "via_google": false,
+   "published": "2026-07-15T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "India Today": "icons/india-today.png",
+  "Organiser": "icons/organiser.png",
+  "TRT World": "icons/trt-world.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

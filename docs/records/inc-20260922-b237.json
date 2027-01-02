@@ -1,0 +1,50 @@
+{
+"id":"inc-20260922-b237",
+"date":"2026-09-22",
+"date_basis":"published",
+"district":"Nushki",
+"province":"Balochistan",
+"branch":"police",
+"toll":2,
+"low":2,
+"high":2,
+"status":"confirmed",
+"independent_sources":10,
+"basis":"2 deaths: the highest figure carried by 10 separately worded articles.",
+"figures":[
+{"toll":2,"sources":10,"publishers":["AP","Anadolu","Arab News","Balochistan Pulse","CP24","CTV News","Dawn","Geo News","Khaama Press","The Express Tribune","The Pioneer","The Times of India","Washington Post","https://quettavoice.com/"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-09-22T07:00:00Z","from":null,"to":2,"report_id":"r-28ac4954e1","why":"Geo News reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-9d2cbd999a","title":"Gunmen Kill Two Police Officers Guarding Polio Vaccination Team in Pakistan’s Balochistan","publisher":"Khaama Press","url":"https://www.khaama.com/gunmen-kill-two-police-officers-guarding-polio-vaccination-team-in-pakistans-balochistan/","via_google":false,"published":"2026-09-23T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-6f0f6937ad","title":"Balochistan operations: 16 militants killed, two policemen also dead","publisher":"The Pioneer","url":"https://dailypioneer.com/world/balochistan-16-militants-killed-security-operations","via_google":false,"published":"2026-09-23T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-fcf8e4681d","title":"Two Police Officers Martyred in Attack on Polio Team Security in Nushki","publisher":"Balochistan Pulse","url":"https://balochistanpulse.com/nushki-polio-team-attack-two-police-officers-martyred/","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-fa8a28cf4b","title":"2 cops guarding polio team martyred in Balochistan's Noshki","publisher":"Dawn","url":"https://www.dawn.com/news/2031834","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":true,"group":3,"rule":"district"},
+{"id":"r-fa2df8103c","title":"Gunmen kill two police constables guarding polio workers in southwest Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/gunmen-kill-two-police-constables-guarding-polio-workers-in-southwest-pakistan-3001979","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"province"},
+{"id":"r-ed69f1b4eb","title":"Gunmen kill 2 cops during polio vaccination drive in Pakistan's Balochistan","publisher":"The Times of India","url":"https://timesofindia.indiatimes.com/world/pakistan/gunmen-kill-2-cops-during-polio-vaccination-drive-in-pakistans-balochistan/articleshow/134412937.cms","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"province"},
+{"id":"r-d9a82cd2dd","title":"Gunmen kill 2 police officers guarding polio workers in southwestern Pakistan","publisher":"AP","url":"https://apnews.com/article/pakistan-gunmen-kill-policemen-polio-workers-balochistan-68a36e8281dccd2ab41eb783b1d8df15","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":true,"group":6,"rule":"province"},
+{"id":"r-6f89675565","title":"2 policemen guarding anti-polio vaccinators gunned down in Pakistan","publisher":"Anadolu","url":"https://www.aa.com.tr/en/asia-pacific/2-policemen-guarding-anti-polio-vaccinators-gunned-down-in-pakistan/4064432","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"figure_only"},
+{"id":"r-684b207dca","title":"Gunmen kill 2 police officers guarding polio workers in southwestern Pakistan","publisher":"CP24","url":"https://www.cp24.com/news/world/2026/09/22/gunmen-kill-2-police-officers-guarding-polio-workers-in-southwestern-pakistan/","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":true,"group":6,"rule":"province"},
+{"id":"r-603cf5c757","title":"Gunmen kill 2 police officers guarding polio workers in southwestern Pakistan","publisher":"CTV News","url":"https://www.ctvnews.ca/world/article/gunmen-kill-2-police-officers-guarding-polio-workers-in-southwestern-pakistan/","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":true,"group":6,"rule":"province"},
+{"id":"r-3e71a7247c","title":"Gunmen kill 2 police officers guarding polio workers in southwestern Pakistan","publisher":"Washington Post","url":"https://www.washingtonpost.com/world/2026/09/22/pakistan-gunmen-kill-policemen-polio-workers-balochistan/6db8a426-b683-11f1-94cb-d3d8f22a8c8b_story.html","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"province"},
+{"id":"r-33c0ec5e28","title":"Two Police Officers Martyred Protecting Polio Team in Nushki Shooting","publisher":"https://quettavoice.com/","url":"https://quettavoice.com/2026/09/22/two-police-officers-martyred-protecting-polio-team-in-nushki-shooting/","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"district"},
+{"id":"r-28b97e2a27","title":"Two cops guarding polio team martyred in Balochistan's Noshki","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2630771/two-cops-guarding-polio-team-martyred-in-balochistans-noshki","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-28ac4954e1","title":"Two policemen guarding polio team martyred in Balochistan's Nushki","publisher":"Geo News","url":"https://www.geo.tv/latest/683150-two-policemen-guarding-polio-team-martyred-in-balochistans-nushki","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":9,"rule":"seed"}
+],
+"publishers":{
+"Anadolu":"icons/anadolu.png",
+"Arab News":"icons/arab-news.png",
+"Balochistan Pulse":"icons/balochistan-pulse.png",
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png",
+"Khaama Press":"icons/khaama-press.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The Pioneer":"icons/the-pioneer.png",
+"The Times of India":"icons/the-times-of-india.png",
+"Washington Post":"icons/washington-post.png"
+}
+}

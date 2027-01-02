@@ -1,0 +1,111 @@
+{
+ "date": "2026-10-15",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261015-d6b9"
+ ],
+ "articles": [
+  {
+   "id": "r-68b183c949",
+   "title": "Policeman martyred in Bajaur attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2037175",
+   "via_google": false,
+   "published": "2026-10-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Oct 2026 in Bajaur; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261015-d6b9",
+     "date": "2026-10-15"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "NEWS UPDATE: At least 27 students, most of which are aged 13 below, were killed when a school roof collapsed while classes are ongoing in Peshawar, Pakistan today, Oct. 15. According to Peshawar police, the death toll might increase as only 47 out of 110 students have been rescued. | via Reuters Visit gmanetwork.com/news for more updates.",
+   "publisher": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLVZQaWlJQ1lpcmJMLUxZYnBhNFdwSy1HaTc2UmpOWVVWd2I5VGZiTkcxTjJFMzFHTnlITWpNV2tWOVBBZUU4MHhFdkZQejg3bHdoWWZDclh2dEpUbXZxZTVuZFAtV2lyX29nNGg5dEx2MkFzd2JMb3V1cVlVUVZFWG8wSUFNa2Z6R2MzaUNPTGRaNzBWRm5OWjFHUW45MmZ2VGw5ZE5xVFFzQUxuT2V2RG9TUkpJTjZtc09qN1RiNFdRa0doZ2VSajVsQjAwVm9mNHR3?oc=5",
+   "published": "2026-10-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Four Former Afghan Security Personnel Killed, 14 Detained, Says UN",
+   "publisher": "Afghanistan International",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuMG1FRE5zWkVFRndaTTZXWnVVOF9RSmlSdnRXVVFqaWRWamRHbkhpLWdKZ1U4aDFZOERHOTQybjNNWVRrbnJJeDJvMXRvOHM?oc=5",
+   "published": "2026-10-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police Foil Attack on Checkpost in Kachhi, Kill Two Terrorists",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON3I1WlhkTG1pelRBYVFZbmZPSnBscm90dTdrQzBqVVZhZVpUY0dNczVSWHdXcTVBSURJSUxoNE1DdHR2TXhUS3pKYlJuejdxM3FKYWVTd0lGeFBVOWdfYkVhVjNaTjJnbnBQOHpwVi1LQ0pZV3ZjTTlDUWF1UUxhS1ZfazlLcVN4WWfSAYoBQVVfeXFMTjdyNVpYZExtaXpUQWFRWW5mT0pwbHJvdHU3a0MwalVWYWVaVGNHTXM1Ulh3V3E1QUlESUlMaDRNQ3R0dk14VEt6SmJSbno3cTNxSmFlU3dJRnhQVTlnX2JFYVYzWk4yZ25wUDh6cFYtS0NKWVd2Y005Q1FhdVFMYUtWX2s5S3FTeFln?oc=5",
+   "published": "2026-10-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "UNAMA: At Least Four Former Afghan Security Personnel Killed in Three Months",
+   "publisher": "8AM Media",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDUwWDNlYmNmNUNQUkUwTzlHVllyTXZwVFBXOG9XOEpDR0RCb0pna3U1S3ZwMFJsSU1zTjE2akJtTDJpY0dRVEYzLVBCclllb3hnWnowN211bGpuQ2hSVE01UURmb0Z1ZTdjNUlNanNHWTlsTE1SeU1RVWV1YXJYczg5S1FDak9Ha3dIa0dWMHlVQjAzdHNSTmptSlJtYkU?oc=5",
+   "published": "2026-10-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "KP governor announces increase in police salaries, martyrs’ package",
+   "publisher": "Daily Ausaf",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1pLQWI3MXVHQVF2MEtTckE0QXJwYzJxMUo3OWd0V3N0eVpiWHdFTEh5TEtiSzcyZjl3dERSd3BRMlNuWExTOFJDbFlTdlloLUVGWS1LZVNZNk80b29keHhsblpNbkVzY2FaRHpfSmJKRnZreU9fQ3hyampuNUdsdGFGMmdmblVQczY3bXlfcHp6WjlPcXN5SmpQTElHd2VTTHhn0gGoAUFVX3lxTE9DRGtYd1NLMnJDdS0zVnJpb3BZSm5pNjlDdmsyb3RRNi1kcTNHUm5vWlFvUHB3RzQtY0VvNll5Z0dBZVhRM09XclRrMk5aTFVDUE9UNU5lUzNWMnVKTFlaamJOXzN5Nm13RzFTdjYtekNrYXVpRkR5b2EzZUo5b3hXMDNHdVBrN0RackNsT2ZOV055YTQydFA5V1A1bGlYMGpMeXo0cTNmaA?oc=5",
+   "published": "2026-10-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill five militants in Balochistan operation",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWGlzS2t6UlJyM0Q5azVBOEVJUlEwcDNaR29fRlk2MXpFZ19lZkFkUlhWOFFsT3RyREZ6VDZjbVJUUjZUVUtxT18xdzYwYmo3YWpDTWxIUnBtb1ZMZzdwd3VhQWJHLVY2aFg0RWd6SktlaEc0R0Q2eFhyVS05TXZiT3lRX21ZbjNheVhfQmI3eEJHR0JXMzlIelBTck9VbzFnT3JsSkVQSQ?oc=5",
+   "published": "2026-10-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill five India-backed terrorists in Balochistan IBO: ISPR",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3dJc1UyVTNCUTJDSmM2VjFFVTJZQzhjeW5zVnhLU0l1U1VMNlI1VHFkT0hGZUN2RFplcEFSVExrTF8xYXZDdWhGU2RGMUpHWUpuRjduV0RLdkp2eDA3ZFFsNFZSVVpveDNaT2U1dk12YWJkdkR2dTFTRndnemxFRld1UXlfaWEzNkRiVEpnWHZ4X3lvSDd6SUFERC1PaHktdWNjUHdYS01UZw?oc=5",
+   "published": "2026-10-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Mauritius imposes curfew to calm days of protests after woman shot by police",
+   "publisher": "Newswav",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeVU2X2FWTi14SE03bV9hRGdBNFFuelY5UDRWM1BrVkV1eFpDQUZ5azRxaFg0WXAtRnJIdVdpd1h6ZUd4dUR5SHlPXzJQTnVKdWFSVlQ4SUs0cjR5alVYbzJ0UmNNUDNhdnpPUFg2V05ZVVJSR0tOeGtLNkFuRkFycXNmaFFfVUgxcERjcldiSUFnSzBlUTUzeDJzNndBOTlxS2Qtcms5ZExoRmkxYXY5cC1KVUx4ZkU?oc=5",
+   "published": "2026-10-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man Killed In Scooter Crash During Apparent Police Chase In SF Was Wanted for Ankle Monitor Violation",
+   "publisher": "SFist",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb3lJSTBVVl94bndZTER2OGVndzZBUjBmZ1lMWDBxNHFUeVZTU0prUXNta3VQd2g4WFpTWFFWQ2F2SUhIdWE5NDlLVk4za1lielFrcHcxdWNJQ3VPUFFDbVJzTTl5OXhmTUtTb0F0N2JValpBNFJ1VzdWRThKYXQ0X2Fjd1QxY0t5TW43N0VVSm8yc2NZYk51QWJUbTdZTlVKbkdzZ1FWZWoyWElDeWlDMVNIclJkV2pxOFdkcHBZNDdZNDU0ejJJbXBNWQ?oc=5",
+   "published": "2026-10-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261015-d6b9": {
+   "title": "Policeman martyred in Bajaur attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2037175",
+   "via_google": false,
+   "published": "2026-10-15T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Afghanistan International": "icons/afghanistan-international.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Daily Ausaf": "icons/daily-ausaf.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Pakistan Today": "icons/pakistan-today.png"
+ }
+}

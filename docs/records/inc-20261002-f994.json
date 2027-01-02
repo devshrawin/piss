@@ -1,0 +1,30 @@
+{
+"id":"inc-20261002-f994",
+"date":"2026-10-02",
+"date_basis":"published",
+"district":"Tank",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Dawn","The Times of India"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-10-02T07:00:00Z","from":null,"to":1,"report_id":"r-3e842e4808","why":"The Times of India reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-5cfa5d3f8d","title":"Cop martyred, another injured in attack on police in KP’s Tank district","publisher":"Dawn","url":"https://www.dawn.com/news/2034246","via_google":false,"published":"2026-10-02T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"},
+{"id":"r-3e842e4808","title":"Policeman killed in gunmen attack in Pakistan’s khyber pakhtunkhwa","publisher":"The Times of India","url":"https://timesofindia.indiatimes.com/world/pakistan/policeman-killed-in-gunmen-attack-in-pakistans-khyber-pakhtunkhwa/articleshow/134641420.cms","via_google":false,"published":"2026-10-02T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"figure_only"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"The Times of India":"icons/the-times-of-india.png"
+}
+}

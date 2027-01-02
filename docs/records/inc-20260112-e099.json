@@ -1,0 +1,44 @@
+{
+"id":"inc-20260112-e099",
+"date":"2026-01-12",
+"date_basis":"published",
+"district":"Tank",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":7,
+"low":6,
+"high":7,
+"status":"confirmed",
+"independent_sources":8,
+"basis":"7 deaths: the highest figure carried by 4 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":7,"sources":4,"publishers":["Dawn","Eurasia Review","The Express Tribune","The National | Your Number One Daily!"]},
+{"toll":6,"sources":4,"publishers":["Anadolu","Arab News","Geo News","Khaama Press"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-01-12T08:00:00Z","from":null,"to":6,"report_id":"r-5548175e33","why":"Anadolu reported 6"},
+{"at":"2026-01-12T08:00:00Z","from":6,"to":7,"report_id":"r-f4bca13b69","why":"The Express Tribune reported 7"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-5d0b10a221","title":"7 policemen martyred in KP’s Tank, D.I. Khan attacks","publisher":"Dawn","url":"https://www.dawn.com/news/1966697","via_google":false,"published":"2026-01-13T08:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-5c08e81c0c","title":"Pakistan: Seven Police Killed In TTP Attack In Northwest","publisher":"Eurasia Review","url":"https://www.eurasiareview.com/13012026-pakistan-seven-police-killed-in-ttp-attack-in-northwest/","via_google":false,"published":"2026-01-13T08:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"figure_only"},
+{"id":"r-5aa2ea1966","title":"Seven Pakistani police officers killed in bomb attack","publisher":"The National | Your Number One Daily!","url":"https://www.thenational.com.pg/seven-pakistani-police-officers-killed-in-bomb-attack/","via_google":false,"published":"2026-01-13T08:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"figure_only"},
+{"id":"r-f4bca13b69","title":"Seven policemen martyred in K-P IED blast as violence intensifies","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2586710/six-cops-martyred-in-ied-attack-in-k-p-as-violence-intensifies","via_google":false,"published":"2026-01-12T08:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-e126e42e54","title":"Six cops killed as IED explosion targets police vehicle in northwestern Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/six-cops-killed-as-ied-explosion-targets-police-vehicle-in-northwestern-pakistan-2629050","via_google":false,"published":"2026-01-12T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"province"},
+{"id":"r-83b6d92eb4","title":"Six Pakistani Police Killed in Roadside Bomb Attack in Khyber Pakhtunkhwa","publisher":"Khaama Press","url":"https://www.khaama.com/six-pakistani-police-killed-in-roadside-bomb-attack-in-khyber-pakhtunkhwa/","via_google":false,"published":"2026-01-12T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"province"},
+{"id":"r-7c047d3e5b","title":"At least six policemen martyred in IED attack on police vehicle in KP's Tank","publisher":"Geo News","url":"https://www.geo.tv/latest/644621-at-lease-five-policemen-martyred-in-tank-remote-controlled-bomb-blast","via_google":false,"published":"2026-01-12T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"seed"},
+{"id":"r-5548175e33","title":"Bomb blasts kill 6 policemen, injure 3 in northwestern Pakistan","publisher":"Anadolu","url":"https://www.aa.com.tr/en/asia-pacific/bomb-blasts-kill-6-policemen-injure-3-in-northwestern-pakistan/3796980","via_google":false,"published":"2026-01-12T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"province"}
+],
+"publishers":{
+"Anadolu":"icons/anadolu.png",
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png",
+"Khaama Press":"icons/khaama-press.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

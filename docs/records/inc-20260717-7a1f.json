@@ -1,0 +1,28 @@
+{
+"id":"inc-20260717-7a1f",
+"date":"2026-07-17",
+"date_basis":"published",
+"district":"Sujawal",
+"province":"Sindh",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["The Friday Times"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-07-17T07:00:00Z","from":null,"to":1,"report_id":"r-99f65a4c1a","why":"The Friday Times reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-99f65a4c1a","title":"Policeman Martyred, Another Injured In Sujawal Encounter","publisher":"The Friday Times","url":"https://www.thefridaytimes.com/17-Jul-2026/policeman-martyred-another-injured-sujawal-encounter","via_google":false,"published":"2026-07-17T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{}
+}

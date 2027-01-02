@@ -1,0 +1,30 @@
+{
+"id":"inc-20261117-596e",
+"date":"2026-11-17",
+"date_basis":"published",
+"district":"Bannu",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["The Express Tribune","UrduPoint"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-11-17T08:00:00Z","from":null,"to":1,"report_id":"r-aab76aa464","why":"UrduPoint reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-b786dff48c","title":"Police constable martyred in targeted attack in Bannu","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2640793/police-constable-martyred-in-targeted-attack-in-bannu","via_google":false,"published":"2026-11-17T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-aab76aa464","title":"Police Constable Zahid Khan Killed by Gunmen Near Bannu Refugee Camp","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/police-constable-martyred-in-bannu-targeted-k-2291693.html","via_google":false,"published":"2026-11-17T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"The Express Tribune":"icons/the-express-tribune.png",
+"UrduPoint":"icons/urdupoint.png"
+}
+}

@@ -1,0 +1,152 @@
+{
+ "date": "2026-08-04",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260804-0cf9"
+ ],
+ "articles": [
+  {
+   "id": "r-151bddb856",
+   "title": "Policeman martyred in armed attack on Superhighway in Karachi",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2020450",
+   "via_google": false,
+   "published": "2026-08-04T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 4 Aug 2026 in Karachi; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260804-0cf9",
+     "date": "2026-08-04"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-5a0ffc0afb",
+   "title": "Over 2,600 police, FC personnel martyred in KP since 1970",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2020412",
+   "via_google": false,
+   "published": "2026-08-04T07:00:00Z",
+   "kind": "recap",
+   "toll": null,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c241d67ced",
+   "title": "Legacy of martyred policemen lives on",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2020517",
+   "via_google": false,
+   "published": "2026-08-04T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-cdd2048e49",
+   "title": "King Charles, Prince William pay tribute to ex-British soldier Nirmal Purja killed in Pakistan avalanche",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/uk/king-charles-prince-william-pay-tribute-to-ex-british-soldier-nirmal-purja-killed-in-pakistan-avalanche/articleshow/132804397.cms",
+   "via_google": false,
+   "published": "2026-08-04T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Haryana cop killed by speeding SUV while clearing highway traffic",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNek0zbWRpbW12UzZXZW5vUUNmdWFpdkRyZGktTXNHemdaQkJEbm02VlVyM0I3cUd6TzRldWg0SHF6VW5SZzRXM2hfamF4cjdndURITm5ldFNjczFrNlZlODM0ZjNIdmQ4dE5mMHFsSGFfTy1meEVKWXJkWmR1S2VuLVM3U1BjTWRld0E1M05KSlh6aXFJUExoNkd4OFdYMmZMWTZ5V08xd0JtOTVKU2EwZm1LQ19DTFh5cjJ5WS1lenA0Uy1UMFpjLURNbEZuVEluTWlUWHFsWThoaDjSAeABQVVfeXFMUE8zcTJZZHZsMWhCSTBOR3VzWl9kN2hUNGNZRmR4cU5aRFB6X3JVQXhDcEFqMTVvTy1BMzJ1aDNfVEpncl9GNVVlY1c3ZUUyb1BWTlZzUkgwcXNPNUpzTzJTLTRIZnhtQkZOWXBtYkphWV9SVXplSXZRVTRLd3RYb3RSSDZVRndsaThEV2JjUjg2bzVqVnNvc3U4WF9FT1U0bHhVeGZLVWpDb1Rtd2FDMUJNZV9HbmRLZFBOMXhOVFRGcmRud25rWUlNTUpPWTRGVnJxeHRQM1hkbmRYVldiZjc?oc=5",
+   "published": "2026-08-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Iran Adviser Claims 500 U.S.Troops Killed in Clashes with Iran",
+   "publisher": "thekabultribune.com",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByN2VyVGdIY0x3Z0NBS09yeG5rV2ZZU2ppRlJvWDNMM1RzeGk3clFqeUlMbW5Wak14YjdSZ0Vqa2tBeWlJVU1aTTItT1FQUEk?oc=5",
+   "published": "2026-08-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Taliban Regime Kills 184 Ex-Security Personnel In Three Months: Former Afghan Army Commander",
+   "publisher": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTeXRyMU1QVlN5My1wMXBYYVV1QUxta3dCYzVKeFJndXVTME9xOEVrMTJ5aVJRMDQta0lRRExmRzNBSWJ1SVFxSm5nNmVTLS1KVzI5dFozaTFWU0U2b0k2NE1CeG1oWC0zUTNELUs2TjVSaVhpMnhrUDBjWWI2dw?oc=5",
+   "published": "2026-08-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Death toll from suicide bombing near Pakistan police station rises to 17",
+   "publisher": "Asia News Network",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDItUFdDNUdPRVV1Z3B0b0NyNkFhQUVGTGhJZkxRcnpvdGJsRFZnMWl4VnM2c1h2bmo1cGx3WVNqeHRHLWZVcnFDcDdDM1N6UnNCejN6YjhYNGVzNGViX1pHWmZ6QUxzaE9fU1B6b19LUVFzMmFpaGg4Q0ZxOWZPUmxpOGxDRnNrRDhWVG5GdWRWSkMtRkZLNy1Nd0NWZUU?oc=5",
+   "published": "2026-08-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Las Vegas police identify officer killed in shooting near Mountain Vista, Tropicana",
+   "publisher": "FOX5 Vegas",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVWtZNHkwY3lRLWNXWng5WkVpZGdVWlozUUtBRmczVzVPVEFTTXh3cll2bDU0Yk4xNE9JSDRDZllPWHZ0UEt3cHgzbEZPVVR6ckN6dVlfWVQyeHNXVWlwX1g5bHBOOUxFc3pHTVFhY1pHcXlGMWk5M0FOdlBMVmxuOV9aNjNTUTFFZmVETk9KQnk4ai1BZ25XMU1MZHl3TU5w?oc=5",
+   "published": "2026-08-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Illegal immigrant suspect charged in crash that killed police officer and his girlfriend",
+   "publisher": "Fox News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUt2d0MwQTBoTzdBYVRMaHBOQW12RXJDY0F2UllfbXVueTQzdW0wSUxwRGoxTlI0blJXTnM2ZmRBdTc4YzI2M2c3bksweGdPdEdPT1pGQkp0QlQ2WGwtVHkzUFJEVG82dFloU20yejg2a3RiUTdNcERWeVF0V2RfTWJOWWVrcFFLR0VOWUVBSHRyOXJBVkVEMVhTWExmTXEy0gGmAUFVX3lxTE5ldnVoX3FVZkUtQ3hVZVJ1akNuOENYdWthSktRZ2VrR3FiSmtVd29XWXhfYUVCZkI3MzhIbFNvb1o0QzJhdlZHWF9nandzZkNHMXRFUWVxMUxzSHBrbGhFM3dXZmFQel9FRjFrTUVieExydWdza3U2TUdtTURCMzFScDB3cGI3TGYxSjJHUGwybjdyN3NDTXBFU2RZcHpkZDhHLXpvZ3c?oc=5",
+   "published": "2026-08-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Las Vegas officer killed in shootout near Tropicana and Mountain Vista, police say",
+   "publisher": "KSNV",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQem5rY3RqR1E4VjZIX3BiSkplSW1MOExSU2FReWpwVnRtV2dCVU9YOXRkT3czQmRQUG5TU1VuRjl2NjIxQmU3dWxlTHo5eHB5RHlJT0lyYmg5S2ZRVGVzMlVtbno4OVZWb2ZKeFJOcFFZNGsyZlNla2NDMVJZdXFVOU9jU2pGZ1VIa1ZtUkdzV1l5RlR2ckVkeGN1TUxaNjZBWnN2ZA?oc=5",
+   "published": "2026-08-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "KP police, FC martyrdom toll tops 2,600 since 1970",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWRVNHlvV1FLZmJhd2M1aEVaMDgxQWprSGN6bVlSclYzUXVjODFUWlN6Z2hmekd6YWZRbm9EX1g1LWpOT1hKbm9PUHZSXzV5aENsWlVYQnpJc2F0Z1NxdWJqNW9qRnphYk0tZzR1RF9ZT2JtTVdzdUs2UElUdURGLWhhVDNCb002MDU3WExVSEVQd2JFWkpkRk5hWmU5d1pKazFEYThUUQ?oc=5",
+   "published": "2026-08-04T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Mir Raza death: Police lean towards suicide, cite debt, digital evidence",
+   "publisher": "Aaj English TV",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkhWU1Jhd0l5eWkxZUpOdkZETXlpWXk5X2RlR1NVY1FzOERkUUJNR29Zb1ZrcUwyVUQ5OTZpazB6WVAtR2l4aEY3YVR2b1cxT1ZiQmhFTFpmaXRMTy05eXhPejZFeU11c3V6dE9fbW0xTzRmZFlYYlZQT3BuRkFOMDYxTWRpeUY3Y0NlclNVT01BbWI3TUtJQjN1ektMNkdaRmdPelk3dldJNGvSAVNBVV95cUxQc2FvZEtzS1Rkellha2EyOUwzeXVVOEJ0cVE1N3BLM3p6UDl0RXoxV3liMVJMOXN4VHdpSFFJd1MtaVNnT3RNaEYzV1ZmVFhscFRPOA?oc=5",
+   "published": "2026-08-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260804-0cf9": {
+   "title": "Policeman martyred in armed attack on Superhighway in Karachi",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2020450",
+   "via_google": false,
+   "published": "2026-08-04T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Aaj English TV": "icons/aaj-english-tv.png",
+  "Dawn": "icons/dawn.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "date": "2026-03-15",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260315-623e"
+ ],
+ "articles": [
+  {
+   "id": "r-12797fe8a6",
+   "title": "Six policemen killed in IED attack in Lakki Marwat",
+   "publisher": "Voicepk.net",
+   "url": "https://voicepk.net/2026/03/six-policemen-killed-in-ied-attack-in-lakki-marwat/",
+   "via_google": false,
+   "published": "2026-03-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Supports the incident on 13 Mar 2026 in Lakki Marwat, but it reports 6 where the count is 7; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260313-3c65",
+     "date": "2026-03-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-fdbdbfaafc",
+   "title": "Cop martyred in Landi Kotal",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1982220",
+   "via_google": false,
+   "published": "2026-03-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Mar 2026 in Khyber; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260315-623e",
+     "date": "2026-03-15"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Security forces kill 5 terrorists in Lakki Marwat operation: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05YkI0cy1Ec1dKX0xKZVVTWGw4bU5DdnpKQmN2VEdyMVdheEl0dkhlLTR6Q1dKbXdsbG9VUlZfMlZVM1U5RmlNYQ?oc=5",
+   "published": "2026-03-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Six terrorists killed in joint operation by CTD, police in KP’s Kohat",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14S3M3M0FxVFhhNFhJUG5oVkNpUzNFTHFiYkduUEd1SExaNERHTTE0by1zTUYtUUFoZmxVU0VrV3dxS0tOekVqcQ?oc=5",
+   "published": "2026-03-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Six terrorists killed by CTD, police in Kohat operation",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS1huUkI4ekRFV1l0bFB6a0EyVkM2ck1veG9vMlJXTl9XOWlmNVRSc3dUdTlqRURBT3VNeTl1Ym9lYjYxQ2hpZ01rc2lCV1RqSDNZaWMxYl9TWXNwSFpOajlwMGluZnFNSG9KYV9WTjJJRjB3Znc2U3gtdXB4aERONE9wQTRGNG5xQ1hMeDVDQnMyRGNUSnfSAZ4BQVVfeXFMUGtNMWMyaEhCX1lMWTU5TW1NWWRoOE1kbGxmX2RpWVJhbF84dTRKdWVBTTh5eWJfaFRuaGhYWUVNWHlDNllHMUg2MGZyakxjcXd4S1Q0QmREMXZMM0VJYVE2WmpxY2VsRVhLSnh1S3hRamlkSHpNelBnQWhpcjFaaW1ubnlzcmxrRjh5WTkwdDBrOWVqb3hrX2NaUGxEYVE?oc=5",
+   "published": "2026-03-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Six terrorists killed in joint CTD-police operation in Kohat",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkxBc1VEaTZRLVhUbmljM0FuXzB5SnUza1VVaEYxM0RPS3A2NnpGbEJMS2tCMDZDbUFUOWtTVDJUSlVtN1FGV0U5SHZEV0x6UV9SdTFOLWgwUnVnN0Y5TExsWk94WjNYX012NFZLN0gybHphOVNqWGoyZExwZnNNbjRNR3lyaW1vNmxrT2J5WkxwellETlFV?oc=5",
+   "published": "2026-03-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "India news: Army claims Pakistani militant killed in Kashmir",
+   "publisher": "DW",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnhNdk5ENkJGd2pJNWVQa0NXOHVTMjNKRmlJZ1lyZzc5bFc3OWxBNkZlMFR0NkV4TUhydWUySmhWbDRyODJzUjV4SFRTLXZTRm5DU3FrUTQ2TGtXNFJKYUkzTFJFYjBYY2NpMzdGMkZXMU9TNXBIQmRjV3ByRk5UeDdGc0pzU21sX3VxR05jR3JzWHJ1VzZHYjhn?oc=5",
+   "published": "2026-03-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Killed in cow-vigilante shootout in Rajasthan: 14 days on, Aamir’s family awaits police action",
+   "publisher": "Alt News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaV9BdDFoVTFZOTZEbmVOaHpwTUJFUGxYeXFqaWJRY0hhRUFoVEF2ejBpcW1lUUk5dUhkYzRhMzFxdkZQTUdTaEpObTRiVTJ0NWlqWnNmaVVPVEJ2a3hjVFJfbUlHQ1U3UmdzN3BHRi1YemQ5d25pSzY1XzFSY0JNRnBEdzRwbjlwSDh3aGQ2T2NOcTNsRGxnY2pneUU1TW5TeE1fcW1wNWJCbWpCcXc?oc=5",
+   "published": "2026-03-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Army foils infiltration bid in J&K's Uri sector, militant killed",
+   "publisher": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTFhsUUZGdU1KczRQb2VFbzIzeVZHY3YtdmVzbEZSN0pQdzZEY25fODNpSjhET0hFQUE5VjZWd25mQnFBYTlnSWI5U0p1ekVBbDB3RURVTG81VVp3bmNIa09SdU9QQzA4VzhrMkFPNXZtZG5mSG04dzNMMjRhT2FzZDVGd284SW9WZFRQbHl6Mjd2Yi13RlNrTnRoMllUNnNVUGpYdjJ6RHR3eW9wZW5xVl9R0gG_AUFVX3lxTE5aOWR3RVNOa3N0UzJKMlg2MXo0Zkd2ZFIzY3d3aHZVVkFtWTNoNnRxTnJpbE9JRE1HTjRXTGJsa1J0STVCZHp5SUNrd0l6N3JtdEtiZzdLUDg2Tmdqb2I2ZmpKdEhPWnhYSmlLMXh3ZkJBNl8ydnozRGJFN2Y1cWFjZEJuVTliMmQ0XzZIVGQzY1FDVTlrd3p2dzF5c0dCdVFRWG9lWS1zenRBRzljWFNRalVfZUIza2trcjNTSS1Z?oc=5",
+   "published": "2026-03-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Israeli forces kill 2 Palestinian children and their parents in West Bank, medics say",
+   "publisher": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNEI2QzFsYjdaRzlTVHQyRHl5UEpEQ2YzTzUwMklVNF83ZllLeHpCNGlRMzQ5aW5HWVRFcEY0ckZ4VUJYVTlORDA3VkEtZDhZeW5nSi13MlE0N1lFNnB2aGM0eENCYkRpdW5PclQwWHFLeUxFZFFYYVFtRDRvM1VGemx0amNlejhmSVlKSllIR0c5RmdZVjhkVGFOcGlhRXBUdnlKUkFuODVoLUtFZjNzb0lBX3dvN19y?oc=5",
+   "published": "2026-03-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani terrorist killed as Army foils infiltration bid in Uri sector",
+   "publisher": "Deccan Herald",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1VsRlBneEZ6YU5haHFWSlpXVmxXdXlNUHoxRWM0Qkl5Y1YyZGk0ZW5ZZlh6Mjl5YXpWVGt3RjNlQTJHMVFwdmlEY0YzTHhEZ1FoU3dpa1NydW44TlJlUkl3NUpTZUVuRElqeDh5ZzBZZFlBMWhBUzJJbkpaLWFqU1hTNko3MDJSQWMxZnZDTVBfM1ViaTc1cUNiZEEyRXhBTXJTOE1VRk14M0tsdDFBMDVHdHBRV1pUd0VhTk81SlExT1pRNF9GeXNhczc?oc=5",
+   "published": "2026-03-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260315-623e": {
+   "title": "Cop martyred in Landi Kotal",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1982220",
+   "via_google": false,
+   "published": "2026-03-15T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "DW": "icons/dw.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The New Indian Express": "icons/the-new-indian-express.png"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "date": "2026-04-21",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-020688c7e7",
+   "title": "Police officer martyred in operation against terrorists",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2603862/police-officer-martyred-in-operation-against-terrorists",
+   "via_google": false,
+   "published": "2026-04-21T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Jury selection to resume for man accused of killing Melvindale cop",
+   "publisher": "The Detroit News",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTlrOTZIUTFROXF1eTMyY2NlU3M2R0F1TUhCVDUzdGdkUEs0MUZUdmNXdHpCLVNCMVVmNDVwWG1RdTdKQVBWdjhmN0Q2ajFGNHdHVkdMQjhBWUVRdmhnMHVwTnV3dkpEcGM1ZVNZMFpvYmJxeVNkV1NQZDN0ZEZ4b0JRTURlUTVTak00WkJYWjJMcnJza0dJTU5MemFJZnc3NlExaEdpUGlpUlR6TmF3UzBWVDhtWTNSZU1kanhJVDlZMVFoeDRQUVNqSUpPVmEtSFE?oc=5",
+   "published": "2026-04-21T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Israeli soldiers and settlers kill 11 Palestinians across Gaza, West Bank",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNHFZMjd3ald2YUJWMDRpMnhJVmFqVFdWbVZqSU9HX0RCdkxDenhvVnNLUHZ5S3ltNHVJR1NqLUVCRGxZMHpaOW1mMHktTnN4bV8yd2lFQnBUQ0hnM1c4bGZ6dmt4UmpuYnZ6YTNKZzI2RG5lWmYyaUhGalVNZzBhT2llVndONkg0Ry1hVzJtSnExdlc4YXZmVDZHUXNic1BLdzJMWDBCaDFoZ1Za0gGyAUFVX3lxTE5yaEliZmJ2Y05sS01Yb1dtWm16VE1oVXJjZjNGV3NQSUJBRzkyTjFrMFMwU0ZpZ2JwRnBGTmt5cmRtM0d4akppa1M2Z1E3SE9BbWIzN1I1UUZTdFRIUElJRElTWm44THAxcnNpZW9JWFp2LTJGZ3U0eWtPQ21FUmMwSnIyMklaT2I0TzgyWVB0OENzVkRMcEItaWY2a1JQVmp4RGxEUFE0UENDNnliVXh5SFE?oc=5",
+   "published": "2026-04-21T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Okla. deputy killed, police chief wounded in ambush shooting and hours-long standoff",
+   "publisher": "Police1",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRzViVm5oc2JPTzlBZm9oTElCek4weUVYVllpS28yaXNwS3RlNWZCOHp6N0k2bTMzWVM4cG53RkJYQ1RYOHJFZFpwQUUxY1F6OXR4MnFJRE9zTHJSWTJzell0Q2loaEd1dXVSX2Q5dl8yeC1VcjE1bW1LTG1LNjA1S29CZDJfcFpxazVyYTZoaERkMHdQOFcyN2hkampDckI1LTc4bTNTOVdFeVZGQkhwZkdvMTY5NXBrRWhz?oc=5",
+   "published": "2026-04-21T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Attorney says man who killed Melvindale cop acted in self defense",
+   "publisher": "The Detroit News",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ3Y5dnREUEVhZnNMdHBxQWdIeUdlQ0Y5NmlsR1ppcmdkVHpOVDFqWkZWRkJ1S2lVdUNHWGt5VEhYYUV2Z1Y4Mm5RSkEwYXo0aHNaWFprbng2NjVlc1QydHVSZHU1dzU5RTN3UzBtZmRMWVNIRGRPd0lTdGZETE1yeVd0eExtU25hRGFrOW1sU0lGMFZZS01FZ29JSjA3aU1uZUNLNEhDOGhpOHB4LWRNd1RCUmprRndBXzZWOTBYdzRQdEVPRjJRVzBEWUY?oc=5",
+   "published": "2026-04-21T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

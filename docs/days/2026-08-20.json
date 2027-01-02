@@ -1,0 +1,110 @@
+{
+ "date": "2026-08-20",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20260820-87b0"
+ ],
+ "articles": [
+  {
+   "id": "r-27c8b21600",
+   "title": "Baloch Separatists Target Pakistan Military Convoy In Balochistan, 7 Security Personnel Killed",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/baloch-separatists-target-pakistan-military-convoy-in-balochistan-7-security-personnel-killed-ws-l-10283426.html",
+   "via_google": false,
+   "published": "2026-08-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Not yet counted: it belongs to the incident on 20 Aug 2026 in Balochistan, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260820-87b0",
+     "date": "2026-08-20"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "2 locations, 3 weapons, 3 deaths: Chilling sequence of Lucknow double murder-suicide baffles cops",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOTd2S2pmNjJnaVVhMEp3QWZ3MUs0ME84b1REaTc3a0lTWGF3Y0FYTEVMVTVfSDMyVkVabGxaTGVGa2xia0IyWmJ2aVlLOEhVdGJHZU4yVUtGVnI2cFkwZGpFYVN6em1rbGVmUkRSTW1IbWU3bW1DSG5TYkJBMExqZnpZNFhadkFOdDk0X3FxX3RFX05wNXE1OVFJcElYRDMyeDNyODBHRmZUSHNOYkY4UFZyTDFVQno4NUNEVGpHbFlKWF9Ec2ZjVFdKcjBZcTlnckVNMnFhZ25ieW1KRHpxWTY0aDbSAeoBQVVfeXFMTl9UbFFBTXJqM3M3QWdYVHZaMno2VVBUVkdyaVlZZWVOYThLcUZET2FLNHVwUGl5VW5ybHN5VlAwbWdycEVIVF9rajRENW1HcENTVUFPUDJjaFFrcXI2M2N2dXpBeDQ3SXlUem1aSWFkU2JrOHFxUlRBQW9aOGlfUWdNb245b1RiQlB3SkRPb1pzeDRzd1VkVU5GTDlKMDhNNWlfMmRlTWZXV3FJbGNuR3FlSkFCdmtlV1h2TTNxYVpNYWZVS1RJSVB6UU80di1MQm5ZN1N3d3dSQVRjWjVHSXVfbmdwVjI2S0Z3?oc=5",
+   "published": "2026-08-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "14-year-old boy found dead in Gurgaon; cops cite ‘frequent fights’ between parents",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNb2dLMzZhc0R0ZVIwNXdCRDlYOFVfM1lFTng2TmIzc1BGNkg2MHlfMmN5cTBpM3BiTnc3ck9Hdk1rVkg5ZFdwVTZXV1RsX1hpMG1oTGFHdjFCR1hfZnl3OTFUY3VVX1RnNVdyWW9tZmFwaVdrbXluU3hLNmJLQ2JsZFlJZER5V3FTQzhRU1NIMUQ4ZGhzNS1oMGFocGpVOTZDODdVclNkcjBzZXdYWXhjQU1SSVNXdkp6Y21zS3AwX0xJSU4yb3k4VkU3UjV3WTJoQmNpamgtOUNKNXkzOWVJWm1qSXYyazRkSXfSAe8BQVVfeXFMTk5iVDBTaWtjc2ZPcUJkN0poRDcxby00ZFQyRWlvN0dfYWVRNWs3RDNEWFNiUTJsODNmVVM0RFNVcU1Tdkh5XzhReld6dWN3dGlIT1FZV1lCMEFmMTExQ0tkdDJwdFdpSUJrSk9WVlVfQ0lRaWpMeWpTblREZDVHRmIzVWpGc0FJVTc5Mng1TDIyWEpqQ2hUWXBkNlMtSlNfcnFXSXQ3a0lMQnRhWGZ5SW5oNHBpajkzSVZVZXViQVVzdUVpTDRoLUVWV2F0OG1maVAwWERnUm5rWXpmcWJMcVdNSm1USF9sZnB3aWpNRXM?oc=5",
+   "published": "2026-08-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Policeman kills murder suspect in Mardan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUaVRQWDFsOThOdmdQUW5jeE5MT01SbHZTWVU1LWdfYlgwT3lrWm9KN0hqUmROUVhkMGVGY0Ixazh5MG1pQWpmbg?oc=5",
+   "published": "2026-08-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Israel confirms soldiers fired at car in which Hind Rajab was killed and opens criminal investigation",
+   "publisher": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52Vm5SNlVvMGNzcDRtOFRGNXFXa0pCS3RkZGlsX2E2eE83Q3Z1MWVoY21MM3F6VXg2bDFhSVQ0YkI2RmpBU0FxMkhmOVRWSi1qaG9XYVpaRmdNdw?oc=5",
+   "published": "2026-08-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five terrorists killed in IBO's in Balochistan’s Panjgur: security sources",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRm1jai1lbThhQlJkbUx5R2pYcVNsUVlfYXVEVUdkczl6aXgxOGp0V2I1SEJVMjg0VC1ET2NXUWFQT245Y3ZfVmIzMVZkMmJyTTZWdG9jSFI0ckdkQ3dla1hacXQ4MHJkUlItRXZnbkVNM080RmswYnRPOE03RlVyelpkUndmUFp4SUlxeXlpYXNUeHp3?oc=5",
+   "published": "2026-08-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Tucson police recruit shot and killed at home, fiancée wounded",
+   "publisher": "Arizona Daily Star",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXJ4WEJNM2piMnFhT0dHQ2NHanl0Ykl6cFdCaG1zY2F4QnJTWWh0VlhtMVYtVWJXNmJZd2xSWFhPQURlT1Z3SzRlcy1ISkhGTVF3RGhrSUg0TDFBNTJCT1AyMDJnUjRRWHgzcVZkYXBqY1I4Y3l3bGNoeW1qVkZtbUJ5RlRQejMyZU9BLWF5Q0VCckFMdFQw?oc=5",
+   "published": "2026-08-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "\"He was happy\": Widow of cop killed in Homa Bay shares last conversation",
+   "publisher": "Tuko News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFdRdXZtNEdzWktrd2E2Tm9UV25QUkFzOEVsc2UzVHBsVjg4dTJkZ2draVE4WElGVU5ZRjB4T2wwV1YwNlhEaHdfVFBqS2JReTlRSVFkdTYxOHAxMUo4VmRXNmlFOE1IM1RyWTBCay1UMElZcUNVVnJxS0F6TmxtVGhMSDRJRXZBQUotdXp6R3JvQ19wV19hYkRwS1llWE9pb0RrV0l2czFleU1raXE5ZW91ZEFyUQ?oc=5",
+   "published": "2026-08-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police recruit shot, killed 1 week before graduating academy: ‘Would’ve made a great cop’",
+   "publisher": "WITN",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNDlrOUdUbkxIV1ZUQ2FnYTNJT3lNakR5RHRhbzNheGt0MFlfQlBWblIwemZ4T2tfUFZVdzM5ZUR0TmJDZnN1eUJCbFlGVDcwT1hmaFpsOUctQ1NTODZmcHNXUDREcTB1cUZqa1NvbTQ4MnFyVmVma09PeVNFaG5iSE44b3NtQ2Y2MUhaTE1kYUdBV2pBT1c1a1FDcjh6MF9Tb0R4TW1hMFlmM3hQM19QajhGMUNLQdIBygFBVV95cUxNdDFTeHkyVTF0V0l1QUFoZWxYeWVkV2poNU5hMzQ2SFBIWUc3VTJYdmVpblZTbWNCQ1l1SEJKdnBmYlRsMldmNWNkNFdJWGhoU3F0Zmw0MUtmLW44WnNiXy02YXAwVXMwdVdYbGh1TnVmdms2SnJoZkEzNWs0a1lWRVo0LUgzbGdtUEZ2LVNURU5Mb0taV2N6ZlF3ODNzcmNpOHh3VjBjS241MU80MlRZanVrYWZKdUpvazJhbUNvLWhhVngxb3BodzN3?oc=5",
+   "published": "2026-08-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani forces kill five militants in restive southwest amid surge in attacks",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ0xONVg4TzNnMTRaNjZ1NkQzbDFFVHBnXy10WFNwU3JNY25ZSFlpWjFzQ3ZpcUp1Q2tZYTdudHdWcHlzdzZvdFl2ZFhFcUlpcThwb2lBWklZeThqeE9MalpUNERTUk9NaU8ySEFFSUFPc2tPby0xX3lsbWQ2YjlsNHZRR2FqdUVzOEIyQ01QZnB0Y3phdTdIdlVjUGNYTFZUZEVEZFhEMG83QjQ1YnFQeXJkMmRTWkF4aGZ4VQ?oc=5",
+   "published": "2026-08-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260820-87b0": {
+   "title": "Baloch Separatists Target Pakistan Military Convoy In Balochistan, 7 Security Personnel Killed",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/baloch-separatists-target-pakistan-military-convoy-in-balochistan-7-security-personnel-killed-ws-l-10283426.html",
+   "via_google": false,
+   "published": "2026-08-20T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "News18": "icons/news18.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

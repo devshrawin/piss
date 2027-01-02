@@ -1,0 +1,30 @@
+{
+"id":"inc-20260615-9a6f",
+"date":"2026-06-15",
+"date_basis":"published",
+"district":"Dera Ghazi Khan",
+"province":"Punjab",
+"branch":"police",
+"toll":2,
+"low":2,
+"high":2,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"2 deaths: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":2,"sources":1,"publishers":["The Express Tribune"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-06-15T07:00:00Z","from":null,"to":2,"report_id":"r-a7f55c33f0","why":"The Express Tribune reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-a7f55c33f0","title":"Two cops martyred in DG Khan suicide attack","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2613200/two-cops-martyred-in-dg-khan-suicide-attack","via_google":false,"published":"2026-06-15T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

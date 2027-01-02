@@ -1,0 +1,131 @@
+{
+ "date": "2026-04-03",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-5076666567",
+   "title": "Five Killed in Pakistan Suicide Bombing: Police",
+   "publisher": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/04/03/five-killed-pakistan-suicide-bombing/",
+   "via_google": false,
+   "published": "2026-04-03T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-61ddbfc98b",
+   "title": "At least five killed, 12 injured as ‘suicide’ blast targets Pakistan police station",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/at-least-five-killed-12-injured-as-suicide-blast-targets-pakistan-police-station-2638628",
+   "via_google": false,
+   "published": "2026-04-03T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-7e228549f2",
+   "title": "Five People Killed, Four Injured in Suicide Attack Near Police Station in Pakistan",
+   "publisher": "KabulNow",
+   "url": "https://kabulnow.com/2026/04/five-people-killed-13-injured-in-suicide-attack-near-police-station-in-pakistan/",
+   "via_google": false,
+   "published": "2026-04-03T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Mother of slain Chicago Police Officer Aréanah Preston reacts after Joseph Brooks pleads guilty to murder, sentenced to 55 years",
+   "publisher": "ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNHJCd21fUmlTLWwwSk41WkZWTlQtd3ZoYWZ4ZmIwbmlMZDU3RmdkaWFmdFd4cVZJZWJ5b0hvaE5FZlk4a01LTjlVZnRvNThmYUhyeGV2TERMQ0ttWUhqVVhyRjVDaHNONVQ0S2NSMm9ySjJHdEcwQUY1WF95TEJfVE9ZV2ZQeExUREg0ZlpUWG1PclB3VVF6dUhHM25yU1k5Q2Q5d0Fwdm0xc3lDYVc1eWItUzZ4Z3ppOGZ5Z204OGg4T2JUeG1KN2pGN0hHbFJmWVdGY2lGbUFVYm9DVlNiWjB4cEstQdIB6wFBVV95cUxPSmQzeHlyZFhSVS05RVJSWG5IVTNjeE9ISnJoclk5dGJrc3RqRnJCa0N6S21odkFkMFJXUWhxQmNWY2ZTamFmU3JIVEpmM1M5Q2tOelB4MjAxSG4zRkZYeXVHMUo1NWdRNnN2QTVveTZSOGg5WTNCR3BNemtmUVJ0bVpMUk9QbVdRMUsxcXNiVjJORmxkaUpGal95VzY3U05JMm5LaG1wVTF2MUdpMjhaRTNwcmRSc3BNWVhCbEkzWnBleHd1Uld4VzUtTjIyZkJFblVxUlgtdHlvbzhWWGdjYi1ZNXlTWko5S0hR?oc=5",
+   "published": "2026-04-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suicide bombing at Domel police station in Bannu leaves 5 civilians dead, 13 injured",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9sRHpOZTZ3a204T3RmakFrdVJLdVpWQnE4VVEyczBZOHZHNzNWLWNFSkxqbE0xU0oyalpwdk1tTHJJMDNjX1A4LQ?oc=5",
+   "published": "2026-04-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Authorities ID man killed by Wichita police, say officer had no option but to shoot",
+   "publisher": "Wichita Eagle",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91UmRwZE9YekVPMlFTNm54NkZhMVZKLTB1V1JkbmotbUJvaVpJckJEbXNsTjVsU1BKNnVSNHdENk9oYnZGZnkxUXV6RFBpOUdDSnRRVEFOZ2hWTmxBY0lMQnVLRTkydU1zT0lLYWxB0gFuQVVfeXFMTjlnWHB3eUZCcmhjb0JKN0xOVE9UeXE2RTFfUkd5b21zNFd6VWhwazlBZkZNaHlYOENKMlpzaEU4UHIzd1JrMTN3Ul8wY3FqSHRlYUhOQlVrUGhEdFZ2Tkh3SV8xTk80MndQSGJjUUE?oc=5",
+   "published": "2026-04-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suicide Bombing Hits Police Site in Pakistan’s Bannu, Killing Five",
+   "publisher": "Khaama Press",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRXZoNmRzZ2tsQlc2Mk5NcVNGYkZMVkwxQWNtQnFlTW9KWUZtOFJKQTM4a244TzlFMWNiZVRkZlRCSzhXU1Q1MGZZR1ZyVEZiWXoxUkJIWU5UTnBlM0loWURzVDlDaTVmZ3JSamdsYTJ4dl90V1l6YmVfTEtiakxjQ01NRzY1WHplTTBMNnJoSlk3dw?oc=5",
+   "published": "2026-04-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Three Pakistan army collaborators killed in Balochistan",
+   "publisher": "Balochwarna News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2NuU0pGOEZ0MG9jMWhQekM2MWRDZkV6VlhlNnVPWlh5QWlqOGhJQmo1amJRMDdVbVhyZ25GU3pVT1dtY3hQTFQ4VHVoeVg5eTAtU2hEbFhWdTBlUjJ5RGJzVzd1UDJSSDNwTFNkV0ZvUHllaTNCWk84Y202WVY2c0RCdkZheEV1cTd1bUtlUHAyUQ?oc=5",
+   "published": "2026-04-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police arrest the stepfather of 12-year-old girl who was found dead",
+   "publisher": "CT Mirror",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVFlDTUdOdmFYeGZfbURhWF82SmpVVkZ0aURYOW9MLTU0REF1RFROSl9LU0dJa3VfU2dYQmxFTkhVaVRZdWc1X0hLdTQ5LVpQR093VjFodEtJaHlCaVVJUTJvWHc5R2lnbGpDUFBZNW1iMkhFbmVCVFg0N2lROU96RnJhUEFrSjg5QkZyUERJTDB6X1pMa0stUS1WZy1aNmR3emc?oc=5",
+   "published": "2026-04-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Trump administration covering up mass US troop deaths, injuries in Iran war",
+   "publisher": "The Siasat Daily",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEgzYk1xekJ5VU9jVzIzSnhDTDRUMGRBRFIzbWZRZmdQdDN2NFUxU1hwendaZkRaSTJxZm8zYTgwWnh5UXBwWW1QblFuTlBVNENVbXFwdkVpY2JkMzBUWmRPdnNQYjMwLW5BUlJfZ2oyWlVkVC1QUHZDNVRKVWhhTHFTSklDVHB0bEVwYmd3NDZ6OHh6c3VmSHVlR0xOeTN1ak1j0gGoAUFVX3lxTFBHd0hFWW9XS2pyNWNPYkptWERmRjdJeXh6cmhCbDVPYkVhaWlXRFRidU9jNHBNSlR5QU01NlRQQVpYNDZYaEdYQ3cxeHVybzNmaWZKdWViSVZqUW9xRU44Wl9BSHZmbWFERTFrbkdBODRiYUNsNVRnM2lVeUdIRjhTSDFYSmNoLU93REJKc01UVVBsY0p5eXFJNzZxYy0xdjE4cThrTEhSUA?oc=5",
+   "published": "2026-04-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suicide attack on Pakistan police station kills 5",
+   "publisher": "EFE - Agencia de noticias",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnkzOFUxeWdMRm00M3dCLV9rYkw5WFVEVV9jcy04cHRtdjNhWHlic1Rncll5NjhoY0ZHMF9JMGRGOFJKajdlTUQyLWlkckNVYWlwYkZ2MWVkS3ZuM0F1TU1pRnNHNThMajlaMUJaSGRUWU9VRVJibzdUVTdRQ3FxUjBhMFBFQUtIU3ZWOW9IQnBRUU1xalZPaVVZZm54YnFNcHNTTWpn?oc=5",
+   "published": "2026-04-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Investigators: Ex-NYPD cop who allegedly killed parents was motivated by money",
+   "publisher": "Court TV",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0hRZUdHa3A1bDZVLTg2dU5aTFVGdlhtcHNRY2I1aS03WFd3NlRtYmdkOGxuNjBqTTNKWHo5TTl3amw2czdLdmtVSXN1YTdCYXZZVjFZUnpvYkdXenlYeG5RY2VSN2lST29zS1g2VUNyaDRXMUlEUU5HaGpWSFFFWllYS3dKa25sUVNYcjdXTGxhenFOQmVDR1NLWm9VTXVCOUdkUEFJcjB6aWM?oc=5",
+   "published": "2026-04-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Federal jury awards $126 million to family of teen killed in crash with former Moore police officer",
+   "publisher": "KFOR",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX2JoU0s2THBKelZudFRYc3NaWWdBUnJfdi14cG9WSDJ3SnFDNUVGTHhHd1ZSdUNvemswLXJTclphd2Z3c1JxRTN0dlh2WmtOaF9EZERBUTF0ZE5taVFObW1jSG9sUzNDelJycy1nVWNsZTlOWWxYOU5BRGJBQnJCaklZWTlwZzJSN0FJY0RGVkNUbzE2RENTYWlYNWRQOTRqdTN3cFpGOHpSTWFpZzYwV0JSWWNqWGhhaUxsVGJ0azFKbGdKbmfSAcsBQVVfeXFMT2E2cEdCM0ZUOS1pRVNTalJveWVGUnZRekUwX252aC1HazhFMk1iLUUyN3YySGhSSzh1cm1YV1lwVDAwWTJWUF9DeTZsS0lQejV4Q04tS3M5X2ZyUjRpbnctVW5aUDN3UktTTklqbmpkNFBtQXhyX0FTd0tUdUNaeDJaYUk2UW5lOFNFdFR2SVpNc3dvaDI0Mkd4bVYzS0NKOFR0ZnJoM25UMWNmZm1NVFpVRGg4aGtSc1N2RmFVSnJydzhKZjRJY29yaTQ?oc=5",
+   "published": "2026-04-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Balochwarna News": "icons/balochwarna-news.png",
+  "Dawn": "icons/dawn.png",
+  "KabulNow": "icons/kabulnow.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "The Defense Post": "icons/the-defense-post.png"
+ }
+}

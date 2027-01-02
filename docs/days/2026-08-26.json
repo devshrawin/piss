@@ -1,0 +1,139 @@
+{
+ "date": "2026-08-26",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260826-871f"
+ ],
+ "articles": [
+  {
+   "id": "r-041ad6f16e",
+   "title": "Ranger killed in Azad Kashmir road-clearing operation amid months of unrest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/ranger-killed-in-azad-kashmir-road-clearing-operation-amid-months-of-unrest-2655938",
+   "via_google": false,
+   "published": "2026-08-26T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 26 Aug 2026 in Azad Jammu and Kashmir; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260826-871f",
+     "date": "2026-08-26"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-bb8cf69c54",
+   "title": "Rangers soldier martyred in firing during AJK road clearance operation",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/969828-rangers-soldier-martyred-in-firing-during-ajk-road-clearance-operation",
+   "via_google": false,
+   "published": "2026-08-26T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c56b75d6db",
+   "title": "Rangers Sepoy martyred in AJK road clearance operation",
+   "publisher": "RADIO PAKISTAN",
+   "url": "https://www.radio.gov.pk/26-08-2026/rangers-sepoy-martyred-another-injured-in-ajk-road-clearance-operation",
+   "via_google": false,
+   "published": "2026-08-26T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ebee304570",
+   "title": "Rangers personnel martyred, another wounded as armed men open fire in AJK",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/679325-rangers-personnel-martyred-another-wounded-after-armed-men-open-fire-in-ajk",
+   "via_google": false,
+   "published": "2026-08-26T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Rowdy found dead in lake after escaping from police escort ambulance in Bengaluru",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaWQ4LUhYa0lldnhJeVlqb0twQzBaZW5peVp3WktPSEVIWm12RTRyZjFhaU1TTE1QdkI0V0p2MzNmcmtoOVpfWXdyN0tEei1oeHhlYXNPZGFlV1N5a1V2TExWZV9GUjVZLWJvNVBDelFXYjRrNHlDMHFrUUFIN1lPaERSYmlFUjdoUGRFcHNKcE1yNnZkZmVoX2xyLWpEZEh3dFp3MUZpZFRLY25sazd5UWRmbk5IaWVjaGd5a3NNQ0FYbDBnaVRQdGhObVZlbDJ3WFFnX3YzaXdqZndFVjM4NUNCcTJPV19rRHJwa2tlWdIB9AFBVV95cUxPSk9ibXJFTEI0elhFOVQzQ3VqRVNlM2lVaC1odEF1QTk4OE5SMDNyaXZudHd6aHgxUVBEa3Zzd1MzTTBEaEllWXc2TFAzdlFqM1Zrd1VmWk1uSWx6OVFzMm1ONVY3MW9sMjlLb0Y4dXVnZlpydWZScktVQW5nNTNUVTlncFl3NDVza2laQlFPZFlGcmNjdDYyVTdzNW0wNWJhUFFNbTlhY2g1TElveGtpbjZOOVlJMF9lQ05RdVRGX2RLcmU4clJEOGtDN0ZDOXlVZVV1ODlHOGFFQk5JTDJLSlNMWUs3MkQteHVENjNyOTdjNDIt?oc=5",
+   "published": "2026-08-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two Former Afghan Soldiers Killed In Pakistan, Say Sources",
+   "publisher": "Afghanistan International",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02UVpDYktWUUNQcGp6MktOSnVrRUl3eVBiVUN4X2JnS0hhRHRRTnFHTVJaakhXbDFBUEo5VWxWMW9ESGxEcjN1SnR0OHZoT0E?oc=5",
+   "published": "2026-08-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Fundraiser for police officers killed in A66 crash in Middlesbrough tops £1m",
+   "publisher": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlOVhzVldTNDE0UTh1NndqTG0xWTFGdTRXNUhSMmFzdlhOYzBrZk9Qa0ZXOEdVWDBGbTFZb1JncGJSeG9FbXBCQ0RwdVlxMElwREQ0OF9BRDNxakJN?oc=5",
+   "published": "2026-08-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two Former Afghan Military Personnel Killed in Pakistan",
+   "publisher": "8AM Media",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMTZobGhsY2FtNjgzWnVfd0JxYnktMXJtdmdZd3RzUzNXVXVQb0FVVG5ONXFoZHMtbGRub2Y3U1BobWszdTZmQXZsZ1A4enNRbUpVcklUTGh6eXVyejI1OXBoQ3gwM1RGVHliZ3FEQzM1T3F0WEVjeU85ZHZMa0c1RA?oc=5",
+   "published": "2026-08-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police, community members attend funeral for Worcester officer killed in apparent murder-suicide",
+   "publisher": "WBUR",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZERPcWJ5MU9lWmFyWWM5a3F5b0hmMmZzeENIMGI1eEpRcHlWWTN0UFE5QTZWQzc0VmZuZEdrT243blptbzhvMXJEVWNZbWROOGFIc1FHNlVmRnVPQ09QLTcwUlBwVU9UNE1RVHRmTGg3cGw5NDBFLThtZ1J6dGdVWg?oc=5",
+   "published": "2026-08-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two Former Afghan Military Personnel Shot Dead in Pakistan’s Quetta",
+   "publisher": "Khaama Press",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTFGcmdPQ08xdXhEb0g0Q2p2YUJTUXotWVlzeXQtNVFtZlBjdGRfNG9wOGxxRTE4TmxucFl0UmRGUEtyaXFqQlRBbm5ISHFIa2Q5UHdveXltN3JlZUpNY1plSTU4bFo3THF3Y05UVk5xbzZybEI0dkkyTW5XbHpVWVFVdHVKYVQzMG5KX01nNHhNYVFr?oc=5",
+   "published": "2026-08-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "A Lower Pottsgrove man knocked on the wrong door. A cop killed him, thinking he was a burglar.",
+   "publisher": "Inquirer.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPamNTX1FZdFhvOFFqVTRDM1VUM19Wb2k1VHRNY0pEMEhiblFUZUFqNWNoOWFUSkNuZzdhSzVVaklWMkhUZVRjdzdEaEdVemtxNGdhblIxNkszYUlrVWo4RnROcTJybjZWckd5Q0RjcUNzV1czbTAxMWthWllpdWJYZGhoRkUyMEQzYWxVRV9yOHFMaFNwT1g3aTd1blZXd0FOYXZLbzNEZDBaTVU?oc=5",
+   "published": "2026-08-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260826-871f": {
+   "title": "Ranger killed in Azad Kashmir road-clearing operation amid months of unrest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/ranger-killed-in-azad-kashmir-road-clearing-operation-amid-months-of-unrest-2655938",
+   "via_google": false,
+   "published": "2026-08-26T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Afghanistan International": "icons/afghanistan-international.png",
+  "Arab News": "icons/arab-news.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Geo News": "icons/geo-news.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

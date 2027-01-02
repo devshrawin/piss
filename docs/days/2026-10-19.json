@@ -1,0 +1,291 @@
+{
+ "date": "2026-10-19",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261019-626a"
+ ],
+ "articles": [
+  {
+   "id": "r-02b225c98c",
+   "title": "Pakistan army officer killed in IED blast during Balochistan operation",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-army-officer-killed-in-ied-blast-during-balochistan-operation/articleshow/135041355.cms",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 19 Oct 2026 in Balochistan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261019-626a",
+     "date": "2026-10-19"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-08df642571",
+   "title": "Army major, 4 militants killed in security operations in southwestern Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/army-major-4-militants-killed-in-security-operations-in-southwestern-pakistan/4093022",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-3b02bffd8c",
+   "title": "Army major martyred, 4 terrorists killed in Balochistan IBOs: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2038237/pakistan-army-officer-martyred-4-terrorists-killed-in-balochistan-ibos-ispr",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-55945002da",
+   "title": "Major martyred, four terrorists eliminated in Kalat, Gwadar operations",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/978461-major-martyred-four-terrorists-eliminated-in-kalat-gwadar-operations",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-60d139ac1d",
+   "title": "Army major martyred in IED attack, four terrorists killed in Balochistan IBO: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2635666/army-major-martyred-in-ied-attack-four-terrorists-killed-in-balochistan-ibo-ispr",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-62cdbf7712",
+   "title": "Major Wajahat Waheed Martyred in Gwadar IED Attack, Four Terrorists Killed in Kalat",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/major-martyred-gwadar-ied-attack-four-terrorists-killed-kalat/",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-7276fd5a3f",
+   "title": "Major martyred, four terrorists killed in Balochistan operations: ISPR",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40444912/major-martyred-four-terrorists-killed-in-balochistan-operations-ispr",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8cad4d512b",
+   "title": "BLA claims seven Pakistani soldiers, including major, killed in attack on military convoy in Balochistan",
+   "publisher": "www.theuttamhindu.com",
+   "url": "https://www.theuttamhindu.com/world/bla-claims-seven-pakistani-560549",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "claim",
+   "toll": 7,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8ffdac4eff",
+   "title": "Army major martyred, four militants killed in Balochistan operations: ISPR",
+   "publisher": "The Nation",
+   "url": "https://www.nation.com.pk/19-Oct-2026/army-major-martyred-four-militants-killed-balochistan-operations-ispr",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-98b5092085",
+   "title": "Army major martyred, four terrorists killed in Balochistan operations: ISPR",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/687214-army-major-martyred-four-terrorists-killed-in-balochistan-operations-ispr",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c10216b5bc",
+   "title": "Pakistan Army officer killed in IED blast",
+   "publisher": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/pakistan-army-officer-killed-in-ied-blast/article71602199.ece",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 19 Oct 2026 in Balochistan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261019-626a",
+     "date": "2026-10-19"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-e9e4d1c0fc",
+   "title": "Indigenous-made Bomb Blast in Balochistan Kills Major; Forces Eliminate 4 Terrorists",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/balochistan-indigenous-bomb-blast-major-martyred-4-terrorists-killed-2272511.html",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ece74f07a6",
+   "title": "Pakistan Army Major Killed in Balochistan Attack as Security Forces Kill Four Militants",
+   "publisher": "thekabultribune.com",
+   "url": "https://thekabultribune.com/en/0011591",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ed70debe3d",
+   "title": "Army major, four militants killed in operations in Pakistan’s Balochistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/army-major-four-militants-killed-in-operations-in-pakistans-balochistan-3004582",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Apostle Justin Heath: NC church, family mourn pastor killed in crash with off-duty Durham police officer hours after sermon",
+   "publisher": "ABC11 News",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVzZNeEIteFV1aFVGZUdoMzdOSGp6aFZURl9TNFpQekFEd2lOaC1XNk1OLWtyRlpGNkM4RTZtM1YtTDAyZVBZcFEtbGdfZW13SnkwYTU2RmNpZG0wZ2RiRjFCMnRtMC15R2JrVnljRWdJdHAwenhlcWFKVWVaaTRPN2Y1VnFYUS1ZVm5USmZZd3Rzd3MtS1lDZGNHQWtOSVp2VGx5M21lZEpXTjVXR2UtTkNPa2E4aWZvdUxYVTQ1MzlJd1A2WXhBVFI0Q1V5Ni1kSXY1XzlHb9IB3AFBVV95cUxPSWMwS29QcXJkMERfa28xNm9vaUdvbzluN0tTakNCQUFQQ3B5eXV3aEtsVXhtRl9OR09rZFJfTGJ1d3VUTFYtZzd6eG5KdTF0UVBIbGxNUy15NGRTQXRncy1KWnhOU0hYcTdfOGt1OEFEeW56WXVjckp0ZmlhcGhsYXR6QTlKVkI4Vkk3LTVPN3pjZDgydWlUM0NMM2w0SjBTYW9iR05WUUZCQ1VKal9Mek9HdXBDaWlxQ1VSa0d6NjhiQWNMeGVDZVV6eGxfUVNDSnF0Vk5ZSHdhVU5y?oc=5",
+   "published": "2026-10-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani Army announces death of personnel, 4 militants during security operation in Balochistan | Gulf Times",
+   "publisher": "Gulf Times",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMUV1cm9SQ2xDbEtYem5IS19ZNlZxT1lKaHBQb3F6MlRpckVHdzRZak1lalI3TVIxVTZ1a3NKOXVhQ2FMaU9FSmd4bUFrVXdyWXpHdG1FQzk2YzYwUkpMWVlWbC01UjFTTUlGVEVpc1Y1d1NoWlBpNTJLN0Y2TE9fWVVPSDRfdTUxV1FlUDh6eWkxYm1Rc3dkaTRjWUJvQ3JLSEFNM0s2eU5WSGxqN01WUllheU00TV8zc2p4bmRHQkU0ZTY2UFhpeE1UMEJuNmtORXhESDNEanAwSDdqb0xsNjFBRDdKazNKSW5HV21WMWNDYkHSAfgBQVVfeXFMTkE5d0JyX0dNWTI3c1NYVjhWdmhyMGo4aUtJZHczTURKRmxaeDBaUnV2YUNYSEZzWllzVHZWTmlZeEZ1VFdyNTM0bW9vV3dRVi00QzkzSTRnc2tQU3lLT0FYMmFyZmgtU3VtSnpyOUJtaUJJZU9uYkJBc1JfOFA5c1VMMldrQ2VNMS1rcnpzQXJtX0ZXNjlIcnY0b2dzTmU3SHJIYy1Vd2h5VWVIYjB5YVhJSGQ0a3FjVDNSZEhwSU9tdTFEOUZodjdpWUFBS3FtSUJIN1kxd3hQMWJFQWVmTXlxSnJaVDJqeW9MN3Y2YlNDaWxGOEZGZWc?oc=5",
+   "published": "2026-10-19T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Four Soldiers Killed, Dozens Injured in Fire at Canadian Military Base in Alberta",
+   "publisher": "The Diplomatic Insight",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY2xjb29iaHRmRk1oM3Bwa2VvVjItVDNZQWYxdTJjZVZiWl9qaU1FcDlPNVUxXzlCMnlOemY5ejB0QUJSNDdHd1R6M0ZVVGlDd0dKUHZXNUxVTDR6T0U0TDZDVXZYUXNfdzE2d056eGJ0NzR6SG1aRFNqYUE5M3EtbWV3bw?oc=5",
+   "published": "2026-10-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man killed in shooting near Columbus mosque, victim identified by police",
+   "publisher": "WSYX",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOeUtYcGI0ckFtcVkzejdNWlJiRTJZNkZhclROaGQ1VzFVSjRxUXZYU0RGWmZpN1EwQkJoRTFJMjFYUElNd1FBTmota3c3aDdhUGhmVnVOVnZET3J4c2tCUmlCakNlQ1pHZ29wdVVKRUk1M0pSTkp3U0U5eXgyYVBOWXFHZFMwd2MzVlduQURCbm5MUEdUNnpnYnd0NGhweklqaTRlM2l4NnNsNG5Tc1F2dEpmM1FYT01sOGFDa3NHbVNJZktqT0FDY0JiT3BwZFRVc18xald5cE9SdzdzUnFqMGoxQ0VkVjV2NnJzT0xkSkRFRWE2U3dubnR2SzJmYl9BWjBzN1NQOHlfZw?oc=5",
+   "published": "2026-10-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Officer Seiber's death puts police-community relations in focus as West Philadelphia mourns",
+   "publisher": "The Philadelphia Tribune",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZ1JCel9WUE1CNlhaT0RzcTYtT2NDeVdOX05sUnBNVy1EaWdKOVBmb0xPY0NoYVdGTEdLeDdHWU5rUHliUGF1bGZQNkdDai1vb1llaTM1dDd2ZHA0OE50ZVJ6V3UzSHRnWFNwNW1INUU4V2FCYzR3cHBwTnZwc1hLTG5waEZ4b2FycXlNam54dHZEQ1lDelZhVHJZejVIaG5ZcWRzSGxIWHk1N2JiMVRfNUx1R3Z3aUZXdkJqbW5NcHBCMjVnTlJYZWUzdjNyZjg3X1hOUWJkUng1SGhBNFkxVTNUNVVlaFNGdnhmb1M3X2hZSXNzdGNRVjJNbHdUNmZ2UHJQV1BkRjNWcnJxV1R5dQ?oc=5",
+   "published": "2026-10-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mississippi AG says police shooting that killed 1-year-old was ‘justified’",
+   "publisher": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY19Ub284R3pBUTJWc2N6UFVmY0VSVHB5dXhrQy1Wd0tDUTVrZ3oxTFEyczZnUlN5ZW1waVFBU3JPQ2g4TlpIQlZvZGdUcHlLRlh2M1RpTmJiLVRZMTh5YUN1Zk55M05lWUI5eW5RbkJETXp6LW9EMVdJWFhRZGRyZUNiOW03U1dCVlhnVHBLc3dSSTlxWVZSS3luY252MFRlT3haS3pKMmNwbWJTc3BReFYzTk9zUQ?oc=5",
+   "published": "2026-10-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police shooting that killed 1-year-old Senatobia boy ruled justified",
+   "publisher": "WAPT",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOalVWS0pLQWtOcmJZakVfN0RSOWhxZlpHWTBBdEUtSkhzeXBqeHMzSjFBVjdCZkNHTUJIV3AxbGlaTnN0c3NfR2h2LU1aeUxRSTdXMWdRcENHaU92TzZiQzlzcVBYR3BTYUN4MlpqRXhyVkppYW5OR0F6dWNDRjk3S2xGZmVSN253SHp6QkRrVFhfMlZjdFQzQXF0STRfYzJQaENnTFFCTXBrbGx1?oc=5",
+   "published": "2026-10-19T17:44:45Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261019-626a": {
+   "title": "Pakistan Army officer killed in IED blast",
+   "publisher": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/pakistan-army-officer-killed-in-ied-blast/article71602199.ece",
+   "via_google": false,
+   "published": "2026-10-19T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Geo News": "icons/geo-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Nation": "icons/the-nation.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png"
+ }
+}

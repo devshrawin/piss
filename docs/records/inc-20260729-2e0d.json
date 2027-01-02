@@ -1,0 +1,39 @@
+{
+"id":"inc-20260729-2e0d",
+"date":"2026-07-29",
+"date_basis":"published",
+"district":"Swat",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":4,
+"basis":"1 death: the highest figure carried by 4 separately worded articles.",
+"figures":[
+{"toll":1,"sources":4,"publishers":["Dawn","Geo News","Independent News Pakistan","SAMAA TV"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-07-29T07:00:00Z","from":null,"to":1,"report_id":"r-0a5249660b","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-60b8de12c3","title":"11 police personnel killed in northwest Pakistan attack","publisher":"Anadolu","url":"https://www.aa.com.tr/en/asia-pacific/9-police-personnel-killed-in-northwest-pakistan-attack/4013320","via_google":false,"published":"2026-07-30T07:00:00Z","toll":11,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-3a9469e623","title":"11 police personnel, 15 militants killed in overnight attack in Pakistan's Khyber Pakhtunkhwa","publisher":"The Times of India","url":"https://timesofindia.indiatimes.com/world/pakistan/11-police-personnel-15-militants-killed-in-overnight-attack-in-pakistans-khyber-pakhtunkhwa/articleshow/132731994.cms","via_google":false,"published":"2026-07-30T07:00:00Z","toll":11,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-2f3fcfafd3","title":"Attack on northwest Pakistan police post kills 11 officers","publisher":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/7/30/attack-on-northwest-pakistan-police-post-kills-11-officers","via_google":false,"published":"2026-07-30T07:00:00Z","toll":11,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-1685d78413","title":"Constable killed during counter-terrorism operation in Swat تازترین","publisher":"Independent News Pakistan","url":"https://www.inp.net.pk/ur/news-detail/pakistan/constable-killed-during-counter-terrorism-operation-in-swat","via_google":false,"published":"2026-07-29T10:22:33Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-a25fc6e4e3","title":"Several terrorists killed in Swat operation, police official martyred","publisher":"SAMAA TV","url":"https://www.samaa.tv/2087354360-several-terrorists-killed-in-swat-operation-police-official-martyred","via_google":false,"published":"2026-07-29T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-641cda521e","title":"Four terrorists killed in Swat operation, Elite Force constable martyred","publisher":"Geo News","url":"https://www.geo.tv/latest/675239-four-terrorists-killed-in-swat-operation-elite-force-constable-martyred","via_google":false,"published":"2026-07-29T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-0a5249660b","title":"Cop martyred, 4 terrorists killed as operation continues in Swat's Matta: security sources","publisher":"Dawn","url":"https://www.dawn.com/news/2019223","via_google":false,"published":"2026-07-29T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"seed"}
+],
+"publishers":{
+"Al Jazeera":"icons/al-jazeera.png",
+"Anadolu":"icons/anadolu.png",
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png",
+"SAMAA TV":"icons/samaa-tv.png",
+"The Times of India":"icons/the-times-of-india.png"
+}
+}

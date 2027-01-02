@@ -1,0 +1,42 @@
+{
+ "date": "2026-01-01",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-0a7f7a40cd",
+   "title": "Sibi hand grenade attack leaves 1 dead, 5 wounded: police",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1964484",
+   "via_google": false,
+   "published": "2026-01-01T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a77819015b",
+   "title": "Roadside bombs, then gun attack: 11 Pakistani paramilitary troops, 19 TTP militants killed near Afghan bo",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/roadside-bombs-then-gun-attack-11-pakistani-paramilitary-troops-killed-near-afghan-border-ttp-claims-responsibility/articleshow/124379009.cms",
+   "via_google": false,
+   "published": "2026-01-01T08:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

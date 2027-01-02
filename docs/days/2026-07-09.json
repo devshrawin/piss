@@ -1,0 +1,219 @@
+{
+ "date": "2026-07-09",
+ "counted": 18,
+ "incident_ids": [
+  "inc-20260709-2d07"
+ ],
+ "articles": [
+  {
+   "id": "r-0a5029ae74",
+   "title": "'Asim Munir Murdabad', 'Pak Fauj Murdabad': Angry Families Protest At Quetta Hospital After 21 Policemen Killed In BLA Attack",
+   "publisher": "Republic World",
+   "url": "https://www.republicworld.com/world-news/asim-munir-murdabad-pak-fauj-murdabad-angry-families-protest-at-quetta-hospital-after-21-policemen-killed-in-bla-attack-2026-07-09-131833",
+   "via_google": false,
+   "published": "2026-07-09T07:00:00Z",
+   "kind": "claim",
+   "toll": 21,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-2368665826",
+   "title": "38 security personnel martyred, 54 terrorists neutralised in recent Balochistan attacks: Pakistan military",
+   "publisher": "Phnom Penh Post",
+   "url": "https://phnompenhpost.com/international/38-security-personnel-martyred-54-terrorists-neutralised-in-recent-balochistan-attacks-pakistan-military/",
+   "via_google": false,
+   "published": "2026-07-09T07:00:00Z",
+   "kind": "recap",
+   "toll": 38,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-2acc5550e1",
+   "title": "Over 40 Pakistani security personnel killed in three attacks in Balochistan",
+   "publisher": "امید رادیو",
+   "url": "https://omidradio.com/en/2026/07/09/over-40-pakistani-security-personnel-killed-in-three-attacks-in-balochistan/",
+   "via_google": false,
+   "published": "2026-07-09T07:00:00Z",
+   "kind": "rollup",
+   "toll": 40,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-2f9341c7ea",
+   "title": "38 Pakistani Security Officials Martyred in Balochistan Terrorist Attacks",
+   "publisher": "Times of Islamabad",
+   "url": "https://timesofislamabad.com/09-07-2026/38-pakistani-security-officials-martyred-in-balochistan-terrorist-attacks/",
+   "via_google": false,
+   "published": "2026-07-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 38,
+   "why": "Held for review, not counted: The same figure is reported elsewhere as a total of several days.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-3279bbf0ff",
+   "title": "How BLA and TTP rattled Pakistani regime, killing 38 personnel in Balochistan in 4 days",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/balochistan-attacks-38-security-personnel-killed-three-attacks-four-days-pok-protest-taliban-bla-ttp-2943959-2026-07-09",
+   "via_google": false,
+   "published": "2026-07-09T07:00:00Z",
+   "kind": "opinion",
+   "toll": 38,
+   "why": "Not counted: opinion, explainer or fact-check.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-336967d672",
+   "title": "Balochistan: 11 Pakistan Army soldiers killed as BLA ambushes convoy near Bela area",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/07/09/369041/world/balochistan-11-pakistan-army-soldiers-killed-as-bla-ambushes-convoy-near-bela-area/",
+   "via_google": false,
+   "published": "2026-07-09T07:00:00Z",
+   "kind": "claim",
+   "toll": 11,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-66f7672574",
+   "title": "Bodies of 21 Abducted Police Officers Found in Pakistan's Balochistan, Death Toll Rises to 30",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/bodies-of-21-abducted-police-officers-found-in-pakistans-balochistan-death-toll-rises-to-30/",
+   "via_google": false,
+   "published": "2026-07-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 21,
+   "why": "Supports the incident on 9 Jul 2026 in Balochistan, but it reports 21 where the count is 18; it is the article that opened the incident.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260709-2d07",
+     "date": "2026-07-09"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-e2bb8dfd89",
+   "title": "Bodies Of 21 Abducted Pakistani Police Officers Found In Balochistan",
+   "publisher": "Afghanistan International",
+   "url": "https://www.afintl.com/en/202607093652",
+   "via_google": false,
+   "published": "2026-07-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 21,
+   "why": "Supports the incident on 9 Jul 2026 in Balochistan, but it reports 21 where the count is 18; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260709-2d07",
+     "date": "2026-07-09"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-ef566117df",
+   "title": "38 security personnel martyred, 54 terrorists neutralised in recent Balochistan attacks: Pakistan military",
+   "publisher": "Asia News Network",
+   "url": "https://asianews.network/38-security-personnel-martyred-54-terrorists-neutralised-in-recent-balochistan-attacks-pakistan-military/",
+   "via_google": false,
+   "published": "2026-07-09T07:00:00Z",
+   "kind": "recap",
+   "toll": 38,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-fed994691e",
+   "title": "Insurgents kill 18 cops, 11 soldiers abducted this week in southwest Pakistan",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/insurgents-kill-18-cops-11-soldiers-abducted-this-week-in-southwest-pakistan/articleshow/132275050.cms",
+   "via_google": false,
+   "published": "2026-07-09T07:00:00Z",
+   "kind": "recap",
+   "toll": 18,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [
+  {
+   "at": "2027-01-02T04:57:03Z",
+   "incident_id": "inc-20260709-2d07",
+   "type": "manual",
+   "text": "Manual correction (set_toll 18): Dawn reports the military's 8 July account: 9 police killed at the Ziarat checkpost, 18 abducted police and 11 soldiers. The 18 here are the abducted officers. https://www.dawn.com/news/2013868."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Perth dad accuses Pakistani authorities of corruption after daughter shot dead by police",
+   "publisher": "Nine.com.au",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSDFjeW9xYnljZGw1eEtsdHF4c0lDbTloVExJVGhPTjkza2JVakF4eFFqTklvMzRISW9FMXQ2anVRemZNOU9IRm55cjdfWTBmcWZmRUpaVllzNmI1ZGt6SkZ1STJVRU9GVzFuTzF6aE4zOGZWTEc4WkV2bDFsckhOVEVacUZISlBweXhGZTRhZE9qaDdWYlllXzR5WmhpZGVYV05wVmFCWUhOSHRsZUIyWHl4OFdDR0dTWUVVRGlRc29zQkJGWTRhdi1OY0xtY2lUd3V1RE90Z1pLenk3YUtOUVdRMA?oc=5",
+   "published": "2026-07-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "'Asim Munir Murdabad': Families lay siege to Quetta hospital, demand bodies of slain cops, vow..",
+   "publisher": "Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNanNwSmdrbmNCSGJ2c0ZuQkxKOWtSR1Zza3VtYWdLeDFqSGFTdFFiS3pFQmNvbGctczg3TUN4bWtRbExMMHhTNzFCMGt0bDN4VURET1dQLXQwQnFLalh5R3hTLV9wMGNaS0V4M3J4WVRvR2JVc3NZVUNmd3FQOWZVZjZ1Y0xPSE9McFdEU05ndmk1SkFadmdmVUxTNGdKSHc3Z2hsZzU5ay1BczIzMHhGTVg4d0xHUTBtRjN1OGs0SHcwSEtXUXJ2MmdsejJ6RGFyYXFzQUdpV1BTUHY2SWRPRFFDSXZUaTZVbFJVZmxGcmtmN2xuMGthY3BPaTJoc3fSAYQCQVVfeXFMTTNQWnJXN2d2T0hvQ3B0blNZYmZ1dzczYmRWYjdEc0lWSHpPRmI0WDkxRXVrSF9tclpxNlpyVm1CYUNtN1VSSWNOdUNvTnRoM1lPUlR2YTdiTlVKLTV1aFNlM3dsOXNlQXJOam1VVzFSaGpSQU11Y0Q2TDZ0MTZrUjlDcUtwT2ZEUFB6S3F1NTdfWENwT1k3V2VvZVZlVVV5WXc5N2hBRWhHNXB3NWdoU3JxaUtIVnNsVHp6Y0dFZ1k3RFNZZkN0NjlQYndOaVlNSGtJUFRySXVEdzZJaTU4U21PNHpTeldNVnNXWG84SHNKdDJDQ004ekVZQWZXZm9YWHl6eGI?oc=5",
+   "published": "2026-07-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan PM arrives in Quetta to review security after recent militant attacks kill 42",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWlfNGZfRllMdHhjQjUtWC1YdV9ld1FUZWpJR3NCZFo5UXM1WjBBelBjYnBMTG4wYUJLN2RXYWQwR0w3d1VVSzAtYlR1aUdYSTI1QzZzbWIzMXRXQUVtREpES3lBVVNUSWgzTUlJSlVyTllMbDBSeWwxVE9KTXJTQ2NvN3g3X3RIQmE0QnlZbHE2TFJwa083STJONjVMUGxyZlBISmtfZFRoSFZwNE0zMTgxYThtYm5TeHVXS2pUbE5SVjB1MkE?oc=5",
+   "published": "2026-07-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "'Asim Munir Murdabad': Ziarat Ambush Rocks Quetta As Kin Clash Over Bodies Of Slain Cops",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUzFMcDZEUkd2SjJDOEtpVG9Zc19oMjI3Mzg5MUhNbDZWTC04WWRvRW5GczhZZGExQlRISGQ4dXNhOVlsMHBiaUI1YUtTeDZQSUc5R0ZWbWZUUUZaMkx0MTFMODdVSUNtbEVPdkI1UUE4eDZIay1yc3Z5VHJYbVpqUXl5NW81UW1lTzY5MjNvSTVRb0h0N2U3YV84bUQ0bm1iTFRkcWk3OVByWFNkSzZHaDY5RlQyU1BILV9KQ2FMcHdKRFB1cS1wUVZiZ19uZ9IB0wFBVV95cUxPZV9RdEhLNnl1a1c1NDhyZ0x0ZmJUNndtU3d4UEVNbHF4bE9WZ2luR1k3eWEtTDM2WmlnZkRIWERlUGlJOVl1TFBxTklqQ2xwQ1lGamZaTy10WXRBazM4RWhNakpKTkktWkh2V3ZIYXZDSDlBZjRpVTZGb2x3aG9tNXNXcTJ4ZUYxSE42OUw3d1FsZVFQUVNyZGVEMHljN21HalFacm1DVU8zTExtdk9MZkxJaU8wdEhXaEZfVnNhLVNGUVJvLXBDMXZ2VFhxVWJOcG1J?oc=5",
+   "published": "2026-07-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260709-2d07": {
+   "title": "Bodies Of 21 Abducted Pakistani Police Officers Found In Balochistan",
+   "publisher": "Afghanistan International",
+   "url": "https://www.afintl.com/en/202607093652",
+   "via_google": false,
+   "published": "2026-07-09T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Afghanistan International": "icons/afghanistan-international.png",
+  "Arab News": "icons/arab-news.png",
+  "India Today": "icons/india-today.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "Moneycontrol.com": "icons/moneycontrol-com.png",
+  "News18": "icons/news18.png",
+  "Organiser": "icons/organiser.png",
+  "Republic World": "icons/republic-world.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Times of Islamabad": "icons/times-of-islamabad.png",
+  "امید رادیو": "icons/omidradio-com.png"
+ }
+}

@@ -1,0 +1,34 @@
+{
+"id":"inc-20261112-4e86",
+"date":"2026-11-12",
+"date_basis":"published",
+"district":"Swabi",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":2,
+"low":2,
+"high":2,
+"status":"confirmed",
+"independent_sources":4,
+"basis":"2 deaths: the highest figure carried by 4 separately worded articles.",
+"figures":[
+{"toll":2,"sources":4,"publishers":["Dawn","Pajhwok Afghan News","The Express Tribune","thekabultribune.com"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-11-12T08:00:00Z","from":null,"to":2,"report_id":"r-3f2269c43d","why":"Pajhwok Afghan News reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-a0ba3fa159","title":"Two policemen martyred in Swabi","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2639884/two-policemen-martyred-in-swabi","via_google":false,"published":"2026-11-12T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-66835284b1","title":"Two policemen, including ASI, martyred in attack on patrolling party in Swabi: DPO","publisher":"Dawn","url":"https://www.dawn.com/news/2044036","via_google":false,"published":"2026-11-12T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-4dd9ca5479","title":"Two Police Officers Killed in Gun Attack in Pakistan’s Swabi, Dawn Reports","publisher":"thekabultribune.com","url":"https://thekabultribune.com/en/0011892","via_google":false,"published":"2026-11-12T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"},
+{"id":"r-3f2269c43d","title":"2 Pakistani cops killed in Khyber Pakhtunkhwa attack","publisher":"Pajhwok Afghan News","url":"https://pajhwok.com/2026/11/12/2-pakistani-cops-killed-in-khyber-pakhtunkhwa-attack/","via_google":false,"published":"2026-11-12T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"Pajhwok Afghan News":"icons/pajhwok-afghan-news.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"thekabultribune.com":"icons/thekabultribune-com.png"
+}
+}

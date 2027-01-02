@@ -1,0 +1,134 @@
+{
+ "date": "2026-09-02",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20260902-c295"
+ ],
+ "articles": [
+  {
+   "id": "r-26f82159fd",
+   "title": "Pakistan: In TTP attack, 2 Army officers among 10 security personnel killed in Ziarat area of Balochistan",
+   "publisher": "Organiser",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNDlaTGRhcUZJWW15a0t3QjVCN2RyYUppblptMkxKeHhjMlp6WGFMd0NmVDBDNjU4aVdpQVZjNVd2Z2pUOXJVYnhQQWdqVGNkSHV3bEZKdnZGMTItbjV6R0ctSU4zNVU5Q3ExOHhzdTU2MzBrQ2dkLTVpUktFLWhXUHRVNWdkclh2Q0RYNjNFcFVRdUhHMnZ5UFdSdjZ3c0Rua2wxWl96RHVNTXBoQzFYd3k0c0NXU1lUbVc3YjlTN2N0OEIyTkFZSW5VS2s2YnVHbm51MEdzamFoRkgyaTlTTjVpbXnSAeoBQVVfeXFMTVdBNmZhOXBPaVNqWEsyUHVwM1d2UDk5NnJOemg4YVR2d3h6Q2sxVFlXSEZObklRV1prX3BINXRkTWdDUC1lT0doWEkzU3VFMDRKbHNYbm91V28xNFRrVGdKQjlqWDJHQnpjYU9kTmJtenR4SVRfWlJaem4wN0h1bWlMV0FqZ1B4dGU5VnpfdFJpTzJ0SmhkaVVOV0FvblMxNWJOdW9hSHAwaVRyc1hfSFdHWVdCUVVwLVljU0R3S3VVU2diWXFudmRtYzE2OHdtbjJ2Z2xKZnhzVldTTlN5dmVQamtIN0dxNmRB?oc=5",
+   "via_google": true,
+   "published": "2026-09-02T07:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Not yet counted: it belongs to the incident on 2 Sep 2026 in Ziarat, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260902-c295",
+     "date": "2026-09-02"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-7ad732f12f",
+   "title": "5 security personnel among 6 martyred in Pakistan Customs House attack, 21 terrorists killed across province",
+   "publisher": "Asia News Network",
+   "url": "https://asianews.network/5-security-personnel-among-6-martyred-in-pakistan-customs-house-attack-21-terrorists-killed-across-province/",
+   "via_google": false,
+   "published": "2026-09-02T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 1 Sep 2026 in Balochistan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260901-ef0b",
+     "date": "2026-09-01"
+    }
+   ],
+   "rule": "figure_only"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Officer killed in shooting was husband and father of two and had just joined force three months ago, councilor says",
+   "publisher": "11Alive.com",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVjJtRDlOZFNMSWV1VGZSbTIwV2dveEdIU0hDSkFPSE9sbk10QmZMcXc0dmVSRHVKN05MbG9kM1E2b0djRlZBWjBQOWxIUzNUUHpzMGtIT0JxLUZWSVJGY29xOVlxZVkxeDFQOEY2WVJNYkxrUWpsRUZ3dnhXOTRfS2dfYXk0Rm1QTExhYWk2eVlBU0ZpVXFWaHJEVWpXYkxxcnJObUhrV2VremVTR2I1N09FWmNIUjZHOTFyal9CelM1YjNmRy16aWFUS1JaNlJKamhfeEhGRjFPTlo5QmRwZA?oc=5",
+   "published": "2026-09-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Member of Ahmadi community killed in suspected targeted attack in Mandi Bahauddin: police",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IRVJ6WEhEaXd5SUVoX0I3QXhpcGYyVFktVjZCQlpwTE1wdDVRMlpUNmlqZmkxVU1yTjZVa1FHVlBSMlZoZXZXNA?oc=5",
+   "published": "2026-09-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Warm Springs police officer killed, manhunt underway",
+   "publisher": "FOX 5 Atlanta",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BQldMLXA1Wk13bDJ6V2VfTk1nUVl1c1dnZjFxMG0tZlVIOWFzWXhtRkZIbnZvbjNZbjNydi1FQm9LRDJva2xjdzZMdEswME9FQUhVUU1BcF84akRwV1lyOEprT2LSAWpBVV95cUxQbm80QUI1V3V1a2ZnSVVyYUJUQTBjWm5FR25XZHpWZnpjT3huejkzTGlxNlZCYzRVSTRwVDBfTHl3aUl4bHl4NkduSzgyOVdKZWRwX1dhanNGcHBKTzZ3dHF6X0ZCQkVtT1Fn?oc=5",
+   "published": "2026-09-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Camden Man Dies After Being Struck by Off-Duty Police Officer",
+   "publisher": "WPG Talk Radio 95.5 FM",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZa2duVUkwWXp2UGhIcEZRS2thck1CanJRSUZZaTI0bWZGSFRhakh0aHJycnhlZDJQUllqWVNfUGFka2FlZGF0bTVMbURKU2wtLWh1dm1KZ2IwcnBlejQzcU5pWGsyOHA4WDZRcg?oc=5",
+   "published": "2026-09-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police chief in Mississippi town where 1-year-old was killed has been fired",
+   "publisher": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTERtbmc0WWZRTjNpcWFVNjJYU0VOLU5XZy1nXzAzbWhTQXJ0dmFoemNlT1Q4S0l5SUJCTm10OUQ4MTdHWXV0RlVORGdaMGFkODVxV21HVG85ZFMwSW1SMXNodm8tZUNnNHo5SmxDS3ZUY0loSFM3UUZFbVBMT2lMNzI4Mkk?oc=5",
+   "published": "2026-09-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Death toll from Nepal flash floods rises to 1,127: Police",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTZVV3R4NmxSbG1JbWFqTGtwTmx2ZTF5SkQ1QkRwc285cHhaa3BSRGluYldEYTBzQTlBZGFDOWxFWUExdkRRTDV5LUt3UjVqYzQ4WmQyWndfcUtlR25KU1AzXzl1b2F0dVZLcmVZY3pLZVBXMHE1c3g0TjFsYkxTaFFraDhXUll2RHM4Z2FiN0FIMktCcjNmbTZSWU7SAaABQVVfeXFMTWdZa01qb1Q5U2FKc2hNNUhHMDlMSkZkT3ZqcUpwTHdtNjdxVWFESVZoX1NSampDemRROXRmUVhUZk5rS0F2dlRsYldCazBOWk5kNEYtZEh6M3ZGNF9XajVJc2xzenJ5bXJid1hJUlZMUFJ1RjF2SzRxalZLM3JPVjZiRGJvRDI4ZWlUTWVRQ3pLNUJFR2xMUjN1cEdFMkZCNQ?oc=5",
+   "published": "2026-09-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "A-Plus alleges police killed two, injured 19 during Gomoa-New Winneba clash",
+   "publisher": "CitiNewsroom.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmdncTdpTEVDQ05QcWdrMzA0NUFIWG04V3VFYm5oRFZZMUFIQ0FHdFZDZFlid3FLMkRWNG1QTXA2WUpJc2wxazZBdERGNmFFa3VNVU5GejFGcFQtc0RuaW9sa0hQVC1TdUxSVS1GTHgwbG9jdC05dUp3dVdrbE5NSVhYNDlwLUhBQ05hWS1kbHAxMkZ5bXB3bWpjZzJzUmlObFVtTnRQY29iZU1RS2RfX3N3?oc=5",
+   "published": "2026-09-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police Scotland chief pays emotional tribute to officers killed in A66 crash",
+   "publisher": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR05NX1Uza0hYbHhKdWtiLXQ2ckVmcFBId2xzVmhrbV9ZcE0ybjB2enE3dVMwak9QUEpyR3V2QV9MSGVMQTJxQXppeEdsX0VuUmJ2cTNxczhaaEhmLWxXNEJhQ3VRNnVYM1ZwcUMwV1RXZHlwM3BHcGtzQy1oZDloQlN5cEhqVXZZeDhkX1NnT1QyVzhpMDdrNWxONTJENXVCSHBCU3I0clpsZzdGSkItMXhkdDduWlE?oc=5",
+   "published": "2026-09-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Warm Springs police officer killed, suspect dead",
+   "publisher": "11Alive.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWGZVQUhlVms3VGFNRzVoSXhFclF6VGM5eVdQWkRhbkV6bTZXTXlQWTFCNFdjay14OVJfbWhMcW5Kbnctc2ZIVld6V1BlaEZuWnE5S1RFU0pOek9ta3BkMGpGS2hWRzZ1SVJWWE9wRF9hc09WemdyWGFiUms4N0g0dW1MNEdBZWd1YlVYVG5BUmVjTWtPa09qd0pxc254WDhPZmVZMDgzSFhzbjFGQ3JlSW4tVUNDSDVXOVVfQ0RSbVl4bGJicWg4?oc=5",
+   "published": "2026-09-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mississippi city where police killed 1-year-old Kohen Wiley fires police chief",
+   "publisher": "Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONnhLeXc0Rjl2bGxTWjZ3MU85VWlZbTEzclhXbXJQU1dUYVJVd2Zra214QWY3eFR0dGVzN3VWcEd4UFIxSEVTLTAyZUo4Y29vMWFPaWVQeXp5bGZDT1dqb1ozX1RuZVRPNEFxcVo2dVpEcFlGY2hhZFY2Q1NQOFpLSXVObEdBUkoydFZ4VzI2cFNFWjMzSlpiLUNPSzZjelpKcXQtdVlZQ0FCRHQ5UWV2QW5kOXpHZVYtQ3pYMGZqYkRNWm9fWHZEcjV3TDg?oc=5",
+   "published": "2026-09-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260902-c295": {
+   "title": "Pakistan: In TTP attack, 2 Army officers among 10 security personnel killed in Ziarat area of Balochistan",
+   "publisher": "Organiser",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNDlaTGRhcUZJWW15a0t3QjVCN2RyYUppblptMkxKeHhjMlp6WGFMd0NmVDBDNjU4aVdpQVZjNVd2Z2pUOXJVYnhQQWdqVGNkSHV3bEZKdnZGMTItbjV6R0ctSU4zNVU5Q3ExOHhzdTU2MzBrQ2dkLTVpUktFLWhXUHRVNWdkclh2Q0RYNjNFcFVRdUhHMnZ5UFdSdjZ3c0Rua2wxWl96RHVNTXBoQzFYd3k0c0NXU1lUbVc3YjlTN2N0OEIyTkFZSW5VS2s2YnVHbm51MEdzamFoRkgyaTlTTjVpbXnSAeoBQVVfeXFMTVdBNmZhOXBPaVNqWEsyUHVwM1d2UDk5NnJOemg4YVR2d3h6Q2sxVFlXSEZObklRV1prX3BINXRkTWdDUC1lT0doWEkzU3VFMDRKbHNYbm91V28xNFRrVGdKQjlqWDJHQnpjYU9kTmJtenR4SVRfWlJaem4wN0h1bWlMV0FqZ1B4dGU5VnpfdFJpTzJ0SmhkaVVOV0FvblMxNWJOdW9hSHAwaVRyc1hfSFdHWVdCUVVwLVljU0R3S3VVU2diWXFudmRtYzE2OHdtbjJ2Z2xKZnhzVldTTlN5dmVQamtIN0dxNmRB?oc=5",
+   "via_google": true,
+   "published": "2026-09-02T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Organiser": "icons/organiser.png",
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

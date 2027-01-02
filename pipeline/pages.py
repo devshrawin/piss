@@ -229,6 +229,7 @@ class Site:
         self.by_id = {i["id"]: i for i in self.incidents}
         self.today = data["daily"][-1]["date"] if data["daily"] else data["tracking_start"]
         self.start = data["tracking_start"]
+        self.complete = data["complete_from"]
         self.version = _version("styles.css", "pages.css")
         self.years = sorted({i["date"][:4] for i in self.incidents}
                             | {d[:4] for d, r in records.items() if r["articles"]})
@@ -375,6 +376,7 @@ class Site:
                 self.figure(counted, f"{plural(counted, 'death')} counted.",
                             self.day_sentence(day, articles)),
                 h("p", {"cls": "why-zero"}, self.why_zero(incidents)) if not counted else None,
+                self.partial_note() if day < self.complete else None,
                 h("p", {"cls": "muted small"}, "Incidents are dated by when they happened, articles by when they were "
                   "published (Pakistan time), so an article from this day can belong to an earlier incident."),
                 h("p", {"cls": "muted small"}, "This day may still be incomplete: the latest update ran during or "
@@ -402,6 +404,13 @@ class Site:
             self.page(f"day/{day}/", f"{long_date(day)}: {plural(counted, 'reported death')}",
                       f"{summary}; {detail}. {CAVEAT}.", body,
                       [("Reports", "reports/"), self.month_crumb(day), (nice(day), None)], noindex=empty)
+
+    def partial_note(self, mixed=False):
+        """Shown wherever a figure rests on days that were collected afterwards."""
+        return h("p", {"cls": "pending-box partial"}, h("strong", {}, "Incomplete record. "),
+                 f"{'Days' if mixed else 'News from'} before {nice(self.complete)} {'were' if mixed else 'was'} "
+                 "collected months later, when much of it could no longer be found. Treat the count as a minimum; "
+                 "the real number is probably much higher.")
 
     def figure(self, n, strong, rest=""):
         return h("div", {"cls": "day-figure"}, h("p", {"cls": "n mono"}, fmt(n)),
@@ -716,6 +725,7 @@ class Site:
         name = self.period_name(kind, slug, first, last)
         running = last >= self.today
         covered = max(first, self.start)
+        partial = covered < self.complete
         through = min(last, self.today)
         found = self.within(first, last)
         confirmed = [i for i in found if i["status"] == "confirmed"]
@@ -729,8 +739,12 @@ class Site:
         if running:
             comparison = (f"This {kind} is in progress, so it is not compared with the one before. Figures cover "
                           f"{span} and can change.")
+        elif partial:
+            comparison = f"Not compared with other {kind}s, because the record is incomplete."
         elif before[0] < self.start:
             comparison = f"No comparison: the record does not cover the whole of the previous {kind}."
+        elif before[0] < self.complete:
+            comparison = f"No comparison: the record of the previous {kind} is incomplete."
         else:
             was = sum(i["toll"] for i in self.within(*before) if i["status"] == "confirmed")
             difference = (f"{fmt(abs(total - was))} {'more' if total > was else 'fewer'} than" if total != was
@@ -772,6 +786,7 @@ class Site:
         published = max((day_of(r["published"]) for i in found for r in i["reports"]), default="")
         citation = (f"PISS, {NAME}, {title} ({span}): {plural(total, 'corroborated reported death')} of Pakistani "
                     f"security personnel in {plural(len(confirmed), 'incident')}. {CAVEAT}. "
+                    f"{'Incomplete record: treat as a minimum. ' if partial else ''}"
                     f"{'Based on articles published up to ' + nice(published) + '. ' if published else ''}{address}")
         days = [d for d in self.records if first <= d <= last]
         others = []
@@ -787,6 +802,7 @@ class Site:
             h("p", {"cls": "standfirst"}, f"{span}, Pakistan time." if kind == "month"
               else f"Monday {nice(first)} to Sunday {nice(last)}, Pakistan time."
                    + (f" Figures cover {span}." if (covered, through) != (first, last) else "")),
+            self.partial_note(last >= self.complete) if partial else None,
             self.figure(total, f"{plural(total, 'corroborated reported death')} in "
                                f"{plural(len(confirmed), 'incident')}.", comparison),
             h("p", {"cls": "pending-box"}, f"Not included in the total: "
@@ -824,10 +840,12 @@ class Site:
                          neighbour(n + 1, "{} \u2192") if n + 1 < len(periods) else None),
         ]
         description = (f"{title} ({span}): {plural(total, 'corroborated reported death')} of Pakistani security "
-                       f"personnel in {plural(len(confirmed), 'incident')}. {CAVEAT}.")
+                       f"personnel in {plural(len(confirmed), 'incident')}. "
+                       f"{'Incomplete record. ' if partial else ''}{CAVEAT}.")
         self.page(f"{kind}/{slug}/", f"{title}: {plural(total, 'reported death')}", description, body,
                   [("Reports", "reports/"), (name, None)])
-        return (slug, name, span, running, total, len(confirmed), sum(i["toll"] for i in pending))
+        return (slug, name, span, running, total, len(confirmed), sum(i["toll"] for i in pending),
+                partial)
 
     def report_index(self, tables):
         def table(kind, rows):
@@ -836,15 +854,16 @@ class Site:
                 h("tbody", {}, [h("tr", {}, h("th", {"scope": "row"},
                                               h("a", {"href": f"../{kind}/{slug}/"}, name),
                                               " (to date)" if running else "",
-                                              h("small", {}, span)),
-                                  h("td", {}, fmt(total)), h("td", {}, fmt(count)), h("td", {}, fmt(pending)))
-                                for slug, name, span, running, total, count, pending in rows])))
+                                              h("small", {}, span, "; incomplete" if partial else "")),
+                                  h("td", {}, f"{fmt(total)}+" if partial else fmt(total)), h("td", {}, fmt(count)), h("td", {}, fmt(pending)))
+                                for slug, name, span, running, total, count, pending, partial in rows])))
         body = [
             h("p", {"cls": "kicker"}, "Reports"),
             h("h1", {}, "Weekly and monthly summaries"),
             h("p", {"cls": "standfirst"}, "Factual summaries generated from the record. Weeks run Monday to Sunday and "
               f"all dates are in Pakistan time. {CAVEAT}. Totals count corroborated incidents by the date they "
               "happened."),
+            self.partial_note() if self.complete > self.start else None,
             h("h2", {}, "Months"), table("month", tables["month"]),
             h("h2", {}, "Weeks"), table("week", tables["week"]),
             h("h2", {}, "Download the data"),

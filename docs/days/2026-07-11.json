@@ -1,0 +1,81 @@
+{
+ "date": "2026-07-11",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20260711-3c6e"
+ ],
+ "articles": [
+  {
+   "id": "r-06c5abdcdc",
+   "title": "11 Pakistani Security Personnel Killed in Clash With Militants in Balochistan",
+   "publisher": "KabulNow",
+   "url": "https://kabulnow.com/2026/07/11-pakistani-security-personnel-killed-in-clash-with-militants-in-balochistan/",
+   "via_google": false,
+   "published": "2026-07-11T07:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Not yet counted: it belongs to the incident on 11 Jul 2026 in Balochistan, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260711-3c6e",
+     "date": "2026-07-11"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan Army: 79 ‘Terrorists’ Killed in Balochistan Over Five Days",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc2M1S0QtSHlfQW5wemFmckpRUDZoS1F2NURuUTBxejRTUkJMOWhwUGp6V0FTakxBY1ZWSGhpYVlUbk0tbm14VjIxYm4wRW1ydU4tVkFmLTFiNnc0SXNmYTdjV1EydE5nLS05amhDUnBYVlRSNzNhMTNJbzk1NzQzWndrc1ZpVWl0UlZYUVU4SFdoZmJQTVkzQ3hn?oc=5",
+   "published": "2026-07-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police officer killed, colleague seriously injured in Lieren crash with a truck",
+   "publisher": "NL Times",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdS15U21ibWRRV1JwX2c1M0NEdTFYd1c0YjJmSXRDUVlkVmlPTXZMOGFiZWRaZWh4aWY0QTBxUS03UlZmYlhmY19xMklXRzdwUmcybDZybUdVYmxuZ1d4VmVFbUVTaUgyRmNVUzB1ZmQtekw3a2JEVGtYOHkyd0F1OEJibVhJOXUzbEtrZkwxMzIxQUt1VnFYR2NPVjZDS1E?oc=5",
+   "published": "2026-07-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 16 more terrorists in ongoing Balochistan operation: sources",
+   "publisher": "The News Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbzVEczB3bUtpM0x5UXJhQmk1WlBqSVphYWhVSi0xcm93R1VfTTlBTFBieTlZT0E5UzZVMFNoc3ppTlV2cndwb000b0ZCOWZ6UEVnRDV1aW9hVmVjOGxETG1vLWZhYU1hUVhZVWRkWmRPT1hudDd2M2kycnRsS1BUVW1vUm5reHZiLUJYX3dlOFVSbEtvQmdUNmJhMFUwNUVzaWRTMjdpc2Y3bjYwdlo2Z2YzTjFmcVoxNWNj?oc=5",
+   "published": "2026-07-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pak Forces Kills 75 Rebels In Balochistan After Cops Blindfolded, Shot Dead",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSHJoUG1UT3QtbzYyVnhicjdPNUUta2FZWGVSNWhVNVIydUxGUjVaT1BqMldzTGtwOFJybUoyYWpnTTVIeVowaW8ydlh4NjJZaFg1Z0k5SWRtRnNqSndDa1Z3UmhsZHl1Q1VzbEhZcF8tUWtoQ2pGazEwTE10SkhZdmhiaXBsQTlkMUstTUtOVHJwSUZuWVBGZGZyVGlWdTR3U2h5NzJjNTdMZGVLQ0p0SHV0ZDZTY3J2cnMzUVJ30gHGAUFVX3lxTFBYdFB5SFltN0NJYWZlQVRxTmNlYkdZZE9CZFZ3alBEVjE1T0lwd2hhUGhZTl9TbU5VUlM3bmVyYXhJOUpCVzl3djZaMlNGa05zcE14alNkR1FRSnN6UU43SWFrVElZdzZzVnJnYmxEQWtFVmNOQkpjTmNXRVBYRWVSQy1NT0lCMmJfaDdWSXlrQTUxNWZlQU1USnVlZ1Nwa0VHMkhlQ1ctcWozeTc4Vy0wM2h5Y3RHVmVrYWs5bEFtMW5iYlBaQQ?oc=5",
+   "published": "2026-07-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan says security forces killed 102 militants in Balochistan operations since July 5",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUlxRWs4bVFKam02TjNSTlFQNkNscDRqaHZoVUx6cmgxY0pMZFhqc3MwWWstb2h1QjJtOTNPenBvVU10MXZ0aXdQa2lENG5TTnNSMTlUYmFGV2lLcmNKMzV1T1N2Vko0dTJVWVJDLVBpMFRjbGRPajhwM3lManVGOEhtZkpnbXFWYUlNVy11LXkwLXY1MDJLdkxNWmQxX0Nic1p0NnFfMS1LdmZHM2pjM21wTDB0RndSQmZIY1VhOVJiV2FIaDJ0RExB?oc=5",
+   "published": "2026-07-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260711-3c6e": {
+   "title": "11 Pakistani Security Personnel Killed in Clash With Militants in Balochistan",
+   "publisher": "KabulNow",
+   "url": "https://kabulnow.com/2026/07/11-pakistani-security-personnel-killed-in-clash-with-militants-in-balochistan/",
+   "via_google": false,
+   "published": "2026-07-11T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "KabulNow": "icons/kabulnow.png",
+  "NDTV": "icons/ndtv.png",
+  "The News Pakistan": "icons/the-news-pakistan.png"
+ }
+}

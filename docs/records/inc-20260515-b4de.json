@@ -1,0 +1,28 @@
+{
+"id":"inc-20260515-b4de",
+"date":"2026-05-15",
+"date_basis":"published",
+"district":null,
+"province":"Khyber Pakhtunkhwa",
+"branch":"unspecified",
+"toll":9,
+"low":9,
+"high":9,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":9,"sources":1,"publishers":["سانا"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-05-15T07:00:00Z","from":null,"to":9,"report_id":"r-7e31e163e9","why":"سانا reported 9"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-7e31e163e9","title":"9 security personnel killed, 21 injured in suicide attack in northwest Pakistan","publisher":"سانا","url":"https://sana.sy/en/international/2316866/","via_google":false,"published":"2026-05-15T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{}
+}

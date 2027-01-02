@@ -1,0 +1,205 @@
+{
+ "date": "2026-04-20",
+ "counted": 4,
+ "incident_ids": [
+  "inc-20260420-179b",
+  "inc-20260420-3577",
+  "inc-20260420-7dce",
+  "inc-20260420-ddfa"
+ ],
+ "articles": [
+  {
+   "id": "r-0b279dc447",
+   "title": "Terrorist involved in February suicide attack among two killed in Bannu IBO: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1993438",
+   "via_google": false,
+   "published": "2026-04-20T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Refers to an earlier killing.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-2de7a133ed",
+   "title": "Policewoman among three cops martyred in Khuzdar, Mastung",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1993389",
+   "via_google": false,
+   "published": "2026-04-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 20 Apr 2026 in Balochistan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260420-3577",
+     "date": "2026-04-20"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-61c55d1244",
+   "title": "Balochistan’s First Female Police Officer Malik Naz Martyred Fighting Terrorists in Khuzdar",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/balochistan-female-police-officer-malik-naz-martyred-khuzdar/",
+   "via_google": false,
+   "published": "2026-04-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 20 Apr 2026 in Khuzdar, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260420-ddfa",
+     "date": "2026-04-20"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-766b627ad1",
+   "title": "Two terrorists killed, police constable martyred in Lakki Marwat",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1993427",
+   "via_google": false,
+   "published": "2026-04-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 20 Apr 2026 in Lakki Marwat; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260420-7dce",
+     "date": "2026-04-20"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-9adf381a78",
+   "title": "Lady constable martyred in Bajoi attack laid to rest with full state honours",
+   "publisher": "The Nation",
+   "url": "https://www.nation.com.pk/20-Apr-2026/lady-constable-martyred-bajoi-attack-laid-rest-full-state-honours",
+   "via_google": false,
+   "published": "2026-04-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Funeral coverage with no matching incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a75bc01a0c",
+   "title": "Gunmen kill two police officers in northwest Pakistan, attackers flee",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/gunmen-kill-two-police-officers-in-northwest-pakistan-attackers-flee/",
+   "via_google": false,
+   "published": "2026-04-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Not yet counted: it belongs to the incident on 20 Apr 2026 in Khyber Pakhtunkhwa, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260420-179b",
+     "date": "2026-04-20"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-b22f474ea4",
+   "title": "Four terrorists killed, one police officer martyred in separate IBOs in K-P",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2603741/four-terrorists-killed-one-police-officer-martyered-in-separate-ibos-in-k-p",
+   "via_google": false,
+   "published": "2026-04-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 20 Apr 2026 in Lakki Marwat; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260420-7dce",
+     "date": "2026-04-20"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Four suspects killed in 'police encounters' in Hyd, Larkana",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVF6eEhXOGdEWU16emx1cS1FdWtfVVpyczc3M3ZiNmlMcVJCUC0xci1RTmF5VDZaWVY5NXY2cjBYbDY1d285U2lZMkZYRWhlVUdyVUt2bWROY1lqZDdXTnRTVGVOZW44dnRLRW1MRzEyS18zSGNydGUycFI5Skg2elRVdlVNbml6WHQ0QjJ4cWN1ci1ZMFpVYdIBoAFBVV95cUxQZS1QNEJrcDRHN1B4WHJPUnpsa0VvckhhX0RwSXpBb3hkQ3NwMjNSTGdTSmlQVlBVNEhhNHdyNzBLRElQck0wZF80a3E2ZmlrSWlWWW9vMlY0MFNqQXQ3NF9IQy03Yl8wZDlCWEYxdDJ4SmhtUTRJN2dRQVZaTDJMQkE4UWRXQ3B4LWFyaDJDUmpMSlNoSU5acnZYWnVYR2dx?oc=5",
+   "published": "2026-04-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Iranian Army Chief Awards 'Order of Sacrifice' to Family of Martyred General Abdolrahim Mousavi",
+   "publisher": "ABNA English",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjVZcHpvYU8zWWVHd0l0aEdKbmQzX3BnVVlXWG1UQkpwMlVQSU1mRE13N2NDaVlITUQ1MTJieWZiWE91Y0pKYWVidUtzM1Q2MnBVaWpkQktWWWlRLUlNQzhJdDVxRFdWZFE2aEJSRlplakFPZjRMQmxObENFZlRfa2prSlh0eUxkdXktNE9ER01aaHBJV0pFVmNLYVFBUEZQanlJ?oc=5",
+   "published": "2026-04-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "LeFlore County deputy killed, police officer injured in eastern Oklahoma ambush",
+   "publisher": "KOCO",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWhVZndhNmNkcmZFeUk1bVhaM0t5Tm9QZ1ljX3FKdmtqQ19BZXp1MzlwZEJjMjNUY1hiSDFXSVRxYjU5TWhMYnhFb1E3d1B1Zy1VWHJzOHBPRjJKNkZ3MlFBUWh5MEkyblZWQWtnX2MzNHlLN1BuT1RBejJ0MlBoREhnMXk2dWJtYnRacmRDZFZtMmxCcmRpbjJ3YjhtR0Uxay1vZWtKMkZ2YWg2OVJPTXdJREIza05QLURmV0F3?oc=5",
+   "published": "2026-04-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Taliban Forces Open Fire on Pakistani Aircraft in Nimroz; One Person Killed and Another Injured",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYnRfR2E2NFRLcm9id0pOZ1c2Nm9Rc3lHSUpnazV0WnFDd2J2a05ZQm1FTjRhbUhMZWlld2tpRm1Tb3JITDY1Mk1fUjE0Sk5PNE9DdWlxenI0LVI5REJnWDFEdk9BQVBVZG9iS1BqQjFULU93dTl6QVZyb1R1ajRxUzRzUGhFbHZOcHlFTDhXM1RrcTBfa255bUpUYW8zakkzV2xRcGotVVpJeVc4eTM1NHlzblpiNUFKelRTXy12a3Y1UQ?oc=5",
+   "published": "2026-04-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260420-179b": {
+   "title": "Gunmen kill two police officers in northwest Pakistan, attackers flee",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/gunmen-kill-two-police-officers-in-northwest-pakistan-attackers-flee/",
+   "via_google": false,
+   "published": "2026-04-20T07:00:00Z"
+  },
+  "inc-20260420-3577": {
+   "title": "Policewoman among three cops martyred in Khuzdar, Mastung",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1993389",
+   "via_google": false,
+   "published": "2026-04-20T07:00:00Z"
+  },
+  "inc-20260420-7dce": {
+   "title": "Four terrorists killed, one police officer martyred in separate IBOs in K-P",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2603741/four-terrorists-killed-one-police-officer-martyered-in-separate-ibos-in-k-p",
+   "via_google": false,
+   "published": "2026-04-20T07:00:00Z"
+  },
+  "inc-20260420-ddfa": {
+   "title": "Balochistan’s First Female Police Officer Malik Naz Martyred Fighting Terrorists in Khuzdar",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/balochistan-female-police-officer-malik-naz-martyred-khuzdar/",
+   "via_google": false,
+   "published": "2026-04-20T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "ABNA English": "icons/abna-english.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "KabulNow": "icons/kabulnow.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Nation": "icons/the-nation.png"
+ }
+}

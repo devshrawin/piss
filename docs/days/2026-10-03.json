@@ -1,0 +1,156 @@
+{
+ "date": "2026-10-03",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20261003-f557"
+ ],
+ "articles": [
+  {
+   "id": "r-f7a4c3a08d",
+   "title": "Munir's Balochistan Hell: Women Fighters Killing Pak Soldiers, Gwadar Dead I Abhijit Iyer-Mitra",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/videos/times-axis/munirs-balochistan-hell-women-fighters-killing-pak-soldiers-gwadar-dead-i-abhijit-iyer-mitra/videoshow/134661712.cms",
+   "via_google": false,
+   "published": "2026-10-03T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-fcadd78ea4",
+   "title": "Cop martyred in Peshawar attack",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/print/1440794-cop-martyred-in-peshawar-attack",
+   "via_google": false,
+   "published": "2026-10-03T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 3 Oct 2026 in Peshawar, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20261003-f557",
+     "date": "2026-10-03"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Punjab: Two Pakistani ‘intruders’ shot dead by BSF along border, Pakistan rangers agree to take back bodies",
+   "publisher": "Organiser",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOHFCcTdNMjZwdzBKWDJoQ0dPSFdnY1Q0QlJuQW9YVTdHX08wSE9BYV90c05UZ291dWM4RUthb0Q5bGQwUGJ1T1hxeUZWb0I2MXJ3NDZJS3Y0ZUQ2UnpwYlVBS2VYV1ZkRHJyWkFFbnpjOVZxV0pyaml1dkRsZlZsMmtDQ0ViVWdKRzB0UXRBdlhBRE1nR2xHVEVzUFZPVU95eElXMnhPeXJ5bHVFX05jcU5zeFdEaHV2d3RaZFNySE0yZDM1YUFmNlBKU2NGempwY3lhZnZLZHg0R2Y5aGVIdEFQSEl4Z9IB6wFBVV95cUxPaHFjd3pWNlc0U3hXaFF1VVhfbDQ5ajRSNXJYSHAyYTM2ZGRsNGlJYzNMbjlkV0REOGZSMXhONF9fQ3g4VU1mcTIxSjI2LWhRYkhha1V2V2VGUVNSQjN6Mi1yT1RkNDNmYTZGbVFoN3BvNm84Y1kwd2ttekY3dk5RZVpHZW84LVdHb3d2WGNNNENKMlJxZEwtOGVvTzZraEx0eU9yM2xpdHo4a1kzRjNnS2ZvRkl5ZHJvU2N4U3JBbVJDUWtfbFZnZmswMl9JSkhreF9fS3BVclRvQ1EteXk2elRpbDAxZlBTWndZ?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan summons Indian envoy over killing of 2 civilians by border troops",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41MzlrOTJMTHFWbnJZWmRMVDJsLTZycFFtdEdvVWE1ZTNITldBdmZhdl92R3AzYndwYmtyWlVIYVhMQUlFWkxCWA?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Taliban Police Officer Killed In Kandahar Attack, Says United Front",
+   "publisher": "Afghanistan International",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FOW9ucW9MNk0zVWZzTlVLVkVVNTlLYzJIYzEwWm53SG5tdXVETWdtTmMwSnFRT19QMno0N2RhYmJSU3VwckpuMUo2WTJROUE?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security-Related Deaths In Pakistan Surge 83 Percent In Three Months",
+   "publisher": "Afghanistan International",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kS2ltQ1dFY2l4Zm40bnRaajVxNUtSeWlsRWZqeTgtdDZGdTJJLWxKVVF2OWEteUloMjZYTnNadUZ0bDhLSnpCZHphbmN0bnM?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani security forces kill 11 militants in separate operations",
+   "publisher": "سانا",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OX3paTGN0WU4zYVU3ZURSQmdxUWx2UmR6LUd2YWhHX25zRjZlMzR5QkI2WXBBcWNxUlJQOHdjYi1rTFZUOWZkOGE4RTg3MUVhZTM0?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan announces the killing of 11 militants during security operations and accuses external parties of supporting them",
+   "publisher": "صوت الإمارات",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNEdvOEVJMWx6MzZHZHJ4M3d1TmZDVWZGajJRTG9JdUk2V1d4ZDlZRWxJS1ZxT25zNFZoYW9EOTBOWlVXVXJOMWMtSU5JQ2lDVXVRVmstMnpIUVFUelptSVRJS2ltRGZud3htcXB2YUp4ZllIbEpMMmlXUmVpS095WUpwVGt6NlFhRXAtM0lkTmE5ZlhZbFdZRnZoWGNEaW9yMS15eVF6RXdScEV1UHN4bmlIOXhFSjJ1MndsREJ3cUN6ZVpzYzJyb0ctRFFJVE5CZnVwV3RPVHduYUllOUtSeTVYdjRpRmVjMTlUVjMxR2lhU2YwRDJqeFVPbEhTM2ozZ2dz?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security Forces Kill 11 Terrorists in Mashkel and South Waziristan Operations",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYk1uYWFKVkVBLTVtWEU0WmNoSnRBQVVnQ2NJN25fQlo1OFRsb1VvSzVPdl9NSnN6OENTSnk4M0dGNXJ2M0E4SVdsZ2RNdnFiNTl3bG9VS3Mza0g5X1VvbEt2Vk5UWDB2V3BQdjhuelN6cVgxZkdURmZCZzBHTG1PcHh0NWNfLVVrQnd5SzhURU5tc2lhaWdpcdIBmAFBVV95cUxQYk1uYWFKVkVBLTVtWEU0WmNoSnRBQVVnQ2NJN25fQlo1OFRsb1VvSzVPdl9NSnN6OENTSnk4M0dGNXJ2M0E4SVdsZ2RNdnFiNTl3bG9VS3Mza0g5X1VvbEt2Vk5UWDB2V3BQdjhuelN6cVgxZkdURmZCZzBHTG1PcHh0NWNfLVVrQnd5SzhURU5tc2lhaWdpcQ?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "South Waziristan Operation: 5 Terrorists Killed by Security Forces",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3dLa201LU83TlA2eXh2T1FHU3J4NnFYeVk0TlZJQWhLejB2YnVFRTZFOWlma19fZFkxaVdwdU51Q1E2Wl9hNzhBemo4TklmdmxOOXItcEZHNE5GZjQ2X2k2bTB2ZWI5dmduVG5WZTVrVVhobkZwbXUxWmVRckFiU1N2QWYxNjVHajVfSkJZSHRpMGRVZklzZGxEY9IBmwFBVV95cUxPR3dLa201LU83TlA2eXh2T1FHU3J4NnFYeVk0TlZJQWhLejB2YnVFRTZFOWlma19fZFkxaVdwdU51Q1E2Wl9hNzhBemo4TklmdmxOOXItcEZHNE5GZjQ2X2k2bTB2ZWI5dmduVG5WZTVrVVhobkZwbXUxWmVRckFiU1N2QWYxNjVHajVfSkJZSHRpMGRVZklzZGxEYw?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Newnan Police Kill 18-Year-Old; GBI Says He Pulled Gun",
+   "publisher": "TheCitizen.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcUluUGtLRTBiWlpHZldGNkRYaWVNQkppMFhPbW9jNzJ1Zno5ZjJRbktxdDFpYVRLeTVyZlBKV0hycUpRa3pMYXpLMUdiMTg3RWEzS2JYR2ptZnFwUXJVdXFwdndoUEtVa0EtS0pjQkwyVjZReHYwWmVEWHJkNzZMc1BtUzFMRjg0NHdWLUE0NHp2TlVXWG4tbkh6d3EzWjIwNjBiN1BleGp4LWFR?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 11 terrorists in separate Balochistan, K-P operations",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMG9vbkxTNEJyZ0QtMm5VNjkyR2NieDRjODE1Nlo0ODIxTW5wWXVidnppUFdfUkhmOTU1cE1nTmN5LXNoY240NTA5c2JYMnJWOVg2Y3FIMW1IT1dOSmpHNV81VFloNHQ0cFlBSWRqZlZyWG1nTEZ1dVVoTTJjVHQ0MGdUbkRqNklwb3hqUW1nRmZhbXNRZU5fZjQ1NjBlaG9qOE5ULU1EMzZzbHlqU0E?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 11 India-backed terrorists in KP, Balochistan: sources",
+   "publisher": "The News Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaWFBaS01NzlSSElUckxWdktlRDRCdElMaXdTMzhVdVdjby1qeDY1ZS1BVzRkSHZBaTNFdkJqclpwNWJ2YTRmNGcyeXN6NHg5RElIN04tbnloT09IOU0xMl9aZkZMVERLMkUxem54R1RqS0NMNEJTNjBhMXkyTGF2VWc1a1lMMUloc1M4QWc1N1ZHTkYzcTVqMXpGSE5NTXdJal9icV80djNZNlZfcUlB?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "11 India-backed terrorists killed in KP, Balochistan operations: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQei1oVHpYZk0xZXl2anoxc28yR0d0ZkxmVmd3SXVvTDhBY25YdGYzRzZmcGoxUm9yNS14XzZtbmhVUkppZy12REFmenlSN1NSeWpuS29iZE0yRjRsYzlpdnZ0SENUTF9NWWdYNXV0NHBMOTMxbC1hMmlqUmRCVldrVGhxZWhkaDFjNkNrS09wVV83NlJnc3Fod0huSi0yd2cySUVKRTFkaDlTbXRJaEZ0YURn?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Peshawar traffic police debunk video of wardens' killing over traffic fine row",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ3QteXdvUW1hcjZrMGoycjRvQU96OTB6c2d4WllJSV9UaXhGU1g3SVdHRHpKdkpxTTM5SUZ6TXdEeDM1TmIzczBFZ0xKWFBMMFBKdHNVOXVfZXAtOTRJNDJZXzlBdDFuZ05TODlEc3NDVFprN0Exemh3cHdndVBXdW5jeUZ4RDRqb2M4LUxyVVNqMkxwR3hFV2lOY1pJQUlTNGIwVkJXZllIdDlCeG1ydlUyQnrSAbwBQVVfeXFMTVE4dGFoNG5oNXlCTmNUaEJFT01CRmhGeVBzc2R1S3RNcHFfSVhCcm9neHI2cUM3TjlGVWRzc2MyTkszTGFoaV92c3lfYnk3RHRzU2RWSEVNdkM1R1ZiTkJvWlA5N09DRkxfcWZ1UHBwbVpkOEF2aHRoTkI3UW9xQlVsaXpJclVkbDB2VjQ5Q25NOEdHQVBLc3ZKUHVsOVdBMU55aEg0eWNJdl9tc3ZjbUhOSVVTSnNTeDhsSnU?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20261003-f557": {
+   "title": "Cop martyred in Peshawar attack",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/print/1440794-cop-martyred-in-peshawar-attack",
+   "via_google": false,
+   "published": "2026-10-03T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Afghanistan International": "icons/afghanistan-international.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Organiser": "icons/organiser.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "صوت الإمارات": "icons/voiceofemirates-com.png"
+ }
+}

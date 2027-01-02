@@ -1,0 +1,116 @@
+{
+ "date": "2026-07-04",
+ "counted": 3,
+ "incident_ids": [
+  "inc-20260704-ba70"
+ ],
+ "articles": [
+  {
+   "id": "r-7cb3c09954",
+   "title": "BLA claims over 30 Pakistani security personnel killed in 'fidayee' attack in Balochistan's Gwadar",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/bla-claims-fidayee-attack-killed-over-30-pakistani-security-personnel-in-gwadar/articleshow/132170639.cms",
+   "via_google": false,
+   "published": "2026-07-04T07:00:00Z",
+   "kind": "claim",
+   "toll": 30,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-87da3c34f3",
+   "title": "BLA claims it killed over 30 Pakistani security personnel in attack on Gwadar Coast Guard camp in Balochistan",
+   "publisher": "India TV News",
+   "url": "https://www.indiatvnews.com/news/world/bla-claims-it-killed-over-30-pakistani-security-personnel-in-attack-on-gwadar-coast-guard-camp-in-balochistan-2026-07-04-1047080",
+   "via_google": false,
+   "published": "2026-07-04T07:00:00Z",
+   "kind": "claim",
+   "toll": 30,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-9cc506e334",
+   "title": "Suicide attack kills three security personnel, injures 15 others in Pakistan’s Gwadar — official",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/suicide-attack-kills-three-security-personnel-injures-15-others-in-pakistans-gwadar-official-2649630",
+   "via_google": false,
+   "published": "2026-07-04T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 4 Jul 2026 in Gwadar; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260704-ba70",
+     "date": "2026-07-04"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-a0ec26289b",
+   "title": "BLA claims over 30 Pakistani personnel killed in Gwadar suicide bombing",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/bla-claims-over-30-killed-in-suicide-attack-on-gwadar-coast-guards-camp-2940297-2026-07-04",
+   "via_google": false,
+   "published": "2026-07-04T07:00:00Z",
+   "kind": "claim",
+   "toll": 30,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pennsylvania state trooper Michael Pahira killed by Haitian illegal immigrant truck driver in crash: report",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWXBRcHJFdll5VHJtQlJsRm0yWHQtYlhsajNFZkdzY1ZMM0FtbE1rY3JzdlNfek1FYmk3Vi00NF8tTnNEMUs4a0tUZy1SLVFIZ0EwSFJrSVpiODVZWFNEMWRHVFpHd2VoZ1VwLWc1N2NsT0FPb3ZkY215em1HYTlwOENrTUVjTWN0VGdCcFhiQ1F1X1hOWmZEb193cnhkY3UwZUkzdFpkbHhXNHBfWTE1N2cxOWJuVnp2OC1oTjd2bGdDZVg1cGNsMEd1cFBkMlJwMGNZREJhbnZSU3I3RTBURG5B?oc=5",
+   "published": "2026-07-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Troopers: Off-duty Florence police officer shot, killed by Boone County deputies",
+   "publisher": "WCPO 9 Cincinnati",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOHRLOGxsWnBDaFRXZ25CYnVTTFlaWjExbDR5aUlzWnpRZUtUQWlBM2hTX1htYXc2aVVKdzlRUDM4Vmw3OVlleTBrVm9SZ3lvanRBZTF5ZDhJNWQ0a3lqOFJvYnNiU2pwemlobHhRcFBxdzFvNkhZT1d1TVhXWkV3THFKMWd4Z1B3SklVeTVzM3RMMEU?oc=5",
+   "published": "2026-07-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Iran Army Chief: We Will Avenge Blood of Martyred Leader Ayatollah Khamenei",
+   "publisher": "ABNA English",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMU1wTDlUeHkxQm9XaURNeEJib3BrUE9YVTNmVExNbHNXWUZNRWhRSDY2bm5qMnc2OXRsd3Vmd2F3QjROalVwYkstd193eU5ESmlFMU82UTA4S0hKaGJhYXV3VnJjd0RCemtPQTBybXUyTDg1LW9nMDJpdWhUNmRlRWc0bGs2U2xqSGNjUnZ5NDFRaEs3VXJUa2tuRjZJcXZQMWc?oc=5",
+   "published": "2026-07-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Illegal immigrant truck driver charged in death of trooper who moved home to care for mom with cancer",
+   "publisher": "Fox News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWZCV1B4dGl1RWE1ckxDaW0tMVllRm9LTnFoNWduZ2tBSXhNSWJYdVAxRHRyQkRrZUJrejJhR2FuczhlaVpDd3VJMUxfWDVKZXhJMXFhcEM4aFlRUFd1SVNRYXdSOG5ZcEJtQ2hVb184SFhIM3Vsbk1LQzhCVkVGemkzQ2I5SlhjLTd2aVBKTE9XNDZMQVpSR2JaZUxWaHp4R2xIWmRoNnJuZzMyWDdv0gG0AUFVX3lxTFBpM0RUbThPSllBRWNEWFdZaXZWNmpLbmtFbVlodldaa0p2aTdGNDJVbVBWU3BDY1V2clZ2S0owSk5CZXJZMkNiVHpvLVljNXNpYWdkbkxXclJWT0hfcE1DYUFtMm1ZV1JvTlZZMU5PbWVEWml6OUtlSjM4MmdjVmFvOHVyOEdaeVd0MUpfdmtKX05QX2JtdkN6YmVDdU5VOENOU1oyLVllanhhbGhfMjVveDVqdQ?oc=5",
+   "published": "2026-07-04T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260704-ba70": {
+   "title": "Suicide attack kills three security personnel, injures 15 others in Pakistan’s Gwadar — official",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/suicide-attack-kills-three-security-personnel-injures-15-others-in-pakistans-gwadar-official-2649630",
+   "via_google": false,
+   "published": "2026-07-04T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "ABNA English": "icons/abna-english.png",
+  "Arab News": "icons/arab-news.png",
+  "India Today": "icons/india-today.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

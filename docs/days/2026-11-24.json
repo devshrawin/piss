@@ -1,0 +1,215 @@
+{
+ "date": "2026-11-24",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-14ae96721f",
+   "title": "20 Pakistani personnel killed in series of attacks across Balochistan, claims BLA",
+   "publisher": "OrissaPOST",
+   "url": "https://www.orissapost.com/20-pakistani-personnel-killed-in-series-of-attacks-across-balochistan-claims-bla/",
+   "via_google": false,
+   "published": "2026-11-24T08:00:00Z",
+   "kind": "claim",
+   "toll": 20,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-860a0db480",
+   "title": "Baloch Liberation Army claims it killed 20 Pakistani personnel across Balochistan in multiple attacks using drones",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/11/24/428692/international/baloch-liberation-army-claims-it-killed-20-pakistani-personnel-across-balochistan-in-multiple-attacks-using-drones/",
+   "via_google": false,
+   "published": "2026-11-24T08:00:00Z",
+   "kind": "claim",
+   "toll": 20,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8e92c84194",
+   "title": "20 Pakistani personnel killed in series of attacks across Balochistan, claims BLA",
+   "publisher": "Telangana Today",
+   "url": "https://telanganatoday.com/20-pakistani-personnel-killed-in-series-of-attacks-across-balochistan-claims-bla",
+   "via_google": false,
+   "published": "2026-11-24T08:00:00Z",
+   "kind": "claim",
+   "toll": 20,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Two Soldiers Killed In Tank Accident During Army Drill In Hisar: What Happened At Training Centre",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR3dReVctTE5JZ2YxMWVDZUI0NER2NVBvYjhfN2pMXzMyaGpKMzJBOTh2ckdwSFRjWk1VbFlUR3J3N253NEpQSllOaElfSzd4OElyNkFFU0MzbV92cHB5aDBnSVk4WUhoYU1ndFFlMjN4WnBKQkwyaEdCTVBndV8xMTZ1c0cwQWxwaG9nai1nX21TOWVaZXZFRHpyTjlibWNYaHgtNUZoQ1JpM3lDbFlTaWoxWHNIYWNOOFNtNERNck9hU21CRzVCYkJYQkNELVRqMkt5dHlaVFhMX21TcVhuSldMa3cwLUVsLUthS9IB8gFBVV95cUxNeFUxQ0kwSVYzQnl0X3dhTjctRjE4dmpSb0FEQzVlNmc1ZmU4VVZZbGxNTTJBQzVPRkxOWmlJb0l2VTRsNWF1UXBkaVVmaHVrYVQwTEpIVDFrMjJmRzUwbmlsUl92d3FLMXhxZHdiTi0zRVM3b0Y5clk4SFNlQkQ0ZDZZSnVDamZmTWRidzJYTXp0c2FNLTlOdld4SnFmYU9tU3ZYQ2hHcnlReFJESGlJN3E4bmV2VG5vS2NRbFk1QXU4RmU0MmdUX1R1NlRuaG1Fc3ZiWlN5anY3bEVSOG9ZNTBjU0NhVnF1V01MQm5kUW5oZw?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police officer shot, killed in Kansas City suburb",
+   "publisher": "Great Bend Post",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44QWFtV25Kd2VLWlNDOWRxRU9PMnlMTFltOVFKejFXSW1rakVIU2tjWVNIbnJaaE1PcGdPdUpvUzRZLTNiRDhMZV9US2NNX0I4NDVtU1JnZ0VxQkRldVY4b2tBdFR2N0Z1M1FIbkNUcUdQcFJHVjZZ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five terrorists killed in CTD operation in Peshawar",
+   "publisher": "ARY News",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WQzkzQVpNU0pvTjl2SUlWVXRNZlVYWEV6akxjckpZUk1TQ1oxV1hpc0ZubjVWakRDQUFhUk5oZWVNWGE4S0tTT1VOTktSR0xRcHBxaTNZRFFsWXJlS1U1UkdhcWVlN0J4MWV3Skx1V0M5MHk4T09UYzRR?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill three terrorists in Bannu",
+   "publisher": "24 News HD",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNHBzWE0yMzctb0JNNUY2cGFxMXRRX1FRVEVNd0VSdGxubHRMM1JRcXdWSzZFTThYSi1lbFVLUV9YM0x6UVFub2s5NHVvSkhhY0lpQnRBU3diV2UtM1BLajhBZVZWQzVKdXVOQnFBdFptUUdHNnZDZGQzcEx5bTJyZDh5amlpQQ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police: Raytown officer killed, suspect found dead after standoff",
+   "publisher": "KCTV",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTFg4eHFmOVo2bm9pNEZYb29JNktTcURwdUY1OElOWEI1UkVyeUoxaU9QYXk3TkJjaDhJOS1aUFBETHhtNEtiR0ZFNFNLaVVZc0Q0NHNlNUV3Sk5NSnJJMHVLUTMwc3pHdnhOel82YnlvV2tBUFJRMU1qLV9JUmdyS0toTGo3d9IBmgFBVV95cUxPT1JlQWNEMk1ZY0VfMUNxQ0J6NGVUMFpkVV8tb2tVOHJyZndXV0N3QnhjQUJiTXQwZ1pJM21aS05CM3EwcWlONVNZczF5S1FGa0cyYTdOd2hUc2lmOEdYZUVnLXVVVGo3dUhtcEV4Um80aTJCQkdHYWJKcDlTRFZsSWZWVTFRWnlORS00Uk90TU01aDB3eUZJV21B?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five terrorists killed in Peshawar CTD operation",
+   "publisher": "Minute Mirror",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPclpBYzJBTVRxX3J6cnhNdU41bkl3UjRIZ3JuTVA4SEY1MUJHZmRSQWxKR05fUE5nYnkzMUlLOV83NTk4aTNNRDFfMkZzRkh4blFFb2otMEduTHhOT0hOLUpESktENk9ERGdqZG1TNUg5STZGbS1mYVdQTncyS2JUa2hmQnVFclh3Z0RpTw?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Five terrorists killed in CTD operation in Peshawar",
+   "publisher": "Minute Mirror",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUhBekxrb28wb3k2RjdJQ09nZGNaNVVrT2FfZzg3M2QyZm1MazBQcjRrSklkQkRKdTk5a3hiYWNWVWU2VWRMdWNkS3luaVVlZlo4UEZjVFEyUFB6b2Y3cDBXaWoteVFCemY1eDk4UGR2d0UtbTJCMUN4ZUJMNEtrZFpIWWh1dkgwa0pRRGQyRWo?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Israeli air strike kills Hamas internal security chief in Gaza",
+   "publisher": "The Siasat Daily",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQTFxT25oVGppd01TZi1RaXhhY0ZjRUI0My1jWXVla3lKQXZOdWFHM2NDUFpDM3JwdmhDcGZ2WXZQOWFBUmIyR3Y2TFk4U2pTWVVwYjJUUVFXSi0wUEQxc3E0LUFkQkJTbXNiREt2VlRta3MyaXZsYWU5d2NrclRBbHB6elQyQ0lnQ3NIS2RqREhJdUpGaDJDckt3?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police Say CCD Killed Suspect Wanted in More Than 42 Cases",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNanlOS3BCb3VwT3hSQWtLSG92dHBDbDVaQTRSOVFBVDJQM01hNHRtWXRVY3ZHUXgwdXhXSGExZXNIVS1SWDFzUHF5am9DTXdMNHFTbWsya1pMc3VkY0ZhZGVvbkZQbjNuZ01hSXVhMDBPQVpiZ3dhWlVVTGU3SmZ0bmFrZHZRMTBLLW11VkNPOF9zenM1cWtxMW9uUQ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Jama Masjid Stabbing: 9 Delhi Cops Stabbed, Accused Shot",
+   "publisher": "theopenpress.in",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYzV1MjVWWndYVFNEbVkxeldtckNkdVVqclczSDhsSFRKRVEwbXJja3ZaUXMxRTZIOXAweWEzek5uNklCRHZ1bWRMZG9uNWhtbzJ5YWhmLVBLbWZycTFLRnFNVWlyNHVZLURFRDh5bDZSNXZYNnV4U3R4em9Sdl9KbExra0o5UGZneEJfd3pFZTRVUTZtY1dzTDRiWQ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Turkey says five killed in military helicopter crash",
+   "publisher": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWRsRkJJbUxfR3I2dG51RUpRdXdHaUgzcGs4bEpRMDIzN0RXZThDWmhOLWlaVGh4Z3I4dG84ZVA0QnlVOU1BaWo1OEQtcmhUT3cwbXNESDktZmlUeWpRdTZSZ0c5X21XM190TDJoeVJRZmRINEs5amxsYkd2VXdXeHl6VUszQmFRTllBRkx1ZkRkZER4bkg5bXhSNkrSAa8BQVVfeXFMUE5YRjM3VXE4S1FIYzdRR25jQ25jSk0tWE8ybmVkTE1wemJJMTN0d1BsMldnanIwbkkxSFoxWUM1YmN5RDNXT0hJSDFvbmV3SWlnOEUtVkFnTXlXUFEzdTRDT1psUFNBb1lCa0xmcFVFRkdVa1M3TFJsc3RtTFl2U2Y1OXAxNWg0Qlp1dlUzcDRwR0xEbnl1TWdGSmxtRzZKR09LTG9oMTZjQUZfYTNWWQ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two alleged street criminals killed, two arrested in Peshawar police operations",
+   "publisher": "Tribal News Network",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdGIzbmtIazcxQjhyY21CUlh1cVRNMm5xQzFEaDVScTlDYldZNURrMWhuZ1JvV0xoQV9DdTRCM2d0RWY0eUVCRE5yRml0aHRWdDhaMDZXLW1EemFtTmFWS09sMVM5VVFWZ1hfZnJoZmgwWUE2bUZYRGdkeC1xSUhNMDhSenJmT2lod0lvZENsWlVYQjE4SnJvS09IX3VXejgyS2NR?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police ID man shot, killed by officers during Southwest Philadelphia traffic stop",
+   "publisher": "FOX 29 Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWRDUXEzaUxfcFMtM1NSV3BqZDJNZ2dtcjExaXdIN0VNUVZ3Wm5DZDAyTjRPVXY1aUpqb2FNUHVlc085WE9rbjNwVHpjRVZaMUlqX2lhU0lHMEFlZGRPTzRQdmR2N1I3d3pzV3ltSDlNVkpMU3BaRXpNT2R5QmxfN195WVhaMUVfQ1FvaVN6ckxhbWF1bS15ZW9KT1dmWGtXMFZheXk5d9IBrAFBVV95cUxOQ3hyQnpyS2J1NUZlbEd6UUI4UWZYYmFwb3JUY1M3bHBBWUVndXVVd2ZyekNObmhSSDJFUU50bnZTWTdFTkxKVk5VUTJyajFQUnB1bnAza0JqbXFnS1FsM0hfM2FxMzNFTTBHV2Rmdk52RGUyOFlFYm9DVU9TUUJUUllHTFAxU092NmxwS3Bwb0RFNDJ0Z1FOamc4RUE2SjZLZTNGNGM5azlyNTQ3?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "More Than 700,000 Russian Soldiers Killed In Ukraine War – Analysis",
+   "publisher": "Eurasia Review",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQnpHMnVIQ2JGY3FiTW5hX3NFaWktLWZOTTRiU1ZpNzE0MXlMWGJvNk5WNTFZQ2Z1djJyTlM1bjduUkk2V3E5a3FON1dfajktQ2ZzeFAwbGp2b1dVZldGb0l4RGlXM1gyeVFsWVR1LTZXc1plV2pBRG0xeFVpR1JJbU5KcDZVcHltVXFmRG5IWlAwLWNnVThJUGItZlpIbnFSbWFCVERSdw?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Turkish military helicopter crash kills five in western Turkiye",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMTV3Z2kzenRqRFhhLTFCbjNDbXlhTmxFVVVySWxPYVJkVWt1ZjZMQlMtVmtzMDBLNWdqa1VEenp1QVlOQl9WZXhxQmk4alVIeXVSVnFhV3lRWVBRQ2lBVE13ZGNLc2RpeXdVV08tSUVqOVJ4R0lmVldVUVEwcGdfMXVjbXFCSWppempJQ0FVelNPOEhfV1A3NVZwU1FWTURUT0ZCTXdHVC3SAa4BQVVfeXFMT1hiVldzRWl5Y29lSWQ4RWVMdGdVQkxHQU93UFBpbU1IbkJ0M3IwRC02VVlmRnBCWG5lWE9OVTEzVnByWThZZ0RsX0VRclNvd21mUzEyUTlCS3J3N0QtZUd3d3NoNlhuTnZWdkhEYm43RkE1bW1PMXlHaWEzd1Z6VUhCRi1DZHRFSDc1cUx6MHR4ajBKbVJ2c2ZQeGduLXl5aDFwYnFKLXVORTZGM19n?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Raytown police officer shot and killed during standoff; police ID suspect",
+   "publisher": "KSHB 41 Kansas City",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSGpPcU5UZENwUEhmTm5VRmtJaWxFWV9yempFSmNjcUdyaGtIdEZvdl9hRXVHUWdzRE0wck5ibXBtQmlWQW5abEZqbjRhWW9qclhOY3QxWEJhV0Rjb0s1a1pLYUs5a3ctMnhyV3J0N21seTNfMWxyYXlOUjRNSDdjZkc1S1RSekNvMHVoOTEtZHFkZWp3RDZab29jWGozMlR4eWNPNnRnSmdIWWRzMk1v?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five terrorists killed in CTD operation in Peshawar, TTP commander escapes",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOXZrcXIxMUxjNDdkR2RlSEhjUXZ5Y3BTdHZxa2NaWGhIYUk4dTFPZVJYWVNvZ0pnYnpQVTVOZWVvZmt6Ry1MdXA0R3N0UnRRdWljbGhScUNrZUVNQjVNQlZYdWJpM0NSZ1FtOVlYSFhDbmVfQzJVcVdtdTk3enViM2RKUi1IX092TXQ5dllERm0xWHVnTmV2X1hKdFRYbTFNdkpqMnpnUTZHcl9DMDZJ0gG3AUFVX3lxTFBEczJ1VDVpbDdlZzMtVThfRlZlVjlFUDNZVUhURWRhTGZPU293QnhGMTJrSVc0bFhUYk9vZ1hLNFhEYjBJVU96WWNMWkZ2Z1BHcGtOdnBRUkp3RHBjOU5MYU16NGlrZzJndE5OU3B6WnBseVMxN0hhem0taW4wR0FvblBLalR0Q3V3cU01eHBXNmplOWF6eXRkcktQV2FFUWhXUERFYW5UdUtDbUg1MzFsdGE2NlhLOA?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Family of teen killed by Georgia police officer demands release of body camera footage",
+   "publisher": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmdtemZiTkJrY1d6MlJuelVBNTk4NnRvak1uMDNCOHZ0S0pZNGlacC1RVmtFdFhIWU1wMVpCb2ZlZXZZb0I3MERkXzlDelFJRUplTEVGUVAxd0pYU1NScE92LWIwQVhiYV9kangySVBiQWxUd2ZEVGNNY0lLRW1sRzhrX3lLZXZRNElQanhmeFNtNkttWnI3RmdnYzJBeXFyUnA4SDBPd0N2R2lYRjRXRkxGWHhZeHVZ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Woman found dead, police say murdered 3-4 days ago",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlNZS0tNM0JKQm5sR2NBbU1NenJQRmNtVkdqbURNY2lpZm05V1pxT01NUkxobVhsOTFzcXZja2ltNVZURnUxWnpFb290aXozVG9CT3BUSW5UV2hNaXVxTC1mOEY0WGtaTXNKbFNJZDdzaWRpdlhEVXJxNDhUOEl3aWJ2anpxendhTDl4MDhMMUgxSmp6bzlNUkJFUXJTTGtzdTA1MGJjOFVTdUI3Sk1mcDQtbFFEdWFzVTFkTFBxNzFqZ9IBxwFBVV95cUxPV3dSbE9hbDc0TzNhSEwtNWVJUVg5RkdVM2w5WnhJbmlzUWZWbjFpbXNEVW4tdlN5WXp0N3FMa1BFUnRLbVl4bmVocVZxcDBYNVNSaC1nYjlDcG5SMzZKOWVJODlHN1daVDZla0tqcUpybFRqdzRjZ2xJM1hwVTFxY2Q5SXpMRE5OdDExRGI2R2FWa2I1QW84SEFOWkM2SHpBYzNsQzFwVzhDV0ZleXM0MGM1NEFRdFMxWnEtdzQtNVlfa25EXzQw?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two Libyan army personnel succumbed to wounds after Benghazi port attack, Libyan National Army says",
+   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbWJabUYzSzl1Mm9ZYllmYkZ5aUdXOWFoU0NDdGRUbmFGNDhWOVc5VDc2N09hazhJc24tZUJiXzR0dkMyZU9lYXY3cl9jQ0NhQ2xNTU8zSmlRdE9CbjR2dGlTVUZ5WTB2YjZraVpXMklycEI0U19EcWFEU3dhUUQ4dXpON1FRTm9wT1NVWDhGTUtZRTdNNTVrTFhERjBZSHRFV0NsNmZ1eXRCeXo0SGNvSHJyeVcxdmI3RkdBZHdEelpVZEk?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Raytown police officer dies in standoff shooting, suspect dies later from apparent self-inflicted wound",
+   "publisher": "KCTV",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYmMzYnVTRW43c3VVVVJLLXRPV1BmZjlNLVFRelZtWDlJcEI1NDJIb2VTNU56d1ZWZjNWWGxSenNGS1hkeXNRcjNPTmlGYllncHY0ejU3MGtaTTJuUTZQaFYyV2RuX0lrLXhvcmtwbVlpTUVmM1hIRk9qenFOeXNucFc3NXNTd01lb3V3TjBYcThiSVJBS2JpUEFPb3NmZHlNWkROc2M3TTNwMTk0NmRmTGRKSVFONlRZZEZCbWxXM2pRdmR1clNJWDQ1VDhwa00?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "24 News HD": "icons/24-news-hd.png",
+  "ARY News": "icons/ary-news.png",
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Gulf News": "icons/gulf-news.png",
+  "Minute Mirror": "icons/minute-mirror.png",
+  "News18": "icons/news18.png",
+  "Organiser": "icons/organiser.png",
+  "OrissaPOST": "icons/orissapost.png",
+  "Reuters": "icons/reuters.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Tribal News Network": "icons/tribal-news-network.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
+}

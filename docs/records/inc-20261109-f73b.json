@@ -1,0 +1,33 @@
+{
+"id":"inc-20261109-f73b",
+"date":"2026-11-09",
+"date_basis":"published",
+"district":"Hangu",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"1 death: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":1,"sources":3,"publishers":["ANI News","The Express Tribune","thekabultribune.com"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-11-09T08:00:00Z","from":null,"to":1,"report_id":"r-b1285b8465","why":"thekabultribune.com reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-f19101e198","title":"Hangu checkpost raided; one cop martyred","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2639553/hangu-checkpost-raided-one-cop-martyred","via_google":false,"published":"2026-11-10T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-ec72aec760","title":"One cop killed, 3 abducted after checkpost attack in Pakistan's Khyber Pakhtunkhwa","publisher":"ANI News","url":"https://www.aninews.in/news/world/asia/one-cop-killed-3-abducted-after-checkpost-attack-in-pakistans-khyber-pakhtunkhwa20261110135236/","via_google":false,"published":"2026-11-10T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-d24a021c8f","title":"Constable martyred, three abducted in attack on Hangu police post","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2639408/constable-martyred-three-abducted-in-attack-on-hangu-police-post","via_google":false,"published":"2026-11-09T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-b1285b8465","title":"Police Constable Killed, Three Officers Abducted in Attack on Checkpost in Pakistan’s Hangu","publisher":"thekabultribune.com","url":"https://thekabultribune.com/en/0011853","via_google":false,"published":"2026-11-09T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"}
+],
+"publishers":{
+"ANI News":"icons/ani-news.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"thekabultribune.com":"icons/thekabultribune-com.png"
+}
+}

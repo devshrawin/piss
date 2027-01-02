@@ -23,7 +23,7 @@ from .resolve import resolve
 
 IGNORED_KINDS = ("recap", "opinion", "claim", "ambiguous")
 CSV_COLUMNS = ["id", "date", "district", "province", "branch", "toll", "low", "high", "status", "flags",
-               "independent_sources", "publishers", "urls"]
+               "independent_sources", "publishers", "urls", "record"]
 
 
 def issue_number(entry, repo):
@@ -48,25 +48,32 @@ def link_reports(incidents, entries):
 
 def build(reports, overrides, runs, now, publishers=None, discarded=()):
     start = date.fromisoformat(str(config()["tracking_start"]))
+    # days before this were collected afterwards and are incomplete: kept on record, apart from the headline total
+    complete = max(start, date.fromisoformat(str(config().get("complete_from") or start)))
     incidents, review = resolve(reports, overrides)
     link_reports(incidents, load(list(overrides), reports)[0])
-    swept = [r for r in runs if r["ok"]]
+    swept = [r for r in runs if r["ok"] and not r.get("backfill")]
     last_sweep = swept[-1]["at"] if swept else None
     today = pkt_date(last_sweep or iso(now))
-    confirmed = [i for i in incidents if i["status"] == "confirmed"]
-    pending = [i for i in incidents if i["status"] == "pending"]
+    of = lambda status: [i for i in incidents if i["status"] == status]
+    recent = lambda found: [i for i in found if i["date"] >= complete.isoformat()]
+    older = lambda found: [i for i in found if i["date"] < complete.isoformat()]
+    counted = of("confirmed")
+    confirmed, pending = recent(counted), recent(of("pending"))
     total = sum(i["toll"] for i in confirmed)
 
     by_day, count = Counter(), Counter()
-    for i in confirmed:
+    for i in counted:
         by_day[i["date"]] += i["toll"]
         count[i["date"]] += 1
     end = max([today, *(date.fromisoformat(d) for d in by_day)])
     daily, running = [], 0
     for n in range((end - start).days + 1):
         day = (start + timedelta(days=n)).isoformat()
-        running += by_day[day]
-        daily.append({"date": day, "deaths": by_day[day], "cumulative": running, "incidents": count[day]})
+        whole = day >= complete.isoformat()
+        running += by_day[day] if whole else 0
+        daily.append({"date": day, "deaths": by_day[day], "cumulative": running if whole else None,
+                      "incidents": count[day]})
 
     def since(days):
         first = (today - timedelta(days=days - 1)).isoformat()
@@ -77,7 +84,9 @@ def build(reports, overrides, runs, now, publishers=None, discarded=()):
     for i in confirmed:
         by_branch[i["branch"]] += i["toll"]
         by_province[i["province"] or "Unknown"] += i["toll"]
-    assert total == sum(d["deaths"] for d in daily) == (daily[-1]["cumulative"] if daily else 0)
+    early = sum(i["toll"] for i in older(counted))
+    assert total + early == sum(d["deaths"] for d in daily)
+    assert total == (daily[-1]["cumulative"] if daily else 0)
     assert total == sum(by_branch.values()) == sum(by_province.values())
     known = [date.fromisoformat(i["date"]) for i in incidents] + [pkt_date(r["published"]) for r in reports]
     names = {r["publisher"] for r in reports} | {d["publisher"] for d in discarded}
@@ -87,6 +96,10 @@ def build(reports, overrides, runs, now, publishers=None, discarded=()):
         "days": {"first": min([start, *known]).isoformat(), "last": max([end, *known]).isoformat()},
         "discard_log_since": min((pkt_date(d["published"]).isoformat() for d in discarded), default=None),
         "generated_at": iso(now), "last_sweep_at": last_sweep, "tracking_start": start.isoformat(),
+        "complete_from": complete.isoformat(),
+        "earlier": {"first": start.isoformat(), "last": (complete - timedelta(days=1)).isoformat(), "confirmed": early,
+                    "incidents": len(older(counted)), "pending_deaths": sum(i["toll"] for i in older(of("pending"))),
+                    "pending_incidents": len(older(of("pending")))} if complete > start else None,
         "repo": config()["repo"],
         "totals": {"confirmed": total, "today": since(1), "last_7d": since(7), "last_30d": since(30),
                    "incidents": len(confirmed), "pending_deaths": sum(i["toll"] for i in pending),
@@ -114,6 +127,7 @@ def to_csv(data, incidents=None):
     writer.writerow(CSV_COLUMNS)
     for i in data["incidents"] if incidents is None else incidents:
         row = {**i, "flags": " ".join(i["flags"]),
+               "record": "complete" if i["date"] >= data["complete_from"] else "incomplete period",
                "publishers": "; ".join(sorted({r["publisher"] for r in i["reports"]})),
                "urls": " ".join(r["url"] for r in i["reports"])}
         writer.writerow([_cell(row[c]) for c in CSV_COLUMNS])
@@ -209,11 +223,12 @@ def search_file(data):
 
 
 def summary(data):
-    good = [r["at"] for r in data["runs"] if r["ok"]]
-    return {"tracking_start": data["tracking_start"],
+    good = [r["at"] for r in data["runs"] if r["ok"] and not r.get("backfill")]
+    return {"tracking_start": data["complete_from"],
             "updated": max([t for t in (data["last_sweep_at"], *good) if t], default=None),
             "failed": bool(data["runs"]) and not data["runs"][-1]["ok"],
-            "totals": data["totals"], "daily": [[d["date"], d["deaths"]] for d in data["daily"]]}
+            "totals": data["totals"], "daily": [[d["date"], d["deaths"]] for d in data["daily"]
+                                                  if d["date"] >= data["complete_from"]]}
 
 
 def downloads(data, records):
@@ -225,7 +240,8 @@ def downloads(data, records):
         others = [a for day, r in records.items() if day.startswith(year) for a in r["articles"] if not a["incidents"]]
         out[f"download/piss-{year}.json"] = _lines({
             "note": "Reported deaths, not an official count.", "year": int(year),
-            "tracking_start": data["tracking_start"], "incidents": incidents, "other_articles": others,
+            "tracking_start": data["tracking_start"], "complete_from": data["complete_from"],
+            "incidents": incidents, "other_articles": others,
             "review": [r for r in data["review"] if pkt_date(r["published"]).isoformat().startswith(year)]})
         out[f"download/incidents-{year}.csv"] = to_csv(data, incidents)
     return out

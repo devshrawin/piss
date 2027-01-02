@@ -1,0 +1,49 @@
+{
+ "date": "2026-04-23",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-beee00049b",
+   "title": "KP Police SP, two personnel martyred as twin blasts rock Hangu",
+   "publisher": "The Current",
+   "url": "https://thecurrent.pk/kp-police-sp-two-personnel-martyred-as-twin-blasts-rock-hangu/",
+   "via_google": false,
+   "published": "2026-04-23T12:44:12Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Not counted: it is about events before tracking began on 1 Jan 2026.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Trump orders US military to ‘shoot and kill’ Iranian small boats choking Strait of Hormuz",
+   "publisher": "AP",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd1A4UWE1aThHNDBZTWtwZGZEQ3dLTjhFYVZjOElwQVFzZGduOGZtMWxKY0gzZG9lOGo0RFdraWdoTXVYSmp6R1Z4S2l1YzRlcTFiS2lOaDFqaFUzQnMxVnhkYmtnRHp6WUU4LUNMaXdWNHNmY0t2aEtYUTJ4ZDlpVDVCNk5pc2V3dFBSMG1WaUp1aWFXN1Z5TldnNnZsWi01SFM4QkFWLXdWb3VwVnkzbGxZZUJrb29CdVE?oc=5",
+   "published": "2026-04-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mother of Chicago cop killed by partner says 8-year sentence is 'extremely severe' for man police were chasing",
+   "publisher": "Chicago Sun-Times",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRTRCQ2tYU0VhRkhHV2l4WnNJWHlsN0RwVmswNmI1dm9QVEQ3UFVnM1Jza3JHR2hNVlpQbjNrUTR5OVRUdmNWWnNueEtHS0FhTDlldDQ4ZVR1M3EweUNSb0Z5TWt5QnltcmU1Nm00X3g3NkdaY2R0REJfZEVzUDBCZTlCN29vaU5rWFJfUXRXODU5LVpocDhvZHE4SUhfV0pUN09McHlVdkM0MGQxM3RETG53VVNIWUdFQ2FTU1JR?oc=5",
+   "published": "2026-04-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Alabama police officer killed in wreck was ‘a devoted protector and a patriot,’ Ivey says",
+   "publisher": "AL.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbTBpT3BBTFdKQkRseDhmajB3UDVvcDB5YzY5bWFQc0JSdDRWMURrMmRXMTdhSnQyRDFlQmp4YV95Ump6Y1B1TWh3OHZHeGZENGl2S2k0MVk1MGNMQm1NN0VKZEItZlVhVGNzcnpud0FDdHNzTXE1bzZkYjJ1NUNlb1EtYnpFVVZldEdwUXlULTJvYktDMEFCYnpyczQ2cGN2NU8wR3RjNGVqVVQ5c3NaYTBhVHVXTzlhbnp4emNZWk_SAdQBQVVfeXFMTTByelVvRjdRdmlaVnMzU2F0dGtGeU9hQzZIRFpWS3RSekNpUWxrTGl3c0M5YnFEQnZKa1dZc0xMbzh2UjlQVjdBLWJOQ3JMOWtrVUJUM0d0d1RzNDB2cHZ0aEY3QVFfTy1kdHpKTWc1ZnVmTXdSV29zSHIzNW93QlVpUmZmOVBSOVI5WWx1QlRSOXM0WVp4UG95aEc5VkttQkpWRlFwNGgtcWFmQmVKQ1RQSFlIdF9HSGNqTExRaGE2WjlMNWNjTTczMTNiV0tNX19HUnI?oc=5",
+   "published": "2026-04-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "The Current": "icons/the-current.png"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "date": "2026-05-19",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-3eca5c731b",
+   "title": "Policeman, FC official martyred in DI Khan, Tank attacks",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2001339",
+   "via_google": false,
+   "published": "2026-05-19T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 18 May 2026 in Bajaur; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260518-18c8",
+     "date": "2026-05-18"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Security forces kill 22 terrorists in North Waziristan operation: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55SHc4TnNEYm9IX1o5bG1uWGo1UEFzWjVDRUtub3pWWElmdVVHTmRZWW5BMDhkY21YMWZQMWxESGh6czhOVUZ2bA?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Widow of Exeter cop killed in wrong-way crash sues Live Nati..",
+   "publisher": "New Hampshire Union Leader",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEV3YUlFZFhtUkNDYkR1MkVHVnE3ZERtSmU1VWJwWFRPRWhjTlpfN0t3and4aTFwUlh2Y2NjczI4ZlRCQ0lTUEc1dWJGQTdFMVdXdVRqbktVNHJubUNyeGVzcEEwclFheUU5SHg3Z0ZHMTFjejF2eGVQUEpkVzhfdVdkX0VqNDJITG9JdnFQVQ?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Islamic Center of San Diego shooting: 3 men killed and both teenage suspects dead, police say",
+   "publisher": "ABC7 Los Angeles",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUG01WnpKSktZVjdYcFVsRkdFdE1hS24zV3BTaFVIWXBoTWZfTGlMSVB4a0hkTlNFRC1JNm5kZmdIV1lMbWV0LXA5Nlh2TVFQQ2ZpZjZNUmtyaF9JRU1nU1JwR2wtaVdSTV9DUUo3VmFLQWd2a0ZwX1luYldsN3dCNkJsVkV0b3puVkhTZk9xQTNUMEJycEhYZNIBngFBVV95cUxPbEU2cUQ3cGx0NW1PajNNajJtZkNFbGxzT0pRMzZ3S1ByaHZmWVNaQTBpMVBFY3lpMVkxc3ZiRHRSbWhHZlNjTVBYcm1NalRZVUhhX1VCcVNUT2gwR0ppMjJWblhoNFRwRlVvOVhNdW1GVENWZWxPSklJamFxN2VuRUhWWTlfdUJyb0lQMi1fVUpGZU4tUkVzZDUtcDlFdw?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "22 militants killed in security operation in northwest Pakistan: Army",
+   "publisher": "Anadolu",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQakY0WVk4anptOHZGQ1Nuemc4dkw2MkYxWVhDTTNSNDZGeHdPaDdrd3B6d0szek1QY29DVXZIVE5zQUI4QnB1RVFyTHN3MmRIaVNaV3A0Z0o3REhhbTRQbU9KcGFPUnl4Q0J3U1d5cDd0cHp4X2V2M01XaFpkYVVDcFJyWFRobktmTjZ1WERxSUMzcDhHaVRJaWNlVk1TMEo5ZHBma0J4ZmwyVnhSMzVR?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 22 terrorists during sanitisation operation in North Waziristan",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnA1SmxERjQyWm5rS0VDT0NpRDBfWHlVRDdnVlBzMVl2ZXcwS3RMME5FU2lEVVhnOWxRVGp0UGpSVTdjcXktZTdHcUZaZURmQ3VoZXJEaDZDdXJBd0NyQWxUM3BJY2treXRDcmtXWFJ4SUxKaUdOTmNvTkZBTWR3T2RkUjhiZGVCemN5ZS1vWThKUFlvVExKWFhJU1ZkUnZONExxRkJtQjZfOFdzLXJ0QTlnOXpwU3pM?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png"
+ }
+}

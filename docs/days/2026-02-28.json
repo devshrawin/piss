@@ -1,0 +1,72 @@
+{
+ "date": "2026-02-28",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-7b4f55bdf8",
+   "title": "Taliban claim 110 Pakistani soldiers killed as clashes intensify",
+   "publisher": "Amu TV",
+   "url": "https://amu.tv/228722/",
+   "via_google": false,
+   "published": "2026-02-28T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Estranged husband of Lexington police officer killed in ‘domestic-related’ shooting dies, NCSBI says",
+   "publisher": "FOX8 WGHP",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ0xoc0QtbkY5NmdyODV6bzR6TWVEMEFZZGVNR1h4RFV2SEU3akFJcmQwbDVSNFlfaE9lOTBMREpPejdmeUpRLUdhc1lyOFJEaWtDTEFhOFJyU0hxaDZfcG02bG1hdE11UVVRNU1uMS1Nb1FwN2JWZlN0Z2ZqTllmZTlNM2ZaS2VHSk9IS3luRXdXZWFPUjM1dHJUQTFxV1RVNVlaU3NaZVFfbG0tbXRkYnhvVFlkUzAtbDBVZHZTc1h1RUoxUnZGZGlHaDV3TUwwQXRGWl9BVGFwWDQzZ3cxalhWdHFfOXPSAewBQVVfeXFMTzBjeUxPWW80WExvb3VzME51REl3Ml9kdF9FNWRPSmZHUk1sdE1fRnBoZzZib25saU1JcnRxZDlrMEVCaVFKMW5JSVdVdkVELUNNSnk5SGFkb1o5bEZ6QVl1eC1iSl9XUU14NHBCYVNQQXM3OC1YNWhOM0VFb1Bid21PSVJVbm9uSnI5YmFBQTRNdVMtTnBVdTk5Y2t0MGF5M01OR0tVSEdEaUJzRURKNGRDazg2VkE5d2dpOUxKZlFPSDBNdVNqQ29qMmVUNXM1MTEyV1gzMWczTkE0bVBSMDNwdU11Rkh4MVZodms?oc=5",
+   "published": "2026-02-28T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "41-year-old Mays Landing Man Killed in Route 40 Crash, Police Say",
+   "publisher": "WPG Talk Radio 95.5 FM",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Z2dJcTliRTdIY0MzMXQ1TXF3anpSRGhLNm5vVjY0dEo3SWJpTUQ1Tm85S2ZBMGNpUjRPQmpoOTduUHNUV0RVX0RBWlBqMDVnclhDTmI4UTBwdGJaTVB0Mm9mYXA1bV9mYmc?oc=5",
+   "published": "2026-02-28T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Punjab ministers meet family of cop killed in Gurdaspur",
+   "publisher": "ThePrint",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObDRDSGZDZHVCMnd3NjR5Q1FwOFZSdTR3eV96by1VdGRvdUlycWxZNkVmbVJ1YVpDaUxMVmp6Zmt1c1FlbEtRV3JPZElINnljUXN5eHhkMXdpa0k0OUR6Y3lJVTUwQV9YTzlVLV9MMWVDMjV1UURfQk1PNmxZbENWdGtrSTdkTGFOelRCS19lZ3hmT0JV0gGaAUFVX3lxTE9kWjZseEt1RlkxV3BWT1dDdnZodlJCb01ZbGNUNURZOUExLUpLSmVoNjlIZnNNVmhkYWJyWUp1MnNmR0FCeWNLbWVGZ0Rpd2xNZ1QzSzRYXy1hbjJlTVlSVjVPUzJfYmE0cDZSZHhydU9mS21LdU1pWU51QXhLazNYWGhRMWpGamhQV0YxUWstQ29ob0FiQnlNcUE?oc=5",
+   "published": "2026-02-28T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Independence police honor Officer Cody Allen 2 years after his death",
+   "publisher": "KCTV",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVVGbnRTNzhrNHpiSjBfVFZaSGdlUlpGNDdKam8yWmNpNV90V19nMF9hejhDbGhRb2xrTkhfX0NaTENIWXg0ektVLXpwSmQwVTFGMUV4dW80aVJSbnNOWlJkTXdMMEJ2dVhfOHgwSkJLNW1LTlR3WEtjMDV6VGFEam81YVRZUVVXTTNxeTlBRW15aGFuMDlrVEVGVVFZQWVWQ1VrbtIBuAFBVV95cUxOd0I4aGJMSFl5U3hxSkRNazI0UEJQSENxeVBPU1lGY1N3Qi1YRkxCaDh0ZFA1TmM3a3RfcVZQVXBfaVRoS2lzWUNZVkxTR3BWUmtSNjZzUF9xQjZLVWh1bnhLYXlwYnlWZ1dvRHVkQ2xVdk5QamQxY0F0T3dzVGU5UlM1bzFZbkQzX1dWWWVEMTBvTEFDcU9KeFZQYV90U29scktIdjZaNGwxQ204emhhbDJMaDZodFIy?oc=5",
+   "published": "2026-02-28T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Bolivian military plane carrying banknotes crashes near capital, killing 20",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeFdqR0RRM082OWwwM2JNZmNzUWd0TFRUaWpuX3VpYXVOV244aExmZG96ZkMxeW92N0lEblcxdHdaaUd0NVc5eDNDdDFwTHBoWFV5OTR1MFpCYmczRmwyT3F2RG5BSThleEp5TDVxUnZKampieHMyS1Z3TE5SOFRVR1F0TTh3RFl0ekU5dENkeDh0Wm50QmRKc0RDaEVtN011bDg0dnNMNVlnMFEwMHRLbFdLWWRQZ9IBuwFBVV95cUxNWFVqWlRWX0hZVDlfbWYyNE1RbUNnZWZpRGNaUnUwenJCenNSQWdWWmh4MEpoUXBaOEdnQ2FJenRDNHlhUkNRbzF6VkczMXZmR05lbzdsZnNSNzVNelFtLVJwT0VVQW54ejZBUmlra0xpdE1sM3pfa3VCVXV4aXA4ZDI3ZkltYjRSN3dKX1A3dTk4cUZneG9pbUpmLVJWMzN2ekJBVVVoLTh6dzFaNGt6eURFYXlkX1pFSHZ3?oc=5",
+   "published": "2026-02-28T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan says more than 300 Afghan forces killed as cross-border strikes intensify",
+   "publisher": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSDJuOF9UZWhrY01wcVlyRVlWbnBfQllsdzZPX0c2VGhkSEJfcXRfSXBxTGxOQTUzWEpreFQ4WnpSb0lKeE9aV01sZjU4WEd2dmVpRTdsbjhJWFBGZFJjdnc2V29GMTY1U18yNllsRlU0LWU2ZFR4Mm5QWXIyWmFyeXBDcDFIbzZoVXpEQjF1VVhYLVFjME1JbGRObVJTM0tSdVJtbi1jSE5PZmZpN0JBRUY4UkV4cks4MnRIZElpb00tSGVGWUV2LU14Zw?oc=5",
+   "published": "2026-02-28T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Amu TV": "icons/amu-tv.png",
+  "ThePrint": "icons/theprint.png"
+ }
+}

@@ -1,0 +1,30 @@
+{
+"id":"inc-20260816-9332",
+"date":"2026-08-16",
+"date_basis":"published",
+"district":"Bannu",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Dawn","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-08-16T07:00:00Z","from":null,"to":1,"report_id":"r-37da7a3b49","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-fbc0b7b627","title":"Constable martyred as unidentified gunmen open fire in Bannu","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2624189/constable-martyred-as-unidentified-gunmen-open-fire-in-bannu","via_google":false,"published":"2026-08-16T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-37da7a3b49","title":"Cop martyred in Bannu attack","publisher":"Dawn","url":"https://www.dawn.com/news/2023226","via_google":false,"published":"2026-08-16T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

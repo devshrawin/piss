@@ -1,0 +1,30 @@
+{
+"id":"inc-20260413-99db",
+"date":"2026-04-13",
+"date_basis":"published",
+"district":"Diamer",
+"province":"Gilgit-Baltistan",
+"branch":"police",
+"toll":3,
+"low":3,
+"high":3,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"3 deaths: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":3,"sources":2,"publishers":["Arab News","Dawn"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-04-13T07:00:00Z","from":null,"to":3,"report_id":"r-3ed33aa889","why":"Arab News reported 3"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-fc460726e5","title":"3 cops martyred, 5 injured as assailants open fire on police vehicle in GB’s Diamer","publisher":"Dawn","url":"https://www.dawn.com/news/1991346","via_google":false,"published":"2026-04-13T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"},
+{"id":"r-3ed33aa889","title":"Three policemen killed in operation against poppy cultivation in Pakistan's north","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/three-policemen-killed-in-operation-against-poppy-cultivation-in-pakistans-north-2639778","via_google":false,"published":"2026-04-13T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"figure_only"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png"
+}
+}

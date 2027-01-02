@@ -1,0 +1,80 @@
+{
+ "date": "2026-03-23",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-9ef8e7a4e0",
+   "title": "DSP dies months after shootout in Mustafa Amir case",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/03/23/wounded-dsp-dies-months-after-shootout-during-mustafa-amir-murder-case-raid",
+   "via_google": false,
+   "published": "2026-03-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-fd496bce06",
+   "title": "Wounded DSP dies months after shootout in Mustafa Amir murder case raid",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2598818/wounded-dsp-dies-months-after-shootout-in-mustafa-amir-murder-case-raid",
+   "via_google": false,
+   "published": "2026-03-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Sathankulam custodial deaths: 9 cops convicted 5 years after father, son killed in Tamil Nadu",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdHFZNk82bU5BQTVlenZrUzdqdk9uRE8ybVIxbzlNYm1wZU9sQlZiaTc1NVAxTGVWY0ZWaHo4M0xwVHJoNVdXOU1ZdWloRXlxTDFVQUhQaHJySXA0Sjg3Nk5Sb2VqeUI5ZzhveEJRMXVVY1RvVktpaWtMZkhaLW5UWHdhdlFrSUM3VDhhWWxHOHRCVmN5YlBzclVsaWhvcTVXNDdCX0pTWEN3TXc2LVkxcko0azFUVVRzeHQ4b1B6Y1hTaENtTG5rdVZSdkJmZnJyenhDelZDOFlvY0FROW5DWnRTdXdBX21MckE1Z3RrSHPSAfYBQVVfeXFMUHdMdG5CNVFhTFlDSjNjdnZoWVRtWnBSQ2gyMDB3dy1kZ3YzY1pWaVdCMUhGdFlnZkY0cWRhOWkyeFBuUE4zdldZdWpQRUNhU0pTWEEwNWVTeHhteXNhbDZwVlREU1dNN3N4ODFBejBQWVh0bDQ1Ti0tcFV1bVFPeVlITk9BNk56aVozWlZ4bXlTbUpKQTVIWWpiY1FWY2Zha0ZyUzZGcFdmc3prQVBkOU9TUG5ZTmJXNHlhdVEzOXcxcW5GdmlVZ0JueHpQNEd5RG5ROTBpZV9HV1Freml6TFlQdXc4TWlncVVITlNmeWZvZkcweDBn?oc=5",
+   "published": "2026-03-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mustafa Amir murder: Cop shot in 2025 raid on Armaghan’s house succumbs to injuries",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NN3NTOEkyMFlSeVBGMmFVQ2J6RVBUbHBuUnA1QkplYjZ2TDdCdUxWdVQ2X1hyNlFGWHFGTEE0dDJJbS1aNVJaNw?oc=5",
+   "published": "2026-03-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Balochistan IG pays tribute to police martyrs",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42RTJybEx1Wm80STNMdnM1S2FhSG5FTjgwQk1IaHc1TGwxX3hGSlpHNkFrMGFtT1Vpcmt3NFRiZUpUdkJYRndwQg?oc=5",
+   "published": "2026-03-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police Constable, 27, Dies After 2-Vehicle Collision While on Emergency Call. His Colleague Remains Critically Injured",
+   "publisher": "People.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSTNCVldlYlpNeTBDYjIwMFZQZDQ0Z0dubFljWmlWWGxLZFdlNTd5aTFBOVJ3QWJTOVNWZ0xCaXRJYkdRcklDTzBKYks3QUZXbDJRY2hFQ2ptcF9INzVkQWw5UUNXczNORGJ3WlkwZG5YcXV5dTkzcWJQNldFUk5fT2Q3cnVqWjMzbl9WSmRhOXp2eGRGVk9jb0JyU3BsTUc5?oc=5",
+   "published": "2026-03-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mpumalanga police captain kills woman before turning gun on himself",
+   "publisher": "IOL",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3ZHNjc4MVh6cTRia0VDblZYdVlLVWxCNENqNWxhWS01UkY0TG9WRTRPM1dOc19jV1VzUnFuZWc4Rkc3SDFXbjVHaEJ3WVFuTTR6TGNZV1NWMlk4WkFsVzBmNnZERWZoV1YtXzlGYXdoWU1FRkFrSU91QzlvcXdDZWJsZXRfbkxtUEtpdkJRbFpRNGE4c2JRWm1pdW5ibWVXaVN4TThJc0oxUUxPX0wzVVdMdXpYUk5HUjUw?oc=5",
+   "published": "2026-03-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

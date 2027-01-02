@@ -1,0 +1,58 @@
+{
+ "date": "2026-03-28",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260328-73d9"
+ ],
+ "articles": [
+  {
+   "id": "r-542f362a94",
+   "title": "Cop martyred in terrorist attack on police vehicle in Bannu - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1986301",
+   "via_google": false,
+   "published": "2026-03-28T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 28 Mar 2026 in Bannu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260328-73d9",
+     "date": "2026-03-28"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Leadership | After the salute, who cares for the families of police martyrs? | Hindustan Times",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOFFVQnFOMWZkaWp2STAxbTJlMEhsbkhNWDBqaWpnVzNjQVpJMU1jWE9wNEpWa3g4T2NEU3VQcGg2a0JVYVBNZ3k5SWx4TFVrbGg3bThOTFYtelRvdC0zSlNaWHhqRy1LYkkzcFVLWGU5YzhnVFJydUlqVkl1T1Y0UDRHTEQyTFdFNEJSaDZtLXQ3S09ua0U2ZDk5OXp4UVVpRlVnTm5qV3pzejNtZTdOTXdUeUtuOG1fRlprZnFTT0RZckg5YjhWMWNrLU9fUjRuOW5DaXdoMlZUWWloOWgwWtIB5gFBVV95cUxPV2QxMG9BNDZzTDJ3a2Rub2pqYm1MU0s1VDRtT3RfLTIyZWFYTHVNTHpjLXVucnNfZ0ZCbWd6Ni1VMU1RbjFHT01YMFhHZW42QTAxNGxNSlB5YlJJTTdGRHVvUEs3Z1JxY2ktVVFnQ2xvb2stc01lUTY0RlVJVURmN3IwcDVUaVZsX0c1M2Mxc2hCS0lsUmZUNjdWMW1Yd1N4RjZuTDVUb0hBRTI5ZGE0bFhQM0xyaFdtUzBkRkQxWDhadXFQS1ZYdjh3LTE4NGFoTkxmcndLdUFMX0RTZ1QtSjhreF9RQQ?oc=5",
+   "published": "2026-03-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Hartford’s mayor fired the cop who killed a man. Residents demand more.",
+   "publisher": "CT Mirror",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDdE5xTC1PYzFEWFp1UjFaazBtWllVVlBQdFg3SXIyZzd5TFd4N0FvOGFrMHhieHZwVjFRMWFndG8zdWxrc01TajVOLU81S0VZcjVKcHpyUm53TlRHZDdoZ1BYYS1wNFlBMDl4R05qWVhKbnREd0ZZMjNR?oc=5",
+   "published": "2026-03-28T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260328-73d9": {
+   "title": "Cop martyred in terrorist attack on police vehicle in Bannu - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1986301",
+   "via_google": false,
+   "published": "2026-03-28T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Hindustan Times": "icons/hindustan-times.png"
+ }
+}

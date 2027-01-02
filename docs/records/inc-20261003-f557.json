@@ -1,0 +1,30 @@
+{
+"id":"inc-20261003-f557",
+"date":"2026-10-03",
+"date_basis":"published",
+"district":"Peshawar",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["The News Pakistan"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-10-03T07:00:00Z","from":null,"to":1,"report_id":"r-fcadd78ea4","why":"The News Pakistan reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-fcadd78ea4","title":"Cop martyred in Peshawar attack","publisher":"The News Pakistan","url":"https://www.thenews.pk/print/1440794-cop-martyred-in-peshawar-attack","via_google":false,"published":"2026-10-03T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"The News Pakistan":"icons/the-news-pakistan.png"
+}
+}

@@ -1,0 +1,58 @@
+{
+ "date": "2026-08-19",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-f1c718f71c",
+   "title": "8 days, 22 attacks: BLA claims 26 Pakistani personnel killed across Balochistan",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/balochistan-attacks-bla-claims-26-pakistani-personnel-killed-in-22-strikes-2974450-2026-08-19",
+   "via_google": false,
+   "published": "2026-08-19T07:00:00Z",
+   "kind": "claim",
+   "toll": 26,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "3 'SRA terrorists' arrested for firing at Independence Day stall in Karachi, killing owner: CTD",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ha2xVZkFzRWY5enV0NFlPdF9zcVR6MFN1VDB3b1o5QkNmNTVlcTA5Z1N6dFo4S1hnZ3dmV0RaN0g0MXRaMmFRQw?oc=5",
+   "published": "2026-08-19T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Woman sought in officer's death co-founded mental health group for police and other first responders",
+   "publisher": "AP",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjVMSnVwYWhNQXlSQzQxQmk4QTRfaEoybzBWWmlmdXNyR2hrRDlSRmVWRnA3RFU4ZlpCN1lvMXJ4eVJzVWR5aEJqamFkZTRmdEN3YmZLWVFtZDlQUGJZVllBdmFfbWU1THdhT2ltWFpLSm9SQlpMdUVGYXdTeVlSVGxzT3IwSU1oVkVWeFh1NHdzbEl2OVBINzF0RQ?oc=5",
+   "published": "2026-08-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Israel admits its troops killed 5-year-old Hind Rajab in Gaza, opens criminal probe",
+   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ1Zxdm1rckV4MGpjNEsycF9zT0lrcDR1OUtSMmttLUJ0WHNwaTFsMVQyRkVaaDRHMnZjNkhvVEY5RVE0XzhZTmhjRXBGd256UVZ5TTR3S2ZNaS1nWDVwVnFsUTc4eFVYTVdIUS1jZXVMckpnQXV6QXNPVTRGYmNsbXpPbTl3b0Jhc1ZtT1pkVXpac19TUWpXR1dXeVR6SGhoa2xkMkFpa0hLV2RBSmZZeFFxYnB1cTJI?oc=5",
+   "published": "2026-08-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police ID suspect after off-duty Philadelphia officer killed in double shooting",
+   "publisher": "NBC10 Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRTlVTWdIOWlaMDZrT1BoUnoxRmxkZFRNNmJZME1XYmRNanp3OXc0N09fbFdBZjYxbm5JQVJrS0hCUG1kRUZZYWRwVDk0enFSWFFQRHFvcVZFbmZ2N1ZQQ29kaWpiNkpTNFQ0VjluS2dXNVlKZTZTMkRxanVrQ19TWmFNRjBBV191T2pxVVZ1cmt6SUFxd0w2X1ZuMmhKYzNOUkxncC1heHdlWHJtT1JWOTNzNzNGRUtmNmJyZm1Zd2hXejIw0gHMAUFVX3lxTE9Ec3N1cDRLLUtYYTVkVWttMXpXWW9fR21OdFgwY2ljNXpicjV5ZW0zUjZFek81NkxtLXQySUxNc09PRllGOEpod2NGb05JNDBHTFVRZWh6ZW5QbEV5S2pmRDUzTWlDeUVWZHJPcFdOVU1nUUlrU0hFSVlzcXZzYmNCbFdZY21GSnpQVG9IY2NsQkg0TDJma2hheTFnaDlrWFdYWXlVMTVlQVdpQzNiSXc3QWVWNFMwOGhLUjU2VmVqQmpOZTZuLUhnQTlfVQ?oc=5",
+   "published": "2026-08-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "India Today": "icons/india-today.png",
+  "Reuters": "icons/reuters.png"
+ }
+}

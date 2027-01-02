@@ -1,0 +1,88 @@
+{
+ "date": "2026-05-16",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260516-dc32"
+ ],
+ "articles": [
+  {
+   "id": "r-973b2b9bcc",
+   "title": "Lady constable martyred, husband and child injured in Turbat firing",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2608450/lady-constable-martyred-husband-and-child-injured-in-turbat-firing",
+   "via_google": false,
+   "published": "2026-05-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 16 May 2026 in Kech; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260516-dc32",
+     "date": "2026-05-16"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "J-K: Cop shoots wife dead during quarrel, attempts suicide; hospitalised",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTnBYT1ZoazVzaENoNnE4eUVGcEhaVUNHVnVVRm1GUkhsWUQ3TnQySERRWmZBZUpmckxobFhIaDhJUERqUlQxN0txcEFkVnRZRmZJOVcweWJQNXRrbE5Mc3gwcGZhZllTZkd2MWNuRnQyVUFyNDNETFBTUnlkd2JweFFGNDBMVlJVUUUwTHBqRU03aGpJUkHSAZwBQVVfeXFMTXIyRjdDUGdKam1ISHRzbm5IbXEtYTBaYWtMc3doRkdxWFdHRGlKS1A2ZkpObEdsV25VaElQYnk2QVhkNDRyM3Y0RGxVSjJaTXM1MmJsUWNlWmYyQTdNMm82ZC1DR3g3eDhTRS1ROVVSQXNrM3o4NEpLRngyYWVJaXVQQmV6bUNkazJvOEVJanlHcTQ4Z0d5d2JETk9l?oc=5",
+   "published": "2026-05-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Indian Army Major Allegedly Kills Subedar Major During Firing Practice",
+   "publisher": "SSBCrack",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUVNuV2ZQcWhya19HSXlMNGVKUzRva2YwZFE5dFZwVGstZjlfY3FKVDhONE1Xbk1jSXdsXzRMNHFkazJ5N29lNXVsLTB3YkNwa3hyWXZSZ2NaTlA1N0JUbFNmMEpvWjI3bDBJa2Q0Qnh4dHdILUdmSWc0eWNTX2NybjQtU1UxV3F5b2dVdVVEUHhXOFRENWNMUTRocTEyazV0WkZyZE9rOF9vdVdK?oc=5",
+   "published": "2026-05-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Israeli army kills Palestinian man, raids homes in occupied West Bank",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSW5OV3gxd2ZOS2E3andoRmhRX1pRNUszYXdoWXpINndpYy1lUlFrSXZHSzVNT3ZXMVhvVk9aUEhlZFk3ZGJGcWlCVnVyR0FhY0hRa2xzY1ZUMjNuYmRzcjJBY3dSdTV6OWp0WFBlTmgzWExUbmhVNGI2QlN1TjBfU3ZGTGE3UUt6SWs4NldEOU5CMTJGYnBkQzJkLUtyTWFrcXdESndLUTRkanVkVFHSAbMBQVVfeXFMTk9KNFRiVklFb1NCZUxnUUx3QTVhZ3lHd0JZcFNfWHI0VXR6M2Vjb0FyeE1qbmlIMnFKM29ST0RfdlBUcGY5ZXBhakdoa1k5OGs1OEFqNVU1eE9keXlpaFhHQ2ZOSThPTGlMSHh6M1ZLVGp4WjdTdnFGb3dPandUVm8xdURFQkFoY3NjZEh6dzJhTGJpVV9uNjRtV3gxbUdFTWU2LXMxR21PRFJLbWRSelFlZTA?oc=5",
+   "published": "2026-05-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Woman cop, lecturer killed in separate attacks in Pakistan’s Balochistan",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUjhQeHdqNmFkUnJEWmttN3V3ME9CTG9KVjdUMmFGVUE2TkhMMzRPMEs5ZE02VTVvc0NzWWo3dklLUzRJaDJwcGxlWnptUVd2UTFISVgyZTU4cEtXSTNWYjQ4SWYxOHpHUmFobk9oekNkellxTEVlQkVJWUlWaEZmNFhYMlFIeDE4X3pHdFplRWVfYWxYVTYxTm5kN002NS1uRTlxeHN0U1F4LUxaYS1Odw?oc=5",
+   "published": "2026-05-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "5 Attacks, 15 Days, 50+ Killed: Pakistan Army Basks in Global Glory Amid Back-To-Back Attacks at Home",
+   "publisher": "EurAsian Times",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2NIWlp2TWpORWNIeGczYVRHd1RGV2RzREpTckFLNUFwcjE3TGJQSkhIOVlnMWMwcV9HM3ZfRTlkM1ZRcU13SFRUM0N0MWl0N0gyTjdvbFFXNUlRVHcwN213b0NncTM4YnItYm50UDYxbUFDVk1KYlNjaHpJajdyNExQMWxvMFlfM0Vxd3UxdGFSV3NpLUlzVjM3RXNSbHNiOE9lVng5enVJQWw4MF9CRVNOcklGRFZ2UEN0S0IxbWpvTXpmX1B4WjEyWdIBywFBVV95cUxQN2NIWlp2TWpORWNIeGczYVRHd1RGV2RzREpTckFLNUFwcjE3TGJQSkhIOVlnMWMwcV9HM3ZfRTlkM1ZRcU13SFRUM0N0MWl0N0gyTjdvbFFXNUlRVHcwN213b0NncTM4YnItYm50UDYxbUFDVk1KYlNjaHpJajdyNExQMWxvMFlfM0Vxd3UxdGFSV3NpLUlzVjM3RXNSbHNiOE9lVng5enVJQWw4MF9CRVNOcklGRFZ2UEN0S0IxbWpvTXpmX1B4WjEyWQ?oc=5",
+   "published": "2026-05-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Nigeria police mourn 17 officers killed in terrorist attack on army school",
+   "publisher": "Premium Times Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT250bXB5Umh4d191ZV94UTdhSmFON29wSENuc3VYVXlhSGoxeFZDalAxWm10cTlqTGk4a2p5clltUjRxa2JlRm4wbWRSVzJSME9sWW9nMjRrWmFib0RyVTdaY0hMWDRybzh1VkdJenZaRmNvSHY3SThzRHFSTTNaeWZLMS1aaDZEUFJEZ3lzTEFmVERhdzV2eS1ONWtMZzBKVTlxdHVsV29mb05uZmUteHRKNjRuMi1fWDNiRllvVU14d0o3Tkh5a0Q2VVc?oc=5",
+   "published": "2026-05-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260516-dc32": {
+   "title": "Lady constable martyred, husband and child injured in Turbat firing",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2608450/lady-constable-martyred-husband-and-child-injured-in-turbat-firing",
+   "via_google": false,
+   "published": "2026-05-16T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Arab News": "icons/arab-news.png",
+  "SSBCrack": "icons/ssbcrack.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

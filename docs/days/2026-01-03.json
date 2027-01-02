@@ -1,0 +1,44 @@
+{
+ "date": "2026-01-03",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-c39148a3b4",
+   "title": "2 soldiers, civilian martyred in Gilgit-Baltistan avalanche: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1964888",
+   "via_google": false,
+   "published": "2026-01-03T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": 2,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "We set thana on fire, burnt SI Santosh to death: Anti-Hasina leaders threaten Bangladesh cop",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZ3o0U0p1RmtmX3VEVkQ3SlpvQVZfaUszekRXcHRKOERPMmpPOG9yeTVyTHU0ekdjODdzRVJWU080dW56T1o4YVh2VjRFN0Vmc1o1SU1vVzExcktTVDFjNTEtc0ZPWnVTTTI0bi1RZVlZLXFrLTZHaVljQ3pBWF9JRHRRMzFtSFZzV3dZLXJ3MGFqdjVBM2NxS0lTMFZpYTdRMVdKaWhqSlkzdWpDYVh6THd1TG4tbmhiSE1JTHNCdUZsMXJiQzFLSER6aU96Ul92QWRjd2RUYUV5dFFEVzJBeTZQb1hpVnNxZkZDVHZ4S19qNXdDRHN4M3FYRE9nd9IBgwJBVV95cUxPSEpDb0l6eTY0SVdaTllPbkgwYzlUR2tib3p4RklyQmxtNEdUMmxUUFlXa3VfdmFKdkdpUVlPcHF1MHFBOW0wRW83RG1TTFFFekMxMG9Zb1VRbG8zbzQxUEEzTjJqMkVxN0ZQcDBMa2ZnRkFZdE1NVTFhZDVVOVBkRVdPdDlzWGFzdHRSaGdLd0tkQ0JTSzc1aFd1RHV6YkdlRlBwSFVyOWs2RjFxVnBjUzNsMlhEazFhdHVPOWlqQXBvbFlDZVBNOENMNGJxcVFITWlMblRNTkJIZ0FxTFRLeG5aWWFsLXUxZ2dvS3BSYzEwS3dwd1FaOFFtMWM2OTJLMkpV?oc=5",
+   "published": "2026-01-03T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Snow slide during clearance operation in Pakistan’s north kills three, including army officer",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZWFCckllYVpGOTYtRjF5NGlHMkhzM1lCUTFIMm05TWh2ZjRnZFZXaUJueTFWNTBRTVBlb19fWmp4LWgzczJKZ3Y1WEQ1Y0k3ZlJKMDZSS1ZQdFRXMlRvMFVNRW1YdnlJcTJzanFwcXgxUDd5aThtRUx4LVluWUdnUnp1ODlDWjY1VjBPdWZhWW5RVHZmclZ1bHAyc3Q4a2tLOUE0YXYzSkpmMDNWNDBReldqbjJTejlVTnNYR0J1eDNDa3RPQ2JHN3hqTnE?oc=5",
+   "published": "2026-01-03T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "India Today": "icons/india-today.png"
+ }
+}

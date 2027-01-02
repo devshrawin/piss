@@ -1,0 +1,34 @@
+{
+"id":"inc-20260929-d776",
+"date":"2026-09-29",
+"date_basis":"published",
+"district":"Dera Bugti",
+"province":"Balochistan",
+"branch":"military",
+"toll":9,
+"low":8,
+"high":9,
+"status":"pending",
+"independent_sources":2,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":9,"sources":1,"publishers":["DNA India"]},
+{"toll":8,"sources":1,"publishers":["Times Now"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-09-29T07:00:00Z","from":null,"to":8,"report_id":"r-a78099d81d","why":"Times Now reported 8"},
+{"at":"2026-09-30T07:00:00Z","from":8,"to":9,"report_id":"r-3d9bff14f4","why":"DNA India reported 9"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-3d9bff14f4","title":"Pakistan: Baloch women take up arms, 9 soldiers killed in BLF ambush in Balochistan","publisher":"DNA India","url":"https://www.dnaindia.com/world/report-pakistan-baloch-women-take-up-arms-9-soldiers-killed-in-blf-ambush-in-balochistan-3221443","via_google":false,"published":"2026-09-30T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-a78099d81d","title":"Balochistan Ambush: 8 Pakistani Personnel Killed After Militants Strike Vehicle In Dera Bugti","publisher":"Times Now","url":"https://www.timesnownews.com/world/asia/balochistan-ambush-8-pakistani-personnel-killed-after-militants-strike-vehicle-in-dera-bugti-article-156243438","via_google":false,"published":"2026-09-29T07:00:00Z","toll":8,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"DNA India":"icons/dna-india.png",
+"Times Now":"icons/times-now.png"
+}
+}

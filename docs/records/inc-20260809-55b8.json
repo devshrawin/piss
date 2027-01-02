@@ -1,0 +1,30 @@
+{
+"id":"inc-20260809-55b8",
+"date":"2026-08-09",
+"date_basis":"published",
+"district":"Lakki Marwat",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Dawn","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-08-09T07:00:00Z","from":null,"to":1,"report_id":"r-63bc38674a","why":"The Express Tribune reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-7b36776381","title":"On-duty cop martyred, another injured in Lakki Marwat attack","publisher":"Dawn","url":"https://www.dawn.com/news/2021694","via_google":false,"published":"2026-08-09T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-63bc38674a","title":"Police constable martyred, another injured in Lakki Marwat attack","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2622927/police-constable-martyred-another-injured-in-lakki-marwat-attack","via_google":false,"published":"2026-08-09T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

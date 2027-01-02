@@ -1,0 +1,210 @@
+{
+ "date": "2026-09-05",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20260905-8143",
+  "inc-20260905-efa2"
+ ],
+ "articles": [
+  {
+   "id": "r-1226c23999",
+   "title": "25 Pakistani soldiers killed in Balochistan, BLA releases cinematic-style video",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/pakistan-soldiers-killed-balochistan-violence-bla-releases-video-2987531-2026-09-05",
+   "via_google": false,
+   "published": "2026-09-05T07:00:00Z",
+   "kind": "claim",
+   "toll": 25,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-2b2267eb61",
+   "title": "Cop martyred in Peshawar attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2027538",
+   "via_google": false,
+   "published": "2026-09-05T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 5 Sep 2026 in Peshawar; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260905-8143",
+     "date": "2026-09-05"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-371c8479ea",
+   "title": "25 Pakistani soldiers killed in two separate attacks, BLA releases cinematic-style video",
+   "publisher": "MyIndMakers",
+   "url": "https://myind.net/Home/viewArticle/25-pakistani-soldiers-killed-in-two-separate-attacks-bla-releases-cinematic-style-video",
+   "via_google": false,
+   "published": "2026-09-05T07:00:00Z",
+   "kind": "claim",
+   "toll": 25,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-58256d4528",
+   "title": "Balochistan violence escalates: BLA claims 25 Pakistani soldiers killed in two attacks",
+   "publisher": "PTC News",
+   "url": "https://www.ptcnews.tv/world-news/bla-claims-pakistani-soldiers-killed-balochistan-attacks-4429015",
+   "via_google": false,
+   "published": "2026-09-05T07:00:00Z",
+   "kind": "claim",
+   "toll": 25,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-79a5cb4a8f",
+   "title": "Outlawed protest group kills paramilitary soldier in Azad Kashmir, say police",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/outlawed-protest-group-kills-paramilitary-soldier-in-azad-kashmir-say-police-3000377",
+   "via_google": false,
+   "published": "2026-09-05T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 5 Sep 2026 in Azad Jammu and Kashmir; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260905-efa2",
+     "date": "2026-09-05"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-bc4c152262",
+   "title": "BLA Claims 25 Pakistani Soldiers Killed in Two Attacks, Releases Combat Video",
+   "publisher": "Republic World",
+   "url": "https://www.republicworld.com/world-news/bla-claims-25-pakistani-soldiers-killed-in-two-attacks-releases-combat-video-2026-09-05-136360",
+   "via_google": false,
+   "published": "2026-09-05T07:00:00Z",
+   "kind": "claim",
+   "toll": 25,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d769dcd639",
+   "title": "25 Pakistani Soldiers Killed? BLA Releases Chilling ‘Cinematic’ Video After Balochistan Attack",
+   "publisher": "Dynamite News",
+   "url": "https://www.dynamitenews.com/international/25-pakistani-soldiers-killed-bla-releases-chilling-cinematic-video-after-balochistan-attack",
+   "via_google": false,
+   "published": "2026-09-05T07:00:00Z",
+   "kind": "opinion",
+   "toll": 25,
+   "why": "Not counted: opinion, explainer or fact-check.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-e24d62f4b7",
+   "title": "Balochistan: BLA Claims 25 Pakistani Soldiers Killed In Two Attacks, Vows To Expand Highway Blockades",
+   "publisher": "Swarajya",
+   "url": "https://swarajyamag.com/world/balochistan-bla-claims-25-pakistani-soldiers-killed-in-two-attacks-vows-to-expand-highway-blockades",
+   "via_google": false,
+   "published": "2026-09-05T07:00:00Z",
+   "kind": "claim",
+   "toll": 25,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f51f158447",
+   "title": "Balochistan violence escalates as BLA claims 25 Pak soldiers killed, Army says 48 terrorists dead",
+   "publisher": "Firstpost",
+   "url": "https://www.firstpost.com/world/balochistan-violence-escalates-as-bla-claims-25-pak-soldiers-killed-army-says-48-terrorists-dead-14043445.html",
+   "via_google": false,
+   "published": "2026-09-05T07:00:00Z",
+   "kind": "claim",
+   "toll": 25,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan military says 48 militants killed in multiple raids in south-west",
+   "publisher": "The Star",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQjFuYUdKSlkwUlBiUjhtUE43TS12V1RmYlBkOUI1Q2VaSjloa3V4MDZCYWtzOTBzRTNzZzZEQlh1ckRwLXpqLWtWX3g2OGlRTVBWbHE0T1ViN3lMTkxOYi1NdWVIdDRrMjFyeWVCcERXNG5MeGJxWFFjSmpVZGFJNjM3M09FZE5WRWJMMUYxeVUzemNZeTlpVEl5SGlSZmtYTUJPVVpZeE9JUkdVc0NySElMcW5OWGI0RmNzRE84U1hycUZ4akNLbUoxNVlHZ1JLZmdZ?oc=5",
+   "published": "2026-09-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Investigation reveals Orlando police disciplined officer involved in crash that killed 92-year-old",
+   "publisher": "WESH",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV0JVOG5ZT291bC1ieXNBNFo4bExrYjhsNVdqUmo1NUFJMHEtQmpnR1BWN3BYWER2d18ybnhJQmw2WVQxSjlKYWRqM2VYQzZXUWRGNm5MLTFhMVFELUIycFFqR0xabjlDWDI4WnZDWGpvVzc1djRrS1hJSjQ5VDlCYVFPQnZDYUhkanRNUA?oc=5",
+   "published": "2026-09-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Georgia cop reveals why he shot dead a family’s pet donkey",
+   "publisher": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnMwakd3akVyQXJQRE5sUl9qSGFIb2xsYmIxUzgyc0EtbFJpc0VGLUdEMy1adWhHTklZbzV2Q0ZuZTRfb3N6ZHZIcHBwZy0zMWMtbkZoeXVFNkdLeXJFeTVPU0x1SW9MU3FVcnB0dG1QSXgtRjZmVmJMTlQ4WFRWQ1U1Yk1hQTVCQ3llbUlNa3RzR294c3c3MGlCYXBORU9hZHc?oc=5",
+   "published": "2026-09-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Nepal flash floods: Death toll rises to 1344, says Nepal Police",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQk5oanRsdFZpQ1dMV1Z4eUF2aGg4bkVxakZsRm5peldWOURlNWF4U0JjYkxYaDFCN2lLWXJnUzRadnphczR6eUtRWlI4dXI3XzBuSTBSeUdjdGFtQjA5ZS1OMVdsQUwzM2l6bzRBY1dBSTlZTVZtOVN5VVVVdEZERmRtNGRiSmRyZjQ2bnI4UDE2SWp3VVBySnN6YTh2a1JlOVJVT9IBqAFBVV95cUxNYXlMUjhXT3dLZmVZVFUzZEZZWDFXU0poeXhyME1IbWpWYmkzd0RYV1hHZzllZnRmaml4RzFxWGJnOFo0MWJhVV9vZVpFaVVrUmhsVklQdVQtdHNlOXFjbXpoS2ZBaVNoemI1ZmhDazhBSjIxb25jOWl1bXhWZjBCeUdQZzBINGtMYUNhN2w1N2hEWENsZV9GZWVCeDNReERzVnBWQjhtRmI?oc=5",
+   "published": "2026-09-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "LeT Militant Killed in Budgam Operation Identified as Pakistani National Yasir: Police",
+   "publisher": "Kashmir Life",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcUhjSVhjNTdUR3Zoc1k0V2Y0WnhyNWg2YW5vWXg2NUp3NEpiWmNiMzhucEdlNlFBdVUtZUpDYnNtQUZOdFkzbnBBUk1hamg4bDl6NUU1bVN4MXRTZDNiZEVrN1NIMUtodG5OdEN1emw3eGVTc2ZyN2xoS2RrUEpRS01CVl8zb3Vsa1RuVFBKaUJqNXlzRkVCQW1VREIwemlaVFJQTHE5VWkyRXV1ZktnNUN4R3k2bmgy?oc=5",
+   "published": "2026-09-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260905-8143": {
+   "title": "Cop martyred in Peshawar attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2027538",
+   "via_google": false,
+   "published": "2026-09-05T07:00:00Z"
+  },
+  "inc-20260905-efa2": {
+   "title": "Outlawed protest group kills paramilitary soldier in Azad Kashmir, say police",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/outlawed-protest-group-kills-paramilitary-soldier-in-azad-kashmir-say-police-3000377",
+   "via_google": false,
+   "published": "2026-09-05T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Dynamite News": "icons/dynamite-news.png",
+  "Firstpost": "icons/firstpost.png",
+  "India Today": "icons/india-today.png",
+  "MyIndMakers": "icons/myindmakers.png",
+  "Republic World": "icons/republic-world.png",
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

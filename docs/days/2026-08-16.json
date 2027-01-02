@@ -1,0 +1,166 @@
+{
+ "date": "2026-08-16",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260816-9332"
+ ],
+ "articles": [
+  {
+   "id": "r-06d8937fc0",
+   "title": "Two Lahore police personnel martyred in Badami Bagh firing",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Crime/967814-two-lahore-police-personnel-martyred-in-badami-bagh-firing",
+   "via_google": false,
+   "published": "2026-08-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Supports the incident on 13 Aug 2026 in Lahore, but it reports 2 where the count is 3; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260813-5f2a",
+     "date": "2026-08-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-37da7a3b49",
+   "title": "Cop martyred in Bannu attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2023226",
+   "via_google": false,
+   "published": "2026-08-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 16 Aug 2026 in Bannu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260816-9332",
+     "date": "2026-08-16"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-fbc0b7b627",
+   "title": "Constable martyred as unidentified gunmen open fire in Bannu",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2624189/constable-martyred-as-unidentified-gunmen-open-fire-in-bannu",
+   "via_google": false,
+   "published": "2026-08-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 16 Aug 2026 in Bannu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260816-9332",
+     "date": "2026-08-16"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Bannu police, security forces kill five militants in joint operation",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE44Njh4NHlQclVteGp4YjZRMmJFYi1ubTlWYnR6czJVMW9JRFQ3bm85UGxTNEtnSTE4SnQ5N0c2OE5MTUc4NUhmZA?oc=5",
+   "published": "2026-08-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 7 terrorists in IBO in Balochistan's Kharan: state media",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1X0p5UFpvSTNnWWRya3Z1NURPbzluWTd3NGVJWHVBc1c2MlcyZXgxUllvNUQzcmpZeUtGN05FQlFtd2JFalhVVw?oc=5",
+   "published": "2026-08-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani Military Operation in Balochistan’s Kharan Reportedly Kills Farmer",
+   "publisher": "Hindusthan Samachar English",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS3FxMVl0d3NVbE1GenZYQzFEbjFsYlB0ZUNfQVFfRmtfbUI5d1Jpb0ZDbGVwMUdtTDJFZTRnemtncERYY2xUX01rMHJSS041bUZKS1F1N1NIdk9mMV82dE9YYzZtVWgtdWN2REtKRmhXWXlJdnZWcXM2WmpZTDhDOGtRSXVSbHI2bVJxZ0hB?oc=5",
+   "published": "2026-08-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Over 239,000 Russian soldiers killed in Ukraine identified by media investigation",
+   "publisher": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcEJ2V3BoSGdDQVROcE9TNC00Z3NOVFRyMVluRGdqLWkwNFJwcnJjeTNZaFpVd0x0UlE1QWF6M25GalF0eUNkZ0U4UU1TZkFmbHM2QmxNdlNWbk5SQVY2WGhVSW1pOFJWNFppOXdONng2TjNlZEVGYnRfczlUeXlLWHJtbUJRVTlDaktyY3pZYw?oc=5",
+   "published": "2026-08-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Former Afghan Security Official Killed in Pakistan’s Quetta",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeWtLcGNWTU9CcFNxbzJtLXZLYkFCTXFNTE5aZWZPY1NwejQzX1RkaDhNT1pySldwUHRRZHpyelpsaEZwdDEwODFLSElrNHRReGZzbGxEOE5xQWpsdDdQaEFqSEt6Nk13dklRZTk4TENQa0gxa09ZLTVBelVxVnNzNmVNM2ltX29lTlFuM2lnNk5xUQ?oc=5",
+   "published": "2026-08-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Off-duty police officer killed in early-morning shooting in Southwest Philly",
+   "publisher": "Inquirer.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaUdxSlZFZ2t1OUlCUWNzNEhhTFQ5Zk43Y1pzakRwVWpYMkRkMFJmM05mdmQwRHhxT24tanliN3lCT0JYT2RoS3RIeUZfVWw5QkVsZkRMQXJnV2pDdnktT0w5aDFXS28yOGp0VWFHUDAyaWxUOEJmZVhrekw1VW0tUHZDT05zdkEzRU1YOVpidmUzaFQ1Vk1FTA?oc=5",
+   "published": "2026-08-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill seven terrorists in Balochistan's Kharan",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQlcwZ3E2Y09aY2JjVVdkdGw4T0tUUC1UQVhDNWdNZ1J1SUtrMkc3TVFGNkVpdjFKZTNjYVB1ZWIxMTFlbncyZ2h2MHVDUlJ1ZFNvczk3ZE1JU09uLU9mYlk0U3VkclVUZGJYTXFyVWloVVRWRDdBMk51N3hLV2psdl9EZW5WUXUzcnkyZUpFRGt2VEhha0FweVczY1ItUQ?oc=5",
+   "published": "2026-08-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security Forces Kill 7 Fitna al-Khawarij Terrorists in Kharan Operation",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWDhHYjFjbE9INTZHNmJJZXVzNFlkUzd0eWpLczZ4d2wwZ0Vlb1Y5QWltTWh2bVpfcnY0QmJjcDI1R1QzX1BZLTItcF9nZGVKUTFOSmdGeng2dnQtT09BVm1RR24yT0EweTQ1cWppanhlQzVnMWlNcHZOQUNLbFlUSVdFYWNhQ3NJTkhRbGlWOG9yOW81TVRHQjdXTmVxSEVaTnFZ0gGjAUFVX3lxTE5YOEdiMWNsT0g1Nkc2YklldXM0WWRTN3R5aktzNnh3bDBnRWVvVjlBaW1NaHZtWl9ydjRCYmNwMjVHVDNfUFktMi1wX2dkZUpRMU5KZ0Z6eDZ2dC1PT0FWbVFHbjJPQTB5NDVxamlqeGVDNWcxaU1wdk5BQ0tsWVRJV0VhY2FDc0lOSFFsaVY4b3I5bzVNVEdCN1dOZXFIRVpOcVk?oc=5",
+   "published": "2026-08-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Off-duty Philadelphia police officer killed after double shooting outside lounge",
+   "publisher": "FOX 29 Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1FfclhRMjNxRmVqTHNCMlUtWnlqOEVTalpxSHI4aDlXZ2ZaVkoyeDY5a010Y3BqekphaUFfdW1GSUx0ODRFRXdyODlxTFJXcC1LaXZrX2hDRW5lSjkyTDdhY0NLaGJvTVZ4Y1VZRU1kQ2tIWWQ4bDVxM3VSTUVQYzBQM1BpZWxYUEZmeGxCajZhWDhpelVtQWtQcjhTWmZzQTJET0ZEdzRUUWhL0gGyAUFVX3lxTE9wRjJCazBKRTNMWm1ESlotYWM3c2Z5UkstRWpvWmRCc0MyeENodUtTcE9Ja0M4TmJRN2F4YVVkU3ZnOUlrdEVBSmVDVXgtU05qVFVQX1NpcVdRVlZfbFVKdUV0VDktWTBrZW9WTWxZNXJNT21pZkI3Nm8wQVR3SjhnWHphUVJLUE9JcUM2dWVuRl92N0VUUlFuQkU2aGhWVmFHNXRFeXFkMzhjSlB2RjVUVnc?oc=5",
+   "published": "2026-08-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Seven India-backed terrorists killed in Balochistan's Kharan IBO: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFZWbkFnTEhFMEh4RlVaYUlyeTZaTDlTT2pXdFdXNndOc3JXdXhNSFdvR1dHU3ZvWW5jTDZVSF93RG16RUR0QjA4QXRGVEhhS2lUNnZZcGJVU18tRFVTa3FoNTh6VVEtTlVjZnFRekxUYnM3NDR5RXN5ZUIwRE1iNUVlVHl2cHBuSmdSUndmTkJaUXVCVUZKZm9NRE1ZenNLV00tNVIzQ2V6YjlmcU5NV1EtVQ?oc=5",
+   "published": "2026-08-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "17 Militants Killed in Military Operations in Southwestern Pakistan",
+   "publisher": "Fana News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOczVUNzJFcXJzYUtqU2ZsNGM3cDNrOGt4X3J0UHdpUUNLSUZmMFlwQUd4MFRIeEIzNEs2MmdoSTlSQXdSMmM5eFFXMkV4ZlhUSW9rbVVMMWNjOFMxc1RzdVpBbHNqN01rNVE1QTUyVF9pd3dENWhDR296Y0pUdkVRT29pamtlSENfTGcwRV9jRWk1MWNvbzhkdkJfVDRTaFN2OUFUWWlRcGY?oc=5",
+   "published": "2026-08-16T15:10:07Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260816-9332": {
+   "title": "Constable martyred as unidentified gunmen open fire in Bannu",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2624189/constable-martyred-as-unidentified-gunmen-open-fire-in-bannu",
+   "via_google": false,
+   "published": "2026-08-16T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Fana News": "icons/fana-news.png",
+  "Geo News": "icons/geo-news.png",
+  "Hindusthan Samachar English": "icons/hindusthan-samachar-english.png",
+  "KabulNow": "icons/kabulnow.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "Yahoo": "icons/yahoo.png"
+ }
+}

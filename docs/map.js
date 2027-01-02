@@ -1,5 +1,5 @@
-import { $, el, svg, num, fmt, plural, label, region as named, BRANCHES, showTip, hideTip } from './util.js?v=fe25d059';
-import { VIEWBOX, REGIONS } from './map-data.js?v=fe25d059';
+import { $, el, svg, num, fmt, plural, label, region as named, BRANCHES, showTip, hideTip } from './util.js?v=f92d620f';
+import { VIEWBOX, REGIONS } from './map-data.js?v=f92d620f';
 
 // short names drawn on the larger regions; the others are named in the table beside the map
 const ON_MAP = { 'Balochistan': 'Balochistan', 'Punjab': 'Punjab', 'Sindh': 'Sindh', 'Khyber Pakhtunkhwa': 'KP', 'Gilgit-Baltistan': 'PoGB', 'Azad Jammu and Kashmir': 'PoK' };

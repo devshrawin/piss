@@ -1,0 +1,186 @@
+{
+ "date": "2026-11-04",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-49a33b9703",
+   "title": "2 policemen guarding polio workers shot dead in KP’s Mohmand",
+   "publisher": "The Nation",
+   "url": "https://www.nation.com.pk/04-Nov-2026/2-policemen-guarding-polio-workers-shot-dead-kp-s-mohmand",
+   "via_google": false,
+   "published": "2026-11-04T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 2 Nov 2026 in Mohmand; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261103-a245",
+     "date": "2026-11-02"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-7f86b0a50b",
+   "title": "Security Forces Killed 17 Terrorists in Balochistan’s Kharan and Kachhi, Soldier Martyred, ISPR",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/17-terrorists-killed-kharan-kachhi-operations-ispr/",
+   "via_google": false,
+   "published": "2026-11-04T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: A smaller figure than a recent incident in the same area; possibly a separate event.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b3eac0e19c",
+   "title": "Two police officers guarding polio vaccinators shot dead in Pakistan's Khyber Pakhtunkhwa",
+   "publisher": "The Week",
+   "url": "https://www.theweek.in/news/world/2026/11/04/two-police-officers-guarding-polio-vaccinators-shot-dead-in-northwestern-pakistan.html",
+   "via_google": false,
+   "published": "2026-11-04T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 2 Nov 2026 in Mohmand; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261103-a245",
+     "date": "2026-11-02"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-e71d52fddf",
+   "title": "Soldier martyred, 17 terrorists eliminated in Balochistan",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2638540/soldier-martyred-17-terrorists-eliminated-in-balochistan",
+   "via_google": false,
+   "published": "2026-11-04T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: A smaller figure than a recent incident in the same area; possibly a separate event.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "16-year-old shot, killed by police near Krispy Kreme parking lot",
+   "publisher": "WSB-TV",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOVNSQmg5anNTbjJOMDVUa1RSVm9ORGdLUFFJbVE3aTVCdEpqY2xaOS1oN2xZeE5fVGk2ckVHcWhtQ0xQejNUcmVVZEcxbi04OXdpVXhadlZFS0ZlYXl1NlpqR2hTaG5oSm9oSTdKWDFEcUR6elIzRXZzVkg2NVAtVXlMOVpQT0NfZEFIQ0sxY3dLN2wxd1ZQM05BekhhSmRnRW5DOEU1TnM0TGlfc3hjalNlaFNqR0FwSmRIMFNSel9HWVRxbURIVnd0U1c4aU1pUmc40gHnAUFVX3lxTE1RWkFTU2RkaVlocFUxR0NvLXp6V1Myb2JGRGt4ZFVmdnE0ZTBIMlNRVUlSTFJhRDFLQzlDaFN2OHJraEFEbFktV3VkRFA2anVwTUIwTENkb1JYTnJBSTktRjFVd1VWYXdOaHF0SWdYQkRJSkl1VjZiWGJXQ21aZ0tSZTdmY0Z4VGxodXFmUHpaZUdRZkU4QUIzZHpEYnVxaTJOVVFieHBrQ0ltZTdDNVVtbXNkX05vLUtyeDF2Smx5eFZqbVNBUHFMbGE1c0U2Q19rb3JjbUFVZHJPRWdIY0dCRjFwaS1DWQ?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Dewas TI Dilip Puri Death Case: Accused Truck Driver Arrested, Shot In Leg During Police Encounter | VIDEO",
+   "publisher": "Free Press Journal",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa0NiUHJBeUllWEJBTWo3MkowYW54SUx6LTh1SENqa09iVkEwWi1lMHdZODJvOVIwbkEtZDM3eTUyV2U2Zm1FNGN5ZmVYX0d0TFhWZ3Y3Q1FiQmhpMDVBcmMxa0F3dnNETzhxX3lFb3hrWmphRkVNdmx4bktERXZkVV9YV3dpN2pWSnRUM2FOcElfLURudnk3d2phQzRtN3FiNXNGN3pZX0doNG1HQVhRRWxHME9WTlJmRkx5dnVkcDNUcEFzQjFrZ0k0anlYdGpES2JPUNIB2gFBVV95cUxOa0o5bzNwdHgydlN6a2VxR0JZNC1nZlRLQTIxQ0tZY2V4ekNLVUp5ZGdab2QxeHk3ZDhMT2J0UHlnMVJtWkQtWjV1TmxYU0V1UjhnVkN1OUFyN2lidjhKV0NseTNMcXBTQWk3UWJxNEZ1SXRqaU1ELVJoeGV0c3dSY3lTdzNUQXoxX3JVdTVkQzMwQU5WU3RwV2J6Nnc2Y1Z5S09JQlFyeWdBUlk0TTZKSF84M0dNRldmVTU5Q0x1N3FRUGctcXkya0JLRGtPdVdpNmNTZ2xxcE43dw?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Guwahati hotel shooting accused killed in cop firing after alleged escape attempt",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUxFdFBvLU04dWF5cnRnR28zaDFEaW1uQTZmWUk0My1kd3A5a01KcW5kYUZzbG90bC1KV0lNNHJncmYtX25PaHFfVlN5QjZmM0F2ZTJBNEppdEpGb2FqOEI1Tl9hb3BXdkJZRmtscVZvaVFURzV3Z2lvenlkX3BnMXRRTXRwMkx1VnZ5bDlvUkl2aTI1WmpoOVN6U3dOLVlEeGpSS2FUSlAtV1JENU53OXNvcWNQTU5BSlZwUENic0lIa214RzRJSFRocVRlV2RialFicUo3SnYyZDlqZ19yNVJRM0Z4QmVOdUFRYmdB0gHzAUFVX3lxTE9kZUZINWd3cGVaV081dnoyYndVU283ZUJGVDZKdU1vZ3ozaTBqVTJ2R1VVVmhmMURLb3otc2VHeWRkRXlwMEJpWnJxdHdOTlVEYXF2OTNBSE05cDNBQ2ZKOE5kVnpXb1J5SzVxd2VWOUw5bU1wSkJfTV9makRIZk5tUThFZU5PXzlaLUhNSk4yZ2FFelJQUF9OdXBHUEpVNzdYTWcwazhyNWVUMG55M2wwY1oydDMtaktQTDBpenRYNWNWQjRBRlIwWFZMX0JncmVkWVhSQUpfRTNqSDZvVHhJc2U5MS11MDJUTTFkeVFzMFBBRQ?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Somali police officer killed by aircraft propeller",
+   "publisher": "Punch Newspapers",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwV3c4QnYtTGJNM1pKdEFndDdSYmtFbVNnUUJlNndpMm5neDJpeXdrR0Z1ajBCTFFZZEYyUm9IekhWRnZwM01YaUFkWHpVMnA3TnBKYklvNXVzZWg2UjRiR0ZWcHE4VDJRaVB2NnFSZDFRQnlCRG54dVdjaw?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "5 Suspected Robbers, Including 2 Ex-Cops, Killed in Bacoor Shootouts",
+   "publisher": "Daily Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkJiVTV4ZW42MjVvS2FYM0Y5Q3JtOGVHRUtlM0lCMUxQdURTcE9xR1ljcm42ZW5tUF82WU5XWngxQmdfcUtvMzdHR2RhSjhLRDE4MkQ4T0JYeHBpU2FoNFZrRVE1bDJoQ3laRGoyZTBXWGlBZkJIWVVHQ19kdXBSdldSZmF5WTBXRkE?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Houthi missile attack kills dozens at military camp in Yemen",
+   "publisher": "The New Arab",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeTUycWRPMndHM09SY3prWjc0cXE3eVhrOWpDelZsak05aXA4V0dud2ttdzItVmxpT21WTG9JcVBleVpPMUdyR2F5X29haDI3Zmh0M2xnaFhaanFlYjhQQWcyTTYtTnZ2Zy1KUGVvTDl5cGpTbkphYkxPNTRXdDZwTnNRRDYyOUkwU2Zj0gGQAUFVX3lxTFBVcWxvMTZzdkZRdThhMEU3MTZaUndGUkpHcmFtUV9ERWNoMThJREJZcTl3SUdINHhvVGxxeGxiV1JvemJDbHc1SVNTUE05ZFhYYTdyeFdoMnYtWE95N2VEdXJvMmZNNjM3Q1R6X3hkSjJtamFYMU81RVZnR05Hb2RfN2FjYkp2SG1sd0dvS2VJSA?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 17 Indian-backed terrorists in Balochistan operations",
+   "publisher": "ARY News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaDZFS21NNlRBUS1kN2tvblBncTBybTA4T09LZjVfNUc2WnVscmdWODFidDlwdTljak1VUFBxNks2WnBfMXFkRmFjUHpfZE80YnU2aHVOTEZqMThnbEZ4N0VnNE9YREFlRHRUVmI0NlN0b1BjQ24tLU1LWEsybVl5WDU2T2ZCcnZlSjRsc0RlMnNOSXJxX1dnNA?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Prime accused in Guwahati hotel shootout dies in ‘retaliatory’ cop firing",
+   "publisher": "The Shillong Times",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPamdrMW01M21NRm42NkNNSWFYVGVzZ2NaWHpESkJHeUxCNWYyQVhCU0JNUUhITHBLMWlyWXJNd1Nwc0o2Zmo3WllxTHJsaktjT2lYUzBacEk2MkJCeTI5UVZ5czNQbTJpSzBQMFA3b0pZRnZmVkRuZ0s1enhlcUtKZ0VKQmtDZjVwWG5MVmJBM3BtT1AtVDFPdWpPbXlGZVVEdEFfbHJHMGZFRldUQWdLcTR3?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "\"Major setback\": Rustenburg inspector killed in hit-and-run; suspect arrested",
+   "publisher": "Briefly News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWURtdlcwWnpvTUJKMU9rRmFoSUlOSU1SdkI5UjZHSEtoVG5BdWFhYWRfWjAxSjBwT1BLdmt3cENnRkxqU09UZndCMy1meXFid3RKZllkVWozZzlYNHVKekFEUWF0MTJTNkdhQlJzdzNSYlRZUGd5ZEE2bnUwRi1sTnUtak9POW9OU2dURmZjY1RFNU0yUGJhQWJKMnpzcFpYSXlwb2M2T21oTGdYVXN3bFVvZkpBdw?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Ex-Columbus police officer who killed Donovan Lewis receives probation",
+   "publisher": "NBC4 WCMH-TV",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWDZpOWN0aWcwTTVNQ1NJYVpSYVp2ZHdLaUJOR3NFTnVZeTBOQUhfTmFhVjZzQkhfSlRpSklhNUZYZjBoRkNINS1odndWMFBrTWVmUmU1NXBjeGd4UWk4b1loVU1fOEdlVFo5NXNFYUhJa25USTVFaE00OGpRTkNXUFZQTGxiVXJFcGV0bkNNQzJORkdJS3BvLXNXM1E3amhpY1F2aFRPVjJpNWxuWG0ybTkzN2JSREtzV2JB0gHAAUFVX3lxTE13ZlI3a2VBOE1RUWZFS09ORnJDc19lUzNYeWlSQkRNSzF4TVpMUnZ6TmsxYkF4bk9KZ25BX1ZiQzRwWnVGOTZkU3RIU2FHZTIxTDg1LVlCWG0tS1lYVHVZN3ptV1lVTUgtazExcVdsUGN5eGZnS29xZEZsWWZ6Njk0bDg3TWNsUjIybVQwODduRVRpd19EdW1CcEM3a2dISzNLRVRtQkxIZjFUUXVLYlQ3Y0NYVEQtRWxjZ1FkUllEQw?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two Army personnel killed after their truck plunges into 600-foot gorge in Kargil",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObUEtdDdqX2x4SlUxMzA0LXNhNElYaVJrLXppN2R0aGE1eWRWZTliQ3FyNmxsWkpjcGc0SkdDR1pXcjZIQ2gyVFc3NlpvXzhvQUlRWHNDN2wyaVNwYWZHTzNBWHZmNmoweUljZ3E0ZlpaMnVXT2lsUWgtdjZRUThNRUtHQzFpTlhPX1czWFI1aDZfNjZZWTAtSzlCUzVLb05lUFptb0t5NWNoTkJWX2ViemFBaDhPZWhCR2xvUHl5cGFqanNwd2fSAcsBQVVfeXFMUDdHRU9fMEJZUVdmQVo4UENhUUVlRk9lM1pCeVdOcExhZHc1Qko0MlNmZ0FQaUF2cFkyUkY1eVBUZlJlYmpKOFhwUHdYM1JKbkRjYmE0SUJ4cUd3N1F4OUZ6YmpYSWVoc3ZTR2ljOUhiNFV3dW1DbUVtYVhJTWtQUG5mbWVDVHRXZUdBMGNPZkEwbHFPM0R1NEFqQk80SGZzR3FnaFV6Q3ZPSVlTVVlzREw1N0UtTXk4ZnB2STVOSlctVVlsaXJSOE96SlU?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Guwahati Hotel Mass Shooting Accused Ghanakanta Gogoi Shot Dead in Police Encounter in Assam's Sibsagar",
+   "publisher": "Pragativadi",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcFY4Qm9aUjNJbWJFajNXdGNlamgyRXVlc25zR2QzaFAycXZSeHIwbmNxUFd6X2M2U0JHRlhTcDU2eldBTjJHcWI4aWdpR042dHFxcHRLTm1fejdYMXhleGN2WHhQenFuZVZxVmZqc0dSWW9UeFBiUkJqdWpWNTYwZ0w0ZnNQRWVja2tfRDhzZHQteHp2Nll4d2xwZVUtNjZsRVZCUEVqRjJ2ZldvWXVWNUszUXZUbTlHamk0Z2FLQlo4amd4SWc?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two soldiers killed as army vehicle plunges into gorge in Ladakh",
+   "publisher": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRkRyaUo5a2hQTmhTdU5yRlhhYkhkRmdRZEQ5RjNGcUFwakNvMHpMLWRleGU5dGhacERoWVZKcEZ0ZE9rcXhydXRnYTBVbHhxazljYjNZRDFPSXU1Ukl0NVFzR1p5QWtpN0s1dll5V1Q0MHgxWVAwZ3oxU2pDbFU0VElzOG9VX3pURk1IUkdWT2g1SzVKRWZwb3dwVmltLW9lcVlsUTBteU5ZaWpZQ04zbUhRc1NHamNlVTFWRklCQVJBSGE2b3JtV053NNIB0AFBVV95cUxQWUthNGtLV0I5U3pLSXJJV2pnaExfeEJ0QmVoQXlQVkk2U1JJOWpIN1JaNzZKYWVIUWNUdk5mcWNmTzdWQXFFRTZNa19nMkM3QmpHb1I5SENwb2ZNN085d0tfX1lMSGtuR2V4aFpCbVhRZ094RDJjN25iSGEzNzhRS3JEOVpWdW5rbTd6OExQSDB1QmU2UWJSbE1udkxNVndSOUk1ZGpSZGktVnZnaVNaaWhhQXdTWk1wNy05b2w2cDd3bk1XdUxkcFVTVmFPRktW?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Guwahati hotel shooting accused, who killed 5, shot dead by police amid escape bid",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWVluTlZmWjFELUNGbGJtOFVYVnhkaG1ZcUItUnR6bHd4NDRwcXQzbjlBQmpyb1JaQTRtMlFFbHhxZmpjT2tsc1VIOXRNUEx0dldsTXI1cWJPUFdFdHFqYVdwOGwydGZwdjhELVRHbFltWW41cVdtWFB4WFViNGFnMVlLWnhxR2ktZ2ctSUZKbFVsbG9ZSTRhWXpRelJsS3laY1FDbGFIcm9iZ3VxNmZaTDZONDdLX3FlcjRIaG9DcW5IWUJ0RkYzdFpuOTXSAdIBQVVfeXFMTnBqTDIzb2hMVmU0SUxUTFZmYS15YnBQM2NmWTN1ODJvRmQzQk9SbEEwQkgxbmtiSzhNdV9FSVVZdmd3UjY2QUpzSmlqWFBUOFlvMmZBdTM5WTBJWFRzTy1lVERuZGJVT2ZGOUxYbGZqRm40SXdQc2dNakEyUGJFSU1qUFRKZEhuTUZtU0Jqd3UwenRVODV1d3RaeGYzRlowVG53Q0FHRjZic0RZbzRuZXVyN3dlSWw0UWJ0a0pxQl80RU82S19WbHppb0l1bmRPLVJB?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ARY News": "icons/ary-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Free Press Journal": "icons/free-press-journal.png",
+  "India Today": "icons/india-today.png",
+  "The Economic Times": "icons/the-economic-times.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Nation": "icons/the-nation.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Week": "icons/the-week.png"
+ }
+}

@@ -1,0 +1,30 @@
+{
+"id":"inc-20261103-fdc3",
+"date":"2026-11-03",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"military",
+"toll":7,
+"low":7,
+"high":7,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":7,"sources":1,"publishers":["خبرگزاری صدای افغان(آوا)"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-11-03T08:00:00Z","from":null,"to":7,"report_id":"r-564f14cfb7","why":"خبرگزاری صدای افغان(آوا) reported 7"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-564f14cfb7","title":"Armed Attack on Pakistani Army Convoy in Balochistan; 7 Soldiers Killed","publisher":"خبرگزاری صدای افغان(آوا)","url":"https://www.avapress.com/en/news/369681/armed-attack-on-pakistani-army-convoy-in-balochistan-7-soldiers-_killed","via_google":false,"published":"2026-11-03T08:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"خبرگزاری صدای افغان(آوا)":"icons/avapress-com.png"
+}
+}

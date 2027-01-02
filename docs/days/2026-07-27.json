@@ -1,0 +1,27 @@
+{
+ "date": "2026-07-27",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Stamford woman was drunk and speeding in crash that killed Bridgeport cop, girlfriend, warrant says",
+   "publisher": "News-Times",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWRQdGxDZk5xTWJrTDJNUVIyM29QUG5GbW1CNmhhd3VubFRGMHdXbjBrZEZDMUJFbE1wME5SREE4MW9qY0hYS0tCQ1hQY0tsa3F4alY2X1EtU1djcEQtVm9Sd1E5U3liYmFUM2FJNFNuVFlMcDFWbzdrSWdaZnZlcFhCOV9QUktjb2lKalNMRFE3LURlSk5CZEFWS3A?oc=5",
+   "published": "2026-07-27T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Rawadari: Pakistani Military Attacks Killed or Injured Nearly 1,200 Afghan Civilians Since December 2024",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRUpfVGptTHUzVmdKclNCdm1fYWRnUTlSNS00cmllSzRpcTZNV3BoY3Z0YlVEY1JWYXBxMVJGR0JhaURzdjh3Y2Z4QUNib2JOT0cyMGg4c0VJRzJiNlNabkMySTBZOEFNOXpxTjg2ZXZlWTdVRnhUQ29DYjBUWW94aXRPa2pOdmMwemhlekhjNGhzdDJLazhJbFJtNnI2NVQxMUpEd0xBdjQyajJQWGJtc2dmcXcydGJSTnRCMU9GTmJkQm9oWUJ3T2pUemc?oc=5",
+   "published": "2026-07-27T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "KabulNow": "icons/kabulnow.png"
+ }
+}

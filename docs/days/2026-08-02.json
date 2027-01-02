@@ -1,0 +1,219 @@
+{
+ "date": "2026-08-02",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20260802-fa66"
+ ],
+ "articles": [
+  {
+   "id": "r-2cb2911bdd",
+   "title": "At Least 14 Dead as Suicide Bomber Targets Police Gate Near Swat Peace Rally Gathering in Khyber Pakhtunkhwa",
+   "publisher": "Republic World",
+   "url": "https://www.republicworld.com/world-news/at-least-14-dead-as-suicide-bomber-targets-police-gate-near-swat-peace-rally-gathering-in-khyber-pakhtunkhwa-2026-08-02-133882",
+   "via_google": false,
+   "published": "2026-08-02T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-7ff68b4abc",
+   "title": "Pakistan: Fifteen killed in Swat police station suicide blast",
+   "publisher": "Telangana Today",
+   "url": "https://telanganatoday.com/pakistan-fifteen-killed-in-swat-police-station-suicide-blast",
+   "via_google": false,
+   "published": "2026-08-02T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-83ae16d240",
+   "title": "At least 14 people, including police officials, martyred in suicide attack on Kabal police station in Swat: police",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2020154",
+   "via_google": false,
+   "published": "2026-08-02T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8bd459009e",
+   "title": "7 Martyred in fitna al-khwarij suicide bombing near Swat’s Kabal police station",
+   "publisher": "ARY News",
+   "url": "https://arynews.tv/7-martyred-in-fitna-al-khwarij-suicide-bombing-near-swats-kabal-police-station",
+   "via_google": false,
+   "published": "2026-08-02T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-95595fbf90",
+   "title": "15 martyred as suicide bomber targets Swat police station",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/675846-five-killed-as-suicide-bomber-targets-swat-police-station",
+   "via_google": false,
+   "published": "2026-08-02T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-dc95e704cb",
+   "title": "At least 14 killed in suicide attack at police station in northern Pakistan",
+   "publisher": "The Straits Times",
+   "url": "https://www.straitstimes.com/asia/south-asia/at-least-14-killed-in-suicide-attack-at-police-station-in-northern-pakistan",
+   "via_google": false,
+   "published": "2026-08-02T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-fe0a0f5cda",
+   "title": "Pakistan: 8 policemen among 14 killed in suicide bombing at Kabal police station in Swat district, 22 injured",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/08/02/373171/world/pakistan-8-policemen-among-14-killed-in-suicide-bombing-at-kabal-police-station-in-swat-district-22-injured/",
+   "via_google": false,
+   "published": "2026-08-02T07:00:00Z",
+   "kind": "incident",
+   "toll": 8,
+   "why": "Not yet counted: it belongs to the incident on 2 Aug 2026 in Swat, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260802-fa66",
+     "date": "2026-08-02"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "DW News. Officials say a suicide bomber detonated his explosives outside a police station in Pakistan’s Kabal, killing at least 14 people. The blast also hit a nearby rally, where people were gathered to protest the reemergence of militants in the Swat Valley. Pakistan has seen a rise in militant attacks in recent years, with police and security forces frequently targeted. #dwnews",
+   "publisher": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYUNUc1dKR3lSRE92Y3I0cDM3UTlvNExpLXZnMnFEZnh1OV9TRHNPSnE3b3FIMUxZdEdfY3JxUzloalZKMV9LWXZvSVdjOEg0OU02akthTENNRkFuZmJEZFR2bnZfNjl4TXZNaWtrOHlfbHhCOHdpVUx4RUJiRVJrbDMtWTBOSUVsU1RKRVVIU0lnalpfUUhuLU16WWpWSFhuRzlTdEdKcnBpMEZYT1RjU3VfU1hHYjZZbXlBMm1rWmhXMkxnR0tEeERWOHpQMUVXMGF5aTlzcnQ2V1NuYk9MRThn?oc=5",
+   "published": "2026-08-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill mastermind of Hangu police checkpost attack: sources",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hR2pLcE1rM2F1WjFZc2F4UWRPeXBwU0ozVmlPbV83ZU0td2VNZzFjVWw4V25LV2h4V19ObFRNaHRLd01fTWtJdw?oc=5",
+   "published": "2026-08-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Blast Near Police Station in Pakistan’s Swat District Kills 14",
+   "publisher": "The Eastern Herald",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2ZISU1hWnNCVkRIbERXN1FKcGh2dWM5dzk0azN2Nk9mZEtpYmZGZ3pmWWtSWjZkeUdnUldBM2wyemR3ZmJzSnFOQWY5S21uOWpzcFJsMWtQMEt5bVpDUGc1cFdSZmJMc1JpWG9taGZfU3MzemNoTXBYZXVwTXl4bFdibG90SXV0OXV0Tnh3?oc=5",
+   "published": "2026-08-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Soldier, police officer killed as army rescues nine abductees in Zamfara",
+   "publisher": "Punch Newspapers",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHAtejlaaUI1MkU1bV9MSl9ldDhVWkI1YjZJOXN0MDUybUM4SEhjVmIxYnNwNDlXTEllbFlIN1BBME1tV3FHQnZ4cm03Ylp4ZHluaVJiUEZNZ3BDaGtoQl9pSjlwa2dCR3NRR0pYNHR2NWdLaTV3NzJZZHhMN1VCNGVCTFFFbDFyWnRCM05sT1RoZ0wzR1U4?oc=5",
+   "published": "2026-08-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suicide bomber kills 14 outside police station in Pakistan’s Swat",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbXFfSXQwdHRxejBzWXdOZmVBT1lxZU5ZQU5JRTNVUTVMVkxBMFc0aVI1aFJETFYtN1VWTkowaDg2dm1hNHZqV0tLVlBTeUdCMnljR3lGOTFValNWWkxuVGhySFdLWFJFNktrTGl0MHVMZlNnQ3RuVFlJNlFmaVUtajNyZjBUZERWOW9rbmY1alVMT0FnMkt0Q1pSVFJ5UE9GRWMwRXZqc9IBrAFBVV95cUxOa0E3TFh6WEswel9SNTdhSHNnVTd2OTVZd296dnZ1ckNPcmZBMnpZU3hvWGpUV0U5NmNxVHk5dGV6Yy1BZWpnWjd6cTYyNl9IRXNSWHJXVlhpcVRISWtzU0Y4dmlIMTNaS21BdHlOcFFVOTZsTnhSR24taVI2cThzM05CS2ZpWkg5SXp6c0ZEclVpTjdMc2RtU28xY2Z4S2kyS2syZ2VfSUtES1R3?oc=5",
+   "published": "2026-08-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Soldier, Policeman Killed As Troops Foil Attack By Terrorists In Zamfara",
+   "publisher": "Channels Television",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmlSSi1DQnNMX1JSaHJwMGVZaVcyOVJ3TE1BYVVhR08taVNTUndhX01yQzJ0ejhZTU9SeVQwUW95WmtlbkVwekJveWZ0bnk4Q3cxMmFHZGJoOHpuNWlqTVV6N0QtdFFsVDl6Y0NYYVY4WjFVdXg5OVRYNkw5amNLd0h1amN2Ri1meXB5UlY0VnBUWkFBMEtCMG5zdFNSUkI4T2xxdDFfMm12Z0g1eXNN?oc=5",
+   "published": "2026-08-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 10 terrorists in IBOs under Operation 11 Gurj across K-P",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk0wMm40MFdaSHowUTFKcjhfUVJNZzN5bkJwRGU5QmRqUUtQZm5qQTUteWwxc3dSdVF4S2F4dnRrVEtqbnhZbEZ2SnlhQ29ldVBGOFVPOGl5OXpSUXo3NW9fYVE2X3VfbHNLRnFTMzVrM2R6UnE0VHlFbTNCZjlkeGJIa2tjMkx6aFRRQlowUHkyR2dMdVktMWhTbXd6Ym82QjBxS2hnSVFOZW1vaXBrYnlXcmc?oc=5",
+   "published": "2026-08-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two police killed, 3 wounded in Narathiwat plantation firefight",
+   "publisher": "Bangkok Post",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOazNqcHJxR2xlS2tLSTZrcFIwaFBGLTV6MUZjUldhSnNZUk5aLWxQaFRsQU8yTmFkdEo4TEpGT1lRX0g0YnhXTEJTelBQNEYxM0NwLU0xLTd0NFFwMnZWVnJfS1NYOGRyeTRYS1AxWGMwLUtLUUZoQXd2Si02V0g2c1AtbDhISmJzTHowNlRpcF9KTGw2Q0NzaXdaZGFoWDV6MGIwcnppRkNCQUtjalRHQXRkQ3Y2Zw?oc=5",
+   "published": "2026-08-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "‘Pay Rs 20 lakh or get shot in encounter’: UP cops booked for ‘extorting’ money from dairy owner",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWZsUEhqMEc3N2pBMmJBa3k4b2hhOTJkaUUxN2UxeURYb04wRnE5RVI4UzRCV3VydlpFZnd1X3haWlFJc0F2U3NnX1Z1NFZPZksxYmNCWGVJTWtjaGp6aHB2OFBNQmZadnpqa0h5Mk1wSmFYa25BYVlEb3hhTUFfbTVhLXRIblhFb19RNXpLc0hiUTFiZEVvRkVrcG1uVTdiWUtGeV9XVnZVZ2VXNWVqVUVYcmEwV2Uyb0HSAcABQVVfeXFMUE5OcGg0aTRTcnhPZHV0dHNwcEdmSEJUUzRkQ3RxZHFGTDdiazFrQ1JYUWM5ZGMtaXBLeHZzSXlKWmJzX3ozUHNabENTMEhKX3Y0Wk5Sa2U5ekZuYTU4alBTVkRMRzdwWWZsajV3dmJCandIQlBtVC0td2gxbkxsRW1FeEptMTlMVUREN3FremJqSGVpcU1PbDRZODVkT1I4cmZaTmF0V1BVSzdyNjJSNVZnLU9JYWpWZTFqdUtsdndZ?oc=5",
+   "published": "2026-08-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suicide attack kills 14 during protest in northern Pakistan: police",
+   "publisher": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd3R5eEM1NTg3dUpxem1rTDN1YVZlSnlJS2FoUWpxd0plWFd6dTRfQzQ4Y2MyNURzdnYxS1hkVWczX01ic3FLVjJ3d0plQXJ6cTVzUEZDem1VNVFvZG50UjY2eEtBRVZNX1NUQjVsTWw2Ykw2MGhQSk5fejdwMElUM2x2QXFnSnUtTzY4RGlRTG1iYUdGeXJaQThUbGNWLVhBR0Q1bl9NUm96Rnh2cWFueXlLXzJvaXJqZjNn0gHQAUFVX3lxTE4xRjJyclZSaVVhZnE1ZUZ0SGs1VzhRUmVVMjNnZnhDNnpBZVpvNE1pZTVjMEpJRzhvRG1wTm1iZlhGRHRuQkd2RWxYUWZaUmRiVGI5SWd3NDNGcDJWTFFRUlB6MlZwb1VzQVNtLTlnMlJzejdlczUyT2hmeXRVbFpHMjRSQkNNTEYzOWNCbjNSSU9YdWxaQ1pGMFhTUzZyNGZXTGZVQlJPSkdEa1d4Z2hoQTZYQXVtQ19MZTZVNTh0bktnODFRYVVpRnNRRXlSRlA?oc=5",
+   "published": "2026-08-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two police officers killed in exchange of gunfire in Tak Bai",
+   "publisher": "The Star",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVnV1dXJadmh4cTJDUHVpODNjdjU3aGhDWVJZVVliTWVjUndWaF9kYW5Ea3praWFSeHVQUHZsWTVpVi1jTDNEYWZTd09UTFNOSm9MODFlTjdjbDF6a3FRX2p3NTZHTnBpcld0SlhVV0YxekxlLWpQX1IxSWNEcXB4Rm5EQU5yOG4tMFBvb1VtQmIxbmlEcjczWkZQMW0tc3c4dTB0VXBBWmNaZG15NEpaa0dkamx6eXRFOUdPTXBuZ1U?oc=5",
+   "published": "2026-08-02T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan says alleged mastermind of deadly Hangu police post attack killed in operation",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1hDWkNsZndrYW14WEl2OTJ5RmtSUGpDek9YMmhtOUt3aDhBNmdPYkhlSXRUQVVLN0x1WGgwb3gzWXo2VWhHa2lzRWlHWUdUMWxpWGF4SFdZWV9vazdVZTFob2dXbGJZZGttQkttUGMwR0FpREN2M2V6TEFUcy0wVG9VZFhtalM4aVp2S0tCQVlqNTNTWk8zamMxMXpYWmt4bF8tWFNOV1FYdDRSRHUzTnQ5bjBWcUtLOU45ZXlKNFdmTDZxaVBr?oc=5",
+   "published": "2026-08-02T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260802-fa66": {
+   "title": "Pakistan: 8 policemen among 14 killed in suicide bombing at Kabal police station in Swat district, 22 injured",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/08/02/373171/world/pakistan-8-policemen-among-14-killed-in-suicide-bombing-at-kabal-police-station-in-swat-district-22-injured/",
+   "via_google": false,
+   "published": "2026-08-02T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "ARY News": "icons/ary-news.png",
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Gulf News": "icons/gulf-news.png",
+  "Organiser": "icons/organiser.png",
+  "Republic World": "icons/republic-world.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

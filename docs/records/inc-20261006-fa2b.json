@@ -1,0 +1,30 @@
+{
+"id":"inc-20261006-fa2b",
+"date":"2026-10-06",
+"date_basis":"published",
+"district":"Dera Ismail Khan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Dawn","The News Pakistan"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-10-06T07:00:00Z","from":null,"to":1,"report_id":"r-10f04ca310","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-6cd009ed9b","title":"Two FBR officials, cop martyred in DI Khan attacks","publisher":"The News Pakistan","url":"https://www.thenews.pk/print/1441491-two-fbr-officials-cop-martyred-in-di-khan-attacks","via_google":false,"published":"2026-10-07T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-10f04ca310","title":"4 FBR officials, traffic policeman martyred in DI Khan attacks: police","publisher":"Dawn","url":"https://www.dawn.com/news/2035149","via_google":false,"published":"2026-10-06T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"The News Pakistan":"icons/the-news-pakistan.png"
+}
+}

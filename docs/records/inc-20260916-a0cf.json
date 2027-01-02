@@ -1,0 +1,32 @@
+{
+"id":"inc-20260916-a0cf",
+"date":"2026-09-16",
+"date_basis":"published",
+"district":"Khuzdar",
+"province":"Balochistan",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"1 death: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":1,"sources":3,"publishers":["Arab News","Dawn","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-09-16T07:00:00Z","from":null,"to":1,"report_id":"r-0cf77da234","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-bd4b58a6bf","title":"Cop among five killed in Khuzdar firing","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2629761/cop-among-five-killed-in-khuzdar-firing","via_google":false,"published":"2026-09-17T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-bbdd64758b","title":"Policeman among five killed in attack in southwestern Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/policeman-among-five-killed-in-attack-in-southwestern-pakistan-3001416","via_google":false,"published":"2026-09-16T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-0cf77da234","title":"Cop among 5 killed in armed attack on Shafiq Mengal's Khuzdar camp","publisher":"Dawn","url":"https://www.dawn.com/news/2030375","via_google":false,"published":"2026-09-16T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

@@ -1,0 +1,34 @@
+{
+"id":"inc-20260709-2d07",
+"date":"2026-07-09",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"police",
+"toll":18,
+"low":18,
+"high":21,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"Set to 18 by manual correction: Dawn reports the military's 8 July account: 9 police killed at the Ziarat checkpost, 18 abducted police and 11 soldiers. The 18 here are the abducted officers. https://www.dawn.com/news/2013868",
+"figures":[
+{"toll":21,"sources":2,"publishers":["Afghanistan International","Khaama Press"]}
+],
+"flags":[
+"manual"
+],
+"history":[
+{"at":"2026-07-09T07:00:00Z","from":null,"to":21,"report_id":"r-66f7672574","why":"Khaama Press reported 21"}
+],
+"overrides":[
+{"action":"set_toll","value":18,"reason":"Dawn reports the military's 8 July account: 9 police killed at the Ziarat checkpost, 18 abducted police and 11 soldiers. The 18 here are the abducted officers. https://www.dawn.com/news/2013868","at":"2027-01-02T04:57:03Z"}
+],
+"reports":[
+{"id":"r-e2bb8dfd89","title":"Bodies Of 21 Abducted Pakistani Police Officers Found In Balochistan","publisher":"Afghanistan International","url":"https://www.afintl.com/en/202607093652","via_google":false,"published":"2026-07-09T07:00:00Z","toll":21,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-66f7672574","title":"Bodies of 21 Abducted Police Officers Found in Pakistan's Balochistan, Death Toll Rises to 30","publisher":"Khaama Press","url":"https://www.khaama.com/bodies-of-21-abducted-police-officers-found-in-pakistans-balochistan-death-toll-rises-to-30/","via_google":false,"published":"2026-07-09T07:00:00Z","toll":21,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Afghanistan International":"icons/afghanistan-international.png",
+"Khaama Press":"icons/khaama-press.png"
+}
+}

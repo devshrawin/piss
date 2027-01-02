@@ -1,0 +1,140 @@
+{
+ "date": "2026-05-18",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20260518-18c8"
+ ],
+ "articles": [
+  {
+   "id": "r-1121dc45b6",
+   "title": "Two cops guarding polio teams martyred in separate attacks in KP's Bajaur",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/664995-two-cops-guarding-polio-teams-martyred-in-separate-attacks-in-kps-bajaur",
+   "via_google": false,
+   "published": "2026-05-18T07:00:00Z",
+   "kind": "rollup",
+   "toll": 2,
+   "why": "A combined total of 2, linked to the incident on 18 May 2026 in Bajaur; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20260518-18c8",
+     "date": "2026-05-18"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-263bcb4fd4",
+   "title": "Gunmen in Pakistan kill two police officers guarding polio workers",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/gunmen-in-pakistan-kill-two-police-officers-guarding-polio-workers-2644039",
+   "via_google": false,
+   "published": "2026-05-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 18 May 2026 in Bajaur; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260518-18c8",
+     "date": "2026-05-18"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-6b39666ac2",
+   "title": "Two policemen deployed with polio teams martyred in KP's Bajaur",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2001234",
+   "via_google": false,
+   "published": "2026-05-18T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 18 May 2026 in Bajaur; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260518-18c8",
+     "date": "2026-05-18"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-7c1ab0283b",
+   "title": "Gunmen in Pakistan kill police officers guarding polio workers",
+   "publisher": "The Straits Times",
+   "url": "https://www.straitstimes.com/asia/south-asia/gunmen-in-pakistan-kill-police-officers-guarding-polio-workers",
+   "via_google": false,
+   "published": "2026-05-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c0ba22220c",
+   "title": "2 cops martyred as speeding dumper crashes into parked police van on M9 Motorway",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2001115",
+   "via_google": false,
+   "published": "2026-05-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": 2,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan forces kill 35 terrorists in Balochistan operation, capture 3 high-profile commanders",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOR05NWVVGMEMzaHJQNzFHTTlGVXF5b21qS0gtNTg5YzBnMWxiWHRIbEItaXdCRUlua1VpQ3ZmdGZnMlI4UXk0SHA5NG90VTFwSUljM1g4M1VVaURiOHAyODhrNmQtX2t3RVdDckp4UWE5UHA4X2ZBdTNwN3dXQkMtYzRZdlctRzFnbWRnSE15NmVxenZ6Ql9XZE8wWVp2VV9tdG9oYkloQ2VPZzcwMXQ2NkpSd2laUF9hZ1l3Zk9rSzVnSEhhc1QxNzhXdUNCR2hXbFptMk5PcEdaUkd2M05aNnJTcGFiZlBDUFQ1VGtn0gH0AUFVX3lxTE1JTnlia0lpaENHRERKaU9xV1dONXA5QkFJVzRpcmhSUVlXNmVtZlZjbGhfak04eFFTZDhGaGZDY0lBNUk4RXlVWk1rTW5LNnJfTkpicTAzN3o1d1dCcExOdi1tdDRRVmhERlJvbWxIODVmYkFhZ2ZmSGY2MUczT2VBRGhNZDZHSVVrc2ZfMUNuR2hwZFdTWmhuaEZRU0NWN0lCUnJBNDN3c25tVldQNVdEVGhSZDRCSHpyWktaTWRDdnRiN2d6TV9lN1otWDVaUFVORTcxb1cxMUN2Y1lkTWt6TzR2VkxodHp5R00wb21EbUpaQjU?oc=5",
+   "published": "2026-05-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "12 militants killed in May 9 Bannu suicide attack, claim police",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55MElraG96YzNQR185N3pjZDN3MEdvOVYyQ25nVmxNTWR1RVR3NXJfaVZGR3hUQk5HNFdKTjQwcG41VUVjTWVVbQ?oc=5",
+   "published": "2026-05-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "2 police officers killed in shooting in northwestern Turkey",
+   "publisher": "Turkish Minute",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaG8xektTYjF0OHYxQUJvdUo5MWlSUXhHRW4xN1BhczFuYW51SUF6cnZnX203MExCdmUyNDRhSi1lci1EQ0RaamtiS0VNNi04SWR4andMNW5naUdZWU5Oc0xzY2NuU1RRY0gxcGRMRjlWZnVQMm13SmgtUmFNNUpSUTEwSGxhMWk0d0tjblRBZFJPMi1yZF94YXJ4bFZqZ2JLS0t30gGoAUFVX3lxTE1PeEFFdm1EX2hEUTdRdnFDbVdwVmhWbFk4eDFfQ0xOQndXaWdlQ1RVVE5DeUswVE5NVEgtNXF1ZXkxUlNMWVh4WlpmR2RrOFh0Q1JscmQzbEV5ZW44UEk4Z3QwUHNhTWVmSl94cHRwM2ZtcDVsT3NNQWhqRWd4UnB4V1hISUwxVWtQc2RfNHppQ3ZNR3NpWElxa3JJbWhaR2plU1hzVnh2Rg?oc=5",
+   "published": "2026-05-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man shot and killed by officer during traffic stop in Galveston, police department says",
+   "publisher": "ABC13 Houston",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakg4UE0yWEtlLUdjS00tT21YZjVNUE5TMU40SFh5RlBJY2ZNWHc2MzhaX0d4WG8xdUVuM21uejRPTk1ndjBqMUZ4MktwQ0RuOTdINVBWSW9HU25JQVdfMjZyd0lQdWxUZUF0SGZCUG1DbnQ2cV9id3hPVU1RQllZYVdXUFctbDJMUUtJeFhtSVNXZTlGNlpId08xd1pJQlljTTJDSzZwOGUySkNraXfSAbMBQVVfeXFMTVVwYjBoWU5ha01PWHpoZWdGdjItdjdlaUtZUm1WZU0xV3N3UWZHeHpVUm9GZzZSSER5LVlUMmNpbm1HSU1SRDZoaktmYWhlTU1MWi1rTWFUeWdwZDN1dnZkTDl4d21PYmlOS3Y1b3ZuSk5xVTBRNUpoOERZaHZpUnpuWmROM3JGTHlneUlSbEFfZFNCUUgxbW5HR0hxc2xhMklhUXYxTmhjNk93U09yTWptNVE?oc=5",
+   "published": "2026-05-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260518-18c8": {
+   "title": "Policeman, FC official martyred in DI Khan, Tank attacks",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2001339",
+   "via_google": false,
+   "published": "2026-05-19T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "The Hindu": "icons/the-hindu.png"
+ }
+}

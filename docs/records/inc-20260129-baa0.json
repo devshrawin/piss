@@ -1,0 +1,30 @@
+{
+"id":"inc-20260129-baa0",
+"date":"2026-01-29",
+"date_basis":"published",
+"district":"Dera Ismail Khan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"military",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Daily Times","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-01-29T08:00:00Z","from":null,"to":1,"report_id":"r-5c3004ed14","why":"Daily Times reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-e875b6971b","title":"Army lieutenant colonel martyred in Dera Ismail Khan shooting","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2589558/army-lieutenant-colonel-martyred-in-dera-ismail-khan-shooting","via_google":false,"published":"2026-01-29T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-5c3004ed14","title":"Lt Col Imran Diyal martyred in DI Khan ambush","publisher":"Daily Times","url":"https://dailytimes.com.pk/1442980/lt-col-imran-diyal-martyred-in-di-khan-ambush/","via_google":false,"published":"2026-01-29T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Daily Times":"icons/daily-times.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

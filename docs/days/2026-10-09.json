@@ -1,0 +1,122 @@
+{
+ "date": "2026-10-09",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-2041aa10fe",
+   "title": "Cops including SHO martyred in Karak attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2035750",
+   "via_google": false,
+   "published": "2026-10-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 8 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261008-88c5",
+     "date": "2026-10-08"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Police in Bavaria arrest suspect after two officials killed during routine firearms inspection",
+   "publisher": "DW",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPblZCbEJTS2gwbllyeWtvMkNqNUtrTE9TMjc1SkNfT0Z1QVFlY2lxSHdHNll4UDJwV1dPTDdhZHFyQzJ2QXY0WUMzcGJ5dnlxM0dVNzdfVnNlQkpsRF9rbXhzbU93U085V19JVkhlb09nRTVhbE1rMzBad0JFSWRNeUpMSkRXMG9HSlJTY0E4bTZlS3pSY21vU2RKNnNIa1JXM2gtUkdwQ2FOaE9NMXN4WlViOXJLamNBQ3BMbklMSklWRVVIZ01icXkwRTFFN2E1QTJKMEx2OVpKbGwwS2V4Z3Vacw?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Toronto police had no alternative but to shoot back in raid that left officer Marc Pinizzotto dead: SIU report",
+   "publisher": "Toronto Star",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPajBYUlB4UlQwaWhqRmxVVkhNQmRKVVdpbnlLRl82SDRMb1JtNkRhUERZY25sQ2MyWjI1M3c1ZFp2M1hUMF9SVGdkbmhrTFhzczV4b3oybUtBZVpRODJHQWhpbHdzT3hyblR1ZUFTSG55SXVhMUE5Zm84MU5vZGIzdWNuWlkxWTkwTXZWelQwbWxjNm1nVUpITDhCY3plNEJDdF9YN044UktnTGV1bDlmbGNTaF9Sb1ZEOXFSUHVIOVM1eFd5a2J0b3pYYWJVT3VGVnZXd1NUYzZ4d2dSdVdQSWJqQlF5YmdiUzZhdi1n?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 7 terrorists in North Waziristan IBO: state media",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93Q2h4SWpPRnBTNDg3and0WGRYeWllWGs3VVcxcm5Va3JqMkVpTGE4d0RzamtDUWIwUlc1czJHakFSTFdrM0lrOA?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Deputy police chief in Iran's southeast killed by roadside bomb",
+   "publisher": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85a1VkbWQzY19SbURhTU1sNExNQnllTkJhdFhuRFJxbUhnVElMWEtrUExyQWNkVTczSTJlNmxPaGpjZkQtVkc3QlBSVzl0eXNiY3c?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Santa Fe police: Teen shot in head in hospital while suspected shooter arrested",
+   "publisher": "Santa Fe New Mexican",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUjd3alNrS0tnVFU1bm53UWE0Q3hrVDVuMHYwSEdXek4wTDFickItQ3Z2RE9KeGtjU1puRGIzSnZUUlgzRHJEMldIYWIxRnlmWHRWRHM3d1NTQTdfaldQSDl5SndDZUdpR2Zac3Z4QWNFUGVBUjFFMUhEM0RqenlyY1dfbXVOVlhreGNTTUJ1UGZlQ290dkFXNG5zYnNGdTlTSmRqVG0zWkV0aXdvTEQ0eGtKYkZmaDlSa19oaUdCVUdXTGl1VlY0WEdzR2YyZi03eFJIVF8waXN1dzA3M2F2RjRPeFRGN1p5d29BeWxDZWdzVFhrSHNLNmlQU3VlVnp3UVhfOFZycWR0UQ?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Sandra Birchmore Was Killed Hours Before Accused Cop’s Wife Gave Birth, Prosecutors Say in Opening Statement",
+   "publisher": "People.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb1gyU2dSNjlEaFVIODVxM21yd0RidE1OQk5qUkdFNWdSd0duRWswMUZ3QUhvWnBHLVJBTHNzZ1JhaWxscENveWk3emFzSzRKQXN4SGxjbU5EdTFkUGVGN2tQRWU5NFpNU3l5VWR5UnRURmhyU3lWdVNieldtejVRVG91V3JkQ2tKdmVBM0JqSldIYlYwRlM4?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Seven TTP militants killed in security operation in northwest Pakistan",
+   "publisher": "The Pioneer",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFVoYkVNWThhR3cyMXB5TmVONk54U3BXNllmQkdVREJWTHpfYTZhazBjV29WVENfc0dKRVljeWl4QjlhekVmTV9ZNTkyRVFQV2ttV1pvVkhTdTV6RFBLMk9Tc195RjQ0VURlUUZtNlJmUlVzQV80d2JyMS11aEV3UXJLQ3dZRFhEY1JTenFyVDV0VVVFMElhZ9IBpgFBVV95cUxOcHRGaHhlcFl0OXM0S2psVUlSSGN3aEd1b1lTdVNCUko0dm14VWVXbm1QNURjRmJ6R1JEUmVoQjdXbGJUb0wtMjhtNS1Sa3ozeXhZc1B2aEw2S0RuLXV0eWM0Nl9ZclpqLUJTdHhBSjJmbXR4WFppdDFYZmZBYlJUdEFlUDYtUGRjNmdEUV80aHJrSzMyVzhFdkVWb1BORFpTVjByc3ln?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Hagadera police boss killed in Garissa roadside bomb incident",
+   "publisher": "People Daily",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ3BGTDFFblhwQlFzYWc5cW5SUEpHbFpvcWRpT1k1Z1JNTzY2dHc2RzYtaEZfLVBZX0U5elk4ekFhd2VUZE55OFhCX1VzbU13SWtaZTVGQkE5V1l0bUtJMWtQMm1ONWtiVXhqczZydnRJR21GYmdXeXZJR1ZuUGdRN19DeDdyTjBJeVZCYUpFNlZka0hCQ2ZnQ0pB?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan forces destroy terrorist Hideouts, kill 7 militants in Khyber Pakhtunkhwa",
+   "publisher": "Latest news from Azerbaijan",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTks0c0ZzVXM2bjhiUXhqMEZHRk13aWdQNEI4enNmLWxpWlBwQ0ZSaGE3S01IaG9YNnB2aXpRLWVILUZwamFvcU0wTE9CR2RwdGpSX1NtTUU2UDBpaldVMTRSblRTMURYZWlDVTFXQjU2R3J0Q0ZuN3BZWHY5U0h2bVRwMXRENWtldG1CcTlhakdoRW56ZEtCU2dUOVR5REJKV3VVTA?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "IDF soldier killed, 3 others wounded after Humvee overturned in southern Lebanon",
+   "publisher": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSnZqeXpaUWFGcFNHNVpoRVNyT24zaXNOZDhUUHdkZ19OS3Z0a3UyajhkVm5BZHB6NUF4QUVQS1JxQmVFdmxCd284YjBpN0dHNlVxOEpNTmF5R2lqdTREU01BYmRtczA4Yjd0dTFYaXBJQTc2anBwU00zSmJQcUZmUjQ3aE5TUUpxWGRnMjFUYUF6YS1qSGc0MDJTM0FHTVNRQU42RDJtaUs3UGxvZWFJ0gG0AUFVX3lxTE5mLWhmMklMcVpDVC1oN2pIODNDdDVweUlxemlTVnQ0bFFJYl9IR2pndkc2Q2xsSG1raVVYWFVWSDhKMUVuTWxFQ3JMZDNUMF9PQkpfTFpfbHlvTzZyWW81QXdRanpHYjIwQV9TbEdyR2lRX2I3MlNSd1lfRm81aDNHUW1RV1liNzcxTDJDLWIxS0NvN3NRLXRWckdOZXBKZjFTZTRXNXpFdjhxQXdrUDg2em1hOA?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man shot, killed by police after confrontation along Ben Franklin Parkway in Center City Philadelphia",
+   "publisher": "6abc Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHRrQ1NlZ21sYkh0Y1duUkhTWTNNaXROSk02dXM5WU9IMnNnN1hqOHlJbzRmSUVZM2NJZnVxd2RrdnhBVU1BVTdIRzg4UWcyUGZXWE9vOUVIWXRGajV3bU5JUTk0WXdkSGVYb3pWaEo2THBXNDV6Tzk4dU9NVkZCMGcwM25YYVM4NE5ST0d6TzhfS1cwcGVlWnF5OFhTRUxIN0FPakY1a0dzRGtBMHdLN3ZpeF8tbVVCQkHSAb8BQVVfeXFMUDd6eDF3OFJDbERFajc4WGdUV1ZseGU5aXd3cGlqdlpFYnd2ZlgxUDB1VjZRb0xGeVo5NzR1c2huT0ttaDFEbnBMU1Exck1qVjBsY005NEVSQjVJTUxmcWh2Mk5BQlIxVUtTZHRRMzAzNnVNalhzZVdLU2U0d3hVRWxhTG1vRUlVWUViWVJNRlVFOE1NaXRTTlZBX0JsdFAzWkZhRmlNc19rRzU1T3h6M1cyalQ1aXFaTldFR2NBMlE?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani forces extrajudicially kill one more civilian in Balochistan",
+   "publisher": "The Hans India",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNHVpSExRTGtGOEh3WVRidVF0cnhqWE10SEZGMWFuSElORlVHd1ZnNWx5bklVQmlyU0JCUThQWFZjTmNzZmFJQnluRFhhQVdDXzJFNTMweUlIQXNTdFVma0xnaGlKN18tOUtZN3NXdWtjanMwVGtzNFFPUTJVeFNMY2xCR0JtR1MyMk1IbkVpLUtIZEpWUkhyMkdyMkItV1VDZlNtNDlLckhZX1VqaHRnMnMwalZNMUNrWmhnTEpEdEt2bm1f0gHKAUFVX3lxTE9wSGwyU2l0Z1VRY3ZQZHpndkVDMkJ0SHV4MFNWb2IweHMwcHk3b2tvWHVYTFUwc29DZWZEQjg4YzB4SWxqT3dLLUxlMkhtZWpPc0djbzg4dUZER2RBb0dGZDR1bGVsZjhLQ04xenpRdjN1d05RUE5mZll1V0pQM3BJQm1yS3JXekZUZ3ZncEp2TGtvSzU5ZWREbDVuUDZQbjlnWG9GZld4SFhLcnp6Sm9IUTgzOG5sNWt2Vl9OV29qMC1TWmRVV0N2TWc?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "DW": "icons/dw.png",
+  "Dawn": "icons/dawn.png",
+  "Latest news from Azerbaijan": "icons/latest-news-from-azerbaijan.png",
+  "The Hans India": "icons/the-hans-india.png",
+  "The Pioneer": "icons/the-pioneer.png",
+  "Toronto Star": "icons/toronto-star.png"
+ }
+}

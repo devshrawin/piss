@@ -1,0 +1,36 @@
+{
+"id":"inc-20261126-6770",
+"date":"2026-11-26",
+"date_basis":"published",
+"district":"Dera Ismail Khan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":5,
+"basis":"1 death: the highest figure carried by 5 separately worded articles.",
+"figures":[
+{"toll":1,"sources":5,"publishers":["Daily Times","Minute Mirror","Pakistan Today","The Express Tribune","UrduPoint"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-11-26T08:00:00Z","from":null,"to":1,"report_id":"r-4ed7b3e223","why":"UrduPoint reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-3b84381f62","title":"SHO martyred in DI Khan firing; 12 terrorists killed in Balochistan","publisher":"Daily Times","url":"https://dailytimes.com.pk/1587623/sho-martyred-in-di-khan-firing-12-terrorists-killed-in-balochistan/","via_google":false,"published":"2026-11-27T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-cdf6c7ac21","title":"SHO martyred, two injured in Dera Ismail Khan firing","publisher":"Minute Mirror","url":"https://minutemirror.com.pk/sho-martyred-two-injured-in-dera-ismail-khan-firing-665827/","via_google":false,"published":"2026-11-26T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"late_match"},
+{"id":"r-8dbb05cd72","title":"SHO martyred in firing incident in Dera Ismail Khan","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2642428/sho-martyred-in-firing-incident-in-dera-ismail-khan","via_google":false,"published":"2026-11-26T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"late_match"},
+{"id":"r-7f93ec1a47","title":"Police SHO gunned down in DI Khan","publisher":"Pakistan Today","url":"https://www.pakistantoday.com.pk/2026/11/26/sho-gunned-down-in-di-khan","via_google":false,"published":"2026-11-26T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"late_match"},
+{"id":"r-4ed7b3e223","title":"Police Sub-Inspector Kamran Mehsud Killed in Dera Ismail Khan Firing","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/police-man-martyred-in-terrorist-firing-in-de-2298714.html","via_google":false,"published":"2026-11-26T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"seed"}
+],
+"publishers":{
+"Daily Times":"icons/daily-times.png",
+"Minute Mirror":"icons/minute-mirror.png",
+"Pakistan Today":"icons/pakistan-today.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"UrduPoint":"icons/urdupoint.png"
+}
+}

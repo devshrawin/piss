@@ -1,0 +1,330 @@
+{
+ "date": "2026-08-08",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-b777330d3b",
+   "title": "Captain martyred, seven terrorists killed in Hangu operation",
+   "publisher": "The Current",
+   "url": "https://thecurrent.pk/captain-martyred-seven-terrorists-killed-in-hangu-operation/",
+   "via_google": false,
+   "published": "2026-08-08T06:37:23Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-08a84bedc2",
+   "title": "Paramilitary officer, six militants killed in Pakistan",
+   "publisher": "The Shillong Times",
+   "url": "https://theshillongtimes.com/2026/08/08/paramilitary-officer-six-militants-killed-in-pakistan/",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-09edabeed4",
+   "title": "Captain martyred, 7 terrorists killed in intelligence-based operation in Hangu: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2021456",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-1e3b186adb",
+   "title": "Army officer, 29 militants killed in security operations across Pakistan in past 3 days",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/world/army-officer-29-militants-killed-in-security-operations-across-pakistan-in-past-3-days/4021633",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "recap",
+   "toll": 1,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4e4d6be118",
+   "title": "Captain Martyred as 7 Terrorists Killed in Hangu Op",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/08/08/captain-martyred-seven-terrorists-killed-in-hangu-operation",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-79503ff2a8",
+   "title": "Army captain martyred, 7 militants killed in Hangu operation",
+   "publisher": "The Nation",
+   "url": "https://www.nation.com.pk/08-Aug-2026/army-captain-martyred-7-militants-killed-hangu-operation",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-90112a332d",
+   "title": "Pakistan Army Captain Hamza Akram killed in encounter with TTP men inside a mosque in Khyber Pakhtunkhwa",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/08/08/374161/world/pakistan-army-captain-hamza-akram-killed-in-encounter-with-ttp-men-inside-a-mosque-in-khyber-pakhtunkhwa/",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-981ddfb588",
+   "title": "PAKISTAN UPDATES: OIC Backs Defence Pact | Captain Martyred in KP | Lahore Floods | Dawn News",
+   "publisher": "Dawn",
+   "url": "http://www.dawn.com/news/2021514",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-a09fe47d7e",
+   "title": "Army captain martyred, seven terrorists killed, in Hangu IBO: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2622749/army-captian-martyred-seven-terrorists-killed-in-hangu-ibo-ispr",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-a3ee78d70f",
+   "title": "Army captain martyred, seven terrorists killed in Hangu IBO: ISPR",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40433865/army-captain-martyred-seven-terrorists-killed-in-hangu-ibo-ispr",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-adc91f0586",
+   "title": "Security Forces Kill 10 Terrorists in KP and Balochistan Operations, Captain Hamza Akram Martyred",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/security-forces-kill-10-militants-kp-balochistan-captain-hamza-akram-martyred/",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-e6872ff15f",
+   "title": "Pakistani army officer, seven militants killed during security operation in Khyber Pakhtunkhwa Province",
+   "publisher": "The Peninsula Qatar",
+   "url": "https://thepeninsulaqatar.com/article/08/08/2026/pakistani-army-officer-seven-militants-killed-during-security-operation-in-khyber-pakhtunkhwa-province",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-e7618553e4",
+   "title": "Army captain martyred, seven terrorists eliminated in Hangu IBO: ISPR",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/676673-captain-martyred-seven-terrorists-eliminated-in-hangu-ibo-ispr",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-ebab9a730f",
+   "title": "Seven militants, one army officer killed in operation in northwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/seven-militants-one-army-officer-killed-in-operation-in-northwest-pakistan-2653857",
+   "via_google": false,
+   "published": "2026-08-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Hangu Operation: Seven Militants Killed as Captain Hamza Akram Makes the Ultimate Sacrifice",
+   "publisher": "Daily Independent",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZjB5X0JwNnJiaEp6blQ3UlVaRUNCdWhsUWlNYmdyVVpuVTlGZDhRTHdfUURwUlNKallCRGNsMzhnUlJYYld2U3BMVmZaZFg4LTNmcmllWXBBQ2dPSkgwMkRSYmMzQlBmbVU0VTVsZmIwYVRvemsteVZKTmlicnRjV1UwaTNUTnBUV1lKRDBNcENrVmxFV2pua055SUJOODcxcW1aTG5xWlN0dTlVUjROZnJzOUVzZG9JSXlTWHotbWpaS2s2M292M0NpQ0VPNnQzdjZuZw?oc=5",
+   "published": "2026-08-08T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Baloch Students Targeted? 7 reportedly forcibly disappeared by Pakistan security forces; elderly man found dead",
+   "publisher": "Organiser",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZEEzVk1lajJtWmdiQW43QXZsMzhLd05XNF9aeGYtNzhmQ3hVWFlkQTFqbHM1U2VoaXF2djd2QlZJemR3dzJmVlVxTlZqNDVad2dBLTBzejE0cHZSWE9YcFNhRzBjeXZLWHpnSDhWUmtnTDltcF93MXNmendyZUpicU9iQ05NMG9hUkdLb2h4YlJKZ05CVExMRlc0blV5cERIWS16R2lYR1I2VEE1b1hiaURXc2xzWjQ5V1ZXSWl5U2RpdEZrM1ZLc1lOYXhXQUgzM193ZFpXc3JZYXRIbndNODc1NXYzRnBwWXNrRNIB8gFBVV95cUxQTlVYN0p6c296c1VzWGl1bnFsZXlNdG9TLXlPdU9mNUJ0UVI1d1VmSkI2WlVmeXpHakp3RU9kN1hKR1NibXdkVlhTOS1ORmRSYk9ldUd6RDlZUlRCSGoyTVRWY21sREZRYzlscW00elp5WWFmYmd0OVlsZnNhVVB5b1V6eWFLTG5WelZ1VHFiYmhnYk96cW5kNjZLWjFVWTNvUF9fbDhVUkg0VmFXbVRfUXpwal9LNlc0aFpXT2c5T3o0MGZ3Y1MzYVdjXzFGUG1qc2Q4RU9WLWtrUUVfU2MySjdUYnJuZVR0STkzVkNOZkhGUQ?oc=5",
+   "published": "2026-08-08T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Taliban Morality Police Officer Killed In Kandahar, Says United Front",
+   "publisher": "Afghanistan International",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KYmhNaWNLMHo1SXRLbHBzb2podlJpWVRKMUF2ZS14cmItMFRCWWJZT2p5TUprZjk0RmZ0NUJodkJXYnU1NFFlZlIteXhDZjg?oc=5",
+   "published": "2026-08-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Udupi: David D’Souza murder accused shot in leg after assaulting cops, trying to escape",
+   "publisher": "Daijiworld",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05YzVkMDN0bE5GSDZXQkphOUlaWnFiemVTNkthcFA4OC1WMjhwdk9tMnNtakZuelBIeWFFM25pV0s0RFFxVjlNUXBWOWpzQkdCVEEzN1lYZmpMRlhERnZCckQteEhEZEdUZDl1UUE2NzhFck05bFZJ?oc=5",
+   "published": "2026-08-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Downey police officer shoots, kills domestic violence suspect who allegedly killed 2 others",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03cHRlNnRraWRtM0RsaFQtOFhvTHFTOFRVTXlpX0hOOUVQZ04xNzBIOTZvNGIwY2FVcm9KV25BeWRNdHhzdDlCVXZocWhGeU5PTlhnMGdMVUUxNnBGQlF4ajN3bW9FZkJKbzVOSlhCS1pnbVdQcXBEVXln?oc=5",
+   "published": "2026-08-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Forces Kill Seven Indian-Backed Terrorists In Hangu Operation",
+   "publisher": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQjFZcmxDNTZQd01yM1VNVllQTWlYNTdZbkR1R0Ixai1WTHMzU2dUU2cxLThuay1FMzF6RjgtdVR1dVZfUTI0WHJXbnIwMGlJdF9jdkhIaTNrTjBraFNMZjJHTnJTRXVqbklJb0ozU3JaS2k5a3kxU0JCUHlfR2h4TmptWm82S3o4WFJJWUZPLW1tYzlrQWl0RGZrbElWZw?oc=5",
+   "published": "2026-08-08T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Afghanistan International": "icons/afghanistan-international.png",
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Daijiworld": "icons/daijiworld.png",
+  "Daily Independent": "icons/daily-independent.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Organiser": "icons/organiser.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Current": "icons/the-current.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Nation": "icons/the-nation.png"
+ }
+}

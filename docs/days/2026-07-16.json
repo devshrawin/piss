@@ -1,0 +1,280 @@
+{
+ "date": "2026-07-16",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260716-fc7f"
+ ],
+ "articles": [
+  {
+   "id": "r-1216f0cc89",
+   "title": "3 policemen killed, 4 injured in KP attacks",
+   "publisher": "Pajhwok Afghan News",
+   "url": "https://pajhwok.com/2026/07/16/3-policemen-killed-4-injured-in-kp-attacks/",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 15 Jul 2026 in Lower Dir; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260715-03b1",
+     "date": "2026-07-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-199b981157",
+   "title": "Cop martyred, 10 others injured in attack on Bannu's Miryan police station",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2015898",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 16 Jul 2026 in Bannu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260716-fc7f",
+     "date": "2026-07-16"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-272e0bdfc3",
+   "title": "3 Policemen Killed, 34 Injured In 2 Terrorist Attacks In Pakistan",
+   "publisher": "NDTV",
+   "url": "https://www.ndtv.com/world-news/3-policemen-killed-34-injured-in-2-terrorist-attacks-in-pakistan-11777346",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z",
+   "kind": "rollup",
+   "toll": 3,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-393e514544",
+   "title": "3 policemen martyred, 15 injured in Lower Dir terrorist attack",
+   "publisher": "SAMAA TV",
+   "url": "https://www.samaa.tv/2087353672-3-policemen-martyred-15-injured-in-lower-dir-terrorist-attack",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 15 Jul 2026 in Lower Dir; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260715-03b1",
+     "date": "2026-07-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-7813027167",
+   "title": "BLA claims 48 attacks in 15 days across Balochistan, says 40+ Pakistani soldiers killed",
+   "publisher": "DNA India",
+   "url": "https://www.dnaindia.com/world/report-bla-claims-48-attacks-in-15-days-across-balochistan-says-40-pakistani-soldiers-killed-3216299",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-7a8c5a00d3",
+   "title": "Two policemen martyred in Dir clash with terrorists",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2015832",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Supports the incident on 15 Jul 2026 in Lower Dir, but it reports 2 where the count is 3; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260715-03b1",
+     "date": "2026-07-15"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-7c5e6404de",
+   "title": "Three police officers killed, 20 injured in separate attacks in Pakistan’s Khyber Pakhtunkhwa",
+   "publisher": "امید رادیو",
+   "url": "https://omidradio.com/en/2026/07/16/three-police-officers-killed-20-injured-in-separate-attacks-in-pakistans-khyber-pakhtunkhwa/",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z",
+   "kind": "rollup",
+   "toll": 3,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8b3735fb88",
+   "title": "Three policemen killed, 34 injured in two terrorist attacks in NW Pakistan",
+   "publisher": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/several-killed-injured-in-two-terrorist-attacks-in-pakistan-updates/article71228293.ece",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z",
+   "kind": "rollup",
+   "toll": 3,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b038492fe5",
+   "title": "Twin attacks by militants kill 3 police officers, wound 20 in restive northwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/twin-attacks-by-militants-kill-3-police-officers-wound-20-in-restive-northwest-pakistan-2651069",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 15 Jul 2026 in Lower Dir; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260715-03b1",
+     "date": "2026-07-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-c05d9be7f7",
+   "title": "Two cops martyred in twin K-P attacks",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2618502/two-cops-martyred-in-twin-k-p-attacks",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Supports the incident on 15 Jul 2026 in Lower Dir, but it reports 2 where the count is 3; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260715-03b1",
+     "date": "2026-07-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-d15e7e4c34",
+   "title": "Three cops martyred as police foil terrorist attack in Lower Dir: K-P police chief",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2618567/three-cops-martyred-as-police-foil-terrorist-attack-in-lower-dir-k-p-police-chief",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 15 Jul 2026 in Lower Dir; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260715-03b1",
+     "date": "2026-07-15"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Security forces kill 3 more terrorists as Operation Shaban continues in Balochistan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JOV9tVE5nNGcwd3hPel9acVVISGxRRzRYWjU5YTk1UGduRnJiUE1vRmRrUzlxc2RqZ0JFRnU0VFo1VVBnSDNDMQ?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces foil suicide attack on military post in South Waziristan's Wana, kill 4 terrorists: sources",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxcUotWGxjenJPYnE0UXFjV0M0dEVZNUFwUlZaYWU5TnV2TTROdjVZdm1VXzA4X1hCYlBWdUNoVE9oR1pQY1F5MA?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Delhi traffic cop killed in hit-and-run while on duty at Singhu border, 2 held",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEhtXzJpX3o4MUdhVjQ5bkRFakt4LXBOYXRpbl9jV05rc2V2dnF5OVpRWEtWWUxuYnYxVG1ISzZQYnI4NElHLTNWbGcxQk1WZHRiZXNaSlE4dEY2ZDJfT2J2TTZKN3hDenpoRHNHaWthTV8zVV9wSVRhRXJqalJYSEM2YjV5TWR0cENoR1ZjMXhJN3NLVFpyNkZDYmMybmRGY2czOUl3WGp2UdIBrwFBVV95cUxNV19SUU1tTkNXWHYweDlaQ1BEeVdyV1hVT1dUWWhZaVJVWERSTkREckF3aUVkS19VaEpzek81Ui1RUWpHQkZiOUV1TTUtNWgtdTdoOVJfQzhxY2pjNXRObWg3SVc4YTBaMl9pUWpVcngyUm9SdnE3NDhybjhCcFZlNkd3TjhFeTV5NlEyUzlCaUFHNmNLa2FtTWszZE5GamJGZFFmR1VDR3NvSFJLTllr?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Sindh governor, Info minister urge Fazlur Rehman to withdraw remarks on armed forces, martyrs",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU9VR0l5UHhGZV8zbXJ2RVdZNElzTTNKcUlwcVU5WkVvQzMyRDU5UFV0RFFyVzFvaFdEd3YyczIxSEhoU3BaQnJNQ3dpa2pQdHh3YnlxZ0ZDWFlERXJmQlRiMmpIRjhwOFJoUWxRVDBaZ08tb3pFM1QxVU9XdWk5dkpaeko5ZThkZ25lTmdXS2lscXUxSDJnRVVmeFdlYkNzYTNPemZvQlA1RU1GTnlwUDQwOVJEd9IBvgFBVV95cUxPUHo1UllUc2RILTVvTnU4d1UtODFmaV9OLUNUU0pCdmFMRkxlY1V6SkhBWkdNOS1qUld3Z3FVbUVMR01Jcmh4ejRMWkJiTTl3NEU2UUpfcGJrQ053eVEtMHk1Q2k4ZjJBY2JLR3hkN0l0aEt1TWt6QnN5QlZ5Vi1SVi01akdXMGVZWUJVTllHTXUyeFdLX1AxWFVqcVlSU1d5VHFJdlpEbDFXYzgzN0pBaWY3eHlRaHpNNlFKd2Nn?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Thousands March Against Asim Munir After Pakistan's Army Kills 9 in PoK",
+   "publisher": "Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSDM0WVBwLXFYeF9iUUEyLXlqSE1KeVc0eERUY29jbjJiMGVMVFhGYWJ1NWN3Y2hjd0hJZUpkRzBlT2FkVjVKVFF2U1hLY0IzOTU0c1NNNU1SMDl1RjhpLWNEcW9PaXNOOXhUa3BucmdKY1d5bzlwUDNFaFBvUDNRRWpacDFxem45WFBENmpyNTFiN0piM2lDR3VQeU5TajYtdGZIZG1rc2F1VXBmdHE1SlV6SWpwMlU?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Nine killed in fresh Azad Kashmir clashes as authorities launch security operation",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTjB1NzJjeXM2QU5hTl9YRU80aFNraGVLclVobFhoX1Zrem4zdU5LZ0doMDlqMmJ2SkpBMEdKSl9VdEdYMDdSd2V2Q2hSYWJpV3JWOV9lMVd5alF1ZEJMMVpnUE9RdEJ5NWxFejFoaHlxU0RGSlJmdC1pc1ozNlMwNWdfRHRZS0gtOUlEMWtwNzZqMDZRNjdRY3hBVmM3RHJEeVM1TDRMTnpuZUxjWWgxNHNxOGhQSHZUTm1ma0ZLMXc?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Three more terrorists killed in Balochistan as Op Shaban toll hits 129: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOExNVGgxek4walZmeGEtbDNkNWZfdlR0SFhIUnJBbUp5eUp0RzFSVU1fSWJvOGkxeVFpdHV3UWYxZUpPNThsMWMyamhNV2xDcVRpOTR5VDZuNW1KSjNUWWFhSzNqckhUS2N0S1E2M2RuT0JVTl9vWXRmM3VJV2J0VVREZU41U01KVEdlMUNLT2VIZjFhU0Vjd1U5cmVGaWktazdrRm9WTDludVNETzdGdjVub0FHd21LRno2QVpRSkZUYk5zYk1DVUVuTXNZUQ?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Delhi Police constable killed in hit-and-run by speeding car at Singhu border",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ0w0bS16aTNpZC1XNjI4X3ptUDZaeXVIT1lackR4eGxxWGlNS1JyZUVjMENXZjVxcHZYRkRFMXZObjRuVzY1QzdvQUstemwzbEFwcWV1VkJiZG4wejdmSDhGTWlfdjdpdzlneVRNcWhFcklBT0JQY09CVHp0cTl5TW1vRHpwOU1jYUpKVHBGOGxCbDdCa0FqcXVRUm1VeTJCaG12WC03SkNvOS1ndE5TTmRLMzYzU1B1R1Z1VmJLVG9mbWNSNE41ejNKR3p1LWfSAdYBQVVfeXFMTlNDWFhaaHoxSnZrVkdvbE9yOWF5bU10SzBKRkY4N1Z5c2kzUjBTMnVad19fekNxQzlYWWNzRnQyVlI5QmJhNkZ1TUhaNGtVenlDOW9Zd19YWjdMZEVrd0NDcE5tSEc0OHBXSHZyM2RlLTRsaUZJZTBwZS1MaGRrcUFGUkszR0ZwOVB5MHJMVE9MQzVVQ25GUTg2enlLaG45NjBrYVVWdGFyTUlIX24tby02cEs4M1FKZ1V1VzlOa1NhYXZwYUh2eEQ1WGpHNlpXTmFOOWNLZw?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260716-fc7f": {
+   "title": "Cop martyred, 10 others injured in attack on Bannu's Miryan police station",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2015898",
+   "via_google": false,
+   "published": "2026-07-16T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "DNA India": "icons/dna-india.png",
+  "Dawn": "icons/dawn.png",
+  "Firstpost": "icons/firstpost.png",
+  "Geo News": "icons/geo-news.png",
+  "NDTV": "icons/ndtv.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "SAMAA TV": "icons/samaa-tv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "امید رادیو": "icons/omidradio-com.png"
+ }
+}

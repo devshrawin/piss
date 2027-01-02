@@ -1,0 +1,40 @@
+{
+"id":"inc-20260217-c496",
+"date":"2026-02-17",
+"date_basis":"published",
+"district":"Bajaur",
+"province":"Khyber Pakhtunkhwa",
+"branch":"military",
+"toll":11,
+"low":11,
+"high":11,
+"status":"confirmed",
+"independent_sources":8,
+"basis":"11 deaths: the highest figure carried by 8 separately worded articles.",
+"figures":[
+{"toll":11,"sources":8,"publishers":["Anadolu","Arab News","CTV News","Dawn","Geo News","Qatar news agency","Reuters","The Hindu"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-02-17T08:00:00Z","from":null,"to":11,"report_id":"r-0bdc1a8096","why":"Reuters reported 11"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-ccc02eee3f","title":"Pakistan summons Afghan diplomat over attack killing 11 soldiers","publisher":"Anadolu","url":"https://www.aa.com.tr/en/asia-pacific/pakistan-summons-afghan-diplomat-over-attack-killing-11-soldiers/3834760","via_google":false,"published":"2026-02-19T08:00:00Z","toll":11,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-9e885dbcb2","title":"11 personnel martyred in Bajaur checkpost attack","publisher":"Dawn","url":"https://www.dawn.com/news/1974065","via_google":false,"published":"2026-02-18T08:00:00Z","toll":11,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-ed688f74ff","title":"24 Killed, Including 11 Soldiers, in Armed Attack in Northwestern Pakistan","publisher":"Qatar news agency","url":"https://qna.org.qa/en/news/news-details?id=24-killed-including-11-soldiers-in-armed-attack-in-northwestern-pakistan&date=17/02/2026","via_google":false,"published":"2026-02-17T08:00:00Z","toll":11,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-e742526768","title":"Suicide bomber and gunmen kill 11 soldiers and a child in northwestern Pakistan","publisher":"CTV News","url":"https://www.ctvnews.ca/world/article/suicide-bomber-and-gunmen-kill-11-soldiers-and-a-child-in-northwestern-pakistan/","via_google":false,"published":"2026-02-17T08:00:00Z","toll":11,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-db8379270a","title":"11 security personnel, 1 child killed in attack in Pakistan","publisher":"The Hindu","url":"https://www.thehindu.com/news/international/pakistan-khyber-pakhtunkhwa-suicide-bombing-attack-deaths-injuries/article70642561.ece","via_google":false,"published":"2026-02-17T08:00:00Z","toll":11,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"figure_only"},
+{"id":"r-8055bc366e","title":"Military says 11 security forces personnel killed in attack on checkpost in northwest Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/military-says-11-security-forces-personnel-killed-in-attack-on-checkpost-in-northwest-pakistan-2633287","via_google":false,"published":"2026-02-17T08:00:00Z","toll":11,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"province"},
+{"id":"r-61abbb96a1","title":"12 India-backed terrorists killed, 11 security personnel martyred in Bajaur attack","publisher":"Geo News","url":"https://www.geo.tv/latest/651328-12-india-backed-terrorists-killed-11-security-personnel-martyred-in-bajaur-attack","via_google":false,"published":"2026-02-17T08:00:00Z","toll":11,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"seed"},
+{"id":"r-0bdc1a8096","title":"Militants kill 11 Pakistani security personnel, one child near Afghan border, army says","publisher":"Reuters","url":"https://www.reuters.com/world/asia-pacific/eleven-security-personnel-one-child-killed-militant-attack-pakistan-2026-02-17/","via_google":false,"published":"2026-02-17T08:00:00Z","toll":11,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"figure_only"}
+],
+"publishers":{
+"Anadolu":"icons/anadolu.png",
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png",
+"Reuters":"icons/reuters.png",
+"The Hindu":"icons/the-hindu.png"
+}
+}

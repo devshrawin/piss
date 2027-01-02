@@ -1,0 +1,171 @@
+{
+ "date": "2026-06-09",
+ "counted": 7,
+ "incident_ids": [
+  "inc-20260609-3c2d",
+  "inc-20260609-d5ca"
+ ],
+ "articles": [
+  {
+   "id": "r-19e8e6ac7c",
+   "title": "6 personnel martyred as terrorists' bid to capture Federal Constabulary post in Peshawar foiled: sources - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2006354",
+   "via_google": false,
+   "published": "2026-06-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 9 Jun 2026 in Peshawar; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260609-d5ca",
+     "date": "2026-06-09"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-b4d46f010d",
+   "title": "Soldier martyred, 14 terrorists killed during security operation in Balochistan's Basima: ISPR - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2006398",
+   "via_google": false,
+   "published": "2026-06-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Jun 2026 in Balochistan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260609-3c2d",
+     "date": "2026-06-09"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-b561bde281",
+   "title": "Pakistan army says soldier, 14 militants killed in counterterror operation in southwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-army-says-soldier-14-militants-killed-in-counterterror-operation-in-southwest-2646558",
+   "via_google": false,
+   "published": "2026-06-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Jun 2026 in Balochistan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260609-3c2d",
+     "date": "2026-06-09"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-cc2d27884f",
+   "title": "Six Pakistani Border Force Personnel Killed in Attack on Border Post",
+   "publisher": "8AM Media",
+   "url": "https://8am.media/eng/six-pakistani-border-force-personnel-killed-in-attack-on-border-post/",
+   "via_google": false,
+   "published": "2026-06-09T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Returning with wife after UP police exam, man shot dead by bro-in-law",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVHYwU1hXVThhTFZXVmFRM2liaEdQMG5BZDJ2SThXRDJOY1d6Ym5VbUd2eWI0ZXhxVURCX05BaXhaam9ndm1NOUUwbmxhYXZpZ0ZoWXd0Q2ZNQXktaUZCNndvYzhMSmtGaG9GSlZtVHNxRXY3ak0xNGhFc1JueG9lRmMzZjA5OWlUQzJ6UEh1UjBlRjRTNk4tNW1XTGxuSldJamp2UnlUVEdpZ0tFd0syWVdtMjVwUzh3TDRETzAtUWpMd2JTdC0xalpUUWZuQ25YNUFlUHpVcFBsQdIB3wFBVV95cUxNNHNuTHRDQ3hMZzUxY0lTSzcwTHJEVFh0VXdBck5ISjZQN2pocElKQVlsSnBQU0xTUjdlUUNkeVhITTJmNFVNWkF6VnE1ZUtIYy03bmRYZV9ZY3FWZ21hMXd1MUp5dkVXdlF3b0E5V013clpyX2hhY1U5MkRwV05tNUJPM0Y4elNwODJUMEdOc1BNSVlNVlItdWhRQm9JZ0ZlVjUwRHpISmhpSGY2RWVBX3FnMFpQUzNja0hWRFp1d1RPRTZON1Z0Z3RDN1RhT1ozaFZuTGdNeGRrTVpxdEJn?oc=5",
+   "published": "2026-06-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pak atrocity in PoK: Security forces kill atleast 11 protesters; 5 videos reveal chaos",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb2tUWjhqSFV5amlzRi1Qc0x3REtEbndLdEV2UXp2dzhBSGhTckhfS0REeUx6WlZucFRDWGNNSTlHVzctWVpMYmt5cGFOUENDTm01bmpYQmc1OHNINy16bThpWWdLdVdSV3J0ZjFTRzI5WGFkdWVrenpVOXQ3M1o2U0lFVlFwSGZVWXc4T1Y3Tm4zU202QlFFQTE4SmkzbkxXQ0YzNUNyeTZ3azQ1ODkwbXNtSkxfai01YVVBVDBoNUpzQm9sWGxjWlpBejAtaFV5ZlozZzMtNGRnMThvVGFnRU10N0VucjFSQTg5VUtpbjnSAfYBQVVfeXFMT3J2MjB2NTVWd0c3YTRUb1FRRW1OMjVBbUN0ME8wdDJwR2Nkb0lBRjNHQW1jRVU0NVpZZm5uYW11TTZ0MFU5NWx1VVRpak9HazhmWEc5MHBpQlJBSjBnWkg4UmhqTnM5bmU1UXRHY1VwZ2hBWl90eGVHV3Jpa3RmdHZ2LWNZZ1ZkamxuMHRoZWhTOUkzTjIyeDFEekZGQkt2c21rVlQybXhlSU94M3hJcGRPSGxNcTgteHItMkJVeWlxMW1rN1FLd2NqRS1wa0N2dmFLcU8wTWdsWE5JQWY2TTFITXRjVllJaXZldjc5Qk9WSEczYTJn?oc=5",
+   "published": "2026-06-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Funeral for Central Berks Police Officer killed in crash set for Tuesday",
+   "publisher": "WFMZ.com",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPc3cxUl9yVFFKbjZRSkF3NEJXNUtUdG5kNHVJZjl3U3NTdmJaN3JKQnFCNE15ekZ6azBUaFk3S3BhUENrRTFxaVdlRTc2ZUJ1U3Z5RkxkS2x1cjdWUmVCZlR6MUxVaXEyZnV6dHVqU0d6cXp0bng0ckNVWEtMOFZKb2JCdmtzRTJndkVWYTJ5OUkxQ20wZGNWS3A2ZHdBSHphOEJpTC15SEpCZDZtMUJuMzB3ZFdORlNaZHJFSTNocFlnMDV0d3BDVk1ZTTNaRTZCYjNqTENLNTNvUk16bzVCenI1clFXenpuY254blZVQ2w?oc=5",
+   "published": "2026-06-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Female Lawyer, Doctor Among Eight Civilians Killed By Pakistani Forces In PoK's Kotli Area In Fresh Clashes",
+   "publisher": "Times Now",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaW5jR0NwMFlybjFnLUc1aDJiSG9FeTlwMUtlY2NYaFpFSHFPa2JZX1NUTkNfMzFyXy1WUHZwYVc5SVZvdVJKVHlleWZLRTJ1Wk9PRkpuSFR2SFhUN2ZhMGRJZ29qdDdkQ0ZtcWVzM0g4bExfXzJNbkkzOUJ5Vi1vemFEeVdORHVRVTg0STBqWHpxZEozc3paeFo5VHNhcTBZa1I4emV3RGI5Tk0wbVRGRlM2TTVFMUk2WE5IdHJuYzVLcFZ6d2pHdnBnSHhaYWFKMzN0WkhQNFVYd1ZCaTFvUmppY01XUmFqSHFkM21mMXR0NWp0YUHSAfsBQVVfeXFMTjZIOGgxRXpQSkxobmVfTzJVcS1RLWhkeDlmbkpDdldZeGd0T1ZUU3NZSGdqZ0U3YnhMOEdabV90SEc0N0RaYV9ZYVgxNTZqbC1yZHpGZFMwQ0VtZldMVzhUQWZkNmhnMjUxdHIxbW5qLVBpZ1VyQUNXb2F1NTNMcGRXcGdTTU04OHM2aVdUU0RfYkFZMmJlek5Ic2h2Tm10V2NKTTlwZUZlSU9ZcWFZUUhkU1VzZktOTnpNcXFxbW1UYWFJeXphMlp5dTJULTdWeFhJQ2JURWpvbTBMS1RtMGhiSHFCZUVWSXdMaDdlWGR6clVLVm1XNjhBbFE?oc=5",
+   "published": "2026-06-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Wenatchee Police Identify Woman Killed in May Homicide",
+   "publisher": "NewsRadio 560 KPQ",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YMC0xSWlKajZ6aUNGa1ZjQlZ4aGRMUzlXTENKdnZxZjhWek11VWhqOURLeDlGc29jdTBMZ2IzYUUzYmtqaGw2THJJRC1uYXhBS3lyd3pmc1VvY3ZpRTRn?oc=5",
+   "published": "2026-06-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Militants kill 6, abduct 8 security personnel in Pakistan — officials",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQk0zSm1UQkhjVkQ5aDdfN0V4bWpVWTI4c3FXX2trT1M1c0NNVEhXc1JWYTNnazAyMERhbUtsOE95aFVKQUduU25aUWkzdGg2ZVpzcC1wQlZTWG5lT0F5N2FCdU1lLXY5SXVzV3B1bzItakE3dG5ieldhT3NPMmlTNFRYQjNHYTJ0dmFBVUtGUFdGRENvamFqRGY0X3Z2RlpjSGNIUmlCMEJQaHc?oc=5",
+   "published": "2026-06-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Over 30 Dead, 200 Injured As Security Forces Open Fire On Protesters In PoK",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVplbE42ZnRxb0JJVWhONFl5ZnVmRExzSXpNUmtUdUtJcU9VTmhWM0JFeVFSNkVHTGI2NGZ5REpNeXFydFItOVZRdDNTVFJWWmUwdEMzeUZaanpKLWdLWTRJTlRmUEd4enpDYmVsWXh1UlRQUzN0WDZCdDBTM0tja3BNY3NxT2ZHeV9GcVB1a3Mxa3l2SHJyZ0p1ME1CS2pOZzNjclM4RTFqSTBsQ0JxOWMzZXExQdIBvgFBVV95cUxNS0ZlTXR6RXd6R0p1RUpxeHc3RzhyV0lDaU5FeEZDc2ZfNmd2WUluV2hZZjVKbHZLUkpFWlE5VFZSQ0hZX1U4ZlVpV3ZDMnlidFdoR2FfdlRMRF8zVV9PMlVUMDVYUVNsN0JkMFNudW5iUnp5SjRzcjZxbTlYSS1FY3JyY3IzMDY0M21YVWZGQjFXbDMyVFZhS2hFNFVaVjZ4RTdYMHZvdHNHWFJ2NVd4QmtCTEstM3VEaVpUUkZ3?oc=5",
+   "published": "2026-06-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Dozens killed as public outcry against police brutality grows in Pakistan-occupied Kashmir",
+   "publisher": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMmhINkw4b0ZvOU11Y2V1WFV5WFU4cmJMS0R4VGstdFJyNnlxZVlGTy1vWlZYMDdrTnpfXy1QMm5HMmowVklkRTdKLU9DUXB2d0pGekZYRzlQcU1Lb0xtMnpWcjdYaklLdFJ2Zjk4d29XRmFkZmtSSzI2M3BOU0hWeEVTRmx6cGVpbEk0UUlDWDJoVS15SV9oV3NrcU9TcThobWdrYkt5YkJWc2RIMTh1dkNXMlo2d1E?oc=5",
+   "published": "2026-06-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Militants kill 6, abduct 8 security personnel in Pakistan: officials",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRG9HSmV6Ql95QkRIVlVROTF3Y0Y1eGZKb2xiNWdjdVBMcHBpenZPdXh5Z29aTmFMS2dxWlZ0Uk00cGE4M0JBTFYzQWpoMWR2X2xkVURIYnRxM3dTaXNJa25SMk51S1pvSnE5MnVjeHVodm1OTEFEWVgxd2MzWTFYa2lOeFJmQUJ6UFphdzNtMVhXcXRTS1k2SlAxakhkcHAwM21QY3Nrc1gydU1sNGpRcTBuOEJyZm1XdmVpV09vRHZCSkZtSkZhTHJB0gHQAUFVX3lxTE9WWVVPMEJBT1JlOXpWdW1CTHVjTUc5ZVB0OHY5RUNYc19OM1MwbjVINUh0VUNVaVp2Ui1RenNHTzA4SXJ4ZWRadEl1Y1NLMl9DXzRkSmNJS3otZ2x6YVhtOXp6ZkRrSFYxLUhVZTdCdjlkX2l3azBSOW0tajBhdnJzc0c4RWs2VGd4UnFueExkOXE5dlRXNnYybExpSHVGV0Iyd1ptbTF5SXYxc1lScFFjN29EVTkySnlEM3BLLVdjbW44OC1oYzBTeFNQUU5UUlc?oc=5",
+   "published": "2026-06-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260609-3c2d": {
+   "title": "Pakistan army says soldier, 14 militants killed in counterterror operation in southwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-army-says-soldier-14-militants-killed-in-counterterror-operation-in-southwest-2646558",
+   "via_google": false,
+   "published": "2026-06-09T07:00:00Z"
+  },
+  "inc-20260609-d5ca": {
+   "title": "6 personnel martyred as terrorists' bid to capture Federal Constabulary post in Peshawar foiled: sources - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2006354",
+   "via_google": false,
+   "published": "2026-06-09T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "NDTV": "icons/ndtv.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Times Now": "icons/times-now.png"
+ }
+}

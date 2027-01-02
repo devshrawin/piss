@@ -565,14 +565,19 @@ def apply_plan(plan, root=None, now=None):
             return {**result, "status": "thanks"}
         state = load(root, now)
         value = normalise(problem, plan.get("value"), state)
-        total = state["data"]["totals"]["confirmed"]
+        total = _on_record(state["data"])
         runner = _missing if problem == "missing" else _single
         runner(result, plan, value, state, root, now)
         after = load(root, now)
-        result["total"] = [total, after["data"]["totals"]["confirmed"]]
+        result["total"] = [total, _on_record(after["data"])]
     except ValueError as e:
         result.update(status="error", message=str(e)[:600])
     return result
+
+
+def _on_record(data):
+    """All corroborated deaths, the incomplete earlier period included, so that a change to either shows."""
+    return data["totals"]["confirmed"] + (data.get("earlier") or {}).get("confirmed", 0)
 
 
 def _single(result, plan, value, state, root, now):

@@ -1,0 +1,358 @@
+{
+ "date": "2026-09-20",
+ "counted": 6,
+ "incident_ids": [
+  "inc-20260920-070a",
+  "inc-20260920-7692"
+ ],
+ "articles": [
+  {
+   "id": "r-08ef6a2365",
+   "title": "Taliban Militants Attack Police Compound in Pakistan, Killing 23",
+   "publisher": "Мілітарний",
+   "url": "https://militarnyi.com/en/news/taliban-militants-attack-police-compound-in-pakistan-killing-23/",
+   "via_google": false,
+   "published": "2026-09-20T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-0b59a4e73b",
+   "title": "Two officers among six soldiers martyred in exchange of fire in Hangu",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/682915-two-officers-among-six-soldiers-martyred-in-exchange-of-fire-in-hangu",
+   "via_google": false,
+   "published": "2026-09-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-384f6f3b7c",
+   "title": "8 terrorists killed, 6 security personnel martyred in Hangu operation: ISPR",
+   "publisher": "ARY News",
+   "url": "https://arynews.tv/8-terrorists-killed-6-security-personnel-martyred-in-hangu-operation-ispr",
+   "via_google": false,
+   "published": "2026-09-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-559d2d94f2",
+   "title": "Two officers among six Pakistan Army personnel martyred in Hangu fire exchange",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/story/1438441-two-officers-among-six-pakistan-army-personnel-martyred-in-hangu-fire-exchange",
+   "via_google": false,
+   "published": "2026-09-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-6412ab9be0",
+   "title": "Captain, lieutenant among six martyred as eight terrorists killed in Hangu fire exchange: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2630393/captain-lieutenant-among-six-martyred-as-eight-terrorists-killed-in-hangu-fire-exchange-ispr",
+   "via_google": false,
+   "published": "2026-09-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-66c54c6e68",
+   "title": "Two Officers Among Six Security Personnel Martyred, Eight Terrorists Killed In Hangu Clash",
+   "publisher": "WE News English",
+   "url": "https://wenewsenglish.com/two-officers-among-six-security-personnel-martyred-eight-terrorists-killed-in-hangu-clash/",
+   "via_google": false,
+   "published": "2026-09-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-85010cb52d",
+   "title": "Two officers among six soldiers martyred, eight terrorists killed in Hangu: ISPR",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40440378/two-officers-among-six-soldiers-martyred-in-hangu-clash-eight-terrorists-killed-ispr",
+   "via_google": false,
+   "published": "2026-09-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-d9f6c01210",
+   "title": "Film The Murder And Send Video: How Pakistan-Based Man Orchestrated Killing Of Punjab ASI Harjeet Singh",
+   "publisher": "Republic World",
+   "url": "https://www.republicworld.com/india/punjab-police-s-big-action-in-asi-harjeet-singh-murder-key-accused-shot-dead-in-encounter-in-amritsar-2026-09-19-137325",
+   "via_google": false,
+   "published": "2026-09-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 20 Sep 2026 in Punjab, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260920-7692",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-ecc30b41a8",
+   "title": "Eight militants killed, six soldiers martyred in Hangu firefight: ISPR",
+   "publisher": "The Nation",
+   "url": "https://www.nation.com.pk/20-Sep-2026/eight-militants-killed-six-soldiers-martyred-hangu-firefight-ispr",
+   "via_google": false,
+   "published": "2026-09-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 20 Sep 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-f3c35096e2",
+   "title": "Five Pakistani soldiers, eight militants killed in firefight in Pakistan’s northwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/five-pakistani-soldiers-eight-militants-killed-in-firefight-in-pakistans-northwest-3001809",
+   "via_google": false,
+   "published": "2026-09-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Supports the incident on 20 Sep 2026 in Hangu, but it reports 5 where the count is 6; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260920-070a",
+     "date": "2026-09-20"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-5e0721e311",
+   "title": "Naqvi visits home of martyred Captain Hamza Akram, meets family, pays tribute to his sacrifice",
+   "publisher": "Associated Press of Pakistan",
+   "url": "https://www.app.com.pk/national/naqvi-visits-home-of-martyred-captain-hamza-akram-meets-family-pays-tribute-to-his-sacrifice/",
+   "via_google": false,
+   "published": "2026-09-20T09:08:39Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Funeral coverage with no matching incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan forces kill five terrorists, rescue 23 abductees in Balochistan",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMW5Pdjl4YTM1MEdhSXhHdFNWQjY0SENxcXNQSU9lcG5FbHBMWWpaM2I2dUVyN1JFMkstd1ZTZnlWRkI1VEdZbkZTUUt1dG9UUnd6WVJoNUpWMmlMZTJkUUVuVmJGZV9RYW1sV1E2dENRaG8tZkpoRDgxUzduM2tNeDdrT2VLYTRCUnRJaDcxQ2xKOGYtRDMxdGtYM2kzdHR3LXNOZkdhYzRhbW5WMnZpNUw1X1FiWDZzdHBVdENwWUJiN3E1dF9YVzNLZmZFYnpM0gHXAUFVX3lxTE51bzNlalBmZU8tRUdTR2xlRkdnQURtNVFNY1BWVDZBeFlxUl9BR2dpU0w4VnpHdEFobWxvUDVJS3RVTksyS1NiSEZfelozQkJIT3VNbkNMTkdESzVaYUhlU2JDQ19DLXE4Z3RMWkZnTVVHMUpGbmdWaUpaQ3hobUo5Tkp0cmlscWgtNlhJUGpOVFFLZ2J2MWJ2cU9wRG9GRnhCLUVTMDkxNV83MmFPT084LVNGcnRobVdjX2dfMWRzcFpoc01YRjM2OG96RG9jclJEX1NramY0?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Amritsar Cop Murder Accused, Lured By 'Pak-Based Man' To Kill ASI, Killed In Encounter",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORktld0FUY24ySnYxTmd6SDRObGlKWS1QUEJRcTgtZ0JvQVFZcWxLVjZwMENhZ2UxLUtkeDdVb3N3SnJZWFBCaktTVWV2YmQyWUlhcnU4V2JWTGp6OUhWalhDNkw4T0FrdEsyWUJsQU9LWWFQUmdmdG5yd3NhUFdMOHNIUTNORzhvLTZQVEFLMndlekV5dXFrdU5tT0o3Q2dqMW5mZmVlZTU1UE5fYkk2OHp3YllrZU5PMjlvTlZsQXhQVDZCc3RjZVMxazMyVlg3blhRa9IB2gFBVV95cUxQSWl0bHRwOENPdDFWX25hS1dSYVkxWUhqV2RBTmNYT3NpU01IN3pPVnN6TE9rb0FZVEpfalJzOTNOTGtyUVdPd3FyVk45TkoxcFo0T2dtQXlObUl5ZFdjVkVkdlZnTjRXODNCNHlqVVF3WjFXeDVDVGttWl9GNGhNdHR1MU1HbTZiQlhzc1g4czRtVTJONk02WjNjelQxNDRsOEpHNVdGN2lfb2pTTHAwOXExVy1LMUxNYUJQQXhxWEFGWHg0dHg1YmFpOGpqTlQzcU9ic1laRU1Qdw?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "The Pakistani military has reported killing five people in Balochistan province over alleged links to terrorism, claiming that they had taken 23 people hostage. Dawn reported on Sunday, September 20, that the military’s media wing announced the operation. According to the report, the Pakistani army said the five were killed in the Kalat area of Balochistan province. Read more..",
+   "publisher": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNVhhUVdkTVUtczg2ejRiZXdtUzRtcHJBZHRFVDN4a0Qxd216bHhlR015V2luOGtPWkNlbTViTTRMQ3J0WUlPVTNuTDdpdi1feDdmZjg5bU10bExGZ0tibmdadUZ0VHBJR0I2dDFqeDBNbE1IMWNtekJ2Q2w4OC1KQnFPWXlTWHZ5aGRCcHBiSWluVldYdUQ2WEM3a3RpanJKM2Ruam9zbkhSNFlrejZLMzFYa25vUGxPWENkVTRKMzBoTWdEb3B5NTg3dXktR1BUdG9sSA?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani forces kill 5 militants and free 23 hostages in operation in the southwest",
+   "publisher": "Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSFVjWUpPYlFEazJId1lNVkN4aXg4cjRLSjRvWWNESzRBLXpQMWlqS1dtSWRfcTF3UV9GSWJCNEJYY2IzQjlncERQRmVFZjdvbUF4bVdxU2UyYl9LcFVqYVI3TU8xRW9tYzVlNlJUWDg3aWtlb2JLemxubzc5cUZLRDYwd0Y2bEp5ZVRaWlJJU1pnZ2phbXRTMnpwOEdOcGd3cHBEQlZBcUhnSDI2OXhQTkw0VXdWWDhGeWFmQldBSlV0b0YtQlVQanJ4QjhWUXZuVDA4b1hnbEwzQUV5Y0RET18zWQ?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Punjab ASI murder accused killed in police encounter, 'Pakistan' link emerges | India News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN3RJcjdrZlFnU0diVXA3dE00XzkzajFiN1ZLMDcyX2M3cU9lSnNkNGlXYUdnU1RrcVFkX3EyQUJucE5OZENSWkFtUzhtZ1B2cDhHSWE3NTBSWW5PNC1aRFA0cmRobllueG1qdGZwQ1lEalprdTN0ajc3Z1hiTThNVzR4Z01KT1FYTk90cVJNX1E4ZkQ5NTNFQlhJbjN2X1ozZzVpMjg2VVJLVk4wMGZUS3hORXkwWEtLUU90RWJCeW1fZDJTcE10dGQ3QmM3d2dqWEstcjk0UWp5d2p1elY3am1aM3fSAeoBQVVfeXFMTVcwZFZOaFpsME5zdGxsOG9BZGtSekZ6cUZPYlZsNU1yR0FmM0tteWFpNll1eTBRZlR0MGloNWw4d2hkOTAxb2RqQzYtMTF4LTBITmVOVHhwcGNKcndlcnhpb0gtRmp3T1FYajRxZmY3UDMtUXUzSUx1QkZ2dEM3VGFlN09EbzM4cXNyMHltVjJ0a1RWWng1SHpYVUd3d09PZERsQVlOd21EeXd1aHViRHJheVdRcFpOM3I4S3RSM0NmbzBuVnh3SkJwQlZ0RVg3Z3FsQ2JrcFF6eVNpOVVKR3VTQ0pNdnVYMG9n?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 5 terrorists, recover 23 abductees in operation along N-25 highway near Balochistan's Kalat: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yUUtzYkJseGU1QVZMSlVabG9yMnpET0lhbndITkNpSFV5OTZzOUV3X2ZjeVBEakRUSDJQb1d0azl6YjllNjBieg?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan police compound attack death toll rises to 31",
+   "publisher": "Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kdnUtbU9ici1pNEV2ZTVWRm1wVTVYdERkMWRUaDQxSl9CZVlwVW5CVEFHa0VSUzcyY0RoN1pNS2VyamN6a1FEUkthZjFLSXY3Mm0zMm9HWnE0V3lYSUVfOEExZXpmNkwyU3Nwdy1vcHdXN3pra3VScw?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Death toll from attack at police HQ in Pakistan rises to 31",
+   "publisher": "Myanmar International TV",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObXZCand6aE0zUmRlQnhGV1h6cExEc2d2VUdNVFNSX2h0NU9rSFg4NWxqWUc2YjN6ZGZ3RkUtSUlCajRsMVhMZktVOFVxRkVMbjhHS0FuOTdpemM0RW54X3ZiWllZMkljUWZNRFFONEp3WFpNSEpRSk1OOU9iSktFYTRvYw?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan forces kill 5 militants and free 23 hostages",
+   "publisher": "The New Arab",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMld3b2R1dzJpQUVlejM4bkNjNVZuY1R4Z251VHFIeEt6Smp1WjRFamtxcm02dDR3RXhMaWNUeUFJd0NuYUJtZlFlMkhJckVmOWtqYW55NnFXU2sxdGxtS25mbkpTSEFUX3R5NVBmaHFxWDFJLXhnd29ERjEwaEpITzJ2bUVxREk5Y0HSAY8BQVVfeXFMT3gwMG9RaldzNm9XUHZ3NkQzVlBxa25fMC1mU1FKWld2NC1WOUp2SzhhWUlBUkQ5TllZdmFBRklpUk9ILUZGZGpCS3RZVGNtbE9iRURaNlhvTGxBSlc5eVNZZ2VFYzF6QnNaeFhyamxQWndZc1ZNZExXajdGMmFqcTJrb0cwQzAxazJxdDVRUFk?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani Army Says Five Killed Over Alleged Links to Terrorism",
+   "publisher": "8AM Media",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTFlpb3YzQVFFeFMxOUtJcGRuQl93elFfU1pGZF9oM2RpUmpuVE9RYmlyVFBkRTU1TDJvelB6R0hCTnUzSVI3SUV3RzI3dWlJTy1BYXZlOEZTOS1BM2dOTU1iajl4WGZxc0VrQ3hyQ2ZMcFdiNFhuTTUwaUpMQ0xuRnI0MFgyYW1hbU1XT1RHMA?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Death toll from attack at police HQ in Pakistan rises to 31",
+   "publisher": "Newstalk ZB",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdXhTYkV2YjJjNGNLODhzSGIxNVFaaXUtYWJPTDZJZ19VWGdYYVRCdjlwZHgzYm1RNWNOV2paSGVlMWpZVGlNN0d0d3NHeVlySG0wREZoSkpsS2tYS3E2N0I5ZEdHd1RtaXZiVjJRdkhEVC13Z2lta1pVWlloMUZtUGN3UzlKZTE3SXAxYl9GeXVFUjE0NzRQZ3ZHSzM1TUE5Nmc?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "23 abductees rescued, 5 terrorists killed as security forces thwart attempt to set up check post near Kalat",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHd6SHpMQXlvWFFxUzRsTEotYXppanZMN2dZY1lud2NkT01tek0tN205QXhaaXBZS3BIVGQzdkNNaXBVRmxyX1V2ZlVGcnFwSVhuSTN6RE5vdmkyV3dabmY1X1VfTW5WcV9oM3UyZUFqVVhDSVRLTmxxZWRiNE9FMG5iVFdNNHlBbkhLOHowTkw5UngtbGh5aTEydmhmcEZ2djNmamRhQ2FUSUxDYjJLMmg3OE5zWE4xejhIZ3JzYw?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police probe cause as five members of a family found dead inside Karachi apartment",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNXzZ2ZEl3bjFLUV92LTdEQmxEY3lGU3hvZW1acXhtdkhUaS1ONmlsV1NmWUQweHU0ZEFHUDJ6dlRVLTEyVlFMaEEtbXJpWWxLblRZVGxRbUNHc1BrNXRmY0pXSnJES1VCd3NPOWlBNjNLN1pPUVJweGI4R1B5OHdYSm1JY24wajA5bDJzXzViSF9EYXhSSUU4WlM0WFpuNGRtZmpmczJJRTB4SzJKa3VyNGFUdFZRd1N5MHdsZVgtTVQ?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Forces thwart N-25 blockade near Kalat, kill five terrorists, rescue 23 hostages: ISPR",
+   "publisher": "The News Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTBvdjNDdGFHdm01RTBuaVpGdEtIaFBLQ1pvcFpGemZtZ2VnbkdwdmpFVDFQTzRNYnhzb3VtcjFoZGhuSXVJZXdTRk5XWUNSczNmLWdNZ3k1TWFqMW1RLVAxUmpYSE82X1RYT3NYS3NlXzI4bVJWanFUNlY5R0JoQUQ1QmtrVnpWYnVoQzQ1amc4YnNPZERpZGZfRzRHa1NGWFJyekNCN05nU1U5aDRrbzkycHVWZEtsRHJqbnZIUjVsUQ?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Punjab cop murder case: Main accused killed in police encounter; Pakistan link under probe",
+   "publisher": "The Shillong Times",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY3g2NWNoZ1dIbHZOZjRVcGxOU2liT1pYOXFQd2hMZnpJcWxrVjh6cFRTTVVwdmpPUVFLUGJGVDYxVTEtQ0hPOFhfOEs2eWg3UDhRX21IcmRFY25xZkJDV2tvQk9JT2VQQU92MnZmMkJqZ19wV1ZGSnlDMGxiNFF1UnJqS0pvMkp4N3VEbjFVSDFjT2REMVJWT1B2LUg0ZERvZmtqSmVONlRFUlFmOU1mNWQ4Q1Fnb1VFZFhkeG5LcWh3Uk1RWUtCTA?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Punjab cop murder: Main accused killed in police encounter; Pakistan link suspected",
+   "publisher": "The Week",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeVE3S2x2SFJETEhWZjJDSmJmeGUwNjJEQnYxem5tLXAzbXBOeVdJZktqeTMzVWxUSThFRHpDdzJ0c0thN0lJR3JpZTlMcTQ5aHBJSDE2SXE2V04yY1dXTUt1R3l0eDhpSkZienl0NTVhZ1BBaHBJWUlzX0ZPeW9EbE1yZFFyd0JvOUNaZkYzM0E2Tlh0ZW1iaEpCYURwVFA4MDQ5YWFBUHI1cVZ3VXYxTkk4b3Z3U2d5ZEx6dHJxSHZiX1llUlIwakV2TdIB0AFBVV95cUxNVmlnMjExcGw0R2dRdkFUNk5jdjFRQUNBZVR6VXVCd0RRb0lUSXRMQnhzNE1LQVkyaTFENFk3VVVDUlZlSXVMVnJnck90N3hqMm5JUFhIU1pwRDVySDVIMmc5b2ZxUzMyQ01QRjY1N3FEZjV5Ui02c05pV1UweVZqdnhtVUdtdG8zWmdlUndYNEVLOGdIeVBKT1ZXTGd6aE9kMkc4WmZHXzBBVUZwQzhoN2hYYXJ6NTJOWUJjZWNjalJDamd1VjIzcmVSd0x5bW00?oc=5",
+   "published": "2026-09-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260920-070a": {
+   "title": "Pakistan: Two Army officers among six soldiers killed in Hangu district of Khyber Pakhtunkhwa in TTP attack",
+   "publisher": "Organiser",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNWR3R0k0Q0tMbkszRkFWSGFxanFOTXctbmktV1BmOEJndkF0M3NZb0NOaWRmNng1dGtsdUg0QnhkUmk2WlBvUTFQb2E4c0FIWkUyM1I4QWE0ZnA1WUV5MWtmRzhXZTh6V3hxa0JoQkRYdDhmTG9fRjI4TWRLV3RoRDVXMHl5N1dGWmFqanBZbjFpc21tOGpJWTNISmxidUQzSUVHNHBmSmM5cHUtcWM5NFBSRUVqNXBDSXdFYjhhdm1NY2dER2RVaktNNEFKU1pYYk1laEtvSW9JTTdTM3J1UDNuTDBLcGM50gHuAUFVX3lxTE1TSEJWOUhqUDNoalpTSTl2ZTVtaEVZc3A0cVhvMUh3NTZCeGJmdHk3SWV5d3VDWGJSVWVINXJ3RS1QZXhyRFVDUHlEVWdackFyT281Q0ptM1AzR3hCRkdnaXJnY1ZOZDBUUTEzZk5CSjIza2RkSzFkRUhmOFBXTjdKbFVOdFJoTTFoaWMzbU56bzh0Wkw2eHBnekZieFI3WWJiWTEwNFFtcUVFX213dmxaVVJ4cFdiZWpKM2dTaTNXZ3VKcVVwcWFpNUdqQUh1TkVVcGFGbk85emNieWhsRy1GLWFQN29fV1Q2cjNHT1E?oc=5",
+   "via_google": true,
+   "published": "2026-09-21T07:00:00Z"
+  },
+  "inc-20260920-7692": {
+   "title": "Film The Murder And Send Video: How Pakistan-Based Man Orchestrated Killing Of Punjab ASI Harjeet Singh",
+   "publisher": "Republic World",
+   "url": "https://www.republicworld.com/india/punjab-police-s-big-action-in-asi-harjeet-singh-murder-key-accused-shot-dead-in-encounter-in-amritsar-2026-09-19-137325",
+   "via_google": false,
+   "published": "2026-09-20T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "ARY News": "icons/ary-news.png",
+  "Arab News": "icons/arab-news.png",
+  "Associated Press of Pakistan": "icons/associated-press-of-pakistan.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "News18": "icons/news18.png",
+  "Organiser": "icons/organiser.png",
+  "Republic World": "icons/republic-world.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Nation": "icons/the-nation.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Week": "icons/the-week.png",
+  "Washington Post": "icons/washington-post.png"
+ }
+}

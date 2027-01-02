@@ -1,0 +1,232 @@
+{
+ "date": "2026-06-11",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260611-3454"
+ ],
+ "articles": [
+  {
+   "id": "r-1132eb4e12",
+   "title": "22 killed as army helicopter crashes in Pakistan",
+   "publisher": "Xinhua",
+   "url": "https://english.news.cn/20260611/6b7ecde1d17241758f4e0d2f0098d150/c.html",
+   "via_google": false,
+   "published": "2026-06-11T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-3cb7ec3932",
+   "title": "A mass funeral is held for 22 Pakistani soldiers who died in a helicopter crash in Kashmir",
+   "publisher": "AP",
+   "url": "https://apnews.com/article/pakistan-helicopter-crash-mass-funerals-kashmir-protest-abdd41c6135e5b46afd3c09ad313657f",
+   "via_google": false,
+   "published": "2026-06-11T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4e4bc90ceb",
+   "title": "Military helicopter crash in Pakistani Kashmir killed 22, security sources say",
+   "publisher": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/military-helicopter-crash-pakistani-kashmir-killed-22-security-sources-say-2026-06-11/",
+   "via_google": false,
+   "published": "2026-06-11T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-7e270b9844",
+   "title": "3 officers among 22 security personnel killed in Pakistan-administered Kashmir chopper crash",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/3-officers-among-22-security-personnel-killed-in-pakistan-administered-kashmir-chopper-crash/3963806",
+   "via_google": false,
+   "published": "2026-06-11T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": 22,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a975e20fd3",
+   "title": "DW News. Twenty-two Pakistani soldiers were killed in a military helicopter crash near Muzaffarabad in Pakistan-administered Kashmir. Officials say the accident was due to a technical fault shortly after takeoff. #dwnews",
+   "publisher": "Facebook",
+   "url": "https://www.facebook.com/deutschewellenews/videos/pakistani-military-helicopter-crashes-with-no-survivors/1388813829738110/",
+   "via_google": false,
+   "published": "2026-06-11T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": 22,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b2013941d3",
+   "title": "At least 22 killed as Pakistani military helicopter crashes in Kashmir",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/6/11/at-least-22-killed-as-pakistani-military-helicopter-crashes-in-kashmir",
+   "via_google": false,
+   "published": "2026-06-11T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f5fc7d3af7",
+   "title": "Cop martyred as police post, stations come under attack in Quetta",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2006771",
+   "via_google": false,
+   "published": "2026-06-11T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 11 Jun 2026 in Quetta; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260611-3454",
+     "date": "2026-06-11"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Toronto police officer killed during investigation linked to U.S. consulate shooting",
+   "publisher": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pT3JPcEJqcThqMEtTNmdGck5FVklPSkRwRXF0R0c0RkJlWkg0bGRGUjdCZm9IX29NeUt5NURVZGVqelJQd0hYNS11ckJDQVRUTVFUaU5tUG5VZw?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "How the death of a Toronto police officer may be linked to the war in Iran",
+   "publisher": "Global News",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DYUVxVUl1NXlKSVdCM2pvWXBTMnZIQkVoT0FSZ1dkXzR3NmdxaExrNU9YUEpsWHBnWlhlcERYQnhfNUU4bEVMMVRydkQ1U3BlYlN1TEdvejBUWE9nVktVN2RjcW9ZcHdYV2EtWmJ1NDNCSHZvNU5PVzhFUnRvZw?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Toronto police officer dies in raid tied to U.S. Consulate shooting",
+   "publisher": "Global News",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUnF1X0MybkJnQjEwYTlBRE5JcFJ6ejN0WEVpcjRKWl9wRXJ2T1dKb05UVG5qLU5YanRTdll5cC1aeTBjdmdxX3ZDWFV3N0o0a2FDSURYWEYzT3Rna3ctR3NpYzdKMGR3a3RIVHdmWGw2VDlMWXE2SE0yT2JiZ0JYcXpveGthcXBfSmc?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Hauppauge man pleads guilty in DWI crash that killed Nassau police officer",
+   "publisher": "Greater Long Island",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXZ2a3hjdlVUdXc4cUxMTkZCcVZZX2xqNTB1NnpxTEdLbTlYaUxsalU4M1NGN1ZXTUJnM3lPeXVSNHNwb0RRR1RHQUQzYjdjRVlxVTF5R3pVS2x2ZE1hcDFZNThkSXJlYlZ5QVJic0tmeHpMcVVBTlBtN2RFS19DVGxSeXlDcDZuWFVjSw?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'With whose permission captain took ship forward': Family of Indian sailor killed in US strike on ship de",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWEx5alJKbHkyMkdpS0JzbjA5cjdhNDJaZ0I5MjMzSm9qb0lURF8tdEVYUlowZUo4cEFfS1B1WS1TWmNxcjNtNThVQUVVRUlxLXFmZkZ0WmphdEFhbUlvVHNKRER4WGRHam1HTkJpaEtUNnhLazkwUFFFNmltcm1iVkwzY1dTd2l5QkRmNDlndk1nMFRwS3pLaTc0UlJkWUxvdTlHLXBWOUxRcm9XQUREei1LMU5NeTN1dXZzdnh5OGdDandnOXFZdzZKbU9ZbU5vT2c0V2FGbHkxQjdCbUJkaFRWUThFN1hpWHVCWG5DWG5ST2RiREFiMmdjN08wbEd4d2dSckRkNC1zN0JjOVHSAZMCQVVfeXFMT0JwZ0lxRjdJaVZjRl9GY013M2hWd0hhUm9ZaEFGcGlzWWhVOC1qSl9TcmlNblhtV1JYREtyOXg4cHVVcWxEZlF4bTNEdlpNRzEwZHNMTnBMeUVPX1BqWXFGR3RrREdpenFad1BRZjlFT0NkRG1KTUNOWlR1TDZOTlliYWZKb3cwSlBoOTc2djZuMEh4cFowNS1BSWJtSXFGdXpiXzhpVlFXU3BzMXQ2S3ZOaXlXRlBVbkFPZnRJVzFvaklKZ0t6blFWOVpRLXNVMjA5bGFVVHdrWmFWcFRjSW1mZ25iNDg4Y2lqMlg0cS1iT2NSV1lmZFdNUnc5ZVFwaWF3U0hEMnFJX0d5X3FVX2tGNlk?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Rocky Mount police officer killed in off-duty ATV accident",
+   "publisher": "WRAL",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdlJCM3ZNUU9QNkxlZ3Z4X2w2NFNXa3VURmd4a1Nael9hNk9sU0x2Zll2NGd1d0xGcHFwcms5c1JxMnAwbGFQZzZJYlVYc1VzQlhRYV9haW9IYldMTDY4TWZaLXVvZEdHOTg2Q3JmM3RrWHJfMWF5LTFDeGU5S0lCWXhwTzRYcjVPSWp3bVd2d2dXQmc?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Officer dead after being shot during ‘exchange of gunfire’: Toronto police | Watch News Videos Online",
+   "publisher": "Global News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMm9sUFlYclB6WjE1OUNxaFJwS3gxVnZzM241aDQtdHJkMU1BclpFd0VtT3lxNTFjMnZPcmdObHdESW9Ma0dTSTdpNGg1SzhiUUxmcHdMQ2RrQXNUbHhVNnNTc0I2eXJYMWhNejVqNFFTVU1iZ0JzWnFTSVNMVzZoV1BnVHk4Q0o1OE9wcHpxekFXWnpZNmc?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Toronto police officer shot and killed in North York, U.S. ambassador says",
+   "publisher": "CityNews Toronto",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRFNDU19NcGxVSy1JcnVyS0ZvWWdQRGExOTBFZjAyS3QtNExjbVVybHhFLUZ5cTZBNlVIZEdPbWFranpJWk8xNmwxdnpaMGNmMjFxSEJYQXV1MWxXdVU1VDZQM3dBN2NhOVVrMzJ5Smk2aWdzVU5FRUdIQmlPRDZqWUU0UHVseF9CeDM1UFQ1dVhzM1J2Zms2NEZRb0t4bG1yWEprdQ?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 Days After 30 Deaths, 16 Killed As Forces Open Fire On Protesters In PoK",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWUhFR2NLYzJRY19SQTJuMFpQZC15eWJPSEUwVmZoUFZIMlA2RHpYMF9FUFBNUmpjeEUxeXFYQmE5Q0JDeGtrZDh3X1NSMTlpbkJaR3dxaU52WUhxZGtaSXJYZUNIMFFqU2pTN1YwUXNqcllXVFpWaHFHdVQ1SEdYLXc5cllMOFNpamVySkNaNm1BSF83ZGtQejFLaVI3OUpNbU9obk16U3JSREI0ZWd1NXRrLTnSAbwBQVVfeXFMT3BZejVXUVN0Y2RaUzFEbkxlSWdmbUtNWGRENHZnTm5nRlNsSzBXaXd6VHRJUTc1X1RuVGRQYWdmQ05kQ3dxWlliQl9JSVBlQVZGclJDbDBsM0d3V2pLazhwWmVfSS1HUlBFOXJGeDJNTkJPbDJUbTVJNE81dzBtNWs4TG41X3FzcHFVbHREOG1vM1Q5ZlJoTnl1ZFYtMDFBTkVjZ19NZUtiX05XRTRJOU83RVdpeUphc0pWWlE?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Killing of police Const. Marc Pinizzotto in ‘high risk’ Toronto raid leaves grief, swirling questions — ‘Words cannot describe the pain’",
+   "publisher": "Toronto Star",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNQ1lrdmt0WTBWRVF5ZEpYVHNIR05RZkRZOTBKZk9QdWh6Q1ZqVEl5NnVsRnczM3NZdmQ0bmh3YTJYcGdkMHdlTU1qR1pRZU1BOVI0eGgyMGxqWThhR0hQTkFWWkZXRXVxOUZidEJSYURVVGpRd1hnVU9JSXZnaDQ3dXdRNW0xN3NxZmlCaWNCLU9Id0JXSWlvZG56QUxEekxvVHlzT0R6b2pvRktCZ24wbm5rMzJOSVFaZmI0N3dqYzhUajlEQndQczRaNWJ6cV9JMEFlV2wxZVVvWFRncnh6UEI5QU9QYnJ4R2VaUjgtd0VyUlh6ZjUzNWVYRGxXYWlPM21OMnJjU3NlTW5oV0V5elViVnRvbi1QSVN6NlNTYi15cHFkM1MzR3NfN0V5OWthUHhXRFVjTQ?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'Profound loss': Veteran Toronto police officer shot and killed in line of duty",
+   "publisher": "TorontoToday.ca",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc1d4eEJvSi1BZnFJSU1ESEJIVmNmaHNLRk5rdEE3ZVlaSUtyVV9ISHJuZ0xqRjFYVWxtakFGSnMtZDc4V3l2bTR0ai1vOWlmYnQ1ZS1zQXRuUGl6TVV4eXZBdTNHNXVPQncxRnVzVDFSUDFvc2xwSE94eC1EZDlUcjFUTE85NmZWRlZjbHRXQUN1NGlCMHk3LWVzOEVWcFQtUU9Od0kybExtTFJ3azA1NW9zWm9GT0kwSFE?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan says all aboard military helicopter killed in crash in Pakistan-administered Kashmir",
+   "publisher": "Asia News Network",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcmNqdnR6eGlWQjkwZmpXUTJYYnlFWkFoNnUxVDgxUkFiamxnS1VYV2RIcmlCSHJHQUNSdkVuWVZqSE1JZl8zcEZ6UHFBdlZpY1RfZFc2S05mazVObkV0d1M3SWNkWTAyQlpsMEI2cGRQLUpKWlNOLXJUN0R0cE9rRUs3Sy1KVzQtVm1mVXhBUDI5cDc2NDNkWG5oU05rVDE4T1pCNFlqajU3a0M4ODBtLXZwZTFqZTRNMmVr?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "2 soldiers killed in 'accidental blast' near LoC in Uri",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlVzY0hBTHFlLVgxSXlweUJTdnd4RnlHNjNGZWJKSVlpbVVNRmxTR2JqdjVTLUlwdF9Kb0owSnplclpkamxDVUxzWVFBU09sSGdjRUlXLTVfdTFCQzliQXdhVWliUFduS1VVUXlzamYyOFBfN3I4U2FDbFpzN2pVNHBSUzlJWW1wVXZUNjVTaWxmQ0RnVjNkRzFsZjZOSURJSVR2N1FHTktzd1l1Rko4dXVhaWJSaUpDZ2FMZnZ30gHDAUFVX3lxTFBUbXJoTlJSSlNIc0tPRFc5c1NBN1QyNW5INGZjQmJQQXF5R0FKY0FoWWw5LWxmNmh6eVc2YjVfbDdXVk1sUVdaOW5VTzZsby1uaERvcWhRU0tEOHhSMGNoUlpSZnpTazI2N0VMVDNDN1dSUEd5TWsxNElFeW9ONDN6TjdJaW5oLTNlSVlTRm1adXhaZnN5a2pYQmFjdHJZQlo1R1p6TWxwRm5zSVdwdzJoSG5IQXBaQ0NOX0JFWUhOTlM0aw?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "What we know so far about the veteran Toronto police officer fatally shot in North York",
+   "publisher": "CP24",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc0FKRHFFNEZ3dnJGVnYxREhhczc5UlhCUVVhbmlhWGliclU4Nm5xTmxxb3JjX1JpMTFaSl9pU09pUFVpYVI0dHI0T0N3RzdBOGF0SFlNd2pXRVZvaUtkbU1DSG9RNnhkaU9EMVQ2a1d4VnM2R1UxY3R1NmJTeUVlMW1OYmkyYjVqRUVQemJzaGV1aUJqZlk2VENvemRPOGpwVUFDbHM4LW9ZNlJQLVhHdXdYcjlwT19sempBSHhiZ0RxUFdTcEFjNzJ0RDBpY1E?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260611-3454": {
+   "title": "Cop martyred as police post, stations come under attack in Quetta",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2006771",
+   "via_google": false,
+   "published": "2026-06-11T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Anadolu": "icons/anadolu.png",
+  "Dawn": "icons/dawn.png",
+  "Global News": "icons/global-news.png",
+  "NDTV": "icons/ndtv.png",
+  "Reuters": "icons/reuters.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Toronto Star": "icons/toronto-star.png"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "date": "2026-10-30",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261030-8820"
+ ],
+ "articles": [
+  {
+   "id": "r-79baaa83b9",
+   "title": "Three policemen martyred in separate attacks in KP",
+   "publisher": "ARY News",
+   "url": "https://arynews.tv/three-policemen-martyred-in-separate-attacks-in-kp",
+   "via_google": false,
+   "published": "2026-10-30T07:00:00Z",
+   "kind": "rollup",
+   "toll": 3,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-aa0dc4bc76",
+   "title": "Cop martyred in KP's Bajaur as terrorists attack police post: official",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2040941",
+   "via_google": false,
+   "published": "2026-10-30T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 30 Oct 2026 in Bajaur; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261030-8820",
+     "date": "2026-10-30"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "A single star in crossfire: Whiff of ISI as 6 Punjab Police ASIs shot in 9 months in border districts",
+   "publisher": "ThePrint",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUkc4RS1yYXFuVFBHQmxFOU1TOTgwUzRVTnJmQzdFb1RnYmxrOHltMDBBWVk4QVMtcTdNZ0Z3RXQ1elNhVHI1ZkZDd25QcnRrRnE2ZjktcnVsTzZwd2VNbUdtbVlwWFlVYXZrNmVUMGw4aEQ0b1ptY183OXVZWERBdDlvWE9pdVRhb3lsRzNNTWxJUlR1OGdOX3ljM3dxUXluSUh1Ry1QYVFhUHc2UGhuRm9GeFd4SzZxTFY4bFlHRHdCNGJrem9IQWlsMld3UmZ50gHWAUFVX3lxTFBuWUlvV183ZXQwWndxZ3hpNTJUMXNGSTBBOWxxblFWSXpfYUtrRWNjM01ILXdqNV9rb09kSUJNdUt3d1NWR1BiMXE3dWRGWmFnWFV0ZTRoX2JhMzNGSWFVSTVuNjQtRkVjQUx1QVFNV1cza3FlSENqZDJtN2dwemxtMmxhQ2I4cTg0RklrR3NkWVQ3YzFlUVVTaWVKMjd2aFJNXzlaSG1kVm9SOEVHU3c2aEdjbnBiWkFDUjZJRmNCeDNzeWpFVWNxZ1NsSzk3TzUyaEJibHc?oc=5",
+   "published": "2026-10-30T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pentagon Raises Iran War Death Toll for U.S. Troops to 23",
+   "publisher": "Khaama Press",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EQXVFOFJfekpQX1NvVjBGNGxoQzBKcDhXeDlCZUpGcXM2bGs2bzVoUkFpRllzcU5NeV9YUTZ5U2h2Sm1ndFFmZmNNdEw2VDVMWExmUzN4aHRfRENzTVZXOEVZU0ZNdTNNWFhmOEJNM1c?oc=5",
+   "published": "2026-10-30T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police officer sentenced to death, two cops given life terms in fake encounter case",
+   "publisher": "ARY News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaktTWE9qQzdCaDhPa2JNbkl5eVgzVGlaTnpFWEJKdXhGSC1rTDZPdE9mVm1PS3FtYXRzQmFLSTlnNUZ6d1lhLTB0YkxEZG9VVFpLT1hoR2JQMG5IUFpnX0lNR1YtaEdHRlRNTFprRVY1UzMyV2E2UXZRVTRwOE5VLTlBRWxRVW0xaUxsWHdXX211cWNOcWotOWIweWY2UnRvTjVJ?oc=5",
+   "published": "2026-10-30T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Newlywed wife, father mourn Prattville police corporal killed in ‘freak’ motorcycle wreck",
+   "publisher": "WSFA",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNENkNVNZY3FRbXFILVRFUW5aUDNFQmFua1JSUzJ1YUxiX1R2YTVoTHIzZjh2TFZfNWhzREtWaUo2NG5palVtMkV6YWhGZ21ZQjBHQXlCNDdXQ3BfNjY2OXN5OGFZZ2U5MjQ0QTVyVXMyMXowWTRtUW9tY2RNS3NlRzRiZm42Y0czX2lHNExBYzVEZDRTRzNMZGI3VnE4cTg4T19JWTNBWFJpcDE5QTM3NUxhZV9OUHfSAcsBQVVfeXFMT001OW5SdGN5TU8yazVVdmZKZFNsdHVJZTRCNlkyVjR3T3FNMGJQUmc3T3dOUGV3R1NVMXRxLXZkckFKQ054SmYzT3VaV1k5SldyTE5rMUR2N1JyMkluN0ZDYjhiUmtSOG9yeXY1NDkzVWgzamZrVWZjb0JZeVNPTzRtVk12d1NINWNCbGN0Yi0tMmRIZkY3RThGbDZib1hJOUJBM0NDRDVxZGVmbF96NmVCYmFKMmZtdXpyYjBuTW5OMzA0alhnZC1sNTA?oc=5",
+   "published": "2026-10-30T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261030-8820": {
+   "title": "Cop martyred in KP's Bajaur as terrorists attack police post: official",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2040941",
+   "via_google": false,
+   "published": "2026-10-30T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "ARY News": "icons/ary-news.png",
+  "Dawn": "icons/dawn.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "ThePrint": "icons/theprint.png"
+ }
+}

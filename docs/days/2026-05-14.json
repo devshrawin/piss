@@ -1,0 +1,183 @@
+{
+ "date": "2026-05-14",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260514-8142"
+ ],
+ "articles": [
+  {
+   "id": "r-2b8ea479ae",
+   "title": "Five Pakistani soldiers, including a major, killed in Balochistan attack",
+   "publisher": "امید رادیو",
+   "url": "https://omidradio.com/en/2026/05/14/five-pakistani-soldiers-including-a-major-killed-in-balochistan-attack/",
+   "via_google": false,
+   "published": "2026-05-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 13 May 2026 in Barkhan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260513-291c",
+     "date": "2026-05-13"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-2bc5098a20",
+   "title": "5 Pak Army soldiers killed during operation against terrorists in Balochistan",
+   "publisher": "Telangana Today",
+   "url": "https://telanganatoday.com/5-pak-army-soldiers-killed-during-operation-against-terrorists-in-balochistan",
+   "via_google": false,
+   "published": "2026-05-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 13 May 2026 in Barkhan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260513-291c",
+     "date": "2026-05-13"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-8f4de0ea5b",
+   "title": "Constable injured in attack on checkpost succumbs to wounds in Charsadda",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2000146",
+   "via_google": false,
+   "published": "2026-05-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 14 May 2026 in Charsadda; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260514-8142",
+     "date": "2026-05-14"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-c370e4f2e7",
+   "title": "Five Pakistani soldiers killed during operation against terrorists in Balochistan",
+   "publisher": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/five-pakistani-soldiers-killed-during-operation-against-terrorists-in-balochistan/article70977061.ece",
+   "via_google": false,
+   "published": "2026-05-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 13 May 2026 in Barkhan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260513-291c",
+     "date": "2026-05-13"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-d51e9613e4",
+   "title": "Major, 4 soldiers martyred in Balochistan operation",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2608027/major-4-soldiers-martyred-in-balochistan-operation",
+   "via_google": false,
+   "published": "2026-05-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 13 May 2026 in Barkhan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260513-291c",
+     "date": "2026-05-13"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-f27c8d8111",
+   "title": "Five Soldiers, Seven Militants Killed in Pakistan Clashes",
+   "publisher": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/05/14/soldiers-militants-pakistan-clashes/",
+   "via_google": false,
+   "published": "2026-05-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 13 May 2026 in Barkhan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260513-291c",
+     "date": "2026-05-13"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-f38e13c2a4",
+   "title": "Five Pakistani soldiers, seven others killed in Balochistan operation",
+   "publisher": "Nepalnews.com",
+   "url": "https://english.nepalnews.com/s/south-asia/five-pakistani-soldiers-seven-others-killed-in-balochistan-operation/",
+   "via_google": false,
+   "published": "2026-05-14T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 13 May 2026 in Barkhan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260513-291c",
+     "date": "2026-05-13"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Men killed in Vaughan double shooting identified, police appealing for witnesses",
+   "publisher": "YorkRegion.com",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdExBUWZId1I2NEhzS3ZncFZYVjl1R2hjOWo1M1BEWmJ6ZTRUZkx2dDhQb0ZwMVRfLUpyRnZQOWpqT2RNbzRsY2J4QmZreVp1NUNlSXg5WlExUUhQZ2VlTk1tQ3FnQXpEMUNKU1NCSGZibjRCM3JKNkVJTzMwUDJNYzY0eE96TWxxYkNwX2tkMkZzWERTMnF5N3BqMFNaT3dCZWd4UXlPaThqakU2SHQyYUp6ZmROblNiYjMyTzA0WFRoOGZtbm1EaDVONVhyVVVUakxjRGJXTlFIZmJTc2lV?oc=5",
+   "published": "2026-05-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop who was high during N.J. crash that killed couple is sentenced to prison",
+   "publisher": "NJ.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQempkcWJvYlh1NlVrLVdFb25iOG9HYUNmZklXX3NPNmhJVkNjUUctUEpibzVUVWVTdHNfR3lmUi1pM3dhcU5abFRreFFMTlQxbjctRThzcTBwS1BwazVSV0dDeTRvTVFEblp6ekd3a0JUYTRNUmZ1dlFQemZ3SnNFNUdfZzdpSmxBSlM0Zzg4QTlWdUpUT09rdnZPMURpRGEtdnVzRGJLc3ZRN1U2M2tzYnBVSUN5UQ?oc=5",
+   "published": "2026-05-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "BSF constable killed in hit-and-run near Bhondsi campus",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTlNwSWhvOVN2OGNzRkx0UFNQaTY5TGtFcDBNYV9uYmtub1dtQUtRQ2tDQzdQLTFVcDRCN0k1X2tmT3Z0TUprOGl2NVM5Wm52UE84TF9iOTVBUmhVRHFIbDY2cmdPX0xIQ05jZHVtX01MY19LVTFsclBqeTEweFpHNjR0RW9BVFFVdEhjRUFuM2pqRzlVOFprRU93RnlEc2haMkVoUkM4WVRCWkhaZlVpd3VFeWlEZ2J3QnZvV05mNG05X0NrOVk40gHMAUFVX3lxTE8xbndKaGlmSHJGbUJzNzZIYzdPSk43em11RW9HSTVqZWhiNk10SjRuZHZPODZYQWllZDlJYUNxWW1PRU1VeUJrWU9pWHpBeVB1ckR3amRtd1E3WktLN0RlQ2diRGVJZWdsZHBkNGFpYzlOZjd4dXNWMXBEdHQ0UkJPRGRhNXhEaTZmMkdTUUN3VFV0aUZKRDhtQUM2YWxZZ1MyVkQ1TU1MZ3RjZFhGQTF3Zlo3d3dGT1lmQkMyWURnQzZrV2ltT1NkbW9TVQ?oc=5",
+   "published": "2026-05-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260514-8142": {
+   "title": "Constable injured in attack on checkpost succumbs to wounds in Charsadda",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2000146",
+   "via_google": false,
+   "published": "2026-05-14T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "The Defense Post": "icons/the-defense-post.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "امید رادیو": "icons/omidradio-com.png"
+ }
+}

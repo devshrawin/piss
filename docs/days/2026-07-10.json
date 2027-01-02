@@ -1,0 +1,134 @@
+{
+ "date": "2026-07-10",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-bc0fe756d3",
+   "title": "Pakistani troops claim to have killed 75 separatists in Balochistan in days-long operations",
+   "publisher": "vijesti.me",
+   "url": "https://en.vijesti.me/world-a/globus/817290/Pakistani-troops-claim-to-have-killed-75-separatists-in-Balochistan-in-days-long-operations",
+   "via_google": false,
+   "published": "2026-07-10T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Amid 'Satluj' row, ex-DSP Jaspal Singh who killed Jaswant Singh Khalra missing",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNenJyT2JFLURYdW1VVEMtbUxOa0FPVkNIRlI2LU4wblJUQXpvV2s4Vjc0LVdEQnhZZDRmNXZpTXp1VXpCSUE3Wi1QZE1yc0V4RDZMNFM2TGR3Q3VGbWlsR3I5WjlpMERZMkVONnMydmVqVXdqRmhoYzI0SkwzMUF4MVJ1VnZUb0xZMXBEYW53V25RVkVnYmpXWVc0cWlWc0ZVUURxV3U2amFXTVJzLWsyTWw2YTVUY2VXcWh3OGpvbUlzZWQzdjgtam14YXlTSWtTVFF2Zy01Nk1tbWJOMHZYdFRzZ01kd0sx0gHuAUFVX3lxTE1LTlBHalN1M3FMYWxMTWI2U1JZNkw3VjV4d0hBRmF4NDVkWWFoalhPa2tCS0JLRm5lTVJ0TDNKeVUtdExORVRZZkxJMTRuSGMxdU1NVm52X0tPcFBZN0J2dlk5SmtFUC11LS1rRmU2TWt5SUR0TmxxUjVvaDVXVFZ2Y0hUc0x4cTU3cC1ycUU4cGZ3QnFKaU9NM1dXajVvWWh0LXNmMEJLZ2Q4aFBKa1BaV3JQMWNLdmlrRHZYNVZiaG90QzlIUnFFazltek9mNHB2bFpuR0xGZDlPNkxqTUR0Nm80ZFBJMHBDZ0Jvdnc?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "4 terrorists killed in operation near Karak-Kohat border: police",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IRGdhMEJielFpeWN0V1Z1aFJDUlNhOEtCbzJ0M3pac3o3NkhKNGsxenJkZHprdGtKRFlkU2ZtS3lXc3JQamw5Xw?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Senatobia police release internal reports of shooting that killed 1-year-old Kohen Wiley",
+   "publisher": "Mississippi Today",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbDItYm9OODZycGxoYVVXRnlFMHN1M0JHTnV0Qzg5TWdBU0k1T240bG1IMVdNMWxFTV9PS3U0OWJZQ3U4RFd0QzRGd01iSXdDbWZqZW04cnVGOXRHSkN1aWV3dzR2SkI4UEVhM1ppTndxdXpwRmxVSl9YcXd0TE11U0s3blZZNTREbHc?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Constable killed in Bustamante Highway crash",
+   "publisher": "Jamaica Star",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXdmMjd5QTVVQ3RybVBfV3VQc0xUTGNkVjlYc3ozVWxKNVU3RURHNzJTNVN4T1FnZG1BejhqdTV2TE9YYmlMNHFHQjYtSUZKbmZudGtsWU1yV1BhN0VZYXlaemRFT09LdTNHSlNxUmZvNklPM0ltS0I1ZV9nNXJjSmhKNkp5YkU0QTVhakJ6WWtSZw?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Militants kill dozens of security officers in Pakistan",
+   "publisher": "DW",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFlpcmhpcVJQTXM0SXVHRzBYMFUzOVR4S0RSVEwwYjRQS3htdWppTk1WWW54XzFhVjl2ODM1NWJHR0RRdHBhcmJDZDNvUzF0akVBdHJGajZMNFN3NVZWY0Rsd2JKbmttaVhiR084Smszc0YzQXlMUkN0dHg2LXhoVG9ES3hMZExxVkZkdXMzZjJpR2Fjb2c?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani forces say they killed 75 insurgents after attacks in Balochistan",
+   "publisher": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3Bobjc2cFdoVWVqM20yUFVtZTZlandFRUtad3dfcU5qSEt2R0xGN1dQdl91ZkhZT21kaDhEdFVnMmpwSWFNdHNocGdTMjNVV3ViajVnbVVGazd1MW4zUXJETHBKTEQ4RVFyS2p2Mmx5dHdqcVlmUFBrYzJGZVlMak4tWVNHZDB2cEhDVVhoVlgzMjFCcjZjS3l3?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Balochistan attack martyr laid to rest with full military honours in Mirpurkhas",
+   "publisher": "The Nation",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbk1tR3pBTGNKU2tUWEJxQTNfUWw0MjJLZnk4bmRKaUxYazNjRVBDVEJNbnM4ZFJLNm9yOGFPckFjTGVubkxDRmRZbW9ybHBPM1dTLTJjWmRubl91YzQ1V2h2MUZSOFFTRW0wOTJmMDZhWEEyVEdmbTV6Yy1qSlJ0MDE4RnJaa1hPOVJEQ0EzVzkyN0wtRDh5Z213bDJnRVZMXy1PZUF6NjlKdw?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police say four militants killed in shootout in Pakistan’s northwest",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDFtcEpFM2szX2o0aTltakhzVTV3WHZRY2VCYXJ5eHdIZmtwUXMxZ0lZSWhNUXpZSGJEaW0tSG9MZ0lPdHg5ajNfZHVZQVVOYUpkanRJUzBHRm9ZcUlHRVhoWWdKcUdJZlB2VlFOZjBUQkNFTThrenQ0TENZaEp0Wl85Y3Y3T3dvV1VmUjZiTzZDWkl0SURxWkM5X0lCRnViMnkwUHZMMDUxd21l?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Conviction upheld for man who killed Alamogordo police officer",
+   "publisher": "KOB 4",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQamhuaklMZ3huS3FGWG9BdXlaMDAzbGhYVHI3ekpJUVFsX250aU1wLUJxckFqOHJzT3pGUjNsMHNaZmIzcTFPYUlhOE12WFcySnVNT25KQXZSTktoakVGMTBJMHlwX252UE1tTnVJbzFXaDJCT2hVN0VVRXVwWmhPWlFldDI4SkdGWUlXN01ydzdkZElfdDZ1aUNjZ0FBNDRyc1FubExjZC1kaHh4ZlhuYkxFTVVZUQ?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "17 more terrorists killed in operation Shabaan, toll reaches 43: Security sources",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVDVjaTh4UEV5NjBBYi1PYkVtQVJjUXdtd0NVTXI3SHE5Q3FvQkNzTU9NQ2RXYWhyTVFYek9nTm41MGRDRElRUmVCblVOR1J5bDBFNmdSbUwzUFBnWHdRR2RsNF9OVTRzeXA5VFllQUlWejNFSjNDNlFXRElHcE5Ud2RWa0RBUG9lbEZ2Y0xnTzBpMnVoXzFXOHNVeUxiVEkyVzVGNFpVblVWOEkzNFE0LUJZLTVHa1d5ajRr?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Over 40 terrorists killed in Operation Shaban in Balochistan: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYXEwZ1JrU3ppUWZKM01fX1MyNUlFQlY0WUtkdjRQVUdWbG1VT05aMFRPQWpnbzRsd2JZRmRkVHZlc1lTbEdqODFCemd0bnI0a21IWUg5TFpSSnlDeW1FellqTW1tdTFGbVdsZE82Y0w3N0RnQVd2VDhYbHFGSTVyTExlUWhNY2F4VFVzMWlsNFhTNkxLRU9uQkRCc015cTlIREFTQTNPMXJ1YjlfVU5paVluMy0tWUh2TWJlNzBnMHV0UQ?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani forces say they killed 75 insurgents after attacks in Balochistan",
+   "publisher": "Al Arabiya English",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWnlPSmZHMUljQzlTb0gteEZfRXdGR25pLWFJbE5abEp2RnM5clpOTThIUHJWSDJHbEg2ZXZZQkNvYVgwSktzbVk5RFJCc1g5aFVNVld5aE9yM0lsczVDWGJWLWljY0FqWVRpYzIyZUc0dDlIRVhLS25oTmE5ZWM5ZkxfN1Niemt5MTBoYmVvVEdlY09GMlhWY0lSNHc0YVM0ZHZzMXZxYzdteS1ZU1VSVVRUM1dpU3Fhd1pYN2xuTW1UN0tNYmfSAcsBQVVfeXFMTVR5VkUxTmV3cDkzNlFLMm51d3VndFBLZXlBWGtBaFdsNGdaVjZQOW9zWTJWRXRJY2hiSWU1YXZKVDhZV3FXZ2dqSUtMU3luVlVFVDlSQlQySTZ2S3EzeHNOcXBtdTNWVUhMQ2EyOVM1MUFaNzBXaVJVWVZjeVNWNlBvdjQ2VmpMLW9LS2NONGlUbHNtbnVsQ2JuMXhsWmlfeGc3MDhCWWRNVFdfMkFkbnUyTmR4NFU2a2prWFFfTi1ZT29vRng4dWw5Yjg?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani forces say they killed 75 insurgents after attacks in Balochistan",
+   "publisher": "Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR1JlZUZSYU1JTzVDaE9mbFVmSi12Q1l4RVJSakpvYnRPd05zWkhsVGlXV2Z5ZVR0TkNvVl82YklwR21tTWhqYmtpZkEwdVRaQzlnT2lxS1BVOFAxWVBSRkk1bFQ0WWFrc2R0ZVROTzlXd3NVTExId0hJQ2lfVmg2UW1tbm5xTWJXeDlqSFdwNzFvaEFHUWRfWGVlLUxDLTFsU3F6R3lPOVFHWGVTc2Y0TndacEgzUnVGYmdQQk9nTExPUHowSXc?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security officials say 75 militants killed in continuing operations after Balochistan attacks",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTDB0WWk5aE9KVkV6MHI5a0ZtWHJ5MkhxWmp0ZU1mNTFWVWtEMmFwT0lCX1EyZWxiU05SMnBNN2NPMVZjeFo0RnlaN0tkM2JiSVVMalNTZGh2c2h0LWhNOEl3RFAzenFCQXplQlhhdzRrTGRfYi1rOGw4QkNvOWhLM3RqZmxPX0Fpd1FVaEtjYVBPenNsTGE0a0RrQzdGSDBPeWZyMEtVUWJhMGgxdTJCeFF4SGpvWkx5VU4tWDV4b196R2dxdm53bGRGTmlmS28?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Al Arabiya English": "icons/al-arabiya-english.png",
+  "Arab News": "icons/arab-news.png",
+  "DW": "icons/dw.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Nation": "icons/the-nation.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Washington Post": "icons/washington-post.png"
+ }
+}

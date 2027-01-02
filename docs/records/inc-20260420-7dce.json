@@ -1,0 +1,30 @@
+{
+"id":"inc-20260420-7dce",
+"date":"2026-04-20",
+"date_basis":"published",
+"district":"Lakki Marwat",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Dawn","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-04-20T07:00:00Z","from":null,"to":1,"report_id":"r-766b627ad1","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-b22f474ea4","title":"Four terrorists killed, one police officer martyred in separate IBOs in K-P","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2603741/four-terrorists-killed-one-police-officer-martyered-in-separate-ibos-in-k-p","via_google":false,"published":"2026-04-20T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-766b627ad1","title":"Two terrorists killed, police constable martyred in Lakki Marwat","publisher":"Dawn","url":"https://www.dawn.com/news/1993427","via_google":false,"published":"2026-04-20T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

@@ -1,0 +1,144 @@
+{
+ "date": "2026-03-09",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260309-4b42"
+ ],
+ "articles": [
+  {
+   "id": "r-2202176a98",
+   "title": "BLA Claims Responsibility for Killing CTD Officer in Quetta and Pakistani Soldiers in Bolan",
+   "publisher": "Balochwarna News",
+   "url": "https://balochwarna.com/2026/03/bla-claims-responsibility-for-killing-ctd-officer-in-quetta-and-pakistani-soldiers-in-bolan/",
+   "via_google": false,
+   "published": "2026-03-09T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-747e224121",
+   "title": "CTD sub-inspector martyred in Quetta targeted attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2596511/ctd-sub-inspector-martyred-in-quetta-targeted-attack",
+   "via_google": false,
+   "published": "2026-03-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Mar 2026 in Quetta; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260309-4b42",
+     "date": "2026-03-09"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-925064fcfa",
+   "title": "CTD sub-inspector killed in targeted attack in Quetta",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/03/09/ctd-sub-inspector-killed-in-targeted-attack-in-quetta",
+   "via_google": false,
+   "published": "2026-03-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Mar 2026 in Quetta; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260309-4b42",
+     "date": "2026-03-09"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Two UAE soldiers killed in helicopter crash due to technical glitch | World News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWEppM2ZXMHMyNGpiUzc0Rjl4U3pncDZLTnpzTUFJUXpBQW56ZVVBcW5HQVRxSEtmSmFVakpzVlljaVZsVEFWS0k2RWlfb3lKNXpieHJucXA0TjZiR01GMDJGRklhelNaYWRNUzBNUzJ4YUx5MmhXZk13QVExSGpydGVLcDlQbXVQS2lTcDZtNFltNDV4clo5MUo4b24wNVM0R2dmZUN0NzFMeVhERkhLY0dIbUo2ckJGZkJGcm9GcmtTUlpTVjFuQUJBTVhIOWFuQi11VS0xSdIB3AFBVV95cUxPZDRvc2VjZnB2WnBCTWlRTzdfYjJlUXRpOFNHN1Q2bW9SVUdhbk5NVGN5cThWTlFWdzJQT2N5Wlk5WkJVLU5kYmQ2OXpEYURjQ3kwZnQzbHFtcnFKNVpqbGZWZjIzTDNrSnp6ZUFTYzE1VWU2bll5M1hXcnhXdHlMWl9tUGFxNUpNSjVVMGltNTNRdlk2Q3owb2RGSmtReWh1cXRUVTI3QXJoV3l1MG53WjhNN1JlaXBUWnhYUU9neU1zYVF6RW1Ra2wxWmV6eFkxRVdwZnpNc1NLbExO?oc=5",
+   "published": "2026-03-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two members of UAE Armed Forces martyred in helicopter crash caused by technical malfunction",
+   "publisher": "The National",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQczhaYklMRlhKWWI1czQ1RkF6U1V1VDlyVWtMM1dIeDZGdzJhUkcxdVl1N0NLMWtQN0RRYW5Qd3gwaU1BalhDNlJld2NjTi1HWmUwanlCRWZJTWxzUW00c0ZaUnc3Q25uTTRVbDFMYUlnbTJPek5uQ201SnMtVEhZMVJFSHFKaW9nT3hYQ2NiZW9VcDVEOEdnNWRRZDRDeTVPWVVxUEFJMTBfd2FNd2p5QnNPZlRMazk5N0ZLbmF5NmhubEtITzNleTF1R3hfSnhCVmw3azZoLVFiV3c?oc=5",
+   "published": "2026-03-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop killed amid homeowners election caucus in Bulacan",
+   "publisher": "Inquirer.net",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaFhOX0ZoaXh1WGpMeWtVY3U4dmJtNGpCYnRQbU5jRjh3S2pJcTgyOW9iNDRHNlUxWXhIQml4Yl9aRTBGRXFHbmI1QWxNeXZzc2N5YmNTWFlzX2xvOUFOU2ZuMmlpX0owM0xhVjRJMDRtLWtwYjFDUkpJYkh2TDkzQjNlczZ5UXU1Tnp2OWxnRWk4N29ESGfSAZsBQVVfeXFMTVc3UXNhdUowRWRzX1U5a1RXN0dOZTQ3VUdVTUJVVlBNVW51QnNoN3RNV2hueDhRY2VMSEVrM3hmaTdndmtBTFpWVFd1VUFmczBqd095LTc4YW9XcVJDYV95QlY4NnNRTWtNZXdKUEw3Mm9lRkhmWjZJRndxemFTbll4NlVsRGs2NkwtMFBpU1UybkVhS0pFLVJWeWc?oc=5",
+   "published": "2026-03-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pennsylvania State Police trooper shot, killed in West Caln Township, officials say",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVdrb3J2Zks1aVU2YUlkVG1sNDFfam45T1d2ZDY1NmJWQm5EOG81UGhzNW1yN3l6Z3VFbEtPNGIxWFJxaHBkS1JIa3N0WlJ5UDBnVVFpS2VMRmswdXFEZFEyeGRTTWVfM3hhazdTVkFiWE15X2RyZmw4OUNNNnZmcjY1eUREek1qazlDS2pRNUp0WHJzZzdfRg?oc=5",
+   "published": "2026-03-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "State police trooper shot and killed in a traffic stop, authorities say",
+   "publisher": "WDBJ7",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVZSUWxsR2otWlk0LTJiel9sNWdsdEx3M2trVUlGbVQ5MXo0c20zYUNFSmpzRHRxTEpNT2h3aDltWnBicnFkZjVET0R4b0Z4T0g0TUJtMlg4OVZqSjJJWml6TktDdU5BYjVlbmJCRnN2Rmx3MmtaYm41YWRfVGRicFpkQzg4VnNmZ2JSR3hQU3o5bkoyOElYSmptY9IBrwFBVV95cUxOeURHdm5TUk0wVFhnSlpRTVFadGdGV2w5ajEyT0hOLUo1UTM2VTBlTEtCZWJnUXI5amZZSW5VZ1YwcTRSM2dTNHFLV292MjR3TFNVM0o4UFk2Y0JOSDMxcFJrRkVyQlZpRW1BZjZXTFhvSS05YVZ3ckN0X3B4UVplNDhYWGdITDZQc2lNVk5CV1FMZUNDWEF6N2JJQldoVG5ZN0VkVFJNYW9ZYTlGRFE0?oc=5",
+   "published": "2026-03-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pennsylvania state police trooper shot and killed during traffic stop in West Caln Twp. Chester County",
+   "publisher": "6abc Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWRQQS1Da3U2blJpOE1jZWJvTWF1bGpGSHlBU3NpdXQxT0RVUmMxSkVJRnZmRzVoUC1kQ2p1ZTVHdlNpOEdsRXI1eGhYeHl5OFdYaVFhdTAzdDlsYm5meE9rNXdrSHhCS28xUHdBLVVlaTJYcTRTT1lJeDZEY1gyR2hqRExPSnN5UDEyMkg0TkxqYmdfbkEyc2ZHdk5iUUpJYnZZdldXaE3SAa4BQVVfeXFMTmVOcHlfZEZheEtaWG5paHVEazZtcElENTBDdW80VTlhNU5ENVNYSWFhNUpCLWdzcEdONXhDZGhla0wyTzBSb0Zxc1ZtdXg0WU8yWTN2Y3dSVXVqV2pLa2xtV05JREhtdl9OWThXTVEwQS1NbFFULVdTZHVSaVBmUzZTOGcyRVVQSmdRWVpDR1FiZ2VBVW9Td3d2enlhYVRfVmp6aE1laFUzNURvVlp3?oc=5",
+   "published": "2026-03-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "State police corporal shot, killed after pulling over 'erratic driver' in Chester County",
+   "publisher": "WHP Harrisburg",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckItam43OWlFdG1ncjdDTUthUzBqcm91aTRwSnJvVWxNRlhoSXdqanBReEFWYVBfeFBQTjJpa0hBNFZycklzdW4zU05NdmNsTmJ1bjJ3UTBtV3ZQOFNRWHNfQUo0Rk14LV9VcHdTcUg2U0FUQ3VuaU02ZlpJcHV3LTBDdWlNU05EZWprU19tMWtXc1JsemUzeEszZUVDMTVkY2M3UFhTVHlweVVyTjBz?oc=5",
+   "published": "2026-03-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two UAE Soldiers Killed In Helicopter Crash After Technical Glitch",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTllBVHJIcHMydEFjYWkxYnNEX0FIT3E4TTJJX0M2Ml9PdC1zazVNeVVENnBJX0lVdmthbzl6dE5kSmtSY21Rc0RaZnZNcGt5TDRmTF94TERvOG85Ri1EYVNrY0c4SkJOWFlKZHl5dVg4VW9LR2hzV0NiSGp1VktVaFp2TzlNYS12bGp5OGRnYnB0VUxJbDFpQklGNkxVT19jTS1SOElYX0N2NzdtV0t0bmNhRdIBuAFBVV95cUxPMEhmbmtlUU9ydWVNUzM1LXZkc1JZZS1PaWpNeG5uSEtNNllsdWlZR2RBLS11dU1UM0FhY19jOVFTM2U4eGZEMHcySmFiSWZHOXlqallLaTIzeFB4TDZ0d1lpRUNnWTF3bDJwYnZQbGRrQTFhRl9HRVBRVnpZNjBoUWhkVXZqckpJQmt2b0F5UkRJeExta0VVdTFfc3daQTgwLTBEWm4yeE1kWEs0cVRKcGdFWldpSU0w?oc=5",
+   "published": "2026-03-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police kill four militants during counterterror operation in eastern Pakistan",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0hjaEhkeExQb1lWUVBQYkJfYnJlZHg3dmlZN1FMREhLLW9JcURMQnhFcU93d3g0Yy1TUndhSHN1Wl9uTGg4NmI4cUs1ajhQWFAxTTVYd2dmcGZ6aDJDbm9KWVRQR3lUSlo2X2xjSTlBZ1JLZkdkTVpQN1cwdl9iS05OdXZRbTNSZVpaN2k4U19CUkFNQlBXY0g4WnNDNjE4Q2pxTzBjNVBWUnI1NGJrRXVPOEgwOWpOeEE?oc=5",
+   "published": "2026-03-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260309-4b42": {
+   "title": "CTD sub-inspector killed in targeted attack in Quetta",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/03/09/ctd-sub-inspector-killed-in-targeted-attack-in-quetta",
+   "via_google": false,
+   "published": "2026-03-09T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Balochwarna News": "icons/balochwarna-news.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "News18": "icons/news18.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

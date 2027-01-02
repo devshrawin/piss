@@ -1,0 +1,103 @@
+{
+ "date": "2026-06-29",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-5144a9abff",
+   "title": "DW News. Pakistani military ground operations and airstrikes killed at least 36 civilians and wounded more than 160 others in Afghanistan, Afghan officials said, as tensions between the neighbors escalated. Islamabad said the operations were launched in response to militant attacks across Pakistan, including a deadly assault in Karachi. A Taliban official vowed retaliation.",
+   "publisher": "Facebook",
+   "url": "https://www.facebook.com/deutschewellenews/videos/pakistani-military-ground-operations-and-airstrikes-killed-at-least-36-civilians/1016295494330628/",
+   "via_google": false,
+   "published": "2026-06-29T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8537909229",
+   "title": "Three Pakistani soldiers killed in Karachi terror attack",
+   "publisher": "Khmer Times",
+   "url": "https://www.khmertimeskh.com/501929123/three-pakistani-soldiers-killed-in-karachi-terror-attack/",
+   "via_google": false,
+   "published": "2026-06-29T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-a18094bf85",
+   "title": "Three Pakistani troops killed in terror attack in Karachi",
+   "publisher": "Borneo Bulletin",
+   "url": "https://borneobulletin.com.bn/three-pakistani-troops-killed-in-terror-attack-in-karachi/",
+   "via_google": false,
+   "published": "2026-06-29T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Supports the incident on 27 Jun 2026 in Karachi, but it reports 3 where the count is 4; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260627-834b",
+     "date": "2026-06-27"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Crime Intelligence’s Feroz Khan shot in attempted assassination, police deploy ‘maximum resources’",
+   "publisher": "Daily Maverick",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSDVSWEtJUW8xZHc1Y0RpOUlrNWc2M3dCM3Q3UzNpTDd5Znk0U3VWN0t0V2JFS3NhYjh3UmZBTl81SmlnSW51T0pYWngta1hGeVItREJoaVJ1dUstM191ODh0bDV2MG9CczVPdG80Ml9IVkdXYUpEOHRVOEtaRHRxeWdJdDdwdElyd1dOQ09TcHdScG14M3hNOHNZVXFoUm5qVlNUTGEtMHlZV1Z6c2J0bmVSWVpHcVFSczlSaWJyejByZW5CLS1HbjliXy1IRW4xSmRmekxiUFVOU0RTNk5v?oc=5",
+   "published": "2026-06-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 29 terrorists in ground ops, air strikes along Pak-Afghan border: info minister",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4yX2FnWENoanJ5RGY0Qlo4S1FKdEZLZnk2R0ZHNGFGR2RpblpTbmR5UmFWMkhxWVhVazFDbnFfamNiMkE4UXg3YQ?oc=5",
+   "published": "2026-06-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 Mexicali police officers killed in suspected retaliation",
+   "publisher": "Mexico News Daily",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Q05fM2pWNzhMZkJqOHdTM0RPV1p6YUVwOXlkbVNwcm1uQ3dYTGhEUi11MWdIVV85eDlDbHRHRzAtNWRTak1COE1xUldTcnVqSUVycWlhZFYtNktGdjRSdVM4MncyaE0?oc=5",
+   "published": "2026-06-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Massachusetts State Police Trooper Jacob Mick killed in off-duty motorcycle crash in Grafton",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMjJxNC1nMk9CZEo2WkpWYWlITkk5NVNkcDBIc3JoSXlpcEZhQnlhM0tZZTE2R19LcllLWFpOdXhlRXlPMmI1WUV2WG1yRC01clVxLUdyVWloMlpSSUJ2MVlnQmJpaG9hQTF0SUo2enNqc294b1FxOEJ2cldWWWhLMm93RG1ZMDZrVHZEZ1FBbGhjUQ?oc=5",
+   "published": "2026-06-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan says its security forces killed 29 fighters along Afghan border",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR19Jc1poM0dWbnJLdjlyTmtYRk9HMUhaeDhILVdqQmNmWjF4RC1jMzNmZW51Sl85QVVmeTZlQl9qMnZUWVJzQlZHUkNqTWVXNFhLR2dMdU1jb0psN3g5dHppRHZCbjM2aE9ROWZQRGJBbkpHNDB4bGhKcWtsbG1ZVC1zc1dmVW1DZFVxMjNacDhlT29DdmRnemVEVnExMFFfUGtXeGxoOVZWOUthLS1aOE1hY9IBuAFBVV95cUxNUEhRTFg1SVJfeXk5bUxBTkhyUGxldTFoWk1TZU9QX21xWTBITHcxUENhaDQwZVpLM29KWE9LaC1VanBUdXhJanh6YnhJY2JfQ2NRdk5lTlBUVkVGRGR0dWFSR0ZFUXdjNWtmM09hdlpvaG9MODlpTWFyYVFvWlNlTWNyZ0kzN01WazMwTEdqTk80QS01MlVzaGk5N2Frdi1MNlI3V05oUUVseHVWSXkzTVozZlAtMXAt?oc=5",
+   "published": "2026-06-29T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Borneo Bulletin": "icons/borneo-bulletin.png",
+  "Dawn": "icons/dawn.png"
+ }
+}

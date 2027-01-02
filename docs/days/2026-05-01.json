@@ -1,0 +1,94 @@
+{
+ "date": "2026-05-01",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260501-b1b7"
+ ],
+ "articles": [
+  {
+   "id": "r-21859ca1e0",
+   "title": "Constable martyred as militants launch rocket attack on armoured police vehicle in Bannu",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1996631",
+   "via_google": false,
+   "published": "2026-05-01T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 1 May 2026 in Bannu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260501-b1b7",
+     "date": "2026-05-01"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-2a976486df",
+   "title": "2 martyred in terrorist attack on security forces camp in K-P's Lakki Marwat",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2605721/2-martyred-in-terrorist-attack-on-security-forces-camp-in-k-ps-lakki-marwat",
+   "via_google": false,
+   "published": "2026-05-01T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Army officer who lived as terrorist ‘Iftikhar Bhatt’: Entered Hizbul camp, killed commanders and martyred a..",
+   "publisher": "Bhaskar English",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTlE5dzRmU0FpVnlKR3E2WWlQaFV1Q0JURTRWQWd6al9sUmh4UUJiMzNWVmhHVlREb05jUEJlMUhSbFZONjRqS01NbzFpS2pWb1R3YXZNTy01eFA4T1RzZ01oZ1Y0ZW1ZdmJfMG1XRkJYNjRGa3hGVW5vU2xKdG1JZV91VEJsV1F3RXoyeHFHUVloSUk2bHhiZHhCOEtVcjdpTU43aWJyOVlzaTd3cTJIV1lyZ0NRS3p3S2hoMGdEYmRaSndtMVcwdXJtekJsOHo2azNj0gHYAUFVX3lxTE05ZWVSUW9hYXNBZ0JyTEc2T1czUGpHMlpYQU1LRkZZZkd5LWtTdFlfZUliSjZUdE1DVDZweWhfQ1AwWE12X3BVV0NHLU5OWUU4M2h5TWRTbGx1Vm0tZ01admo3aXFDMVBxT2hHVThSRmZKOGoxbm1BZlJya2UweHFxSXA2NEp3Rk9GcTgtUWdTN1JTVWNrczJSREtFcHlQdGRmQmc3WFl0OThOX1F5Q1VoM3BDeTBFRlZ0ek5Oa2F0VFpWWmp5UUFvZUJxcjlNV1FzVFNsTnVSdQ?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Longtime Chicago Police Officer Rick Coyle dies after Sturgis, Kentucky shooting: Crittenden County Sheriff's Office",
+   "publisher": "ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM1pRMXpDV19NU3c2Ymg2MUdmSWhrOEZ0QVpMSXZETjU1TjU5YVhYbHpkTWd3cFhrc0x3a3lRUDM1ZGUyR0FoaFRIZjBpZHQwem9JN0N1SVlYRWZQQzZwWktFNXhTeHVEeEdfUVZGd1h1SmN1dEYxd21IZm9hV1lJR3hPUWxwU1VtMUJsaHJNSk1xQk9UUnEtUGdFOFl1dGhYcWJUYkxEMV9MazlYVEY5UFlNRURnVnMwNllUX25IOG1scVBmV2hhWEpYX1Zlamdoa2ZreGtscWctdmVzMUxZ0gHkAUFVX3lxTE1aZlQ0RlQxdEE4SHZ1WHlNQktwSDhyOWdUSVhGcEZ0TklNcEJ2U2xHTDZkN3BKVFBaR2E4RzJVcUNKdTRVd0pMdlYtTzlKZlVFU0o3THlEQkJ6VXlQd1hjaFZmaTU5eDVtclBYMzc4Z19IWmJhRENxT1BLM3RqVVJ4X0pvN0lNaWUydGN4WXZaNFp6M1N5bmpaaDF3a2pCSzRtaF8xTE84c0p1R0Z1TDUwYV9vekJUU1kzMzAxX1BCTl9uWDhWTW5xM3BfS0dCc21oT0VhSEZXdW5yUy1Rb1ZTbGd4ag?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Prosecutor calls fired Temple Terrace police officer's actions 'sickening' after 104 mph crash kills child",
+   "publisher": "FOX 13 Tampa Bay",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzE0dXRYYTM1a3ZSd1JXek9DSzgxMHVWQ2RZM1R6Y1FEbkFFdVpLcF84T1JaNlZqejZfUk5iQzFKVlBsYjlNWmpmbTlreFAzajJRbkkwZ2lqUzBxNlNCWURJam9KMS1ETHhLSy1tdXlwQ3B5R1RJN0R1SmZDYnRWdDFSemFILThSMlJrRWZMTW5HSTF6THlNeDB5Z9IBoAFBVV95cUxObzNlcVVDUVdJMjF3SkY5ZnBvOXNybDBLdnVPNjg5SURUSGZxSnZxTm1tZ253c29RWDBZTTVfNUxDeVY4YmZxMDZYMXFfMDlWRHdZbU43UXpOQXd2RzlualhId1h3WDA5WHM1ZGlwaWFYNmdqekJpaXZpZjYzR0R0SC1LQzRQNmIwcUo2NHB2SjI5Ykl3QlNOZW5BMDZUZDJO?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mistrial declared on murder, assault charges in multi-day case of Eastman police officer killed in 2016",
+   "publisher": "13WMAZ",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPd3NhNkxLay1TRzA3VnhybjlpVl8tcG5vMXpJVWZ1SWY1NUlmc3ZOYWF6dFUxOVBDWk5TU0Zla0xxbFdZZjBxcUd4SEJoR1pCQ3ZqRzEzYUsxaEVxamtuNW1rcC1DS0ZUcFlpWEotT0xuWnBhVXJlN3dZYkhmbWJRMERtU1BpXzJuSnRuZ2JzRW9NVmcxLU1JNUxLcVJPcDBSRW9LWFRNVl9ZMEx5LU5PYzdQc3B1bURYaEw0dEpFei1vWmEtQlRmZ0hpQW85V3VSX0tsenF6WkNFRURKNjM4eU8xaVo2OFpKc2hXZ1Fwc09Tc2NISG0zYzhsYkVNbWk1VUZWSkVOamdoVkFKV2RTcEpjaWdKaGRWNmJoTV83RXVNNGhkbTdYeU8tbw?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan army says 13 militants killed in northwest operations near Afghan border",
+   "publisher": "Shabelle Media Network",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU3NrTXNtYkhYOTZaeXpKaDJwX2RQcUduOWk5N2dXSHlXZTh1aFRJX25CWGh1SVZvNlJJbmVfQ0pVZ2g0VWNQcjJCdW5oUjJDektfa3NTVTlidzhUSUlBVnRnV3RpZW50SjVOZlR5UVdPMl9LY1RxOU9oZ0M1cFpkbnZIdXZubTd0MDNVNW1QTFZGd05LV3lQZHpveXUxTERiNmt0cGxOUDhpRGpo?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260501-b1b7": {
+   "title": "Constable martyred as militants launch rocket attack on armoured police vehicle in Bannu",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1996631",
+   "via_google": false,
+   "published": "2026-05-01T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Bhaskar English": "icons/bhaskar-english.png",
+  "Dawn": "icons/dawn.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

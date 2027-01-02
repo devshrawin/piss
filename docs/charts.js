@@ -1,4 +1,4 @@
-import { $, el, svg, state, list, num, fmt, plural, formatDate, table, dayLink, showTip, hideTip } from './util.js?v=fe25d059';
+import { $, el, svg, state, list, str, num, fmt, plural, formatDate, table, dayLink, showTip, hideTip } from './util.js?v=f92d620f';
 
 function niceStep(max) {
   const raw = Math.max(1, max / 4);
@@ -25,7 +25,7 @@ function drawChart(host, days, kind, selectDay) {
   const base = cy(0);
   const peak = days.reduce((a, d) => (value(d) > value(a) ? d : a), days[0]);
   const summary = kind === 'bar'
-    ? `Bar chart of corroborated deaths per day, ${formatDate(days[0].date)} to ${formatDate(days.at(-1).date)}. Highest: ${fmt(value(peak))} on ${formatDate(peak.date)}.`
+    ? `Bar chart of corroborated deaths per day, ${formatDate(days[0].date)} to ${formatDate(days.at(-1).date)}. Highest: ${fmt(value(peak))} on ${formatDate(peak.date)}.${days[0].date < str(state.data.complete_from) ? ` The record before ${formatDate(state.data.complete_from)} is incomplete.` : ''}`
     : `Line chart of cumulative corroborated deaths, reaching ${fmt(value(days.at(-1)))} on ${formatDate(days.at(-1).date)}.`;
   const chart = svg('svg', { viewBox: `0 0 ${width} ${height}`, height, role: 'application', tabindex: '0', 'aria-label': `${summary} Use left and right arrows to read days, Enter to open that day.` });
 
@@ -38,6 +38,12 @@ function drawChart(host, days, kind, selectDay) {
   const every = Math.max(1, Math.ceil((days.length - 1) / (room - 1)));
   for (let i = days.length - 1; i >= 0; i -= every) {
     chart.append(svg('text', { x: cx(i), y: height - 6, 'text-anchor': 'middle' }, formatDate(days[i].date, true)));
+  }
+
+  // days collected afterwards are shaded, because their count is a minimum
+  const partial = days.filter((d) => d.date < str(state.data.complete_from)).length;
+  if (partial) {
+    chart.prepend(svg('rect', { class: 'partial-range', x: pad.left, y: pad.top, width: slot * partial, height: plotH }));
   }
 
   if (kind === 'bar') {
@@ -103,7 +109,10 @@ export function renderCharts(selectDay) {
   const days = state.range ? all.slice(-state.range) : all;
   hideTip();
   drawChart($('#chart-daily'), days, 'bar', selectDay);
-  drawChart($('#chart-cumulative'), days, 'line', selectDay);
+  const from = str(state.data.complete_from);
+  drawChart($('#chart-cumulative'), days.filter((d) => d.date >= from), 'line', selectDay);
+  $('#daily-note').textContent = days[0]?.date < from ? ` (shaded: incomplete before ${formatDate(from)})` : '';
+  $('#cumulative-note').textContent = state.data.earlier ? ` since ${formatDate(from)}` : '';
   for (const b of document.querySelectorAll('[data-range]')) b.setAttribute('aria-pressed', String(Number(b.dataset.range) === state.range));
 }
 
@@ -112,6 +121,6 @@ export function renderDailyTable(data) {
   $('#daily-table').replaceChildren(days.length
     ? table(['Date', 'Deaths', 'Cumulative', 'Incidents'], days.map((d) => [
       dayLink(d.date, formatDate(d.date)),
-      fmt(d.deaths), fmt(d.cumulative), fmt(d.incidents)]))
+      fmt(d.deaths), d.cumulative === null ? '\u2013' : fmt(d.cumulative), fmt(d.incidents)]))
     : el('p', { class: 'muted', text: 'No daily data yet.' }));
 }

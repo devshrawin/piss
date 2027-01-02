@@ -1,0 +1,38 @@
+{
+"id":"inc-20261008-88c5",
+"date":"2026-10-08",
+"date_basis":"published",
+"district":"Karak",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":2,
+"status":"confirmed",
+"independent_sources":4,
+"basis":"1 death: the highest figure carried by 3 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":2,"sources":1,"publishers":["Balochistan Pulse"]},
+{"toll":1,"sources":3,"publishers":["Dawn","SAMAA TV","The Express Tribune"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-10-08T07:00:00Z","from":null,"to":2,"report_id":"r-0018633d5b","why":"Balochistan Pulse reported 2"},
+{"at":"2026-10-08T07:00:00Z","from":2,"to":1,"report_id":"r-54cc1633a6","why":"The Express Tribune reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-2041aa10fe","title":"Cops including SHO martyred in Karak attack","publisher":"Dawn","url":"https://www.dawn.com/news/2035750","via_google":false,"published":"2026-10-09T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-54cc1633a6","title":"SHO, gunman martyred in armed attack on police in K-P's Karak","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2633657/sho-gunman-martyred-in-armed-attack-on-police-in-k-ps-karak","via_google":false,"published":"2026-10-08T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-15d67d1ade","title":"Police officer, gunman martyred in Karak firing","publisher":"SAMAA TV","url":"https://www.samaa.tv/2087358144-police-officer-gunman-martyred-in-karak-firing","via_google":false,"published":"2026-10-08T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-0018633d5b","title":"2 Police Officers Martyred in Terrorist Attack in Karak’s Banda Daud Shah","publisher":"Balochistan Pulse","url":"https://balochistanpulse.com/2-police-officers-martyred-in-terrorist-attack-in-karaks-banda-daud-shah/","via_google":false,"published":"2026-10-08T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"seed"}
+],
+"publishers":{
+"Balochistan Pulse":"icons/balochistan-pulse.png",
+"Dawn":"icons/dawn.png",
+"SAMAA TV":"icons/samaa-tv.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

@@ -1,0 +1,67 @@
+{
+"id":"inc-20260729-ecf4",
+"date":"2026-07-29",
+"date_basis":"published",
+"district":"Hangu",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":10,
+"low":4,
+"high":10,
+"status":"confirmed",
+"independent_sources":17,
+"basis":"10 deaths: the highest figure carried by 3 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":10,"sources":3,"publishers":["Al Arabiya English","Business Recorder","Daily Maverick","Geo News"]},
+{"toll":9,"sources":11,"publishers":["Arab News","Arab Times Kuwait News","Borneo Bulletin","Dawn","Firstpost","Khaleej Times","Kuwait Times","Pajhwok Afghan News","Tasnim","Telegraph India","The Peninsula Qatar"]},
+{"toll":7,"sources":2,"publishers":["Livemint","SunOnline International"]},
+{"toll":4,"sources":1,"publishers":["The Express Tribune"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-07-29T07:00:00Z","from":null,"to":10,"report_id":"r-c6b0860da7","why":"Geo News reported 10"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-d3ce3b8eec","title":"Attack on checkpoint kills nine police in northern Pakistan","publisher":"Borneo Bulletin","url":"https://borneobulletin.com.bn/attack-on-checkpoint-kills-nine-police-in-northern-pakistan/","via_google":false,"published":"2026-07-31T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-c530db6028","title":"Nine policemen martyred, 28 injured in Hangu checkpost attack","publisher":"Dawn","url":"https://www.dawn.com/news/2019560","via_google":false,"published":"2026-07-31T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-6eccf1aa52","title":"10 policemen including DSP martyred in terrorist attack in Hangu","publisher":"Business Recorder","url":"https://www.brecorder.com/news/40432617/10-policemen-including-dsp-martyred-in-terrorist-attack-in-hangu","via_google":false,"published":"2026-07-31T07:00:00Z","toll":10,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-e967cb0741","title":"9 cops martyred, 28 injured as police checkpost comes under attack in KP's Hangu","publisher":"Dawn","url":"https://www.dawn.com/news/2019442","via_google":false,"published":"2026-07-30T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":17,"rule":"late_match"},
+{"id":"r-e538e35644","title":"9 policemen killed, 28 injured in attack on KP police post","publisher":"Pajhwok Afghan News","url":"https://pajhwok.com/2026/07/30/9-policemen-killed-28-injured-in-attack-on-kp-police-post/","via_google":false,"published":"2026-07-30T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"late_match"},
+{"id":"r-da3aa9f653","title":"9 Police Personnel Killed in Northwest Pakistan Attack","publisher":"Tasnim","url":"https://www.tasnimnews.ir/en/news/2026/07/30/3660007/9-police-personnel-killed-in-northwest-pakistan-attack","via_google":false,"published":"2026-07-30T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"late_match"},
+{"id":"r-c2f9daae33","title":"DSP among 4 cops martyred in terror attack on police checkpost in K-P's Hangu","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2620990/dsp-among-4-cops-martyred-in-terror-attack-on-police-checkpost-in-k-ps-hangu","via_google":false,"published":"2026-07-30T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"late_match"},
+{"id":"r-bedab01a66","title":"9 police officers killed, 28 injured in checkpoint attack in northwestern Pakistan","publisher":"The Peninsula Qatar","url":"https://thepeninsulaqatar.com/article/30/07/2026/9-police-officers-killed-28-injured-in-checkpoint-attack-in-northwestern-pakistan","via_google":false,"published":"2026-07-30T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"late_match"},
+{"id":"r-bc72c3eb8e","title":"Seven police officers killed in terror attack on checkpoint in northern Pakistan","publisher":"SunOnline International","url":"https://english.sun.mv/107433","via_google":false,"published":"2026-07-30T07:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"late_match"},
+{"id":"r-b5c0d3bf99","title":"9 police officers, 15 gunmen killed after attack on Pakistan checkpoint","publisher":"Khaleej Times","url":"https://www.khaleejtimes.com/world/asia/pakistan-police-officers-gunmen-killed-checkpoint-attack","via_google":false,"published":"2026-07-30T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"late_match"},
+{"id":"r-a7a25d81b4","title":"9 police personnel killed, 28 injured in militant attack in northwest Pakistan","publisher":"Arab Times Kuwait News","url":"https://www.arabtimesonline.com/news/9-police-personnel-killed-28-injured-in-militant-attack-in-northwest-pakistan/","via_google":false,"published":"2026-07-30T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":9,"rule":"late_match"},
+{"id":"r-9ef4f1de13","title":"Islamist militants kill 10 police officers in northwest Pakistan, say police","publisher":"Daily Maverick","url":"https://www.dailymaverick.co.za/article/2026-07-30-islamist-militants-kill-10-police-officers-in-northwest-pakistan-say-police/","via_google":false,"published":"2026-07-30T07:00:00Z","toll":10,"kind":"incident","funeral":false,"syndicated":true,"group":10,"rule":"province"},
+{"id":"r-96108be75d","title":"Attack on checkpoint kills 9 police in north Pakistan","publisher":"Kuwait Times","url":"https://kuwaittimes.com/article/47360/top-stories/attack-on-checkpoint-kills-9-police-in-north-pakistan/","via_google":false,"published":"2026-07-30T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":11,"rule":"late_match"},
+{"id":"r-805a072909","title":"Nine cops killed as militants attack police post in northwest Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/nine-cops-killed-as-militants-attack-police-post-in-northwest-pakistan-2652770","via_google":false,"published":"2026-07-30T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":12,"rule":"late_match"},
+{"id":"r-60b8de12c3","title":"11 police personnel killed in northwest Pakistan attack","publisher":"Anadolu","url":"https://www.aa.com.tr/en/asia-pacific/9-police-personnel-killed-in-northwest-pakistan-attack/4013320","via_google":false,"published":"2026-07-30T07:00:00Z","toll":11,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-4dd04401b3","title":"Nine security officials, 15 militants killed during operation in northwest Pakistan","publisher":"Telegraph India","url":"https://www.telegraphindia.com/world/officials-and-militants-killed-during-operation-in-northwest-pakistan/cid/2172493","via_google":false,"published":"2026-07-30T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":13,"rule":"late_match"},
+{"id":"r-482891df4c","title":"Militants kill 10 police officers in northwest Pakistan, say police","publisher":"Al Arabiya English","url":"https://english.alarabiya.net/News/world/2026/07/30/militants-kill-10-police-officers-in-northwest-pakistan-say-police","via_google":false,"published":"2026-07-30T07:00:00Z","toll":10,"kind":"incident","funeral":false,"syndicated":false,"group":10,"rule":"province"},
+{"id":"r-3a9469e623","title":"11 police personnel, 15 militants killed in overnight attack in Pakistan's Khyber Pakhtunkhwa","publisher":"The Times of India","url":"https://timesofindia.indiatimes.com/world/pakistan/11-police-personnel-15-militants-killed-in-overnight-attack-in-pakistans-khyber-pakhtunkhwa/articleshow/132731994.cms","via_google":false,"published":"2026-07-30T07:00:00Z","toll":11,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-2f3fcfafd3","title":"Attack on northwest Pakistan police post kills 11 officers","publisher":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/7/30/attack-on-northwest-pakistan-police-post-kills-11-officers","via_google":false,"published":"2026-07-30T07:00:00Z","toll":11,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-1eb38edc1e","title":"Pakistan: Seven police personnel, eight terrorists dead in Hangu police checkpoint attack; several injured","publisher":"Livemint","url":"https://www.livemint.com/news/world/pakistan-seven-police-personnel-eight-terrorists-dead-in-hangu-police-checkpoint-attack-several-injured-11785375993324.html","via_google":false,"published":"2026-07-30T07:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":14,"rule":"late_match"},
+{"id":"r-089d68657d","title":"9 Pakistani policemen killed in TTP attack on checkpoint in Khyber Pakhtunkhwa","publisher":"Firstpost","url":"https://www.firstpost.com/world/9-pakistani-policemen-killed-in-ttp-attack-on-checkpoint-in-khyber-pakhtunkhwa-14034878.html","via_google":false,"published":"2026-07-30T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":15,"rule":"late_match"},
+{"id":"r-c6b0860da7","title":"DSP among 10 personnel martyred in Hangu checkpost attack: police","publisher":"Geo News","url":"https://www.geo.tv/latest/675317-dsp-among-seven-personnel-martyred-in-hangu-checkpost-attack-police","via_google":false,"published":"2026-07-29T07:00:00Z","toll":10,"kind":"incident","funeral":false,"syndicated":false,"group":16,"rule":"seed"}
+],
+"publishers":{
+"Al Arabiya English":"icons/al-arabiya-english.png",
+"Al Jazeera":"icons/al-jazeera.png",
+"Anadolu":"icons/anadolu.png",
+"Arab News":"icons/arab-news.png",
+"Arab Times Kuwait News":"icons/arab-times-kuwait-news.png",
+"Borneo Bulletin":"icons/borneo-bulletin.png",
+"Business Recorder":"icons/business-recorder.png",
+"Dawn":"icons/dawn.png",
+"Firstpost":"icons/firstpost.png",
+"Geo News":"icons/geo-news.png",
+"Khaleej Times":"icons/khaleej-times.png",
+"Pajhwok Afghan News":"icons/pajhwok-afghan-news.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The Times of India":"icons/the-times-of-india.png"
+}
+}

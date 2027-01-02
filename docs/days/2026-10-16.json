@@ -1,0 +1,204 @@
+{
+ "date": "2026-10-16",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261016-4435"
+ ],
+ "articles": [
+  {
+   "id": "r-69e6790fa9",
+   "title": "Constable martyred in terrorists attack on police checkpost in Peshawar",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2635188/constable-martyred-in-terrorists-attack-on-police-checkpost-in-peshawar",
+   "via_google": false,
+   "published": "2026-10-16T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 16 Oct 2026 in Peshawar; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261016-4435",
+     "date": "2026-10-16"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-83998d6ace",
+   "title": "Suspected mastermind behind Kohat Police Lines suicide attack killed in Lakki Marwat operation",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2635243/suspected-mastermind-behind-kohat-police-lines-suicide-attack-killed-in-lakki-marwat-operation",
+   "via_google": false,
+   "published": "2026-10-16T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Refers to an earlier killing.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Clay Township police officer killed in Ottawa County crash",
+   "publisher": "wtol.com",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMVJvdDJ3VWFMVVBKZnllZl9wRUdiazYtUlpjSmFIOHA2N1pDLTY1WV8zaklHcnAwVDVITWZoWjBCaDl6dF9EUy1weEZaelBuTjZHNnVfRGk2LVBDQzFYd0h4U0JTSHI3T2d5R0JIODBLc3VXdlpTNjBNdE1iazlRaEJZbTZMWDZoVllOUUJFUlpOQlF1WnMtMXgtWU5ub2hYSzBzRGN2Z0VzZHQ0MVJpazhxZmJ3aU9temNob1BJdWZuRUNUckh3TDBobC1HV1NOdWJLVXRnbUtVLTJQamZyT3FQX0JDbE9zcHc?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Bihar excise constable killed by colleague’s bullet during liquor smuggler chase, team accused of cover-up",
+   "publisher": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdlRvOTN1clN4bXZVSmFKcFU3eTZBUDJaQkRlYmxBSkJ4N0YxSE5GM0g5TG40YW01MHdHQ1VTa0VVOGpkd1o3OEVrTjdOZng2M1dacG41NDIwd1dVLTR1Z1hXQ2NyR3ZxdWU0enNDS25YN3g1QXhZcTEwbFA5cmtqX1RXVmFFTnpidHpBQmpwVmNuMG1YeGp1VC1LMjYzZ1lvZllvZmlSOEhIU202OGxaOGNFd1BqMXd5cmxWRjh1V3RsNnRVYWhobmtYSFVDZDJ5c0xTcUdtT2pzN2tZSm9vV1ZtYjU0dkJmSjhoQTM4OUJTYmRz0gGCAkFVX3lxTE1rWVNIS1RKTHlIVjZHVjR1SFBJYUdIeDdyaEZTQncyVFM3RU5RbktuNzJHYjN1NTV1WnNsaDBjVGlTa3o3TFFYclZ6by1VMTdQOWRHTUpHMmFacXpIOFA3eUhxOHBXZkU1SHZnNDJCUGhBZnZFLVFSUWFXVWd4MjlTcjNtdnpsZEQ3SlV5NWpCa0lzVTBldU04MzdQZS03UmRCZWJZQXg0Tzg3OUFpWEZ4bkVfYmZOb19nUl9vbUpXMjJGZ0lfODREM3VtNzZCc0RpR3dkZ2x0ZWRGYjIybDNDTDVOazh3Z0RqM2wzalVnS1ZhV3R0a1dHRjZfa1NiajI2Zw?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Kohat Police Lines attack mastermind killed in joint operation in KP's Lakki Marwat: CTD",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5GejNRZk4xT3ZGMHlqVVNOd1laYUR1U1dyZjloaFNFWndKUXJvV1hzbFFmcDFNeDhzMXZkbjRIa2NiYVgxV0VUcQ?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "KP Governor Kundi announces amended welfare scheme for police officers, martyrs’ families",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JSDRrOVY5S09zOU04WFJiYUJnRzM3SVZ2NEREYUJQV2hFdUpUS3c1WHNEdHM1eVY0TndvZncxUlNxdEtvZ1NoYw?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "At least 20 killed in suspected ISIS-linked attack on Nigerian military base",
+   "publisher": "AzerNews",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50SUlUckNUWWl4aHpxTEM1SEEzQS1seHVqR2RkUG51YWdyQm1JR2poVDRxUldqc2NlYjVDSER5WW1KWW95SGpRODR5YTh5b1NrZ1R3dw?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Laiba Sattar Case: Father Killed in Kalat Abduction, Police Hunt Suspects",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pWXJIeENjOTFESlp3MnFvUzRrMjR0bFotUkVpN0hYbjUzLUhPdDQ1cEVmTUZ5REJjNm1oaGJwVEpWamNRWW01bWhmbkdCLTNYVTR1dkZDZ3lrNUdHc1RRdHNWM1pzbEhBQVFkNVM0eFfSAXBBVV95cUxNaVlySHhDYzkxREpadzJxb1M0azI0dGxaLVJFaTdIWG41My1IT3Q0NXBFZk1GeURCYzZtaGhicFRKVmpjUVltNW1oZm5HQi0zWFU0dXZGQ2d5azVHR3NUUXRzVjNac2xIQUFRZDVTNHhX?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "One Terrorist Killed by Security Forces in Saranan Operation,Balochistan: Sources",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FaXFYaHVLUnVZSl9RbzBjOVREVVdvTENiTVl2eUxGakwtaEsyeXQybV9KRzlrWFJkS3JEbHM2X2syektPUUJxSlVfY0g1eFFLdG5SRFZoOUtvaEtkWFV0ZHVIN04zM1FqVW5qbUJrT09OWG5MRFZzazJn0gF6QVVfeXFMT0VpcVhodUtSdVlKX1FvMGM5VERVV29MQ2JNWXZ5TEZqTC1oSzJ5dDJtX0pHOWtYUmRLckRsczZfazJ6S09RQnFKVV9jSDV4UUt0blJEVmg5S29oS2RYVXRkdUg3TjMzUWpVbmptQmtPT05YbkxEVnNrMmc?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Clay Township police officer killed in crash near Milbury",
+   "publisher": "WTVG",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd2kzNjBzLTFpWnZlNDU4UVhHME9BZ2F6Q3lxa2dzOE1YTE0yYjVKWjQ3NDdMUjBkckRDUU1mSVRGZFZkTklFbHpIZTdzN0FydXdCaW9GN1VwYVhGV3lWS2xXTlRjc3oxUUtZN2o0cVFCUTY0M0lXVDF3eWJmWGRla0dvU2VkWEhnbFE?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "KP announces raise in police salaries, martyrs’ compensation",
+   "publisher": "SAMAA TV",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMGtJbHZ2NnVoSkhCeE1UY3JDMWswWE56WklNSjF6V05aYWY5ME1lLUh4UUNQX3djcnNHMG9MdDJxa3c1dnBPOEp3RTVDblhpSUFmdmlRaUFXaFJBZG9WTTF1VVFPNWRNcDJrVGRzdUY4QXVpb2w4Zkw3QmZQLUI4aUhvY2Y4QVNrQzZqbU1LYmxYR2h2?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Cop killed, others injured in Sligoville gun battle",
+   "publisher": "Jamaica Observer",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdm5CNjJWLUJ0clQ3TU05bnBIMUZOblMzeHRSWnNVMjhKR3h2R1gyd3Y5QWx2NlBVeFRucF9xaEIyZzBiX0EyOUFkTkFMa2JzWGs3Ri1uUUp3VUlsLUM5T3NsSG9KTzdFQ0FoejRjOHNYNXhic1BPTUd4azhfLXBraG4zNTZ0djlfcGxxUjdGSVg1Q0VxZlE?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "In dry Bihar, cop shot dead by liquor smugglers",
+   "publisher": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0MzUkN4Ui1TMkMxMXdDR2wwcTA3emRDTmJYakNlRzk3dHlIRnZ6M0pLelRpSU83V3R5UWE2TmZTYUZUYjFCYXhnVW9vc2FhTVpvbzk4M0owU180T2F0cnBlTjZMVl9WSWtBZ0ZWN2ktbkotNFQtOUdYZXFsbFdnYjBDaURyaFYxbmdadnRrNEF2ekZsR2g2QVZn0gGcAUFVX3lxTFB6LWNweC03ZFFWaG5xd1VhUVF6M1AwcnJFYlZtQ081X3RmQTUyZXdyb1p6LXR6VmQxVDBWclZYOFJqV0hsYjA0UmdGZVJKNUdTSmlVVXMtOTdOQVNJUGV6dkwyRDMzdDVWc3RDZmxYbE5taXFiWS1wQ2FjWUdUOXltMU1mRXJCdkRuUElkaHdLY091SGlBYXZyYVdDUw?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Funds being raised for families of Philly police officer killed, another injured",
+   "publisher": "Audacy",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHdfR2U1d2tfTzZTMy1mMzhXYW9SNTlPZDdYR0JLTU5VcmVKeG5iNDYwOHViSUhuV3paVTVHVkwwUzJGSDNaUUVnb3FCcUNHcTFYZjRfNlpEZDZvSXBfVlJMZUNZYlotQTBxUWE3S1p2TW8yQ3I2ZnRPVmo1NGhoeFZfckYwWEFSempDcUJ3WDMweFFfa2F3QUlMYUM2MEFv?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "KP Governor announces increase in package for police martyrs",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaVBPMWlhdlJTWEtkS0xxYVhBNnU3RkpidDd5cFZXMUpaci1nQnM1bVBMb1BBbFJkSU91Zm9zdzRfZklJZFlCZDA4UHZITjAzb0diZ2xLZEY1Vy1TWDkzUlNaYXQ4anpGdnJNVWhoZy1xSFAtbjZpblJ0T3N6MHY0Qy16UVc1WWVyQzdyRDRVM1dpTzdwc19VYXpPSmpEWXIzMUFXZ2MzRQ?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "K-P raises compensation for martyred police personnel to up to Rs35m",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS1k1ZzU0Uk1zd0w0Vm8wVVg5U0Y0R011ZV9ILXdrVl9zU2tLak41N2J5dWk1ZDRtVHhpYWw2MzU5MTNOTG5VM3pfekxMbjdxb2VXeUJxVlBIQWV1RzNlZVZxanlMRWpWdnNyUVJyU3dJYXNGWTFWLTFLb3poQzVSUkZHQndaRDFYck5CdU9YX0RxblhYcmpKSHNCQ05KWWFiU2NlVEtTZHHSAbABQVVfeXFMTzNwZ0NiOEJFVUZSLUsyU2tJOHNkTnNmM0RwR0VEOTd1a1VVU20ySG5ta19pTGFTeUxLZERvRlh4V1Z4RHE2WUpiTkFjVXpDTnNlbHBjTkhjNkNSUldzNVRTek9nclVuLTRXUzZEbWVLQ0o5bUNTUEJlSGFLUDFUYnBrYjVPZDhsTTcxa05fY3ROenhWMUlvQTBhcjZLUkJ6MXhLcGgyUTRjcjk2THhjeUo?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "JFJ mourns cop killed in Sligoville shooting, concerned about injured child",
+   "publisher": "Jamaica Observer",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFNUX0RwYTFOa0UtQ3ZKRTBCdlJWam9odlUxUFREcFRzYVJOZExkNThTOEIzbEU4bXB0VWJibzJjUlEtR3Zpb1l5clJaNU9aclNrVW5rbFB0LU1Kd3o0NmhmYjA4N3daNHZIVXg0dl9uSlNlMzgzVFRGTWR5U2lseE9felh4UlBZTGlJd3JGNVZLdi1rbVpSR1VhcFRBcVRMdFE0WEhkNmVkY1NkUHc?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "WATCH: Retired cop’s son believed to be among gunmen killed in shootout — Brooks",
+   "publisher": "Jamaica Observer",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTFE0S2NnN2hlUE9hNTlDLWlRcHphSDFKZUJZdzVJTXRqRV9paEhDbk5xMzVnaV9IREtvODFIY0NuemhjUExhcnhKQ1ZUdHFaNlBxZjVraWhSMkNpamJEc2tUVmJrRHBfTE5MaWhZNTcxa3F2eHhfX1dvS0xscVVVZ1k3U2pHeEpyZDZmeUoyQlVCWjA3QWxaR0x3ckE3SjdFbDFWeGI5MjI0dGZYM0ZWdQ?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "State Patrol investigating crash that killed police officer and injured Perrysburg man",
+   "publisher": "BG Independent News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTElTNWpxQ0dlSTdmR2lodUJaOUdKMG1xdmM2STVMVzBqQTlmbmxhOGc2OXZUcmZlcVA5WVVYeW9hVWxXcjBsaUx2OGd0Z3g0VVl6MGhKemlNb2RUOW5Tck9KbmhHNVo4eXNmUER6UHlHblo2OVlZS0tyRkhzb2FZS0RKWlR4NExrRHpSTnJVWWphV3Z6b2xBS3VUS0ZlOGxRYUhLNE84WU1NWlk4WXpOa3N6QnBfNzBVcWc?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Twist in Bihar cop's death: Home guard's bullet killed him, mystery deepens",
+   "publisher": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUpRd094ekFva3dGVGdoZkxzS2lkUEdPWV9mT3Zhd2NEY21mT3RYbjVhWFpzVEtsNHpaMW0tRnY5a3ZJSnY4bmtJVFp1MzhxTnFZYWo0MjJid3g4bWVGRzJGbXVlZF83X00xbmNiLU1lQ1NKcGZHNTQzX3kwWk84Q1dyZlBaSFlBODIzc0hmaG5qM3Ricnp4RG5TenlNa3Z2U3R0Q09RTURLdEs2TDgwbWM5ZXBFOFJYWFhR0gG-AUFVX3lxTE53Z3BfLWpQWmx6WkRMX21GXzBxR01lWWNVTEd5dzFScFBLazBLM2xiVjNacFNkRjJ1UkFhLUhjalZ3WGJLRHJvbVM2ZTh6NmRNOVhkODl1cjJlYWZGM2gzUkRncndocTZSRktuNGN5VXNMaGxFRHR0X3lqcGhnZTFKdk0xUElxbEZrcm1sZC1mT3dPOXpQZjVjeW1mNDEwbE5jd1prNmR2Ty14TGFvSHhmVEgtWEt6TTQxMk1Fcmc?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Commissioner confirms cop killed, another critical after Sligoville shootout",
+   "publisher": "Jamaica Star",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUExScHBvTGJFOERsSWxCMFJiVno4dHozZFpFN09KdWM5TnAza0FsWk1sM00wemZxREpveVZPQzhiVjEyeV9NTEh1RHhQT1k0RE5XVWlBVjJqMkU5SEVMcjR3VmpsdTFOUmI4NjdxdmEyLWRqLVNzcXBvcVNCSFpiaUY0TU5PNjJITGZ2MzZsN1lVd25lNGZNWWw5eFVYX29QUVN5aWx0TmhDZGNJemlfQnY3bW9JTmVOQ1lVSUg0WHBvdw?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "KP Announces Higher Compensation for Police Martyrs and Injured",
+   "publisher": "TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWDdFWmRfUVFZWktkOThPVmYyUlpyci12Y3p1dDZVSzVSVGctcVN3cFA4di1ycWtmYlRwU0ZKMmd4V2tMUlNadVo2aEwyUTNyRTlhT2hDMGswZ2NqVWlSX3NuTkhLeG5xMlpPM3lxRHhMdU01WWI0YjNrZjQ4UENuWkNJUkc4bzhHbW5IbGZqUFQ3ZzA?oc=5",
+   "published": "2026-10-16T09:01:16Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20261016-4435": {
+   "title": "Constable martyred in terrorists attack on police checkpost in Peshawar",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2635188/constable-martyred-in-terrorists-attack-on-police-checkpost-in-peshawar",
+   "via_google": false,
+   "published": "2026-10-16T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "AzerNews": "icons/azernews.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "SAMAA TV": "icons/samaa-tv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The New Indian Express": "icons/the-new-indian-express.png"
+ }
+}

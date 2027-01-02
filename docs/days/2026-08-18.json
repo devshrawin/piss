@@ -1,0 +1,102 @@
+{
+ "date": "2026-08-18",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-59053e8345",
+   "title": "Probe links official negligence to recent killing of policemen in Lahore - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2023532",
+   "via_google": false,
+   "published": "2026-08-18T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-7e0574d464",
+   "title": "BLA claims 26 Pakistani personnel killed in 22 attacks across Balochistan",
+   "publisher": "ANI News",
+   "url": "https://www.aninews.in/news/world/asia/bla-claims-26-pakistani-personnel-killed-in-22-attacks-across-balochistan20260818202412/",
+   "via_google": false,
+   "published": "2026-08-18T07:00:00Z",
+   "kind": "claim",
+   "toll": 26,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Worcester police union IDs veteran officer killed as search for ‘possibly armed’ woman continues",
+   "publisher": "Boston 25 News",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQmJ1UExTT1pKbEg3cjRDeTBBaXZDbmhqR2otcEtNOUFwdmExUjBuMm5xYjNlNERFRFBwU1BjZF9fZEJUTTVXNHkzMXJtVnYzVFhmR3ZfRXBmcTA0NE52NkV5Mm1VdjZlYXhTVnlLajRJeWpVdUlEMlpuRlh0eFZvOVVCMUNvckxlN0I5aHQ5YjVpTlRGOGlfclZzMDZ2b0VKLUw1em9RRkVodi1CSTVXTHV6aGZ6NkxXNnZ0QzB3aTgxMGZiS1g1ajZUMnVoLWcxSDhMd2FBdVJpMXhtTC1DWmhvLUJBR1N3Mjgw0gH_AUFVX3lxTE1BcnMySWpIN1BSOEZxd1NGN2FybFpXc1YxX3JJSFhhcUY5V1c4S29jS0UtN1NhSkMtcDhtUHI3YTk1ODZUQW9rb1JSZ0tfNWd6SFdJWHpTbzdFcWphOUJJNFQ3QlFLR2RSdkQ2andfQm5jMC1SekhMR2g0VWZNVExWUlk2RXdLOUNOTW9CQ3d5VFJwbjBEUS1XRGRUN0haSVZzY2lZUVVrX0JIODFrVk4tYWNBTGJ6WUxSektDcG1SNVpFelE4REdscTdHbklraXhXS2hnR1hvcW5kWUNlRThkWjBxaFM4UVdBNjBWUE9SQkk3bVRCOTg5SzZJTnZaQQ?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mumbai Navy sailor killed wife and 2 children before suicide, police say",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNmd5aTUwSzg1Q01XWHhJXzZqWVgzcHhfdjBZMlhaR3ZFaUNvVXRKeWhrd25hQ2ZMTGt0eDRROG5weGxxTC1Sa0NSRGFNcC1EWFZRYTc1WDdzZkg3bjJDN3ZISTYzbGtNZTZzMXNNVnJJWWdLMEhNM09YVHJJQmdxS181UlV2UGtpUUtZZnEtckNkZW9GOWU3cEZ4bFEyQkxDcG0tQlVsV0lGQnVOaGtHVGdBWl9wMzNJaDFxR0x4UkhWUGRULTFTNlk2LU5Hd1B5eVV5M3F4NFFjdElCM3A2dDNydHppR0N0MHNFQ9IB8wFBVV95cUxOZ1NnN0QxeXlBRDc0TXNRVVRhRnFwZklDVGRLZ2lWY0JJVHNmb1dZYWZjamo0V29xdHlxbjVqX1NGemZzN3dORjVZX3g4TXRqeDVLVlVoTnA5Um5VX1paYTNEeTNvaVYyTUFIN2NCeXp3RUxUY0VEZWhLem9yam9hN3lJR0tmWHJXRjVJVmwzNTBLOUpRcXRXWVV2aUJ4LURiWW1MeFl6dVZCVTZ0akNiZFNEZkJGel9maGVFdmFhdjd2TmFuVEl1WGxMa0JJLUNqOVBqc21weDNKdTFvY1h1T2VabWw5emtjRWZDRElEbE5ZNEU?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Israel says Hezbollah drone attack wounded 3 soldiers at Ali al Taher; IDF kills Hezbollah commanders in response",
+   "publisher": "FDD's Long War Journal",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTHpmMTZGMmw5UHVETzFIcExhOW5MRVB0Q1NzTlNtZExFazVpc3JvUkEzYkNNMDBqS2RtdTY4Y3ZaQlpkQ0VRR2tXN1JHdnExdmV5Q3BkcklkOV9oempTUXliMDBhems2VnJWbl94N0JrT3pOakd1YWw2bGJUYnNnc2FKcFRmMHJDcjVoSklVMHhPUTZIZzl3YW9HeGgyUHZJWU9mOGlJZFNza2hEV3lyQnIyVGF0Y2xtSVgtQ1pNR011TkRBVDZaZnF0dUQwNU5VSEhkVmczcVAxbzdJWXptdWV2bmo5U1pUTGh2ZGNwSnpTUjdFckxN?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces killed over nine terrorists in Balochistan IBOs",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYjRCUkhkZERHWlVNemRyVllmNW1OdzFBb0ZvQjd5bUYxeFNkYWk5NHd0VDhWRmZ5cEJsN0c2R3RueHdGaDlUcXRRV1lMTDlCYURTbEF2OTdQUjFuUWFhbFNLNG5XRmNZZ243TXVNRHhzOFBJbEcwUVYtUnctUWsyc2dWTTg0RkpiS2tWOGs0SEZ3dlB2ZGhGY0tRTQ?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "At least nine terrorists killed in separate Balochistan IBOs: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR1MtaVZNYjJoRWZUems3aFA0bU9DTFRNaDJ2d09lem11WXdyWFlJZFFhZ0ZRWGFaMms4SEtGcFBKYUdKOWFteDZuLXp3akU1U2pSM3Y4OWFpNVFVVFJNOGgxT0RoLVF5R2FYX3VDSHF0VnZrVXp5S1diUDllTzNMamdtXy1fTzBtNEszbW5ubkI4VV93ek94c3pKLW8tSThsb1dCalRZQXdpQQ?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "TikTok star Ayesha Gilamana shot dead inside car as police detain three",
+   "publisher": "Dexerto",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdXp2cHdPVENCWE5LSWwwMllla29hYm0zWXVqaUl3dVdnTU1GQzBEY0xOb09uWjFLQk4wRWlJNUNVdUxHLVZ2TFMwdGM1VXZLS1dnU0pZaGR6Z2ZiQ0owRUNlZ0lQUVc3QmdJMjRGVHhTUnp5d2RPNFlGY3JzaFdobFFha25hekFBdkRuQVg4OThLMFp4NTM0UDVJUmJrOFJRYVBRQmE0Y2tVZ2dRa1lFaQ?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Off-duty police officer killed on Wildwood Ave.; search continues for woman",
+   "publisher": "Worcester Telegram",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRF9LbDRISzdFNkgzWmtQVTJHM2ZXT3pGclZBNXZFZDFxNkxZb3JVY1UyN1F1MlNKMGNNN2xGLTVKcE1QTm5ZdTdyX2tfSV9nSUI3a0Z5UWdINEhoS19HSWR5Y1RlRFBXekgzQXlzRGg4M1l4WHgxckswbFozSXkwLVZHaW91bjMyR3FVQnZrbDJheXZFd1E1dWZ6cGpNSGxpLTFLdjJwNHN6S3ZtbDAzdEpFbDNCbUpDMTcxRVNB?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Nine Militants Killed in Security Operations in Southwest Pakistan",
+   "publisher": "Fana News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczBDNzZPMU04S2hXY3g4VjhFLWxqQzVSa00tSGdTa0ExNVZHZzBDQjZKdGRKRTdrMnNUajRxUWNUMzVjM0dLeC1WcFczRS1XRklMeGthS0E5TGwyZ2FvcC1oa2pLN0Mxc0l4YlFra25ZbmZpYTgzeGlSZzV6UzBvcllBeEtocE1PYjVub3Rqckw5bG93eHhpelpMWmxxaGdMcW1pZlR2VQ?oc=5",
+   "published": "2026-08-18T14:12:59Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "Dawn": "icons/dawn.png",
+  "Fana News": "icons/fana-news.png",
+  "Geo News": "icons/geo-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

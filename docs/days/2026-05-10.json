@@ -1,0 +1,347 @@
+{
+ "date": "2026-05-10",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-111780851a",
+   "title": "Pakistan suicide attack kills 14 police officers as militant group claims responsibility",
+   "publisher": "The Independent",
+   "url": "https://www.independent.co.uk/asia/south-asia/pakistan-suicide-attack-14-police-officers-dead-taliban-b2973755.html",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 14,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-122bc0d9e0",
+   "title": "In northwestern Pakistan, a suicide bomber detonated himself at a police post, killing at least 12 police officers.",
+   "publisher": "open.kg",
+   "url": "https://open.kg/en/news/in-the-world/96986-na-severo-zapade-pakistana-smertnik-podorval-sebja-u-policejskogo-posta-pogibli-ne-menee-12-policejskih.html",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 12,
+   "why": "Held for review, not counted: Could belong to any of several incidents in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-187f58b213",
+   "title": "4 Pakistani police killed in Bannu car bomb attack",
+   "publisher": "Pajhwok Afghan News",
+   "url": "https://pajhwok.com/2026/05/10/4-pakistani-police-killed-in-bannu-car-bomb-attack/",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 9 May 2026 in Bannu, but it reports 4 where the count is 15; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260509-c50e",
+     "date": "2026-05-09"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-1aedc5ed0c",
+   "title": "Pakistan car bomb attack kills 15 police officers",
+   "publisher": "BBC",
+   "url": "https://www.bbc.com/news/articles/czd2y0d90n7o",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Used for the count: reports 15 deaths, matching the incident on 9 May 2026 in Bannu; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260509-c50e",
+     "date": "2026-05-09"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-1d13b278eb",
+   "title": "Fifteen cops killed as suicide blast targets police checkpost in northwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/fifteen-cops-killed-as-suicide-blast-targets-police-checkpost-in-northwest-pakistan-2642986",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Used for the count: reports 15 deaths, matching the incident on 9 May 2026 in Bannu; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260509-c50e",
+     "date": "2026-05-09"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-26416f7008",
+   "title": "Car bombing and shootout kills 14 Pakistani police officers",
+   "publisher": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/three-pakistani-police-officers-killed-car-bombing-more-casualties-feared-2026-05-09/",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 14,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-27040250c7",
+   "title": "15 Cops killed in Pakistan suicide attack",
+   "publisher": "EFE - Agencia de noticias",
+   "url": "https://efe.com/english/latest-news/2026-05-10/15-killed-pakistan-police-checkpost-attack/",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Used for the count: reports 15 deaths, matching the incident on 9 May 2026 in Bannu; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260509-c50e",
+     "date": "2026-05-09"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-2924cb1da8",
+   "title": "Twelve policemen killed in suicide attack in Pakistan’s Khyber Pakhtunkhwa",
+   "publisher": "Telangana Today",
+   "url": "https://telanganatoday.com/twelve-policemen-killed-in-suicide-attack-in-pakistans-khyber-pakhtunkhwa",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 12,
+   "why": "Held for review, not counted: Could belong to any of several incidents in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-34043fd96d",
+   "title": "15 security officials killed in militant attack in northwest Pakistan",
+   "publisher": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/15-security-officials-killed-in-militant-attack-in-northwest-pakistan/article70962458.ece",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Used for the count: reports 15 deaths, matching the incident on 9 May 2026 in Bannu; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260509-c50e",
+     "date": "2026-05-09"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-4cb979735a",
+   "title": "15 police personnel martyred in Bannu suicide attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1999132",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Used for the count: reports 15 deaths, matching the incident on 9 May 2026 in Bannu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260509-c50e",
+     "date": "2026-05-09"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-541c52e624",
+   "title": "15 policemen martyred, three injured in Bannu suicide attack on checkpoint",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2607297/15-policemen-martyred-three-injured-in-bannu-suicide-attack-on-checkpoint",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Used for the count: reports 15 deaths, matching the incident on 9 May 2026 in Bannu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260509-c50e",
+     "date": "2026-05-09"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-73730f0164",
+   "title": "At least 15 killed in car bomb attack on police checkpoint in Pakistan",
+   "publisher": "SunOnline International",
+   "url": "https://english.sun.mv/105325",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-89309b09be",
+   "title": "Pakistan suicide attack kills 14 police officers; Pakistan Taliban splinter group claims blast",
+   "publisher": "NBC News",
+   "url": "https://www.nbcnews.com/world/pakistan/pakistan-suicide-attack-kills-police-officers-taliban-rcna344398",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 14,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8e6d5b26e3",
+   "title": "Pakistan police station attack leaves 12 officers dead",
+   "publisher": "سانا",
+   "url": "https://sana.sy/en/international/2315836/",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 12,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-9043e3f6f9",
+   "title": "Three police officers killed in car bomb attack in northwest Pakistan",
+   "publisher": "SunOnline International",
+   "url": "https://english.sun.mv/105309",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Held for review, not counted: Could belong to any of several incidents in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-92b78eb65f",
+   "title": "Fourteen Pakistani police officers killed in KP car bombing and shootout",
+   "publisher": "Ariana News",
+   "url": "https://www.ariananews.af/four-pakistani-police-officers-killed-in-car-bombing/",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 14,
+   "why": "Held for review, not counted: Could belong to any of several incidents in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-9574c80594",
+   "title": "Car bombing, ambush in northwest Pakistan kill 21 police officers",
+   "publisher": "Amu TV",
+   "url": "https://amu.tv/238531/",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 21,
+   "why": "Supports the incident on 9 May 2026 in Bannu, but it reports 21 where the count is 15; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260509-c50e",
+     "date": "2026-05-09"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-f44a8baed2",
+   "title": "Suicide bombing leaves 14 police dead in Pakistan",
+   "publisher": "Sky News",
+   "url": "https://news.sky.com/story/suicide-bombing-leaves-14-police-dead-in-pakistan-13542249",
+   "via_google": false,
+   "published": "2026-05-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 14,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-05-10T07:00:00Z",
+   "incident_id": "inc-20260509-c50e",
+   "type": "revised",
+   "text": "Count revised from 15 to 21: Amu TV reported 21."
+  },
+  {
+   "at": "2026-05-10T07:00:00Z",
+   "incident_id": "inc-20260509-c50e",
+   "type": "revised",
+   "text": "Count revised from 21 to 15: The Express Tribune reported 15."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Death toll rises to 14 police officers in Pakistan suicide attack on security outpost",
+   "publisher": "Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcjV2eTBQejNTa2VwMG8zNXEzWjFkYnFrbmJCYVZ2RVpFOVdQaWNjMVVCd19GcXQ0VHhsQlR4cjlpbC1OUks0ejQ1Q0swM0FSTFNVYzk4ZmtacTBMY2tLYjNObzZsb0VMQjdxRW9NdDF3WEc1dGpkMXBZaEMySlpxX0R4Um5GM0NCQ2tTVDRKdndxMHJOQm5KOS1NLTlyV3Q5ZFlZR3RnSjVISGVKSEp1bDRGZi1qNXQzX3V3bld4b2c3c0RKdXZuSW5TWExWT1FCVmVWc3FFWnZnVjd2SkROS0p3U2NDV0pwbFl4Mkdhdw?oc=5",
+   "published": "2026-05-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Israeli soldiers say orders were to kill any man encountered in Gaza",
+   "publisher": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUJDTHZEdU9JeElUOURETzc2cjdaLUVseXdabHdKRUhsQldzdjJlbEJKR0oyazdXR0VudjVCb2hoZ0NvWVJqbnlZNXpwRUtSRl83MU5BRFJoRUtSSnZiZ3J0c3VzMGdNZmpoajZwZnNlMmwyLUIzLXlqeGItNmpIUExYdENpSl9kdzBUNld5bWctWlhnVmVCWUo3QzJQZw?oc=5",
+   "published": "2026-05-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "UPDATE: Northampton Man Had Stabbed, Slashed Mother 40 Times Before Being Killed by Police Officers",
+   "publisher": "27east",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUdqb3BGZEVyeFlna1NqMlJuQldDdWZHVEZfcmVsVUt2TTlCRVN5akhtMDcwbXVwaVVHRlFQcjZPOWpEbV9hQWZ6RTN6eFJxanlOSDJqQWFRQ1RxY3RoMGctR2x1OC1sV1lUclFyNk5XQ3BSU01ZQXJWaHpvc0QzZWJPVXM5SW9aUDRraDF4R1dFcmpNSUVnRDBLaHNsS0ZYWG5jZG1FZFY0T3JMbUJ5Q19kdDM?oc=5",
+   "published": "2026-05-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Amu TV": "icons/amu-tv.png",
+  "Arab News": "icons/arab-news.png",
+  "Ariana News": "icons/ariana-news.png",
+  "Dawn": "icons/dawn.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "Reuters": "icons/reuters.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hindu": "icons/the-hindu.png"
+ }
+}

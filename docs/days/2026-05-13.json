@@ -1,0 +1,163 @@
+{
+ "date": "2026-05-13",
+ "counted": 5,
+ "incident_ids": [
+  "inc-20260513-291c"
+ ],
+ "articles": [
+  {
+   "id": "r-65649e6eb7",
+   "title": "Major among five soldiers martyred during operation in Balochistan’s Barkhan: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1999982",
+   "via_google": false,
+   "published": "2026-05-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 13 May 2026 in Barkhan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260513-291c",
+     "date": "2026-05-13"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-7ecd5358d6",
+   "title": "Balochistan: Pakistan Army Major among five killed in blast targeting convoy in Chamalang",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/05/13/353327/world/balochistan-pakistan-army-major-among-five-killed-in-blast-targeting-convoy-in-chamalang/",
+   "via_google": false,
+   "published": "2026-05-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: A smaller figure than a recent incident in the same area; possibly a separate event.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-807b6e2007",
+   "title": "Pakistan Army major among five martyred during anti-terror operation in Balochistan's Barkhan district",
+   "publisher": "Dunya News",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSVNIazN3YVVmTzVzWVdyem5hSmt4ZElnZ0dfZHBvTHRhWmtHRTBPX2wtZVpSTk83djlxdmU4WkxGTnVuSTFJMGttdXZMVnppZUs1ektxaDRvQWppRlVhSkhzWkJNT0FuUVk5VW5BaDM3RTNLZkUwVm9TTkNCa2VtYVpNNHJfOU5LTkFQQlNDUmw2aGhlTUVDMExjYUJrWWg0bnk4aEk3VG81a0hCOVZ5eE1KRnBDaFdOYWFmcVFNNE9FV29yUnNxWjVfaDgzeG8wVU5nMlVPR1Q0Z9IBVkFVX3lxTE9yTkFnVEFNS0lDSEJ5QW9vaHI4RXRING95NjBfV25rQWNJR1gzS01wa210RTlIMUZ3SEpCWDFOU1g0bXdCdkU3RGNEOExsaW1WaWQ4d0VR?oc=5",
+   "via_google": true,
+   "published": "2026-05-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 13 May 2026 in Barkhan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260513-291c",
+     "date": "2026-05-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-bae8045190",
+   "title": "Army says five soldiers killed in counterterror operation in Pakistan’s southwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/army-says-five-soldiers-killed-in-counterterror-operation-in-pakistans-southwest-2643469",
+   "via_google": false,
+   "published": "2026-05-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 13 May 2026 in Barkhan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260513-291c",
+     "date": "2026-05-13"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Two policemen among nine slain in Lakki Marwat blast",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NNVNlU2JlLUNHZTNqMlNpN3U5Q3ZVbmdiY1I4enpDWVRWQ2hWdlI2VUlHTW5odGtGTGxrYW03dG5YTUk4ZlhPOQ?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Indian arrogance shot down alongside planes during last year's military conflict, Tarar says",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wLWl1S0hocUdpQWxyc1hpLTRjUmIzYVloeGp5cnliRFhZd2VTeXBIcWRZYTBvejVMTHZFNHd5cU9GdkNBb0YxbA?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Intel cop killed in drug sting",
+   "publisher": "Daily Guardian",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zbGZTOThnOF90cjFEZW1Uc09fank0MzZndjZmSzI5MXhBT3RGZUIzczBMa1RxVXl4bGZ2TDBidWw0YThpcE5faFZlZUNQSV9TMXVoeXdkMVVxVmJ1dnlSRjI2dDNqOW1BZ016eXZLbGprWVc2cWU0?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "13 suspects killed in 46 Gujranwala police encounters",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXNrTU5DbmdhM0dLQXZjbFlsZ3dJYWdzd1MybGU4U0pUR1hPdmJ3NjJDWml4RWNIMVlVeG5URHI2N1VIcGtzM25pRzUyVFQyazFINWFjQ0ZTN2lmc1IyM1o0X2ZqTVlrSFFoVWZFNHFmbU5QS1ZyOXkzZENLVDJpZWtNODZCT2tDVEZqdXpqTDJKelUz0gGcAUFVX3lxTE0yamp3WWlvZWUySnZNNG9zMFRPWXRkYjBIck5XbGl1VjFkQVRoakxzRmxjYVlRM0FRU3NLOE9HUDUyNFpjN3ZSdUJXYV9NaE15Nzd0bDVMbHBjOUt6VndFR1h1LThwc3REMGNKRDQ3cFZ5aTMyY25fd0djLXdwZ2wwVWo4dmlfRGlGMUJnbjBEMWNtWDhnMmp2UGRzdA?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Greenwood police officer dies in crash involving 15-year-old driver who was speeding, chief says",
+   "publisher": "WYFF",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWxCSGJEdmc0UUVhdFVxeWE1dGMtRF9ZQXBlaHMwZU1PcEc5M0llVjBWdGZYMHFWamF4Ri1FSDlXWjU2REtrckpKakJDR1dTa1R4NjcxdEladVdGRG42dUZFQWRFYTdUM1lPczBhYnI3NjlaZ1lhdjkzSmNvaDgzNk4ySDVYS3ZfSTFRdl9uSFpGMHdHY2VTVg?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop killed, two injured in Police, kidnappers gun duel in Anambra",
+   "publisher": "The Nation Newspaper",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONTdtM2tNc0lBMl9pX3pDelhseE5xclFxU1FNaFVRZXZib21Cd0IwYk5uZkxZYTY0YzRHbDRaTjAtQkxJVEc2bzFSeWdUWHlfUGk3Q196NkFqS3UwMmxPSjlrWFFVSzJLbW96UzVQTXN4d0h6ZXRRTmdEMU1TR1kyZnFjOHlRVVlTZ1hPUmJhQklWSngtbW05ZXRB0gGfAUFVX3lxTE1oME9iOVE2Sm9Wang1QUJLRkJEcmxSQ0FBZGJMSC1zZC00XzdaUXpxSUF1cDdvWGtLek5SR2o1bkNfQU9hNmVKVDVOcUZtUmk3V0c1dkoyVzVwTFZrOG5WbmozUi1qWUlzTDBicWdxRzJvUjFLS1BfckdQenBzRDVHb0hnV0ZUaXR2NGlBU1Z5MGZTQlQ3cjY2T0dzSVhtRQ?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'Amazing' MoD policeman killed in motorbike crash on way back from work",
+   "publisher": "The Sun",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNejBWRVNtRTdNa2o0cG12cUVka0Zoem9mWUw2TWNXSFA4SGdQSHJ2eFZ1WmRJV3R0UTRjSDc0WnJ5VFpsZVVEUDRkaW5yWEtvcUNyYmRublJqQmNlNDlWUzZmVmFiUXF2RVdrS3lMOW8xWmIyMm5aUUhIT3c0UGxDNmpHdGJHZHAyY0xoazlwLXJSZVFDcEJPS19JVERjZw?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Ware Shoals native, Greenwood Police officer killed in line of duty",
+   "publisher": "The Laurens County Advertiser",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaDktQzhlOXk1NWwyNTd5bG5ZZXZ1TlVLeHYxem1mYU4ydHlpeWhKVXVkN3FNczEySm5hWTlsUmtkVlIyNDM0U0J2VmRDLWtHYTVSUm1YQmR1TmFhWUgxWUs0NTA1SkM1WTBQUVRYZHFsMlAyRl93TFEzZ3dPOEZiTW1mTzhzSWVBN19ObEE2VmtVd3ZmNksyMVJEVENVX3dLTFVweGp2UFUwcEh2TS1iLTVtSGRMN01Gd2c?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop among six killed in road accident near Tirupur",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSVhIME0xVkxxU2tKM2FtRFVEaEJzQk8zczFkc3RseE5wTWpBOFVPU1JadGxvRjhfMk5LRTY3RXlNQTVNQUJlV3h2aEpVRjFxcGVmU01aTDdJVHdGT2hBTXl5NlM4aUhyWldnRTJJLWRBMzM3WGpMTDIya0UwdEVsVHhzUUJEQjlnX2hienYtV3ZQUjlUM20ySVpqVzRLVVJzMlVPanJTWUhabm5QRWpIMzJxSTNzX2l2bEYzeHZJN29iVXV3dlBz0gHMAUFVX3lxTFBRN3FzdmRZVFgxamw0QVRaMWtHZ2JVNmN3TU83cjJReHNSUm4tUS1xSDBQRm9yYkkySVFydWo4YVZRdEtSXzBpSXhBcnQ5akwtcTNBMjJZRjRJSHVqdE1vVzNFdFA2T3RnYlp1TVhMeGV2MGN4ZkR5WnpLY3V1MHJpVEpGdGJCLVFSUEFocUFESkhiQ0NYV0w1YUtDSFFmS0MtR1I0MG5JblhLWkFJYTE3NE52T2o5QWZHVXpybnN5UUNFamZ6N3RsLXBnTQ?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260513-291c": {
+   "title": "Five Pakistani soldiers, seven others killed in Balochistan operation",
+   "publisher": "Nepalnews.com",
+   "url": "https://english.nepalnews.com/s/south-asia/five-pakistani-soldiers-seven-others-killed-in-balochistan-operation/",
+   "via_google": false,
+   "published": "2026-05-14T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Organiser": "icons/organiser.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

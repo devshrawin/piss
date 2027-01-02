@@ -1,0 +1,291 @@
+{
+ "date": "2026-07-29",
+ "counted": 12,
+ "incident_ids": [
+  "inc-20260729-2e0d",
+  "inc-20260729-55df",
+  "inc-20260729-ecf4"
+ ],
+ "articles": [
+  {
+   "id": "r-0a5249660b",
+   "title": "Cop martyred, 4 terrorists killed as operation continues in Swat's Matta: security sources",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2019223",
+   "via_google": false,
+   "published": "2026-07-29T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 29 Jul 2026 in Swat; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260729-2e0d",
+     "date": "2026-07-29"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-1f09caa8d3",
+   "title": "DSP martyred in Barkhan; workers abducted in Kech, Khuzdar",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2019127",
+   "via_google": false,
+   "published": "2026-07-29T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 29 Jul 2026 in Barkhan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260729-55df",
+     "date": "2026-07-29"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-225a502542",
+   "title": "AJK police accuse JAAC of targeting LEAs, say 26 personnel martyred this year",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2019216",
+   "via_google": false,
+   "published": "2026-07-29T07:00:00Z",
+   "kind": "recap",
+   "toll": 26,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-3f8873411e",
+   "title": "Senior police officer among two killed, six laborers abducted in restive southwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/senior-police-officer-among-two-killed-six-laborers-abducted-in-restive-southwest-pakistan-2652658",
+   "via_google": false,
+   "published": "2026-07-29T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 29 Jul 2026 in Barkhan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260729-55df",
+     "date": "2026-07-29"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-641cda521e",
+   "title": "Four terrorists killed in Swat operation, Elite Force constable martyred",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/675239-four-terrorists-killed-in-swat-operation-elite-force-constable-martyred",
+   "via_google": false,
+   "published": "2026-07-29T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 29 Jul 2026 in Swat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260729-2e0d",
+     "date": "2026-07-29"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-8ffa880e35",
+   "title": "DSP among 3 martyred in Balochistan attacks",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2620835/dsp-among-3-martyred-in-balochistan-attacks",
+   "via_google": false,
+   "published": "2026-07-29T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-9f83b4ab64",
+   "title": "3 police officers, 44 militants killed in clashes, operation in Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/3-police-officers-44-militants-killed-in-clashes-operation-in-pakistan/4013143",
+   "via_google": false,
+   "published": "2026-07-29T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a20cb0758c",
+   "title": "DSP Mureed Bugti Martyred in BLA Terror Attack in Barkhan",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/dsp-mureed-bugti-martyred-bla-terror-attack-barkhan/",
+   "via_google": false,
+   "published": "2026-07-29T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 29 Jul 2026 in Barkhan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260729-55df",
+     "date": "2026-07-29"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-a25fc6e4e3",
+   "title": "Several terrorists killed in Swat operation, police official martyred",
+   "publisher": "SAMAA TV",
+   "url": "https://www.samaa.tv/2087354360-several-terrorists-killed-in-swat-operation-police-official-martyred",
+   "via_google": false,
+   "published": "2026-07-29T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 29 Jul 2026 in Swat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260729-2e0d",
+     "date": "2026-07-29"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-c6b0860da7",
+   "title": "DSP among 10 personnel martyred in Hangu checkpost attack: police",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/675317-dsp-among-seven-personnel-martyred-in-hangu-checkpost-attack-police",
+   "via_google": false,
+   "published": "2026-07-29T07:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Used for the count: reports 10 deaths, matching the incident on 29 Jul 2026 in Hangu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260729-ecf4",
+     "date": "2026-07-29"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-1685d78413",
+   "title": "Constable killed during counter-terrorism operation in Swat تازترین",
+   "publisher": "Independent News Pakistan",
+   "url": "https://www.inp.net.pk/ur/news-detail/pakistan/constable-killed-during-counter-terrorism-operation-in-swat",
+   "via_google": false,
+   "published": "2026-07-29T10:22:33Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 29 Jul 2026 in Swat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260729-2e0d",
+     "date": "2026-07-29"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Israeli army suicides rise again as two female soldiers die, bringing this year’s total to 16",
+   "publisher": "Middle East Monitor",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcUNVa0Nwa2VtWVcxMXk3aXR2c29SamJydFdTU1daUVJ6TjcxLW56dDUxbC1Jd29MWnYxSktvbU9YRVhQTURDR05oN09YVHlpbmRsRV9hclh6aXZwWG1VeU1MUjlSN2FoejlYeEhjQzBWMEhGY0hJSEtPVTNPanE5MWRscjRNRWZnb0o1R3JjR0dHQzNVMHhnajVCcHVVR0ZuUlZwdE9KMDBFYVg2V0psb3RrMXRINzJzT2dRMU1WNjdfUW56UVRaLU1HenpnT3ph0gHWAUFVX3lxTE1abGZvcVFlQk52MkJaWFAzczk3WW51VEZzSUw3RThYa3B2eUFveV9rSlZpTUtSV0U4cGpWQkJTZV9ORzlQUmZyR01UaHdhZTkxejZGSVdHNkFvN254NnFGZGVxaS0yUUFiQkhnR2dkRlRoeVd6MENPSmY4ZGhET05mT25Zd0JidTVDYWZ3NVdrb2JjdTEtZWJhNWRBTkgtQS1hNGU1VjVzb2VUb3hWd2w2U0NiVVM0Zkl4d3dWNlp6VDFCSC02TGhOSkthWWlQV2ZORG91MGc?oc=5",
+   "published": "2026-07-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 32 terrorists during operations in KP, Balochistan: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GOWRFd2hKVHNaMFJjeTBXbE1TMktOUkVQbnBQbUgxUl9EY0pNaEM5b2Q0LWJqWWs4a0o3TkEzN0VkdDhsWkVYRg?oc=5",
+   "published": "2026-07-29T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security Forces Kill 32 Terrorists in KP, Balochistan During Intelligence-Based Operations: ISPR",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa1ZmNVJOVjhzZEFnZnpneGdLYzRlVVZKSmpaeWxXOVlSVVUyZ3pHc2RlUERaZzk2eEE4d0pxaUpJSHA5ak5la0l1YTR4Q214Mmh0WlFTOHBoRnRlQ1NlOWJiRWdQaElTWnF4b19jYjJkVmJNTWh0a2dkNUNYRkU4VnNaSjBvdDBHakhlSdIBjAFBVV95cUxQa1ZmNVJOVjhzZEFnZnpneGdLYzRlVVZKSmpaeWxXOVlSVVUyZ3pHc2RlUERaZzk2eEE4d0pxaUpJSHA5ak5la0l1YTR4Q214Mmh0WlFTOHBoRnRlQ1NlOWJiRWdQaElTWnF4b19jYjJkVmJNTWh0a2dkNUNYRkU4VnNaSjBvdDBHakhlSQ?oc=5",
+   "published": "2026-07-29T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "AR woman says ‘trigger-happy’ cop killed pets in front of her",
+   "publisher": "WREG.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd2hReldXRWNrTEJhTDE0bkV2UG5EazJRMjFWQWJQTkNsRHdMQ3BObzN4ejQwNU12bDVnVzRVMmZhQ1ZsZ1N2eWs2ZDJIbFFSNUxrMlBka3h1dUMwSWRIaHFPLU9vWHExZV9YLVB4cHEzVXgzNEhsb3JySzIwYUJ2RE94NF9MdUNTMVAyQUVQVdIBlAFBVV95cUxOanZWc3k5T1Z2bFBvaDUyQjA0aFNTeV9SUWdqNUswVkxUak5zRXRfWG9URXJIWDJQYVFpQTVOWl9uS0VtMG5INE96SkduUG1iUENuSEFsRnh2di1kRUZxU1p2bWx5WFRXbEt1b1lkUExleDZLNlRwV282NUZPR1FrRGxWUGNNcF9qQ21pRHo0TFNyQU9a?oc=5",
+   "published": "2026-07-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Minister chairs meeting on Shuhada Package for martyred cops’ families",
+   "publisher": "The Nation",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWDZmVFF6Y1FSYmtnd3pvYnBTUHhsbXAyT3BaaG0zSXFQOUp5TlZqWDgxS0NCZ1FfMXRPRGpsaXNJNko2Nk5kb0RPQWV2aWc2aXdZSzhueTBRZG1odHdoZTdoV1pvdXdrM2E0T0NDWnRRWG1IUFlPWElXUmRLdGJOZjJnMmRXVWNMVGpoVzdBS2staDU4eGRPd004U0hRd0JGMGc?oc=5",
+   "published": "2026-07-29T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "At Least 20 Killed as PoK Security Forces Open Fire on Election Boycotters",
+   "publisher": "TheWire.in",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb0F2dDhidXlvdlE0eXJvUENubGJVTlN3OHZJbDRIY2UyTXkweXJjUnBxTDVyZzczTnFyWWhLR2UzS1FzX3JJYzNKZHo0bHNMVExEYzlEZzdZTmJWV19BektWT3N1ZjliQ0syYjFWSEhTRU9ndk1qLUpfeG5ZLUQ5Ulp4TUdXZFlRcjZUc3N1djJuazhaSmQzamJhR0ozcXM2eDUyWTF4TDVQVUhuTmFGYXRLOTXSAboBQVVfeXFMT19obF96TnJTdXhYMVdpb0pPbW1wQi1RQmpxMDlONDZKWHR3d0hLendpamxGZ2FFQUt5ZmxoSGVqeWd4ZXExT3pQT3FKR3I5SUtfQk1nRzhud0JQWFRaalV4dmdzUE5KVFpFNDVFaGlGVzVxRW1NcWk3bG9CM2lFeDB1TjlERDRBRzE0ZVpsOXRrdzBTODR5WkswSEJnWUluazFlNHhGdjJSdFZPU01FckFGQ2pscUhLR2lR?oc=5",
+   "published": "2026-07-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan military says 32 militants killed in ongoing operations in KP, Balochistan provinces",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU3JEemd5N0FOTnZlU1ZWaXJKZlJwTFdCdlY3VkJzQUZmZ3VxZUtMM0xnYy16RkQxbVo5WU1VUkEyUUdjeWlVQ3NZQ21yODNmbW5hdkhaX2ViWjkzREZ3aFN1Tlo2SzZaVEZxYno3NExKd1dCcnpvMTc4QnpnMk1VSEdlQ29TOHV0emZoeXlyZUtQZ29ycHZidDdhSHJzSGJCcWVKUTZtTi1reVp5amJjb2tKNndfOUVsOXZOWHMzYm94bmFJTUZpNTNiNDUzZw?oc=5",
+   "published": "2026-07-29T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260729-2e0d": {
+   "title": "Constable killed during counter-terrorism operation in Swat تازترین",
+   "publisher": "Independent News Pakistan",
+   "url": "https://www.inp.net.pk/ur/news-detail/pakistan/constable-killed-during-counter-terrorism-operation-in-swat",
+   "via_google": false,
+   "published": "2026-07-29T10:22:33Z"
+  },
+  "inc-20260729-55df": {
+   "title": "DSP Mureed Bugti Martyred in BLA Terror Attack in Barkhan",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/dsp-mureed-bugti-martyred-bla-terror-attack-barkhan/",
+   "via_google": false,
+   "published": "2026-07-29T07:00:00Z"
+  },
+  "inc-20260729-ecf4": {
+   "title": "10 policemen including DSP martyred in terrorist attack in Hangu",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40432617/10-policemen-including-dsp-martyred-in-terrorist-attack-in-hangu",
+   "via_google": false,
+   "published": "2026-07-31T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "SAMAA TV": "icons/samaa-tv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Nation": "icons/the-nation.png"
+ }
+}

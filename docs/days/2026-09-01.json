@@ -1,0 +1,252 @@
+{
+ "date": "2026-09-01",
+ "counted": 5,
+ "incident_ids": [
+  "inc-20260901-ef0b"
+ ],
+ "articles": [
+  {
+   "id": "r-4b9ef35b7f",
+   "title": "6 security personnel, 21 militants killed in operations in southwest Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/6-security-personnel-21-militants-killed-in-operations-in-southwest-pakistan-/4044124",
+   "via_google": false,
+   "published": "2026-09-01T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Supports the incident on 1 Sep 2026 in Balochistan, but it reports 6 where the count is 5; it is the article that opened the incident.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260901-ef0b",
+     "date": "2026-09-01"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-4d50c4afbc",
+   "title": "Policeman martyred in Karak IED blast",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2626809/policeman-martyred-in-karak-ied-blast",
+   "via_google": false,
+   "published": "2026-09-01T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 31 Aug 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260831-1532",
+     "date": "2026-08-31"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-502f8d7683",
+   "title": "6 personnel martyred in Balochistan Customs House attack, 21 terrorists killed across province: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2626907/6-personnel-martyred-in-balochistan-customs-house-attack-21-terrorists-killed-across-province-ispr",
+   "via_google": false,
+   "published": "2026-09-01T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Supports the incident on 1 Sep 2026 in Balochistan, but it reports 6 where the count is 5; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260901-ef0b",
+     "date": "2026-09-01"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-51704009a9",
+   "title": "Two officers among five security personnel killed in Balochistan attacks, 21 militants dead",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/two-officers-among-five-security-personnel-killed-in-balochistan-attacks-21-militants-dead-3000041",
+   "via_google": false,
+   "published": "2026-09-01T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 1 Sep 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260901-ef0b",
+     "date": "2026-09-01"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-726649aaa1",
+   "title": "Balochistan: Several Pakistani soldiers including a captain killed in BLA Attack",
+   "publisher": "Balochwarna News",
+   "url": "https://balochwarna.com/2026/09/balochistan-several-pakistani-soldiers-including-a-captain-killed-in-bla-attack/",
+   "via_google": false,
+   "published": "2026-09-01T07:00:00Z",
+   "kind": "claim",
+   "toll": 1,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-901ac8c083",
+   "title": "5 security personnel among 6 martyred in Balochistan Customs House attack, 21 terrorists killed across province: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2026635",
+   "via_google": false,
+   "published": "2026-09-01T07:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 1 Sep 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260901-ef0b",
+     "date": "2026-09-01"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-d16f8bc8db",
+   "title": "Policeman martyred, six injured in Karak IED blast",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2026488",
+   "via_google": false,
+   "published": "2026-09-01T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 31 Aug 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260831-1532",
+     "date": "2026-08-31"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-0a75ac3bd9",
+   "title": "Ayaz pays tribute to security personnel martyred during anti-terrorism operations in Balochistan",
+   "publisher": "Associated Press of Pakistan",
+   "url": "https://www.app.com.pk/national/ayaz-pays-tribute-to-security-personnel-martyred-during-anti-terrorism-operations-in-balochistan/",
+   "via_google": false,
+   "published": "2026-09-01T14:21:15Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [
+  {
+   "at": "2027-01-02T04:59:48Z",
+   "incident_id": "inc-20260901-ef0b",
+   "type": "manual",
+   "text": "Manual correction (set_toll 5): Dawn gives 5 security personnel, including two officers, among 6 dead; the sixth was a Customs Department official. https://www.dawn.com/news/2026635."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Over $100K raised after Cedartown donkey shot by police",
+   "publisher": "The Rome News-Tribune",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQnluVmYyUXVBV3JBMmZPYTdEY3RFM1ZINVRkbGtNQ2pSR1hVX2xwdnFZaGdoOTlBVE83VVNSMzRkQlVqMzZwMXFSQ1dGcUNnOWwyMEdQVmxpZklTUDZuYWtSR0JtcDRHQ01Vd2NHZ3ZTRFFzcHVLZVNyd3N4Q3lMWXoxSWpYS19zTkV6dWI4aDhmYmxUYTdUQnpZclJoT1E5VHc1dUhGN2xGcGVfVDBQb1hNVkpidVY3Y0lSc0s1dzNwdlNFblJXTWliNzl6RGt1OF9fRHdDU05falZzWkNzLU1aNGJlYW93TW56VGsyUHM1RkpKcC1OSXhR?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Constable stabbed, accused shot in police action in Krishna district",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQd2VRUHFRMDZhQzc2MkF2UmpnVkJsRFlnanJENXBUdXZ0c05jSHpfR3l5Q2ZFSzZrR3JGQUJiTEtQaVR3bmVMbkdxWFJwcVpaZnpKM3IzclQ4X2RCeXUxQThPVUFHVlY0ZkxfRHl5RkVwVzR5OXcyaExvVWdqX2ZCcDVpM2pRRlpVQXdqaUs0NVBDOEVQcHhMUDlTamRvS3BUb3dCSlBHOUxtel8zdUdUMjZuY014b3hQLTBqUzlzUHBPREp2SjNfT0l4dzl2cjlUYzV2aExCVmJnX18xREHSAeMBQVVfeXFMUGFSTEVFd3dlN2doYXhEMFJJSFZXallqQXJFa2pwVnVQTnVKal92NHhyMlFpNUg0LUtGNGZVdFFDVDdVekR2eHlUUW1uQnlubzJ1SEd3RktJYVU1ZGFWQV91WkdpZldjdmtndWU3dVFjNTJYelRhcHVMWlBNeGMyMEgzY0dqejNPRnVfd1pycFlGS2UxclhIaEI2SFBoekt2VXJtUUp1ZEZDS0FxQ1R5MExCa1d0WXJCUUZDZmVJcEtKR2d4X1BMaHdkdlJGS1k3UEU5MkpfbHhiUWRza2gtQXFpcnc?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'1,000 IDF Soldiers Killed, Thousands More Wounded'; Iran Drops Explosive Israel Casualty Claim",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMnFlUzJmd2JjUFZ2bVVfUEtjVURJUW95VVNad0lsQlFhX0ljRlBlWFotLUNXTmkwSVkwT2xyVFdaTzJCaVEya0Y3LTdOcGZ5RVhXamFtZU00Zk5ZU1l2RG04ZWRJTjdTX2w5ZVZzVHl2dDQ3QWNvSndWZlQ0bnpETEZjem0xXzlKRHAtMFFyTDNvbVRuS0l5THh1ekFITDFhajl2aDlmOTJieS0tTEpDb0ZCRTRDX0FZNzlxZXBDYm9LdWZQQW96b09mVnF6WDQwcGZhUDdhejhKWFZxQUFIMmk4c1MydU1ma1lQc09mUGxIaWMteE1DQll0R1NKVkJl0gGGAkFVX3lxTE5yMGpuRGdSN1dsMkhxckhDVmM5UHc3b2M4cVg4LXZHWVN1SktOVUlMZTNpcmZYUXNyYzNCTmVCTFA3QzctdGU0QUZFcG8tRVZVaXczSHA1Yy1QS0QzbUE2LVV3NlR4ZEVSeWdvRmpsOUJNZkN1S2xZSzRVWXlpcklPZmQ1eExPME9BbElLeVhrUXdEdm9YaWRKN0duaUlIRkRUMDhVMHpHcWVjdWJlbS12ajByY3JEcVR5VmxZWmtJWXgtU1pHSVJkbHh1RFN0U015WUJsTU5pVWVLcVJrX3E5NVp2ZmRZb05FQm83V0w0Q0Y2RUhyb3gxM0kyeTZpbVFpRWt1SGc?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "New York Times Square Attack: Video Shows Exact Moment When Woman With 2 Knives Was Shot Dead By Police After",
+   "publisher": "Free Press Journal",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQbnQwYzhhWHA3aWhXcmw2VmlUVEtuM1ltSi1nV1BuZHVzZU5fRXNrQVBHMW01YTFxdkJ4RlRxaWlCNTBNeXpKeUVPMGFJbjkyeHNraHExYVZ6cTNlYXJHQTRJck9GajV0RFpCbDhXOUdIUHo1YjQ5QkJ0c193dTQ1T0EwOVFVTzc3eHcxemhCZXZCMzJkeDMwLVlZUTV1aTR6Z09YeUVsckdITEN1cTZ1T2dMUVVyZWg5akRKdHhuSHkyNGdvR181R1NpRkl0a09iZEh1X1NYU05Pdm9ILXphWjlPRFlqRTlOREpYUWhPUHVLUmJMVThsTzdUeVN5UGVOdjdUaFAwS1NkcldVaURuSzB5eDXSAZoCQVVfeXFMTWtUTWRPS2dzX3N6UU5JYUpxUW4xRXB1X2RhTmNtQzZXQmlPbDVCdDM3Q0czTTFoeEJpWDIteTQtUW0ySXd3YVNDX3N6OUw3QU82ZUUtX3NjWEdCR2RpM1FnZzJPYlBLMFpXWlJ4RkVtMGUtMDVWV3RneTF2M0Fhc2VOOW9xNXZiaXFTNHo5WWl2TW1hVGtVbTZWTlBGaExrZE1OT0VXWE1CeW1BQjBFeElMSTVVanNtcXZYMDNVWWJsdUh2OTJYY0x4VHltNXphN19uX2Rmb0JvR0htaFQ2SGNaN2dCYzEzMTBIQVk5QzB5UVpYR0tUdUI4cmx3T3FfUW0wa2JxOURVZzdYaUZSR1UzdUZJYU9tcnVB?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Columbia Police officer killed in line of duty to be laid to rest this week",
+   "publisher": "ABC Columbia",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPRVpmdzZISHhKdjd4VWx1R24xYTRYTTVNS2JtSnc2eGd2aHUyQXJjNXhYS2FmRjJET3VmXzdzR01EOWRCc29HNjFuSVFCdGtQOXUtQ1JITW1IOVNnOVFvei02Ynd0aEQ0Z3h4OU5XWmFYa01zanpJNDRNa1VFQ3J5R0FGTmJoWkN1NkNON0ZlMTVCRjE4TXpqVXFYT1c4cmwyR0RDUS1lR1ZDVHNwSjV1b0VHd3RFS1FNUUtXQTB4MmFlNWNodEhQaXhmX2tfRE9zWjhBdWRSWUFvcTg2ZVE3NWE5aVZrRDRtRE93cDByclZmWGkteXZhazVLemZraXlLM0hhTnVzMjZUVG9RQTNVcmNKb19ISmI3RmpN?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Atlanta Police recruit killed in crash identified",
+   "publisher": "WSB-TV",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON202Y0JvS3dFTE5YOG9lS0JadzlydnozVG9CdlJoaVlPQ0RMYklWZ1l3OGZCM2x5a3gxZVlnN2h3ZGJuOFNjTUtjWm9WODBTZHA0aHg2UzU1VHhVVkZFTzhSUjBnSlMzQTJKUmt1aV9WbWhoMW5HWUxDNXFqS3VZaE1CWnl2blY1bkU2QWtrbDJFVEIxQVZEY2x4M1JjYlNZaFcw0gG3AUFVX3lxTFBQSnZwWTI5R2N1WExwUjJjTW1XUDBFWmV2cjVtWG5vSXU1anljeE5kNUx3dnBJbmJLVDJPNEMwelE4d2QtQUsxZzVUSjlQN1pXLW0tWEZqczMwVFZTNnBQc1Y5b0Fucmk4SFZQa3dXSlczaTJFVFk5ZGxxdVZDdGhwTTlRLVF1V3ZxbFo3WERYaXA4ZjBGdFJTWWFSVHAxcTFFWkdKSkZRZlZDR0lnRUxOaFlJcWZBUQ?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 21 terrorists in separate Balochistan shootouts",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTBCM05SemRHTkQ4Q3lWZlNPYl8wNkppR0FyTFZiRnB6Z3lOdjFtYmIzTGg2RmtjM2RURkV1MVJUX3E1LW9UMW9uTkZQVVpfYnBqaHZZamZ0S3Y1TV8wTFFNSXI3RVVlQnRhaEhEUFpVczJwdVQxQTVDYk4wUnc5cmowZExtaGhodElFNC0zeU9iRXZLeU42aDFyQUN0QzJrRm1Z?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two terrorists killed in joint police, CTD operation in Lakki Marwat",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWVrMXBSZmRNUkxCTEM0bS13WEIwcE9rQ0lxZWNlbTl1RXM3NlR5Y1B3OF9ObFpzbzlHZXdDZC1iT1VGdnNkY1doel8xRFVKMldKYmVVNUVVZ1pYdHg3aVlDRnhyY2VtQjB1UzgtQmQ4OG56alYyaThzSDN4cW9IdGpBT0c4QkdJQ0JQbnlOeDk3TFJaNGh1YWVoQWtORmc4X2k4LWF4WdIBrwFBVV95cUxOQU1ub0pqcjZRazQ5OHRFLWFoVFlRMFVvdER5cmlEWDhhcElNdFM0d2xjUTNFdGRwZ1RKdlZEOFVyVmxNNjZwd1pWVUFXZjZFRV9KWjFKX1ZqeXg2NDRHVk8yZGtVbUJDN1Z4VU1xdjVWY3B4R3hrWmZYSlhST1J4U0NXUW9Xa2hGcjhCVVYtc1E1Uncwbmt6S0UzTXJXSGExX0RWMDY0bHFnZGdfemVB?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "'HeeHaw' the donkey shot, killed by police amid search for missing child in Cedartown, Georgia",
+   "publisher": "ABC7 Bay Area",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVTdiWnRFbFh3WU4yVHVFb242bUhpVk9yRS1OZ0l5Y05XaTZobzd0ZG9QX1pMZHFQNFVXX0dPUjFsendwNGNRalFWSi1UaGkyNVZ2Q1V2MHNSM2xxWEx2MlB1dTVWeEN4WmdudDE2eTBqd1J4QnM0NDBNOU1EMXdUOFZoMnM5ajZHWEZCdmI0TUdJeHpma3Vicm9HNHN5TDFKV1oyTXVtazhsNU9nMG9ObWV30gG3AUFVX3lxTE9QQkIwUlhJQktjeG5RbEdENTh1MVQ4SWlNY3hhNmFIWG5WVW5vSUdxVG05T2I3TEdMMTktZUhwakItV3pfTDlkaU5mTHZNUzB5NE5hQ0NyWmgxaTVQNU84UDV5LUlUU1VHQWZPQ0hYUG9UVTVHaVN5ZkUzRDBJYVpJbFZMYlUta2ZQUWlVU3VqTXBjYUxkQWZlNGVpRmxyTEg3OE4tcW1zOFRWQmhCZGlZYjBRRTBpSQ?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Times Square Stabbing: Knife-wielding woman kills one, police neutralises her",
+   "publisher": "OpIndia",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWlSQWRCUEoxR2ZJOHhfZ2t4UUxQYmFheDV2c0E0VGYwQ3F4YTJHU2w2R3ExX2pSUkpyS21WclpZS2R5U1JyYnU0RVRvZjZsZThQMXBUZXFIay1lS3N5cHluaUNibGs2MWxKSVdia1g2OEo0LXF2RUdXQjRXa1pQSjJITV9YRkE1enlZMHJkaTlmSHZFclBGSEtfLVRETS1HUFhyUWVyaHNobFJhODZwNkZybTFOUQ?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260901-ef0b": {
+   "title": "5 security personnel among 6 martyred in Pakistan Customs House attack, 21 terrorists killed across province",
+   "publisher": "Asia News Network",
+   "url": "https://asianews.network/5-security-personnel-among-6-martyred-in-pakistan-customs-house-attack-21-terrorists-killed-across-province/",
+   "via_google": false,
+   "published": "2026-09-02T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Associated Press of Pakistan": "icons/associated-press-of-pakistan.png",
+  "Balochwarna News": "icons/balochwarna-news.png",
+  "Dawn": "icons/dawn.png",
+  "Free Press Journal": "icons/free-press-journal.png",
+  "Geo News": "icons/geo-news.png",
+  "OpIndia": "icons/opindia.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

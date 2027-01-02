@@ -1,0 +1,97 @@
+{
+ "date": "2026-02-21",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20260221-59ea"
+ ],
+ "articles": [
+  {
+   "id": "r-0ee47960fa",
+   "title": "Lieutenant colonel among two army personnel martyred in Bannu suicide attack: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1974789",
+   "via_google": false,
+   "published": "2026-02-21T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 21 Feb 2026 in Bannu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260221-59ea",
+     "date": "2026-02-21"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-11c525fc07",
+   "title": "Lieutenant colonel, sepoy martyred in foiled suicide attack in Bannu",
+   "publisher": "Aaj English TV",
+   "url": "https://english.aaj.tv/news/330452867/lieutenant-colonel-sepoy-martyred-in-foiled-suicide-attack-in-bannu",
+   "via_google": false,
+   "published": "2026-02-21T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 21 Feb 2026 in Bannu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260221-59ea",
+     "date": "2026-02-21"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-c111f2e216",
+   "title": "Two soldiers killed during military operation in Pakistan’s northwest: Army",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/2/21/2-soldiers-dead-5-militants-killed-in-pakistans-bannu",
+   "via_google": false,
+   "published": "2026-02-21T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 21 Feb 2026 in Bannu; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260221-59ea",
+     "date": "2026-02-21"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-df707e1211",
+   "title": "Pakistani army officer among two killed in bombing",
+   "publisher": "The New Arab",
+   "url": "https://www.newarab.com/news/pakistani-army-officer-among-two-killed-bombing",
+   "via_google": false,
+   "published": "2026-02-21T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [],
+ "leads": {
+  "inc-20260221-59ea": {
+   "title": "Lt Col, soldier martyred in Bannu suicide attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2593934/lt-col-soldier-martyred-in-bannu-suicide-attack",
+   "via_google": false,
+   "published": "2026-02-22T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Aaj English TV": "icons/aaj-english-tv.png",
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Dawn": "icons/dawn.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

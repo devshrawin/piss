@@ -1,12 +1,12 @@
 import {
   $, el, state, list, str, num, has, fmt, words, label, plural, plain, place, formatDate, formatTime,
   hashLink, dayLink, addIcons, fetchJson, reportButton, reportNote, issueLink, BRANCHES, STATUSES, FLAGS, REGION_NAMES,
-} from './util.js?v=fe25d059';
-import { article, names, firstFew, copyButton, RULES } from './article.js?v=fe25d059';
+} from './util.js?v=f92d620f';
+import { article, names, firstFew, copyButton, RULES } from './article.js?v=f92d620f';
 
 export const PAGE = 10;
 const STEP = 20;
-const FILTERS = ['#f-q', '#f-province', '#f-branch', '#f-status'];
+const FILTERS = ['#f-q', '#f-province', '#f-branch', '#f-status', '#f-period'];
 const KINDS = { incident: 'incident article', rollup: 'combined total', claim: 'attributed claim', recap: 'recap', opinion: 'opinion', ambiguous: 'unclear' };
 const rows = new Map(); // id -> <li>, so that open records survive filtering
 const records = new Map(); // id -> promise of records/<id>.json
@@ -25,11 +25,13 @@ function matching() {
   const province = $('#f-province').value;
   const branch = $('#f-branch').value;
   const status = $('#f-status').value;
+  const period = $('#f-period').value;
   return sortedIncidents().filter((i) => {
     if (state.day && i.date !== state.day) return false;
     if (province && (i.province || 'Unknown') !== province) return false;
     if (branch && i.branch !== branch) return false;
     if (status && i.status !== status) return false;
+    if (period && (i.date >= state.data.complete_from) !== (period === 'complete')) return false;
     if (!q) return true;
     return [i.id, i.date, formatDate(i.date), place(i), i.headline, searchText?.[i.id]]
       .join('\n').toLowerCase().includes(q);
@@ -55,12 +57,13 @@ function resetFilters() {
   state.limit = PAGE;
 }
 
-/** Show the log with only one filter applied: {day}, {province} or {status}. */
-export function filterBy({ day = '', province = '', status = '' }) {
+/** Show the log with only one filter applied: {day}, {province} or {status}; a province can come with a {period}. */
+export function filterBy({ day = '', province = '', status = '', period = '' }) {
   resetFilters();
   state.day = str(day);
   $('#f-province').value = province;
   $('#f-status').value = status;
+  $('#f-period').value = period;
   renderLog();
   $('#incidents').scrollIntoView();
   $('#incidents').focus({ preventScroll: true });
@@ -315,6 +318,11 @@ export function setupFilters(regions) {
   fill('#f-province', provinces, { ...REGION_NAMES, Unknown: 'No province stated' });
   fill('#f-branch', unique(incidents.map((i) => i.branch)), BRANCHES);
   fill('#f-status', unique([...incidents.map((i) => i.status), 'pending']), STATUSES);
+  $('#period-label').hidden = !state.data.earlier;
+  if (state.data.earlier) {
+    const from = formatDate(state.data.complete_from);
+    fill('#f-period', ['complete', 'earlier'], { complete: `Since ${from}`, earlier: `Before ${from} (incomplete)` });
+  }
   for (const id of FILTERS) $(id).addEventListener('input', () => { state.limit = PAGE; renderLog(); });
   $('#day-chip button').addEventListener('click', () => { state.day = ''; renderLog(); });
   $('#more').addEventListener('click', () => { state.limit += STEP; renderLog(); });

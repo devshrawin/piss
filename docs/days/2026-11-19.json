@@ -1,0 +1,320 @@
+{
+ "date": "2026-11-19",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-1311b1d3cd",
+   "title": "2 cops martyred in DI Khan, Bannu",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/print/1449503-2-cops-martyred-in-di-khan-bannu",
+   "via_google": false,
+   "published": "2026-11-19T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 18 Nov 2026 in Bannu; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261118-327d",
+     "date": "2026-11-18"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-36b386924f",
+   "title": "Pakistan: Two police personnel killed in attacks in Khyber Pakhtunkhwa",
+   "publisher": "IANS LIVE",
+   "url": "https://ianslive.in/pakistan-two-police-personnel-killed-in-attacks-in-khyber-pakhtunkhwa--20261119122200",
+   "via_google": false,
+   "published": "2026-11-19T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 18 Nov 2026 in Bannu; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261118-327d",
+     "date": "2026-11-18"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-8fca61d350",
+   "title": "Pakistan: Two police personnel killed in attacks in Khyber Pakhtunkhwa",
+   "publisher": "Eastern Mirror",
+   "url": "https://www.easternmirrornagaland.com/pakistan-two-police-personnel-killed-in-attacks-in-khyber-pakhtunkhwa",
+   "via_google": false,
+   "published": "2026-11-19T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 18 Nov 2026 in Bannu; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261118-327d",
+     "date": "2026-11-18"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-bc1abc74c8",
+   "title": "Two cops martyred in Bannu attacks",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2641126/two-cops-martyred-in-bannu-attacks",
+   "via_google": false,
+   "published": "2026-11-19T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 18 Nov 2026 in Bannu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261118-327d",
+     "date": "2026-11-18"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-11-19T08:00:00Z",
+   "incident_id": "inc-20261118-327d",
+   "type": "revised",
+   "text": "Count revised from 1 to 2: IANS LIVE reported 2."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Indian troops kill militant leader in southern Kashmir",
+   "publisher": "Morning Star | The People’s Daily | Morning Star",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGN4RlNPX1JuaXhkbmllTF9kakdxS0RTRXJJZHhDbnJpS3RPanFSaGNYM0h5MjZYODFfd1E0SnVjWmtEdHpvUHpqeWpNaDBrUlI5RTNjTkQ4cGltdV9LUUZGV3kxRElnVGtBUFJERy1uUDB2bHI1TXFBTmhXQzBUSEs2QkdBb2VGYUgtMnhkcWhhOUdudnc?oc=5",
+   "published": "2026-11-18T20:39:22Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "16-year-old killed by Henry County police was shot in the back of the head, mother says",
+   "publisher": "WSB-TV",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLUFQam1jYkVvMUttajFFbFdHZEpjY2hPZ25hMUVucU5sSEYtdnc4LXhGelJMeHJfR1R3bUttRks1YzFoRUhfVHhkaGlGVl91Y01GNkREOHR3dFdvSWZQa053dWZmMm5BN2FYeUZZQzRmS2x0cVFlb2lqajJwcVNGNkJIcjNxTnlMbFA2Q2JvRk9lRWVURjJkeHhLVjJ1VEpzeTV3VDBWejljRzYzMGxzamhQanZheVdtVGJ3ejNmZ0tfOXladzhtR21vblNIR1ZnNzZSWmI1dE1kcXJVUnJJ0gHzAUFVX3lxTE0xSDZrMTBlY2Z3YTNCNHdSekwxbGV6bzhwVHNTTFJHeTJlb1pCV01CeDA3LWNBdHpzRjNrSHhWekNBcHgwS2FpRVBHaWR1MldwcUh6em1UV29iRE10enEycVJsWktiZ1Vua0Z0cjREZWVmTWdvRldwYU1XUVpfT2pJd25HbW15TnlVQ1VJZmJKVnc4bGUxbV9SNkwzRmpOblU2Qm5XVks4V1J5cy12cUtaNzBqVlAzdDdKYWl5MlBUXzJSd3lmQUJLNGZXWDdGd1BDck5TaWw0Q195SV9wWGZHeDVtNnRSS3VqRlI2V1FVNHRoVQ?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Madison police officer who shot, killed Corey Ruiz will not be charged",
+   "publisher": "Channel 3000",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQR042eEp5UEtjNXJ4WkZqQnlQV0NpelI2WkVTMGdRYV9XT3o1aEVDODhHZnVYbU5jVnU4cldzWkFLemdnVmtBd0xlbUFhSVpxVHRhZkJrV3EtZ0tRQ3NOUkdraGxUb2k5cXk0MVZtd21sZTFmdGdyMHRrZUNFRE5XSUM3ODdSdG1aM1JNd01MSWRIdGwwTnNwTFdhZFgxRWhJb0l3NXpGVVhub3M4RnliVzR1aG9EUjRSb0llOTVaUE5xUWFPR3RrQjlXMTNTSzhEM0RCb29WRWxTV3A0WGZFS3NzdXBqNTA?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Johnston police officer killed man who pulled out gun replica after Sunday traffic stop",
+   "publisher": "weareiowa.com",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTlA2bEZHWVFQVTRIUURNdU9JUGJxbDBaSGYzTkc3VTZ5bVN0SVR4TnpTejQ2dkF1SUIzRGFMTkUtemwwZDBPMWVkMEhFTElpWmlzYWt4elZyZTlpYThpZ2FhWlJGOGJ4cE83WTE1d1o3SzhYUTN0cFVrUm1XVnRXcWVsWDJuUWxHRGpLcFZ2NnpZM19zQTR3MUNNZGN0Z2V5RTlsWmRTRkVzTGRySURvQkVHQ25IZ041Rkx1eE83cnN5dzFwUy02RUZFd0NLVkhLZXFCWXUtX2pTQUJTNFhwZEhZckJtb3g2N1lXQjN2RG51eElZZXFr?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "22 TTP Militants Killed In Khyber Pakhtunkhwa, Says Pakistan Army",
+   "publisher": "Afghanistan International",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OOVFVTEJqRGlUdHg3LU1rS2RLc1lKYnM0RmZGMmNhZTlIMHM2RldkVWNlMG0weVJ1ckE1NGtFX2tWLUhMUXd5c2ZrWENqS1E?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani Army announces 22 militants killed in northwest security operations",
+   "publisher": "سانا",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SLU1HWklYUUU1RWl6TGwtUnNzcl9TTDllc2E0ZGFLTjlSZUdXV1M4UGYtT0FLaTNVSk5tSWstd20ydi1pRDlXZ2N5dHItTVRNUV9z?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Mother of teen shot, killed by Henry County police says her son was no threat to officer Share Add Us On Google Add as a preferred source on Google #atlantanewsfirst #crimewatchatlanta",
+   "publisher": "Instagram",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DZFE0NkxJbEFCUG11dExzdFNjSTZ6bWZyZVVpVnFhQ3RoQ1hBWDJQVDl0U0hDYmo5RzY2MjNXNGJBekwydHIxSHRNbUJNSkJQN0E?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Concert to be held for police officer killed on duty",
+   "publisher": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpYU9nTXFCeWpuZTFNbFA0eTJtYTBTTHBkSmYydER4dlRoTTBfMEtJOGpKcEgxSWJsQ0puaGlaaGx1UzJmc2VEbmx5MVdjVklhZ3BZNlB0Vko3bmc?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cape Coral man killed in officer-involved shooting was holding Airsoft pistol, police say",
+   "publisher": "WINK News",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbkRaYWNBY3drbkpUVVp6T2JxZWI3eUhWRkhZdmFqRU9mOFZwaFdnUGhid1dTVGlyOWk1MnpOTjZ5YVlhc2xGZ0NvNHlSMi1FNDhLaVVJSmRvZENBZV9MeXF1eUU1ZTFRbGpvT2RqanJFUFhBTXVBMjRFeFZDZmNGUkllYWhNU3FFZ1QzVlRxS0RydFI2U0hicVNtNmUtLWZsWmFfTHhHbUFienl3aE8tRFk3SUVLSTlFcG1LakRQUTlmUjVwVmNwSENQcVpfZ2h0Z2F6eG1KUjFPTHFoeTE2c1o0WDdmSzBPaU5ubHRpSUZmZ3E0V2tSRDBqWUI?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Madison police shooting: No charges for officer in Corey Ruiz's death",
+   "publisher": "FOX6 News Milwaukee",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY0JsZVRqZF80RzZxWnNnVzQ5WWZzN0NyRy1scTRIZC1QS2JrSV91OHpBVmo0Z1hJRUpXR0M1SmRfOGVFZkNONkxTZDlOOHJGLXBiQXk5cXFpX25iYkc2RDVTRWJHOENLT2RSTVVkMC1mdTB3WWVwRzRlY3NXWEpEMEMxZW1JdTIw0gGOAUFVX3lxTE82ZVhyY05teHZSZmhJM3oyU1M0LWl1OVhXb2N5RkJoZkp0ZWlBOHVOTmwyMkg4LTZKYVlhY1Z1OGRSWkhCeC1kMXlLakJVQldldVo0WDNnVjE4NlhBd0d4RGlCczVYMHU5MGUyVi1qUkU4LVY5M2QtM3VUQ1d1ajhDdjA0bHBzb20zdUxuYWc?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Prosecutor declines to charge a Madison, Wisconsin, police officer who fatally shot a Black man",
+   "publisher": "AP",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1ZSN2N0aVZUclNSWFA2R0xFbXhobGI0d2g4TGtPZjc4VVVLODBpRDdkbjFpLUxFZXZGZU9RQTZoSExqcGZwc0hQR3lLaUNNYzZTem5aNVNHQV9aQlItWTRvS3p2eUctOU05RFBHY2ZJTi1ZVDZ1NFhSRVU3dVFMWlhDRUYtTzJNMkxsalJ0dXQ0VDBvRjZ2RWxn?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 22 India-backed terrorists in KP operations: ISPR",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkdEQmVmblh5M2hROFFraTB5WXRTUFNTSmw2T0ZZWW9hVDA1THVCUU05a0wyUkVCUE8tRExGUGlzeVdHZTZ1VDBxNDlMQWVOb1hTQTdHQ0FhTzl6R09lem83aDhMdmgxalJQYnJRLVIzUl9EMmx2amhjNjk5bWRqUHFSYkl3UDhOREMyclJnNzhpVGJnNjd2cXRGYW1uUlpWZXpHMg?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Officers kill armed woman after she shot boyfriend, police say",
+   "publisher": "San Antonio Express-News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZmpoRkhGQVF6aXhiUVNMX3NYT3FONHVMYVZfV0l5MlNiaGhIaWxQcFFrV1k5VmQ3UmdhdWVTM1VtaEtfSFFXbkpLWk1mLTIwZzZRQjdIcTRtQjYyQVNuOENVdkZueXZIWlhnenV1WFJuREVjcGcySGxJdklfQno0OTFxT1QyMUhsYWFZTDdIeHZ6ckJJOXBQQUdDR2o5bmVLY3d1OTFB?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "ISPR: 22 Terrorists Killed in Security Operations Across Khyber Pakhtunkhwa",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbklZb0Y5QmM4c21vRllFQVZKYmlDS054N3pIb0ZEODlOOVdYVFBKWkl3LVl0Q1dKNkVSVExWa3Y1YXc1alF2cmlqenhqSUNOY0xJdjlfYWNWNDBXUFRVc09sRGwzMXR2dmx3cC1QeUdNOTZINGo5RjZLRkgzRklyWXEtYk9jbmdQaVlTc3phc0NJZTZ0TTZscUR2c0llTTQ0TXBhUW1NMNIBpwFBVV95cUxQbklZb0Y5QmM4c21vRllFQVZKYmlDS054N3pIb0ZEODlOOVdYVFBKWkl3LVl0Q1dKNkVSVExWa3Y1YXc1alF2cmlqenhqSUNOY0xJdjlfYWNWNDBXUFRVc09sRGwzMXR2dmx3cC1QeUdNOTZINGo5RjZLRkgzRklyWXEtYk9jbmdQaVlTc3phc0NJZTZ0TTZscUR2c0llTTQ0TXBhUW1NMA?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani military says it killed 22 militants in raids on hideouts",
+   "publisher": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWRZNlJkQ3RtVHU3OGhJWmwwT21vZ3pOb19BSVVNcWhZcTFnREFQNTVTMjF5c3dQcGhmUm5DRHI5Q0dWcHRCN0hMaFFFbnBUd3k0cGFJdzdvWlVIWWFzWVVqeFRQSF84R24zRVEzTWFSUWF6T2wtazVnbmlwVDkyYXNkUVZoMHJNLUJwV205Y2dqOGMtZ2tZLWRJNmZSWGRQT1VEbWVKRFk?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan military says 22 militants killed in northwest raids",
+   "publisher": "The Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSmw0TlFKRUlFVjRFdkJpaFM4X2ZELTVUVzNUWEpxcWFQM2pWMi0zSmNxbnFXT3g0cEM4N2NRQ0hHX2NVMEduZ1M1Zm9CNTdDVDNub3FpbWt4R25Mc3FwLWpBdGFVanNrb3hpWkFFZTIyaFA2R2lWOENsWFROVzJobmpGbl9yR3JLeEk5MVRiQXNNZkxQMGg5SVlPT3N1SlhVeGp6VHRqNlR1ZTg?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "At least 22 terrorists killed in security operations across KP: ISPR",
+   "publisher": "Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaW4teHF3bDVTa080bjRDSWRaMjc1dDlMTzFrRU9CX1pPRkQ0TnQxOUNBQmk0MjhodVo0ajRsV0tPSzZBODF3Q2F3aGc3dHozeFM1bmo0bmZFQ0N6bFVDaGZ3Q2VzZTNzaWZTdVp6RmN2ZU4zUjJpZ0hBbHhKNExTd3BqaTBtSjdiN0dqQ1BTVGN5NmZlYUQ0RFFmUlAtbHMyODJieVR1cDloU0XSAVZBVV95cUxNV2R5QzZFQ21aVWN2THlseGJ4bEd4cndUZEc3ZllMZTMxVEdaa3JuTldSQTBzSFRhUnc5VVpzOXh3Vnh4T0ZkMF9LQnJqRU1BVWtZYnNWUQ?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Haiti police say at least 34 suspected gang members killed in raid",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVJJVW1oam91RTJIZW91M0M5dW53dng2cjlJT3NEZFltVDRkS1ZVWXJPcllHNDlGY3R5SEpCS2RpdDFiSWdydGZyeGQtMXlBVjVzazBlbXQ4eWg4RkR2WjluNjFSamF2LUVVMW1MTXpPR2NMWWZkLVlaM2hhMjQ4dEJ0Z0MyaFFnWmsxNnQzcU5NdVE5MGg1cW9YYUZPT1pFdWVxTDAzTlUxaXps0gGyAUFVX3lxTE1Kd3Y2Yi15MnlHQzRTWERwM2VBa1dhYzFCR1h2ZkFKY1BpRWtkWlFMdEp2R0hnVE5UVkttQjRyNnVnMUVGZUVrY0lBaGN3X1hjbmd0WEZHY04xZ1VHRUJzNFhIazN4REpScGFwVXFxdGxoaGtHejJCMDM2WlRLM2NJS3daV2luanB6MnN5RHpENDNiX3BTOWJ6eTd1aVE2QUJ2Nmx3WjZNVTl0bnh0M3pEeXc?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 Syrian security officers killed, 4 wounded in raid near Damascus",
+   "publisher": "Anadolu",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcTZWV2stazQxcXZyZXRIZ3IzZGlnREl6amlMNUpYYVY0S2VyVmtxTFUwQ1dPSmxrRGkyVEdfTHB4U1F5LW56WlgwTXJISUx1VjhicnVMZmtvTWxfYjNmY04yX0xtOUVCSXpTaEdlLXVJUHNpMDhqSnZhOXMwLUI4OE91TTcxSFlQUVdhWm5vckd4WjJHU3pWSkJRUkFVV0pIUU5pby0yWHZiZ1BKbmNZ?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Military Says it Killed 22 Militants in Raids on Hideouts in Northwest",
+   "publisher": "ASHARQ AL-AWSAT English",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRDlrTVpaRXpCR0dITHVxN3pybzRrQ2hLeDkxcUFRaGhFcmgxaEhyRmx4OGtxSmNiY3dpUGhuVWdDT042OFFvWFN2aWZ1cF81Uk9vTmt5cExURUdlTU5SZUpxR2thT09Bb0tZWEVMR2toY2dqRTQxYUsxUURFOE9TbmpVaEM0emg5Q19uTjFPLTRCV3EtZXdfYUllRlRJanJXMzJvOGZTR2VPU2RTOFItcg?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Evansville Cop Hit And Killed Family Dog; Police Contact Owner 3 Days Later",
+   "publisher": "Cowboy State Daily",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdy1sM3Z6OUp5V3VaakFuTmdvejBla1BZUVpJUGxvcGtsWmgxWTd5NDZqRVBCdVRvUGxVblBTbWxaT1VGY181REVlR3VSTWpuZjkxalpVdkNwNlV6ODlwZENLNnpYODdfN1VidXZjRkVUNno4OG9SNjRmWkdlSE5ZZEdqQ2VXRHIxdVVza09fOVpfWGV6REtZdy1FRDF6LVU0bjVJbnBzR3NFN2tRdjVwaU9sMnRrUQ?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mother of teen shot, killed by Henry County police says her son was no threat to officer",
+   "publisher": "Atlanta News First",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGh2aFl4cGpzcHVmSy1XVUxoOFdGYkM3cjByeVFfdktDd2RwaWNfOUNQcWF2bXRIXzFDcjVKTDZsNjRIN0dQSHR2UUplSTljRXJDWGdqdmo1NU9vai1YUUJnZk5saVR1cUhBb3ItUGxReVpsZXdFSFpPOFphQVRPNXJTVG1WR1VGSndLcXlWZjJlUmZXZXBrZDAyOGVoRWpWU0dLd2d0OTdOTXZNOFk1dllmYUttd9IBygFBVV95cUxPUDJhRmdleEgxdWJfXzVmc3BIM3N0dDBBeDhYbkt1dk5ZSG9Dejd1TmQ3VEpOSkl2d3FEZkkwejAyV3hDZUNyWHN0cFFKdDZlSUMteFdZUld5OW1WYl8tREloY1E2YkxkRDMwdkE0MlN6NWZlTks1MFZ6Tml4cVRTYUsyU2ctZ0tMV1RmZWVsRncxckIwbWJFUlZ0X3ZYSW11OFpKTkhpNXdHck1DM3NoSndMb0p6TGFhMXB5MHdYV3lEUlZzWEFVZWdB?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan military says it killed 22 militants in raids on hideouts in northwest",
+   "publisher": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbWx0MmFBUlNuSEI0VUVsWTROVnR4endLaFBiS0pJbWZ2dW5hS0dYekhySmt4MThpaVpRTUVndDFtZU9MRXpFc09pSGFROXZvM1M2SW5BTmZGazBFcVdUaHN3eUI0ajRxUS1sblhQNEZtbHZ6MnlDV1NUT1ktbURuTnNsUWpxU2ZITmxhd216YmtVU0o4WlFxNlZFYlU1bHJPR1ROcTRRLXhwd1Vsa0I0UW9ieGhtam45?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Indian man found dead in burning car in Canada, police suspect targeted killing",
+   "publisher": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUXpiRjRta2UzWWFLSEhKcU1NX21ISWVrRjJuN25XMTczX0NjWk9FSUtMWnRjQ2REeGpIQlpHcTFJMm9QQWJkeU5vRUxVMVZDemhyVmFIQlg4bnBYX2pnZVJSc0FNYlJBRUp2ZmxKXzBZMnFRWm9FeEFrTWdJb3htTnFYZHdveE56dFdzNnhyaFpRZVJjODY5dDFmT3FQWmpleTUtT0JSdFlRaS1IdENoV1pySEoyNW9sZGk1b3p0bWdfVlN3Y1Y40gHcAUFVX3lxTE5WbS1QNV94NGIyclp1cXdHbXl4NS00b1dzQkVuTkRraHc2c2xOZmh5QlVjd19tSUMycU44bTVsd1lpSUIwYXM3OVVJV3NOZkpHUnd1aVpockRXc3NxZWc1LWMza0xiQ0Y5Z2ttdmlULUdSNGhPMGxESmh5ZHZjR3U4Q3dydGduRjd5LVptTnUwSFh4UGVjX2NkU2tIVG5aZDBSeEQ1bWwtRzQxSWI2cDlvc1JONkRTS0Z3MEFKekRMaXJNTkd1dzJaWGwwaDdoT2lTWktYZ0xXT2N4N3Q?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan military says it killed 22 militants in raids on hideouts",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLTN1Wm96amJnblZZZk14VkNVM3ZxS0tMVnhRdVNTbmNKd1FLbUVycGVnUDhUUDVwcFFOd2hKRERtOHZuNk5GSDYtWDFfbld4Mk1uNlEwcjJ6RnQ3ZXpQc2M4VTV2VjNFSERHR0E0X0JTWnpGbWdGOHUzMjUxWTA2a2lBRjBlWlVKRUdrV3RJLWJraTc2TlZlcGdqUGRsUDJtOUl4OV91T2tpU0tFUXJnME5iQ25zUVVFZ0lSYzFlNlJtSGs5dmtVRGhn0gHQAUFVX3lxTFBONHVMeXp6c0xUQnBfUU5ETHI2TmVJVjVpbC1Mdm1jczEwNzEwVmkyNk84ZXdWTnc2WklQRG5ra2FtdU1rYUtMbEt3T3ozQ3RMRGdNd2Vpd3Q1a3FxRmJYTkFKUkNfRk94N2hQSVgzTkhSMHFMVHhDMzFpZFdtanZqQ0RKZEdTZkhwQktJVkRna0UxWnJESGZsWThIdTRTbTRMeHlfbjU4dnR3bzZXc2psamh3ZFJ2SDVRaUdfSjFIRFlqNHFnT1RvUFR1dGtzODI?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Gunbattle breaks out in northwest Pakistan, military says 22 Taliban militants killed",
+   "publisher": "Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRlE3SE5qVVltQnhSMm1OU3NrdTVGNGVVQ0I3eXRJNWpsSjJLVFNKRzNTTkpUeUtCeUlCQUQxMzZxa3hRSVZQV1Z2NFRhc1k4cERmRjVSNS1GX2UtOEtHWmtfSzk5MWE2X3FYdFhxcmRDSUk0R1R2SGt4Y3pZV0hNRk5lRXpER2dtbno3QlJKWGNWR0FOSlM5RXVDam1ZbWFYVnhYU2E0aFZzU2c4cXBOZ3JXa1ctV0ZIdzcyRE81N01telBPeE42amhR0gHPAUFVX3lxTE93Ql9POWRzT1ZGN3c2S05kQU12UnowMFBOdlR4bU1iQVZJQkVvS2tZSUlfUEFWUnd3QmkzaUstLTlmZTlwRjVXOUFiOTZSbDdUaTgzc2t4NEkyN1M1N0NRbm9LcmNiRi1wZDJNeE9IUTlaUlRsMENkTnI1cnVfNWV3bVk2cW14aU8xUU5FYzBUWjBNc1Zzd2Y5eDNic085TmVwQ2o3WEpmUXVrZkEwTWxSWTBsVW40aXpBZnN5VUtRNTNUYXVha0ZLNlo4VXJnUQ?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Georgia police officer who killed HeeHaw the donkey returning to duty after no charges filed",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVEJNSzZUNEVtVC1janp0UTNaVnhFT0ZObGxDWHJ6czFzMDlvZlVWQUtDNWdBajdaVERhMXRTSFR6MTFpRDVZc0dvOHd2NHpiSjJZNXRMRVU5V2l2RGNNWVpMWGNnRjBBVTV6V0RIT0RjdjJfSkYtZWdwR0tQWGJkb0NSMFNWc25oQl8xcWFDbzZjTVdhX2dERDhJVjVraVlwTHVfeG5KMjFnNkZ2a0kxWW44VVY3SWdpV1gyangzT284VDVnYms0TDZ3?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan military says it killed 22 militants in raids on hideouts in northwest",
+   "publisher": "Al Arabiya English",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQUtxb29XZk9GUGhMLTFNZFZSNGVXeTJKSWE1ZWtRZUNjdFFQN05USzF2dnZiZC15UUMxaDhBYmhpaDFRYXRKQ3BWdkNaOS15dTNCdFlmV0ZKYkFWZVJSYWJWSG51c2RIYlM1ZlRVcXhUeWtMN21iQmgyM3VBbG1xT3JnX21Uc2YybVNIUkhwMmFvM1dIR0xsWlBpQmI0OURSSW9ZVElSZnBncV8yNFMxTE9mMGdZaEhybkJsMzRuOUxmNFhwRnFYUmVaONIB0AFBVV95cUxPQzdiQUhDZEliME1pRzloekc2bk50ZnNxM0trVFh6N1NmM3FYUHRXeGN4Ty14VHNlTGpHb1VFNy1Ib2t2djE4bHpYNXJLWjVxRXppd0tVYlh3eE5yVHAzX1pnbXZQZGl1UzlrSkVtMWRHSXlTdzJFUmZoNVZJd1VSdmdDQ0pqdkZNdDZxc2FodndvM2FXRWlPTkpRVGtQVVUyOEtNU0lCbm85WTFnNHRpY096R3FfSkRQU3VNN1hxd1lDN1huUVhYdjhqNUFnTXBD?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Man killed during confrontation while looking for girlfriend's missing phone, Houston police say",
+   "publisher": "KHOU",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZEs5Tm9MZHZZYVF6bFJqeGhYdk0xTkFVSV9FSzNYRDJrS3kyNkh1QU5jYUY0ekk2T2FuRDJiNGRMbzFDR2dIRXF1WTR2by1OMXM1d011UnFVcHAtZFNROVNoaGloSWUwTFZFd0ZTRklidnRyNGxHMlJfdHdJLW8zOU5YRnFlZFJMZnllbFphTXRPcS1obWJCbVlxQmhZMXdIcXkzOHlvMFFNY3c3dmlSbThpb2FMYVFlWGp2bDVkVFhYOHAtSnI0ODl2QkdzZw?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "22 Terrorists Killed in Pakistan Security Operation",
+   "publisher": "Ratopati",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFltS3VWMUl1RXRKN0tXLWg5TDdkTG1kd0dqU2tCdjBaU1lEWFBlQl9Ea1R1ZlJ5b2p4VjdiQ2dUMDVhaXlJdTgtQ3huRDJQUTZ3eFFxWXVELUlmcVg4VmRBTE96WlpvX2V6RGFpOEk2OVphdkh4bnRESVN0Y0tGVjlBWVVGeWRFU1FqSWhn?oc=5",
+   "published": "2026-11-19T10:35:59Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ASHARQ AL-AWSAT English": "icons/asharq-al-awsat-english.png",
+  "Afghanistan International": "icons/afghanistan-international.png",
+  "Al Arabiya English": "icons/al-arabiya-english.png",
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Anadolu": "icons/anadolu.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Firstpost": "icons/firstpost.png",
+  "Geo News": "icons/geo-news.png",
+  "Gulf News": "icons/gulf-news.png",
+  "Nacionale": "icons/nacionale.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The News Pakistan": "icons/the-news-pakistan.png"
+ }
+}

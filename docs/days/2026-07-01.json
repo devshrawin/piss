@@ -1,0 +1,65 @@
+{
+ "date": "2026-07-01",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Roof of tutoring center collapses in eastern Pakistan, killing at least 14 children, police say",
+   "publisher": "Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQczJlLWp4cXRNLXlpZkVhMnpPUkc2Y3hEc1ZXWDZZOG1rU0UtUUFjVExDX3NYOXNRc2thb01UUF9OQ1NmZmJHSXoxV1h3cF9ROGJZaVFSVm9HQmJpMnF0T3MwSnZndjZOc1NvS19LazNEUklNQkdQRWZJX3lKVDFHelI1aG8tRy02c055TjRJdGdXWEFYQW9EWmNuZXE0ZUtFSFoxS0xURG9KbGUwbTl3SFN0N1BtU3MxZGw4Q2ZyaFlQcEpqSGtud0dkTkc0SEZzMVhMeEo2aUI?oc=5",
+   "published": "2026-07-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Family of tourist killed by V.I. Police still searching for answers",
+   "publisher": "The Virgin Islands Daily News",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeWhaUzQ1YjNLWmhyU203aTVvTmowNktQb1NBNFo4V1pUWkNMbTlINElrVDJwNFlQaDUtQnJXMEpqWlgxZXd3RlBybnY3VENTTWNhLVhnU2dTUnIySnhLUm1seGpRbG5yZVNjd1V3RnFNNkt3cVRyZHlJTlFNYk1SbkoxZllqUGlvc0xWbFBRdURjN1M5MkFuRzVqN2htMXVXRmJ0U1ZXNktTNTUxdElWWmY5V0ktWmQta3Bud1dZRW93SHEyU2xOT0VaZE9PWXNMSVVFdGVvalhUX1lRcGhFMnhtVy1GaUFrNWZjaWZEc3E0Zw?oc=5",
+   "published": "2026-07-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Indian opposition demands defence minister's resignation for 'lying' about soldiers' deaths in 2025 conflict with Pakistan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCZ1RNT0JIMlBSTTRuSEdqMFJWbm1xd0VGSVoyQnBDanEtazBmNEluWW95elZ5dWhmbmIwNWROWGVSQ0dJQkV5aQ?oc=5",
+   "published": "2026-07-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "State trooper killed in I-81 crash in Schuylkill Co",
+   "publisher": "WJAC",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZG5ZZG9FeDhIMW5OdHlhcFd1ZFBzWlpUbXN1LWRPYlgwcXE1S0VuUUlPMF9SUzFYQ2EtNEFObHBLd3JoYUZGUHpicHppZms0WDJVb2F4OFRWaUs3REQ3SlZXcWpFamlleU4xUDIwVEJjNUJzQ0tuaWxuOHFCU2o5ZWRKYm9kVi1m?oc=5",
+   "published": "2026-07-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security Forces Kill Two BLA Terrorists in Nasirabad IBO, Recover Explosives",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdDNfMGh6YkhRT3hYTTc2ZFZOcXgwUWNWLWxEcHNNcGhJWnUwamw1U3JPSDhWNGZ1bVVtalJrSWNhc3lKLWcyZ0lydS05WmVhVzhycDJmN3d0SHhoaU9tNXVWTlBFclpjem5ZNzcyVkhqRS0telNlc2hrcm4xMHpaRWRTNHU5aHFhNk930gGLAUFVX3lxTE50M18waHpiSFFPeFhNNzZkVk5xeDBRY1YtbERwc01waEladTBqbDVTck9IOFY0ZnVtVW1qUmtJY2FzeUotZzJnSXJ1LTlaZWFXOHJwMmY3d3RIeGhpT201dVZOUEVyWmN6blk3NzJWSGpFLS16U2VzaGtybjEwelpFZFM0dTlocWE2T3c?oc=5",
+   "published": "2026-07-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "'Dragged out of police vehicle, stabbed': Man killed for protesting eve-teasing at Jamshedpur bar; anothe",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOM2o0XzB1aHJHdGZrd1dkcC1oZ0w5ZTh2MUMxcmhrUDZMMGctXzNpTmJEaFQ4b1Q4MnN6UlgyS2k4ZTNaelRhdnF6Z1Nkek0zTXdsNV9JRGZwUldkaDJPMnRxMm9zRHJ4eG4tUmxJQmQ3cEhFbnMyNHExZENaa2d3ZllLYWthbUp6RDRYZWx4TExaOUtCdlBmSk16TzJEcTMzazV4ZExOTndiRDVDYVVzRWdnOTdCTjFKa29mMXJEN0ozbUFLdzZyRGJld3JjMlVIUzVfMEdKekFwR1J3czJ3X3oycE8tNTVwYXhvR01CQnNGQk44WFBGRWNuRl9QQnBWbmlTak93c2JrQjVJbDRrWm9TY2dPUU3SAZwCQVVfeXFMT00yeklQM1d1SGNfVy1aV2xiNUZFWTF5aU15TnNWTVhNOU8yZ1lLWnFWMGwyblNOTzZnbEtDZkl2MHV4RnB2OU9rNng2Sk5iVXZrZmRfSmRYamVUVFBjcDRaWmRfVnJGS0RUblZNMnBOMHJrMEN6VDlzTTk2eGttSjdZYjF4NGNuNllvQTJMdzdUa3AzLXA2X1c4SEtMQnI3VWJ5Q0V0cjE4SUhzd2t5enBxLVF4bGFjQ0NZZTRTbUlIZy12a2hoM0ZYYTF3blRtaWx3aVlzN1RTVU1ucWI3OE1pOTZCWnlDSmZMSnZudmo4Y1d0d0NyZUNjTGRhSHVIWUFVX2tJZ1pHVDRFMVZjc3pYTy05TFJlbmtZbGc?oc=5",
+   "published": "2026-07-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "New autopsy of a baby killed by police in Mississippi deepens outrage",
+   "publisher": "AP",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZnRhdDdPVDRTdDgxdms5SF8yMlRjZkVGb1EzQ0RDTm5PdU1QV2ZDRmhqUDlQWjZULTlENnBqWEd3aWRvRm9xVzdPYmJ1WUV4S3ZBTGs1bkt3ekZtR0kxRXIzVXI5RjVON2lfRkw4Zm1fRllNTkx5ZVRuMnpMWDhHVjhYdEU5Tm9tRng3SVBUOTd3TktESWlaYnFPUDkwS0M2UjVnOWEzdXhtRFBJ?oc=5",
+   "published": "2026-07-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Washington Post": "icons/washington-post.png"
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "date": "2026-06-15",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20260615-9a6f"
+ ],
+ "articles": [
+  {
+   "id": "r-062af414eb",
+   "title": "Pilot, naval officer killed in Pakistan military aircraft crash",
+   "publisher": "Pajhwok Afghan News",
+   "url": "https://pajhwok.com/2026/06/15/pilot-naval-officer-killed-in-pakistan-military-aircraft-crash/",
+   "via_google": false,
+   "published": "2026-06-15T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": 1,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4210ed6d4f",
+   "title": "Two pilots killed as Pakistan Air Force trainer aircraft crashes in northwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/two-pilots-killed-as-pakistan-air-force-trainer-aircraft-crashes-in-northwest-2647224",
+   "via_google": false,
+   "published": "2026-06-15T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-5014d908ce",
+   "title": "VIDEO: Two pilots killed in Pakistan military trainer jet crash",
+   "publisher": "Gulf Today",
+   "url": "https://www.gulftoday.ae/news/2026/06/15/pakistan-military-aircraft-crashes-killing-two-pilots",
+   "via_google": false,
+   "published": "2026-06-15T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-72c68fd7bc",
+   "title": "PAF flight lieutenant, Navy lieutenant martyred In Mardan air crash",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40425605",
+   "via_google": false,
+   "published": "2026-06-15T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": 1,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-744f246a8b",
+   "title": "Two officers martyred in PAF trainer jet crash near Mardan: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2613253/two-officers-martyred-in-paf-trainer-jet-crash-near-mardan-ispr",
+   "via_google": false,
+   "published": "2026-06-15T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": 2,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-84f9fe0d1a",
+   "title": "Pakistan Air Force training aircraft crashes near Mardan, both pilots killed",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-air-force-training-aircraft-crashes-near-mardan-both-pilots-killed/articleshow/131741667.cms",
+   "via_google": false,
+   "published": "2026-06-15T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a7f55c33f0",
+   "title": "Two cops martyred in DG Khan suicide attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2613200/two-cops-martyred-in-dg-khan-suicide-attack",
+   "via_google": false,
+   "published": "2026-06-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 15 Jun 2026 in Dera Ghazi Khan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260615-9a6f",
+     "date": "2026-06-15"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-e4922a8b38",
+   "title": "Pakistani Air Force trainer aircraft crashes in Khyber Pakhtunkhwa during routine sortie, both pilots killed",
+   "publisher": "Livemint",
+   "url": "https://www.livemint.com/news/world/pakistani-air-force-trainer-aircraft-crashes-in-khyber-pakhtunkhwa-during-routine-sortie-both-pilots-killed-11781509881854.html",
+   "via_google": false,
+   "published": "2026-06-15T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f68e29469a",
+   "title": "Pakistan military aircraft crashes, killing two pilots",
+   "publisher": "Gulf News",
+   "url": "https://gulfnews.com/world/asia/pakistan/pakistan-military-aircraft-crashes-killing-two-pilots-2-1.500574800",
+   "via_google": false,
+   "published": "2026-06-15T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Australian girl dies after Pakistani police ‘mistakenly’ shoots family, officer arrested",
+   "publisher": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcU8wbWJWZU5JVFJBejI3eXExaW8tU3IxUHF3LWxMUUpUUWZwRldPa3R5RjJhbmJ0SnJhekFhNERWUkxoQkdBTUgtT09xbVc0MnlSbkFfd2lMeDdCNDUzX1RTNkpfc2l2cUxodWdHSWtNTjR1cmpvZ3J3YjVDTkVrY2FWUzhnMVQtMzAtTnlsZV9LcTBrNU1kdHhOcWhhNWdrZ0pMYVpDOTU3aHQ2cGR4M09rczZJWkNtVUVBTkpwU1V2QkpRcUN0bS11NkFYS3pYVzJ2Z2dtUDdWRkXSAdsBQVVfeXFMUGNiczlwZUxZRWhPeVczcFhsN0RZa2RhMmUxMHF3NENUUmRGbnNXR291YnRwc0Yxa0FWQ2VYbkNJVnFsRzZBN2R4a0NoUndNQ0YzbnhuTWhfUG90QWpyQmFiWThvZFBka0dQdTNzcFlLRTh0ZGFYcmlVTmhfLVdfV0x2R2dBb3ZPMmNBSmo3OUFrOFJCMmhjeXp4MllMYlBNZXNyLWtPYk9FRkNGZ3dFQTZEcnlmemdwY2R3TWhhS2JaZjJSU1M4ZkZLLWxBTncybEcyNGFWRDgwS1pZ?oc=5",
+   "published": "2026-06-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Anthony Albanese says ‘Australia expects transparency’ after Perth girl Hania Ahmed killed by Pakistan police",
+   "publisher": "7NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWUxhLUE5bGJXeEItSEUyMXhuSnNBWFRQa1ItSlJPTjIwbWZmZlltTTVGWmhjN1lzZVctWGNiUFBrLXlfLXQ4SEp3cVdYTTNzWXVJalRKWTh1NWluY3lYUnlFcXJISTQtVFE3cHYwclYwdlVWTDRWMFpiUGFWQUlWdENGbEtjdUdlVzBxS3ZDRjVuTG5Xd2lscUY3ZThjYWJwZzNzZE5ZQ2VLdHNuampzbVgxZlhGcjUyRzlOQkJIOHg2TzJPZ1R5dmREa05WWk5UUnNHdEt6Vzg4cVBy0gHiAUFVX3lxTE1LT1BzV3c4WW0wQXVIS3Q4Ry01WHdaNXo1RkVxbDZUWExUUzZaeFJPYkNHV0twYnBLTFVSZEhHa3FYczlmUTFXaW9LTDdSeDlRemVLVVozZkJrcmsxS29BVmYzNFA3cmFFQ05vT1dSWTVHR2JsalBtRlBpZ2ZzWm9ocDNGZmxXWnUtSEhwUWFFSW5SMHZpdVFSTDc0V0lzd1I2bU5PbzVBeHZMVnMxZUxtRHJiMjZ4WVlyUm42NmRkNkUwN09DN1NsZEVQdC05aWZlZmlVMmRwUDBoYTFEa0UtM3c?oc=5",
+   "published": "2026-06-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Former Taliban Commander Gets 42 Years for Terror Attacks That Killed U.S. Soldiers and Hostage Plot",
+   "publisher": "Homeland Security Today",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNd25PLTVMV3Nkd0tkVkZqTFk4YkJPeTJFbjUydlE3TmJBamJqVXd1UzZ1NTFhNEtNSkFZR1NhSHktRGN3eHVQakNObmF1aUNkRFpiX0QtcHdVa1pKNDctZTVCU25yNWxIcXMtdkI5dmI5NVQ3S1lZdXNobmdyZUViQUM5Zl9CMV9xTms2VGU5MjFTRWt3eGtsWU5CVGVlVkhqTExJTTRDR2dBaXVvbEtJa2M0Q1BnNmhjWmJpM0NEMnZrSDhLSWxZZ3lCTUlheVVwV29HY0FEeFV0cWZQZUg1SkVPMWtpVjc2ZVNaaWVTWFNmX0E?oc=5",
+   "published": "2026-06-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Passerby killed, three cops hurt in Kurram checkpost attack",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUYVpoVVpZa3E0MGJHaDQtWE01ODBjaVRUcUxIZW1icGRVaXRMLVJTeE8wV3plOGkwa0syUEJualV2Yzh1YlFUQw?oc=5",
+   "published": "2026-06-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Australian PM demands answers after Pakistan police shoot girl on holiday dead",
+   "publisher": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MWkhTVDl3dHNudk95eER5T3RlTUFabVJaQ0s5Q2x1ekV4ZWhVLTdiejdtUnlqSzdrNWtlX3F4NlFyQXEtQmdYeXFDbU02aHhuMXMyMDdXMngzdw?oc=5",
+   "published": "2026-06-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Australian girl killed by Pakistani police in mistaken identity incident",
+   "publisher": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNUTZzcm5xQTNOeDdaRUVnWFFQd3JmMDl6U3lRc0hBeVZLcEc4MWJFUjc5OGRZcmVmaG1MYm1YTXdFRlhwRFhhNTc5SWNHSGlwaDRkMFZFdjgxNkctVjJV?oc=5",
+   "published": "2026-06-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani police mistakenly open fire on Australian family, killing child",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmY4ODNoaUN4UGhQOFVHa3A2bXZmVUVtVFppcW94bGJVdjdDUDNpMkptV1ljZWNmckZlQW56V3l0QVAxRVJVVm5wWDV4VC10VzItYUpOcmtRWVZWb2luS0wzeVU0RGlabzlWbnFsNUQydUVLTHlSVHdtRGw2Ujg2RUUzU0JuWmRud0ZJWVB6V29nOVZpVXBXX182ZmhoaHdVSFcwSjZlYzBEV3ZOWGhLTi1sc9IBuAFBVV95cUxPR1Z4Z2k0djdwUDdxUHotOHd6U1FkMVhxQWtxSW51cUNtdlFoSjU0eS1CLUtocDFoNzdJNWRGeUxLcjdJdFdaTmswYjJSN3lOLTBRaWJESlBQNmp6R2t2SUVmc3JvbUcwTGtWWTJrbHVBbXlTbk1Nb2JKYW80SGRXOUVyeE94T25yeTd2QllocjljRE5oOEZXdHphaVpvTHVWTTNsclA5TGtfR1FTby1KR3RLS0pYWUpf?oc=5",
+   "published": "2026-06-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Family dog shot and killed by LAPD during Knicks celebration at condo in Canoga Park, police say",
+   "publisher": "ABC7 Los Angeles",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTm9peWpYZ0phTEp2OUJ3Qk84cnJjRm51RHZEWktFSzNLaVNjZTB2UkFSOEVHSjRyVE9JTWFzbnRwQ0FsR3hQOHIxSWFDSFZKeGN3SDVVRTBXZ0oxQjhvbnFCdUMzMEU5U0k4THZCSUJpN2xhRVV2Z241bVVfNGdCalBkUUR4c3BUX0pmZVZyMlhYTXN0cUtwYlN0c2FBOW9ZbVBoeURKSUl1c2s1MW9jVlJXV2XSAboBQVVfeXFMTWR1NktfUzZVSFBucVVQMWxwTHI2bkpDeWpnVjVNWDRrc1JHOWFXak5nTEpXaHMwU2hQSDVWazNaX2lqdzJ1YUk1NlRpeGFsZ0w2eUNFMlA2aEFsZTRNQzJiMGRmR3V4dkpGTGV5SXdPcmNpeVMyOThCTjRlTGctRENGS1NQZ1pXSW5RRW5ENHJ0dDhUNUVkREhVc2hwMUtfM0RlVkFLUE51OVhMa3dDQTcxXzhsVFpMY2p3?oc=5",
+   "published": "2026-06-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Girl, 9, Allegedly Shot Dead by Police Officer After Mistaking Her for Suspects in Armed Robbery",
+   "publisher": "People.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHBaUThDbl85RHVvNDJOektRaDBsSzlfWDhpUlhFalBGOU1wS2hXdGtTUFg4X1Z5WG4xaE9xMmgyZ0JmMEkyNHZ3RjJTNDdLaVZFTkFlcnVRTTJWTlpFMGlPdjkwazNZcHZ2dUhSNy0zcDN0MXdTbVJEZ0FSa2dZVHlSN3I3eGRScnZJV2tPZnZCVmVwN0FNZnVDMFQwNDY2LUdxdjNBUUhjUjhCWk4tRnM0djdVZw?oc=5",
+   "published": "2026-06-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police mistakenly shoot and kill Australian child in Pakistan",
+   "publisher": "Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY0x0dnlqcXNKODNnRFQ1LUZ2MTBMdzMxcExtd0YtdjZvWGVXSmlVOWNHRVBLWUdHU3pWRHI1d0JLSWl6ZVpvb1loRUx6M2NMRnh2R2NVM2thbk1TMU9yU21YTXUtUUlsdk9CaW13bklpVk0wUGk1b19EX01DUFFoVVpnWlZPbXR3dWstSG1iSFFSSVBDYlFzZWpVUUktUFltR3ViLXVNYXk1M0JYWmRWMWJHcWNCU2pxTE5B?oc=5",
+   "published": "2026-06-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two civilians killed, over 30 injured in attack on police post in Pakistan’s northwest",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRG9xZm9VM3cxX2pLdkMweDA0MWtxZm5la2VjQTdHQkQ2aVVkeG1NZmVfNG9wTkU2Wm9aX1dUc3lNdWVxUjZGLWg4RXJZV0VLeGxoRWl1WW5fOE5qNS1YWkZ4UVZTTUE4U0lpT1c5RE5xY1FzSDJVUFg5RG94d2NpVG42T3FZUFZxNWxBZmtGbV9BQTNtOTNIZWtSU1hPVnJCRnZFNXhSdUNCdTdKVERlTldvSnhuMXR2Z0ZnRjhfNkMxMzQ?oc=5",
+   "published": "2026-06-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260615-9a6f": {
+   "title": "Two cops martyred in DG Khan suicide attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2613200/two-cops-martyred-in-dg-khan-suicide-attack",
+   "via_google": false,
+   "published": "2026-06-15T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Arab News": "icons/arab-news.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dawn": "icons/dawn.png",
+  "Gulf News": "icons/gulf-news.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "South China Morning Post": "icons/south-china-morning-post.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

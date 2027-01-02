@@ -1,0 +1,35 @@
+{
+ "date": "2026-01-09",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "DA identifies man killed in standoff at Mass. home that left police chief, sergeant injured",
+   "publisher": "Boston 25 News",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN3RTdkl6YUNnOTlVbTFGbktWZzRkZ3lBam5Kb3QybHF6MDJuWDZBeEF6bGsyUUFsaXpQbnByaWp3dldIak5BZTdPN1ZxVjNxTlNIdlU2VW1PWHhUT3hKV3hmX2RMS1h3SEQ0c0lEa0lTcEFYb0R4U1lWTjlOZG16VGJSZ1U4SkZsNTZPQmVCdVdpTENxTWxMVmJ3OEZqekNlU0U2UWp2SC1ZUUlMRmZFYjdSODJJQnpkUHdNTlY4aE5sd3ZHSXBiOFVnNi1Ra2JkSDBBaVNxWjVYZl9LeTVOX29Bby1FQdIB-gFBVV95cUxNOEdSTjREa0VFcXAyTHlsVUpmMjZnUzNsUUN6SlllMVRUUzF1VnJwb2dZNm1ud1piNkZySEtLa1ptSG1NRV9VbUFQRlJOY2dNdllma1htS1ZGeGFnOHJvREVSX3o1eFE4ODBHRHRmWlBBM2YwSjlnbU42M1RsVTRyUjhjb2ZzcjBrVFVsY3RxVlBhRkxESk1KYksyX005NkFWbDY5dVhuMmtpeEVBSkc3YzF3RnBWS1E1RWZ3d05jYmFDeGxNRGRkWXA1emtfQnl6UEVPSFdKZTJGR212dkNtVFBYZDdLTVZwbkgxa3lZcVI4UlVocjZXR3hR?oc=5",
+   "published": "2026-01-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police official allegedly kills wife for ‘honour’ in Karachi’s Shadman Town",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SWmJBM0NVRFhQNjhYSW0zZVBxN3hTOGM1d0MySnZ0WGFZdjVmTy0tbUV2bm50VHU3dGxBOFd0TTBjSm5QR1pCYw?oc=5",
+   "published": "2026-01-09T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Karachi police officer Tabassum kills wife, CCTV footage surfaces",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzhFaHA0Rlk5Y3d2SjRZOHZYZ1hJNEdydXlScmRXb2xxUWVIM3FLQXA5TjZ1Q0RpcXU3My01cVFmSUlXNVZPeGY0dERSNXdWRVBwY3FycWF3TldYNm0xZl9iOVhTakJCMko2cVVmV002V2VqbXljSWdYYmlwOXlUVlpHMXFhYUd1OXlOYUtnZldYLXRsSElMb0czeU1NTEZ0ZWFZTzlvT2xzRk43?oc=5",
+   "published": "2026-01-09T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Pakistan Today": "icons/pakistan-today.png"
+ }
+}

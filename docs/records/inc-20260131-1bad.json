@@ -1,0 +1,32 @@
+{
+"id":"inc-20260131-1bad",
+"date":"2026-01-31",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"military",
+"toll":15,
+"low":15,
+"high":15,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"15 deaths: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":15,"sources":3,"publishers":["Arab News","Ariana News","Geo News"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-01-31T08:00:00Z","from":null,"to":15,"report_id":"r-f2d2991b8d","why":"Geo News reported 15"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-73916271cb","title":"Coordinated attacks in Balochistan kill 15 Pakistani soldiers and 18 civilians","publisher":"Ariana News","url":"https://www.ariananews.af/coordinated-attacks-in-balochistan-kill-15-pakistani-soldiers-and-18-civilians/","via_google":false,"published":"2026-02-01T08:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-148fdf571a","title":"Pakistan military says 92 militants, 15 troops killed in coordinated Balochistan attacks","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/pakistan-military-says-92-militants-15-troops-killed-in-coordinated-balochistan-attacks-2631312","via_google":false,"published":"2026-02-01T08:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-f2d2991b8d","title":"Balochistan clearance operation kills 92 terrorists, 15 security personnel martyred: ISPR","publisher":"Geo News","url":"https://www.geo.tv/latest/648218-10-security-forces-martyred-37-terrorists-killed-in-india-backed-balochistan-attacks","via_google":false,"published":"2026-01-31T08:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"Ariana News":"icons/ariana-news.png",
+"Geo News":"icons/geo-news.png"
+}
+}

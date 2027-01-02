@@ -1,0 +1,42 @@
+{
+ "date": "2026-06-01",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-fdfc7eefa4",
+   "title": "Baloch Liberation Army Claims 22 Operations in Balochistan, Says 13 Pakistani Military Personnel Killed",
+   "publisher": "The Earth News",
+   "url": "https://earthnews.in/baloch-liberation-army-claims-22-operations-in-balochistan-says-13-pakistani-military-personnel-killed/",
+   "via_google": false,
+   "published": "2026-06-01T07:00:00Z",
+   "kind": "claim",
+   "toll": 13,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Oak Park police shooting kills Christian Wallace after struggle over gun in traffic stop near Harrison St, Austin Blvd: officials",
+   "publisher": "ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUXcwd3hSNjRXQlpoemVuTGxWMnZzZEFFQnoyYktHSlYwV1VDMllsR2MzTTlNQXNRM0pLV2F3VDF5Y25xODNpLWJKaGlURWZFMllxS1NDZ1lsQVpIMHpFTUVtM285ZTBPS2R0SnU2Z1dvT2R4cUk0SlJTdFBaVHZiRTcwd19jdXpTeE14dFBjWU5Ud3RVeWp4SUxfczEtRW5YektBejVaSzhERkxzc01DdnlDWlB1SDlvWTdsLTB6VVB6TTZYZDByVFNXTGNmLVU2cGpwaUs4aG9fUUHSAeABQVVfeXFMTjk5RlJIaVZPY29La1JUYnI0WWRTR3FFbnEyYXh0XzdNYXk1Y0pZaEEtQlNPSjFFNlkyZkQyc2ExS1lhMHNfcUV6dGZjMmN0VHVaNXBIYmVldVRaWkxhQktNLUk2MFM0b3dFSXlvZklaLVJ1azJSajBJd0xhVTBQeWcxOXlWV1RYYlZSMXVkWTZ4a2xTQ1dyeXJfaXV1OUNRQUJOMVVmU3JvRE9ib0lVQ2hxY0hRVzF0YTFrV1ZQMHdzMGxfeVY3c2swVWJkenRjOWU2aUxhbnNhRlZud29fTWo?oc=5",
+   "published": "2026-06-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Assam: Rose Ali, who murdered 19-year-old Madhurjya Barman and attacked a Class 12 student after she rejected his marriage proposal, killed in a police encounter",
+   "publisher": "OpIndia",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPZHlkMThtaWZ3Y0o4NGJHLVhYeEdLaFdPcWM2T2NlX1BxLVhjSXZid1QxbXZWNV9XbWYzeEU5aU5CZE5mYTJ4VDJCbXdZRE40eFZ0X3A4M3pQMWFwVXVBZDBmcXVRajFnWHkwbU9lZGctTUdCTVUteWN6RmMyNUxINXdBNEZBNEdGcFBoelZ4a0RwOHE2SlVxVlJSWE1HVGhKMTVONVFXSktWRTBJMUV5bjdLRTZ5Y3ZTbHVzb3h0YjdLRFFRazI5Vmt5REdiRlNMX09LLTdmOUdTSHRRYS1oY2N4dVhqY0tqZElXd1dVX1BObXNKQzRDQjgtVXRfOHc0N0ItVUhQN1NpRVBlT1E4LVJBREQ1R2dZZks3VHhSYndQUQ?oc=5",
+   "published": "2026-06-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "OpIndia": "icons/opindia.png"
+ }
+}

@@ -1,0 +1,53 @@
+{
+"id":"inc-20260920-070a",
+"date":"2026-09-20",
+"date_basis":"published",
+"district":"Hangu",
+"province":"Khyber Pakhtunkhwa",
+"branch":"military",
+"toll":6,
+"low":5,
+"high":6,
+"status":"confirmed",
+"independent_sources":11,
+"basis":"6 deaths: the highest figure carried by 10 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":6,"sources":10,"publishers":["A News","ARY News","Business Recorder","Geo News","Khyber News","Organiser","The Express Tribune","The Nation","The News Pakistan","WE News English"]},
+{"toll":5,"sources":1,"publishers":["Arab News"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-09-20T07:00:00Z","from":null,"to":6,"report_id":"r-0b59a4e73b","why":"Geo News reported 6"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-bf1744c4b0","title":"Pakistan: Two Army officers among six soldiers killed in Hangu district of Khyber Pakhtunkhwa in TTP attack","publisher":"Organiser","url":"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNWR3R0k0Q0tMbkszRkFWSGFxanFOTXctbmktV1BmOEJndkF0M3NZb0NOaWRmNng1dGtsdUg0QnhkUmk2WlBvUTFQb2E4c0FIWkUyM1I4QWE0ZnA1WUV5MWtmRzhXZTh6V3hxa0JoQkRYdDhmTG9fRjI4TWRLV3RoRDVXMHl5N1dGWmFqanBZbjFpc21tOGpJWTNISmxidUQzSUVHNHBmSmM5cHUtcWM5NFBSRUVqNXBDSXdFYjhhdm1NY2dER2RVaktNNEFKU1pYYk1laEtvSW9JTTdTM3J1UDNuTDBLcGM50gHuAUFVX3lxTE1TSEJWOUhqUDNoalpTSTl2ZTVtaEVZc3A0cVhvMUh3NTZCeGJmdHk3SWV5d3VDWGJSVWVINXJ3RS1QZXhyRFVDUHlEVWdackFyT281Q0ptM1AzR3hCRkdnaXJnY1ZOZDBUUTEzZk5CSjIza2RkSzFkRUhmOFBXTjdKbFVOdFJoTTFoaWMzbU56bzh0Wkw2eHBnekZieFI3WWJiWTEwNFFtcUVFX213dmxaVVJ4cFdiZWpKM2dTaTNXZ3VKcVVwcWFpNUdqQUh1TkVVcGFGbk85emNieWhsRy1GLWFQN29fV1Q2cjNHT1E?oc=5","via_google":true,"published":"2026-09-21T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-5a48bec1b6","title":"2 officers among 6 servicemen martyred in Hangu ambush","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2630464/2-officers-among-6-servicemen-martyred-in-hangu-ambush","via_google":false,"published":"2026-09-21T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-4b5077f6ff","title":"Hangu Security Forces Operation Kills 8 Militants, 6 Soldiers Martyred","publisher":"Khyber News","url":"https://khybernews.tv/hangu-security-forces-operation-kills-8-militants-6-soldiers-martyred/","via_google":false,"published":"2026-09-21T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-3583ed4031","title":"Six Pakistani soldiers killed amid escalating violence","publisher":"A News","url":"https://www.anews.com.tr/world/2026/09/20/six-pakistani-soldiers-killed-amid-escalating-violence","via_google":false,"published":"2026-09-21T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"figure_only"},
+{"id":"r-2d4713dddb","title":"Funeral Prayers Held in Peshawar for Six Pakistan Army Personnel Martyred in Hangu","publisher":"Daily Independent","url":"https://www.dailyindependent.com.pk/2026/09/21/funeral-prayers-held-in-peshawar-for-six-pakistan-army-personnel-martyred-in-hangu/","via_google":false,"published":"2026-09-21T07:00:00Z","toll":6,"kind":"incident","funeral":true,"syndicated":false,"group":11,"rule":"district"},
+{"id":"r-2978b9ff11","title":"Six soldiers martyred in Hangu, funeral prayers held in Peshawar","publisher":"Minute Mirror","url":"https://minutemirror.com.pk/six-soldiers-martyred-in-hangu-funeral-prayers-held-in-peshawar-633072/","via_google":false,"published":"2026-09-21T07:00:00Z","toll":6,"kind":"incident","funeral":true,"syndicated":false,"group":12,"rule":"district"},
+{"id":"r-f3c35096e2","title":"Five Pakistani soldiers, eight militants killed in firefight in Pakistan’s northwest","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/five-pakistani-soldiers-eight-militants-killed-in-firefight-in-pakistans-northwest-3001809","via_google":false,"published":"2026-09-20T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"province"},
+{"id":"r-ecc30b41a8","title":"Eight militants killed, six soldiers martyred in Hangu firefight: ISPR","publisher":"The Nation","url":"https://www.nation.com.pk/20-Sep-2026/eight-militants-killed-six-soldiers-martyred-hangu-firefight-ispr","via_google":false,"published":"2026-09-20T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"district"},
+{"id":"r-85010cb52d","title":"Two officers among six soldiers martyred, eight terrorists killed in Hangu: ISPR","publisher":"Business Recorder","url":"https://www.brecorder.com/news/40440378/two-officers-among-six-soldiers-martyred-in-hangu-clash-eight-terrorists-killed-ispr","via_google":false,"published":"2026-09-20T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"district"},
+{"id":"r-66c54c6e68","title":"Two Officers Among Six Security Personnel Martyred, Eight Terrorists Killed In Hangu Clash","publisher":"WE News English","url":"https://wenewsenglish.com/two-officers-among-six-security-personnel-martyred-eight-terrorists-killed-in-hangu-clash/","via_google":false,"published":"2026-09-20T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"district"},
+{"id":"r-6412ab9be0","title":"Captain, lieutenant among six martyred as eight terrorists killed in Hangu fire exchange: ISPR","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2630393/captain-lieutenant-among-six-martyred-as-eight-terrorists-killed-in-hangu-fire-exchange-ispr","via_google":false,"published":"2026-09-20T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":13,"rule":"district"},
+{"id":"r-559d2d94f2","title":"Two officers among six Pakistan Army personnel martyred in Hangu fire exchange","publisher":"The News Pakistan","url":"https://www.thenews.pk/story/1438441-two-officers-among-six-pakistan-army-personnel-martyred-in-hangu-fire-exchange","via_google":false,"published":"2026-09-20T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"district"},
+{"id":"r-384f6f3b7c","title":"8 terrorists killed, 6 security personnel martyred in Hangu operation: ISPR","publisher":"ARY News","url":"https://arynews.tv/8-terrorists-killed-6-security-personnel-martyred-in-hangu-operation-ispr","via_google":false,"published":"2026-09-20T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":9,"rule":"district"},
+{"id":"r-0b59a4e73b","title":"Two officers among six soldiers martyred in exchange of fire in Hangu","publisher":"Geo News","url":"https://www.geo.tv/latest/682915-two-officers-among-six-soldiers-martyred-in-exchange-of-fire-in-hangu","via_google":false,"published":"2026-09-20T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":10,"rule":"seed"}
+],
+"publishers":{
+"ARY News":"icons/ary-news.png",
+"Arab News":"icons/arab-news.png",
+"Business Recorder":"icons/business-recorder.png",
+"Daily Independent":"icons/daily-independent.png",
+"Geo News":"icons/geo-news.png",
+"Minute Mirror":"icons/minute-mirror.png",
+"Organiser":"icons/organiser.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The Nation":"icons/the-nation.png",
+"The News Pakistan":"icons/the-news-pakistan.png"
+}
+}

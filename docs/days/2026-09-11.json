@@ -1,0 +1,81 @@
+{
+ "date": "2026-09-11",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260911-cf6e"
+ ],
+ "articles": [
+  {
+   "id": "r-528edccba3",
+   "title": "Constable martyred in Mastung attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2028978",
+   "via_google": false,
+   "published": "2026-09-11T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 11 Sep 2026 in Mastung; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260911-cf6e",
+     "date": "2026-09-11"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "CTD says 5 militants killed in Peshawar",
+   "publisher": "The News Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbFNPbzhhYkxWdjFJZlctRFpmMUtNV1lza2VVNDJJQTV4QktsQUw4ak1hdnFLYjZkc1JTdWVscnAxQUREYUxLMktheXVRZHctQ2F0TVRwcUwxQlRBZXo4b0ZVOVlaZFdGcVE0MmhXNFJpUUVxXzNQNFpyaXhZdmthc3RB?oc=5",
+   "published": "2026-09-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Five terrorists killed in CTD operation in Peshawar",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTmdaWHRWejd1dGY2V0t2WW5FUTJKMHFZWlF5S2l3NV8zMDZKTDlQTlRTSllKOGJKZFVqMGNuNm50MWRQeVFVNmgxanppMHhmcXdJZTVTRzY1cFBvWlRfVklqSjczYzFrU2w2ZlY2cmkyemc0Rk5xLU41d3QxUngzd2YtbEtrUDJzZEhzSw?oc=5",
+   "published": "2026-09-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "5 terrorists killed in police operation in NW Pakistan",
+   "publisher": "Azərtac",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzY5VlJ1T1pUNGVkejhjVHkwaEkzWXRqb0t1NjJzaTc5b3M5OVFWTGpyNWs4ZzdqVVJrQ2I5WnFYNDJCdXlVM1ExdEVkaUI5UGdjQkxtNGlCc2ZjN1lKRGtrRldpVDNSNWNVSXdPN2RqTF9VQk1xOGNnS3Z2QlAwMEdKR3FKeXVzS09vZ1dJQ2pwTjZB?oc=5",
+   "published": "2026-09-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Five terrorists killed in Peshawar CTD action, commander among dead",
+   "publisher": "The News Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGlaQjZISE9mUTdvd0c0TndnNjIxcjVadFRLeHdMcmZlaVc1UVNNaW1JUkh0UlFwSWRYZWlyTjhmUVJpaHVmdTlud2MwVnBVTWU0VzJXdUtqTURzUGpQLTd4YjMxM0E4bGpETUFoa1kzWDgtN0xvMVFXVWVpMlFVcVlHWkNfRVRaaDg4aDE1MDd6Rk1NWW95VGlkNC1RV0poRHpBZ2RR?oc=5",
+   "published": "2026-09-11T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Delhi Police Launch Manhunt After Two Shot at in Anand Vihar",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdm5nQTNtVlRmMVNVLTVzY216SUNMNU1kelhPWU83Wi1ZX2IxMGs1Mm40QjhnVGVqQTkwQk5VRkRYS01VVGpZNHo5QndtVGdnTEF0YTU1VVU2T2VlQ1hnUDZvdmhTU1AxNklzUUNBelh4SEdQRURrR2RyZnhZNFVGMDM3c3BtSkIyS1RGT2FtQUVuRWNIbzBvY08tZ2V6NVNBMVQtZVNobElILXJpLXk1WnJiaFdNYzV1N2xINmc1YzNlR09KZnphZ0lFd084d9IB0wFBVV95cUxOSUlDUk9XX0dpU3J3czgwLUt0Snd5RkpWQVlNQ2ltS1JyajFqMkR2alNsb25FYS1JUlk1aVNHb3NDM0pZaEtXZk1ob3VyUTVJcmstZTBTelVJcnRpZHA4Q0NLOURUNWpYaU9uQ0dkM2sybG5pRUN0QUJXNnBJdVk1T1lFWTdTcTZTejM2MUpDWGFRcUJTSHlsaV9KNUMtU2N4OW55bndCRzE5VmdrcnhfOGppdTZKSF9CeUpkUkZlRFNVNVo1X0RZRlFnU192cEJUWndz?oc=5",
+   "published": "2026-09-11T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260911-cf6e": {
+   "title": "Constable martyred in Mastung attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2028978",
+   "via_google": false,
+   "published": "2026-09-11T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

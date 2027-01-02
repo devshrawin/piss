@@ -1,0 +1,69 @@
+{
+ "date": "2026-02-09",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-bd1176199a",
+   "title": "Police Officer Killed in Targeted Attack in South Waziristan, Pakistan",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/police-officer-killed-in-targeted-attack-in-south-waziristan-pakistan/",
+   "via_google": false,
+   "published": "2026-02-09T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 8 Feb 2026 in South Waziristan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260208-c520",
+     "date": "2026-02-08"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "'Courageous' Cheshire Police officer killed in crash",
+   "publisher": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNTGdkVEl2Qk1jU0YzVFBwMGFQd0ttUWlRcVR6WGh5Qmpic0pQWkFRS1ZUaTVCbm04amtmYlZjR2N1U0RvaFhwOVhlLXJjNnA3S2FJUkZwSUJyZw?oc=5",
+   "published": "2026-02-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Green Bay police warn about fake posts claiming officer was killed in Super Bowl OWI crash",
+   "publisher": "WLUK",
+   "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOMlZTUXJ6S3RpX2szN2pBbGtzN1Y4bTdvcy1kNVgydDNOdThGRk1XcExIZms4Z3NjR2gwSktPbWNXaG9BaVZEQ3F1V0pjUUY5X2FNVFJfc3NiQjI2ZF9oaU0yY2xnMWZWQ0RPb2RXWmhXempUWVdfd1hYN0J2WGZDdTB1V21EUjUzRnFNVXhYTTBpcUR0SzNkQndXM1VWdTdPcmNNakVDU0V1UkVKZy1vYlIza1FVRXlhSDdjaXNjM2FDSlFjRmd0YUNsWDdYRUx0b1RNZG93Q2VBRy1idG0zUzM2NW56Q2trN1lLSE5nNkZmMVJ3bnAyUFg2ZENvTW5qbnNfTDEzMnhxMTBQemRhV0E2Q3RFanhrRy1oUWxFdGNNQTk2UXZsendtUEx6R1VCYXFZSUszRXlEbXoxWTd4ai1QYWVTNnVVTGhKcno2My1URlVDcUJsa3pHYTBHSk5USlN6MG5mUC1fUVV1ZE1aMjRZcGc3S3ZFb0Q1cw?oc=5",
+   "published": "2026-02-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Phoenix cops were told danger had passed before mistakenly killing dad",
+   "publisher": "Phoenix New Times",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM181cXY3RkM4a0N5MUVsVEs0SzlKVnFidWpVTGxkQkJWX0xIU3RQYnIzNXBZQlZDZXhBVHdlNmNocGpsXzA5OGZUVWF1dWdWR1I5YzBOU1o0REJKREFGblA0NjJwdjZKcjFVdUQ1T2NWRy1mR25tdVEzRVhlckg3bXZ2enRIZlZ3dGZ6a0VJRmFnUi0xUnBWQkcteWtBMUJlSW9VMGp3?oc=5",
+   "published": "2026-02-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 South Korean soldiers killed in military helicopter crash",
+   "publisher": "Anadolu",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2ljUU9KWFdJdnNndkxSQTBWRktiaUdPOXdmN2xjNXVYbHpHTUdwTnZvSGhXN19MdDVYdkRRa1FNQVdCaHJIUFRzNlUwNnF2b0lsZ1VYODRYSkpsRmFxejJKY05mRlA4ZFdMSE5ZOUJqU0hvV1ZJWWhSdkdZakVrZ013a0VPdGRLS1ZmR3FIVW5PUWtCajdrTlp2NmZycUlydmRaU21BdUk?oc=5",
+   "published": "2026-02-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "New bodycam shows what led up to wrong man being shot, killed by Phoenix police",
+   "publisher": "AZ Family",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM25mdjZ2Q1pkWTJTNnlvbzlwNkQxZGtGNldVZjdrYlVpYzUweVJSZVVoMW03OURZMlNSa2xjSVgtS2VhODh3WTBKQ1doRlNoamtybkJFNmxIeV91UWJlSkpfQzUzd3hMWEFKS2g2RDVLQ1ZtTnFCcGNNOFNPMmNxUW5STzRLa2Y1TGtYZmZ5MUREQXBHNVo3TGJIOUh1Tkl0SC1zVjcxRVlaYjFEaTVMeFhFNA?oc=5",
+   "published": "2026-02-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Khaama Press": "icons/khaama-press.png"
+ }
+}

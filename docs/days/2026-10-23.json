@@ -1,0 +1,243 @@
+{
+ "date": "2026-10-23",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-40f9a3ca6b",
+   "title": "CTD DSP among four policemen martyred in Karak gunfight",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/story/1444466-ctd-dsp-among-four-policemen-martyred-in-karak-gunfight",
+   "via_google": false,
+   "published": "2026-10-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 22 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261022-4133",
+     "date": "2026-10-22"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-888538e14e",
+   "title": "Pakistan refused to accept bodies of its own soldiers killed in Kargil war: India at UN",
+   "publisher": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/pakistan-refused-to-accept-bodies-of-its-own-soldiers-killed-in-kargil-war-india-at-un/article71614773.ece",
+   "via_google": false,
+   "published": "2026-10-23T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8dae20d367",
+   "title": "Gwadar Attacks: BLF Claims ‘Operation Almas’ Against Pakistani Forces, Seven Personnel Reportedly Killed",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/gwadar-attacks-blf-claims-operation-almas-against-pakistani-forces-seven-personnel-reportedly-killed-ws-l-10394564.html",
+   "via_google": false,
+   "published": "2026-10-23T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a06a56e95a",
+   "title": "Balochistan Liberation Front claims killing of MI captain and SSG personnel in Operation Almas",
+   "publisher": "ANI News",
+   "url": "https://www.aninews.in/news/world/asia/balochistan-liberation-front-claims-killing-of-mi-captain-and-ssg-personnel-in-operation-almas20261023154219/",
+   "via_google": false,
+   "published": "2026-10-23T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c886abcaab",
+   "title": "DSP among 4 cops martyred in Karak attack",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40445535/dsp-among-4-cops-martyred-in-karak-attack",
+   "via_google": false,
+   "published": "2026-10-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 22 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261022-4133",
+     "date": "2026-10-22"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-fd050ce746",
+   "title": "DSP among 4 CTD, police personnel martyred in Karak attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2636373/dsp-among-4-ctd-police-personnel-martyred-in-karak-attack",
+   "via_google": false,
+   "published": "2026-10-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 22 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261022-4133",
+     "date": "2026-10-22"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Three terrorists killed as forces foil attack in Gwadar",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41cFBpMFlUWm9paEFKelBZeHNaMjRNYmd2eFlPdlZaVndxclhCaDlmRDIwQ3dGRHloREFYcElaWmZSbU9NVERMTA?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Woman in court after police officer shot in city",
+   "publisher": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sVzZ4b3AyREdVVjQzSmtQb3VIX2RCSFhNMlpMUWNqYzdOQXduWHNvTnZwamxsa1AwNjhJNnZidV9qUWFQYXZtQ0pzSzBScUVnNy1zWUs1MW5jT1U?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man shot by police in Bristol after 'firearm' spotted - armed cops swarm",
+   "publisher": "Daily Express",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ja1libTZPa3Y1cVB2eVpRV0dpU3dUeDZ3eC1Ua2dRMy16emwyRGRLbDhORWdzODh2RTU5Nk9yalJhTndGNDdpcFRVVTZEWndsRkd3UzByelFyX1ZxNVZJS01nMzlpMjRhQktMd2ZvdnlFVl9XMFN3NzU3OHh3ZmPSAYQBQVVfeXFMT0tjbExZUk41Q2V0X0pkUGUzMXRTVDVVYzJYcFdobmpGRkZyYlBTUVhENEpHMUl4XzF6U25Ia1oyUW1OcmYtSmU5bnN3OC1JLU5RSHIwQjBTUW42R2lmbHBlbWhlZXd1TWRab3E3YzkxeVdNQkNqOWM0SkZFTzdOMmVYTk44?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Ten Terrorist Including One female Killed as Security Forces Foil Attack in Gwadar; ISPR says",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMlJmdkpLeHZ5RXRKYWhIWTJEQVViMWtuTmFhUWhxX25oUnNRMFQ4bHczQXM4ZVRlOC1JbzlNRTB5eHpzWDk5M2cxS25uV2FwYU1wcDlXbHVDNktEcFZGU3Y2aDh6VFUyWEFLVElaN2Vxb1JNdGV5VHpIU0tCUTFLbVpXNNIBgwFBVV95cUxNMlJmdkpLeHZ5RXRKYWhIWTJEQVViMWtuTmFhUWhxX25oUnNRMFQ4bHczQXM4ZVRlOC1JbzlNRTB5eHpzWDk5M2cxS25uV2FwYU1wcDlXbHVDNktEcFZGU3Y2aDh6VFUyWEFLVElaN2Vxb1JNdGV5VHpIU0tCUTFLbVpXNA?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bodycam: Cop Was Not in Danger When He Fired Shots That Killed 1-Year-Old Kohen Wiley",
+   "publisher": "The Intercept",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMmpqeWRYQU5WNEl0OHh1TXY5X1V0andxcUlFbUZJV2tnVHQtRVZUaEFDNUFyVXB0c2tzVlNVYlljeEZSNk0tTFlielJFWXJJOG1tVjhaQW82cndtNG14eUFuSXIyR2VYenJtZVItRFZXVXJuSnpvdmlsNXBJVzFueFBKWmlaV2VsX2NXNENZX0sycDJE?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Ohio man convicted of murder for running over officer after police killed his son",
+   "publisher": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmFJZDFOOU9yMWYwSUhGUW91b00xVFByQ0tDY2sya1JwTEJtcEw0V21oS0ZySXhZcnJPZy1XMGl0ODJ6YTY3LU05YjEwdDUxWnNxRC1QYThYbWpJVG81RUVJR0Z1LXo2OG1JbXNsdTMyZXFHT0NNdlJoX0RjUWpmQXVHSTZOdGFHY2I2VFBYYzRUOU1wSFE?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Officer who shot and killed Black toddler in Mississippi resigns from police force",
+   "publisher": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVdjVnk3dHJZOE9fUjV0aU4tMG9Fa01YNUtYX0YtMWFtQ1hHR3hJS2d4ZUJLZ2dZVDN1U2RMa0wtbjk2TVg2UlVvRGg0VF95UkFVQzB6eEllc2t6UmtKVWRELW9vdzVKUy1KTkdrR3ZIQUZWbjlPSTlLMEs2RmFCZ2xBUzBYNWduQnlvd2JWRUZDdGtPRnEyMUQ0MEhhMDFH?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Authorities name 973 soldiers, 70 police officers killed in Gaza war",
+   "publisher": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmVsV01qRnRXZmhxdnRzUXk3cUNubTJkQWlZV2x3S1JfajUzTG9qaWdMZllhdFh2czF0dVNWTUNwTnpQTGE3ZkpiNEVFT2l3MU9RVXlwTzRwTl9EUzgxY0x4cUM0dzFPVkFvZjhUZHhRMGVfZ1NfZTFMR2VMeHkzeUZiQWR0eklwVDdHWWlLd0tOelo4TWUyZkc4R1NDSEZrRXY40gGoAUFVX3lxTE9pa3pIcXVfNERjM096U05aai1tWVJMQnVMbWIxV3VseG1xX1ZOS202UlFNUHFUTU5vWkRpZnlCbGlmZmVZLU5Fal9pd3oxVkxMaFdBVVFNTVVqQ0pnWk5lX19SZE1IZVQ3eWxfbllYZ2R0UGVhZVlnYmZBLWluaGZxS3luVGNELUlMYTNBenNadE1JbWZnbzZ1ajA3UHFfczJNbFNmOXBrSw?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "10 terrorists killed as security forces foil Gwadar attacks",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdl84Q2NwSUdJYU16c2szLXFCTXlYeDhfYWtzNS1vQXdjdDk1U0xnUEh4dEVaa3JZNjBjQkFpY1RzQTNXcUF0YklRS0VhMnhjT2tmcVktT29qeDlsY3kyT1RORHJNYU9HMjJUV0oyRWU1NnFXY0RBS1BnWkJJWVA4UWlMZTVvZDFoNlVSTlJ6eDROZlp3MXdkaGEwWHN1WXdlcEhjV3dB?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "10 terrorists, including woman, killed in Gwadar: Pakistan army",
+   "publisher": "Anadolu",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbWUyOVN0d0JmRW9aVEtlZlNBQlp3Y1JYT0xlRXl5c2s2d2pkbEV3dFQtYlB4ZFV6VndMcllXMkNVWXF1ZGVMWkZzYnExeVZyaDZQYXdmN3oxa2pNYUhsSWs3NzNaa2pSTDB4a0tXQV94cVF2S015NzJGbEtDYW54VG9XQVRQVEFsdTRLbHV2ekdSNXUyMzVEckRLcWlCMVBtcUZFckFtZ0tuUQ?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 10 Indian-sponsored terrorists in Gwadar operations: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXgyMGVId2pQdUx3ZEVmRzVtYWlTeWpwQ1hxaWlHVFl2b2tLNExLSUF0cmhoN21FLUU0YWhLdUZNbWRINHRUWk1acFlPdE5JR1UzM19BaHk1LWJiZFJVOEU2UnoycE5NTWFXR0hHUUJIZnhldXVHQkVFVXoxT0piSWdCcWMzUUY2NzgwWkR3TFlTWEdkTm91dGtwSGVLaWJiNUZfZXg2TVdYNmR5?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 10 militants, including woman, in Gwadar operations",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbEVhX3NhUGZGUWlUQmNQUUM2MlJSOFRqVnZTMC1GNDY4aDBvXzFKaWx4cTBuQlJIV1M2dmEwdjA5R214ZWlzWFFhVU1PNWZnbGpkc2VkVmlFNFVBd3BQTmVqdFVtQlJZTkNMQkpwbjNTYVVQQ3ltOFVlWTJaMHh3M3czdnpvcFAwZk01MHVFMGFsaWdVaWVWS1kyMDhheFZOVmNzR29BMWlHQWVoaWx1cg?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Video: Palestinian Gunmen Kill Two Israeli Soldiers in the West Bank",
+   "publisher": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbFdDcjJlNlVPWXh0RzhGVTc5WlgyZjYtdmlDZFVQSmdGWjZTSi1hVmJOdi1LdkVHdG4xdEZOR0ZrSTY1Q25mNzRvWWNjbnB2ekM1Q1dHaG0xaUdYcld2S3N2amsyVlZ1UDZJR0owal9vemczZnJMdXN6VkdtXzhjTlZaYW0wV093Si1FNU9xczdBQUIzQnBSQXNWZzRhc2djdER6YU5YbldJQXV1T3VkLTdxMjZZYXF1?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Jury deliberations to continue Monday in case of man who killed San Benito cop",
+   "publisher": "MyRGV.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0szMlllVU9uVG5hVlVWOE1XN19yM0ZlRFNKb29mZDFCMTNIWEQ0NXUwa0F4U0t5Z05rak81OWZLNnl2dXFMc2pYVDBzOGdHVmxKblVZdndsNktJZkZkLWU0MlN3VUxiOTBya2VjYXdINjRVZ2VrS08tYWNGUFl0SkE2b0dXV21iU05rLTVMSlh3Y1ZzYWF3anFMLUlqcE45YUdlTEVUa19QdHRyTFlTcjM1Qjh5dm05UEZr?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police officer who shot and killed 1-year-old boy in Mississippi has resigned, mayor says",
+   "publisher": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbFppQkZ1ams1UF83TUFKMEgyS0VobkxnWmdEYk53MnVqOWhtQjVaby1UUGpGbGFWZ1h6aEd1anNqMGdhdWt0WFIxMVo0WE9Md3NsNzkydDRnU2xQbVhTai12dmtOQjFKdkNvdWZJSllSSjlzMjg4UUtPaDI1SzR1aDFrbElXbkk4X1plNTFONVlYdV9pVk5HVHprV1BQbmMzaC1wb0lWbnRHNzhSZ3VySjZObFNiTEFDRXBvTXZqcGNSUQ?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "10 militants killed, civilian martyred as security forces foil 'terror designs' in Gwadar: ISPR",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOGx6MTNHUUNaVGs1UEVPV2pWZU8xbkVia3VWVG8tUFhrVjlYOE9EdWhQSFd3X2M1WjZfY1JyOHVjQjJIWHJXU3VwdW1qdXBnSENzaXpQWU1NQjN0ZVo3NmRPMXRNcUNMcDYxQ1JXTHlUeEJLeXhaU1dKclNOX3dWcnY0QzZibWtGQzVkTlMtdEt2dXR3ekQ1YWhUZ2VPNnk3Q1dQaDA0dnROM3FlajU3R0VkRzlNN1VPY3BYZzdqTTZndnVpZGZF?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police identify motorcyclist killed in northeast Wichita crash",
+   "publisher": "KAKE",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNDBvdkpnRnhPQUo1UjF2UlMyVTEyS2RWcVRVbVRnMjY5cHlIZlJDbHBFZGR6c1Mwb0tpVzBzV2lUVUpYenpqVWZ3OU1jbUNmRU15bVp0SVR6ajJLM2ZJZk10X0kwbmRZQ3U5X0lydW45QUtXU2lOSUNMdnFGcVotOWI1di15eFU3NlhrS2d6eHlZTTlXX3lxSXJmenFSY1VyOXJieS1HNktuOFZobXNqNGJsbjFyMXVoSEhuZnBZY2N6U2NjVUFuNE9MTHVRTjlrbExuMQ?oc=5",
+   "published": "2026-10-23T18:16:18Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "News18": "icons/news18.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The News Pakistan": "icons/the-news-pakistan.png"
+ }
+}

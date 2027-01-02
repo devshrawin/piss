@@ -1,0 +1,155 @@
+{
+ "date": "2026-02-25",
+ "counted": 4,
+ "incident_ids": [
+  "inc-20260225-9dcc"
+ ],
+ "articles": [
+  {
+   "id": "r-24c7984e2a",
+   "title": "Five police personnel martyred in two separate incidents in KP",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/652908-four-police-personnel-martyred-two-injured-in-bajaur-attack",
+   "via_google": false,
+   "published": "2026-02-25T08:00:00Z",
+   "kind": "rollup",
+   "toll": 5,
+   "why": "A combined total of 5, linked to the incident on 24 Feb 2026 in South Waziristan and the incident on 25 Feb 2026 in Bajaur; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20260224-2e9d",
+     "date": "2026-02-24"
+    },
+    {
+     "id": "inc-20260225-9dcc",
+     "date": "2026-02-25"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-31e9b3ada7",
+   "title": "4 cops martyred, 2 injured in firing by unidentified assailants on patrol squad in KP’s Bajaur",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1975697",
+   "via_google": false,
+   "published": "2026-02-25T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 25 Feb 2026 in Bajaur; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260225-9dcc",
+     "date": "2026-02-25"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-8c308bb1b9",
+   "title": "DSP among five cops martyred in Kohat ambush",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2594434/dsp-among-five-cops-martyred-in-kohat-ambush",
+   "via_google": false,
+   "published": "2026-02-25T08:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Supports the incident on 24 Feb 2026 in Kohat, but it reports 5 where the count is 6; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260224-74a5",
+     "date": "2026-02-24"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "ED staffer shot dead at marriage function, Delhi police constable among 3 arrested | India News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbDhqNXE3dU1HeUt6OVJ6NGV5clI1NGtsektnYXdvRVB2cWF6NzZLcjlGdzlxY0pobnJRbVFUa1lGenpyQUJjdXdoTzNjVWV4bVhld3ZWcW9yY2dZWTZqdTRPWjBZU3hPa1BRc2ZXZGdWNjRZWmkxTmdtYmtYSGN6MTc0MHpVZmdUYTg0dHgyZzU2UE9kXzZPVlh6Y0xBQnQzZThFZnJFUXpsZjFFY0hFVUs0LW9tbENnT0ZBajNlSVZydTV1YVpnZnhYeXMzS1hvdEtFMWxneW9iV0o40gHiAUFVX3lxTE1JWjh4QVBHSVYyT0pQRXRTYmhSRWEwREY1UWRqWHM5aGYxdnlKSlZ1Z2MzUU14SVh5MGVmNktQNzdvNW9oTVFLLUEtMlczZEh4NHZmWlQ1bzkzcGQ4R2ozTFVKUlRwUkNzRTBhcGxDdWJHXzhfR2VVeEtQajFpN1pScmE2eWxhNkZtbkI4SktvMmp5T1dGZHhYaldSRF92dmw3SDJmUkdOcDdjMW5leVZINzhaaUVoX3RfRmlYcERibU8xTUh6UzMxTnd6V0s2djBmOTNiblhWUlBxdWZGZWhiQlE?oc=5",
+   "published": "2026-02-25T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Former cop Francis Collier wanted on child rape charges killed in shootout near St. Joseph's University in Bala Cynwyd, PA",
+   "publisher": "ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVdjTG4xdlpId3QwamtfRXNxaWxqNXlZQWM1di1yaHh3MjVZUkM0SWJTazlvMWs3SHVsbzE4cmUxaDMzMmVPNmljWGc4QnA3bHA0LWxGVG5aRDVUdFprZEZJazNub0lKVWtGWUdUdWV2NUQ3NUwxOEY0SHRwbW9lSHVIaXRoZVVHY3dhTTZ4SlV6akNWTUJDeHJ0MGtrbEJPUHJrMS0xUXVRaE5WSTFRdFdkRVNtaHJwc2pWMGNkMFl4R3UwOHNaaVhkdzRSVDlUUVl3a3RNYUNaQjhz0gHiAUFVX3lxTFBGZjVzM2RsWU85V0JKeG1wa3Z0TFJYdERWcm5IaHR6ZE1uU2VmVGZyb1BtOW5wOXprRnlXelN5QWdhd1dNWEswVDc5RWRYcXdnZnk3cXk4VlFkOUllWlhBLXpoWGxfY3NuVHpxRm9LUnFUTjRuNmk5YjRXa3dqRzRhcXF1TmtBenJxbDZINHZCWl9NVV83ZlM0RFhORXRRTktNR3JwN0tOTE5QUnBmTURoTjlpc0NySVNqNGhVMzR4aGkxTXdfZFd4OUVHM3pyRWI0WmJTT1pmNjJVaGxQQTRZdmc?oc=5",
+   "published": "2026-02-25T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Watch: Turkish Air Force F-16 crashes during mission flight, pilot killed",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMXk2bUEwSXdjUGJwV3RTY2x6U2QzTS1DVlNnUlhJMjg5cVZoVTFlVTA5ZE8tZmlkdEoyeTBpNk9wUmpHdDdTWHF0V2k2Zm51NHlWM2lzSUNmZGRzcUJWNTFMMGVWZ1J5VUZNWjkyekRlazQ3NXhEc09Sd3ZVUUthcE9IVDFfeXZDOWRDQnFtdVZUWl9pcTlINTdVUzluZjBwMUhMWnZKenZhOHF0UlZUYkItRkxOQjd1dlZrQm42OVBrVTlicWlSR3BCNGFqd3VIb3NFTldxeDNxaHhUV29OdnBVQzVrUdIB6wFBVV95cUxOSHBIanktU21XWWRjUlpwd1BaRDVnRGxQYzRmR3JsMDFoQTdWR1hpZmk4ZEZqeHg3aDJ5bTdUaFA0MnNkazlMa0toQXh2cW53MEcyaXVEWkVvWlBCTWRhcFBSNVZyTVRUaUZDNU1FYmNwUVd0ekl1RWxLZHpyUFpxYzJqaVRzU2NiRjA0dXFTMHEyUUlyV1hzcFFVcXJyVVVLYlRKa3FfNDlnQUFUZzEyWkZLU2hqSGs4cjg3UzdLVmg0eHIxcHZJTDBWT3RlYWYteVhuSWc1WkpIUVpZVVNMX25OU0luZ1NIYmRN?oc=5",
+   "published": "2026-02-25T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "ISI hand in Gurdaspur cops' murder; 1 accused killed, another arrested: Police",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaEpyZ1JwM2VxcFFtcm0wY0VDb2kyck51WktTTll1em11dVFkOTdPV1hsbUNpcnVSNWpoWDNmMmFCRWUtbUttdE0yMUlJQWpNOFVmQmplbk5Ob1JWbUcwMUV1WGs1US16dTJrRkQtNWdqN1djNjdlaVdua1IzczdMTFU2R1dIZGZldFhOcm1sZ1Qza3ZmRkNDaXRFdmM4Y3JTOUkwQ2JyQUZSdVp4YXN3VWdQQnF5VmJ1a3FENDd0cEZsdVpGVWo5WUtEZ2R2MXFqcllDeW9Iay1rVXE2WWU2ektxSlY1ZUZjbWxrSdIB8gFBVV95cUxQUDlQZHNRcno5c0hGV2Y1WnpDbFhKTjFsWHlJZklaZWdLOFRaR2hkdFlBLXZpdjBuamZsZmM2QnpMQzBRSXZLTVZya2t0LTZFTEQ0Z0x2X2dKVF9GLUJiX3N1VXZJYkY1QWdXU2JKaWlDUjFXdUJqN2k4WTI3V2E2eEZJVkxHTEFPUlBCUFRjZ1pyR1hpQzZsaWNuQUV1UWI5S0pBaVJ3MXZNQndQVzJ1UzhJeUxyajF3ZU1ac0Vwa2tMWEVLMDZUd0otQUZqa2RNQVF1cG9vdGNlckRPRGlxdVdGU1ItVGU4dlhZTEpzUl9ndw?oc=5",
+   "published": "2026-02-25T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "On Camera, Suicide Bomber Blows Himself Up Near Pak Checkpost, 4 Cops Dead",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZExZWlJmVG13ZGNqeWNSbkFaN0dNeU9zaVNPUHpNRmpKWDIxZWh4LV9lb1g3Q1dHRF96NklCSW83WTlDNWRRYUhyZllERE4weWowbGQyVDR3V25CUzJzQkx5UkdqeHdRYlR4QS11M2xnSFV5TVlra2xRSml6ZUZ4SU5NdlNOTVZ2M0V4akpBelAtV2oyQVF3UGRoUGdKa1pEM2NJdHFfM1gzYm9rRDJLaUdFa9IBuwFBVV95cUxQY2dCT3ZaaUNJakZLTHgxam82NWV2cjhtTG1UbjRxZXJObkdvSWJvN3hjQjd3WnF0dDhwdVFDbVZQdlptN1VqaDlNcmx3QkdFMjBFMlY5a2o1bzBwTnNTVHpORkNJUEdWcld2SUV3V3ZmM1hFcGUxYVV4WC1nSVExYXY1UWxOTGtKd29Nek1yYlh2QzNpbkFubE5zd1hQUm9BMkNIVGJvMHdsblEyRlMxdjU4U0djTVVMbUlZ?oc=5",
+   "published": "2026-02-25T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'Killed For Rs 20,000, ISI Behind It': Punjab Police On 2 Cops Shot Dead",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQy03M0VKb01JMnlxQnBDcUZwQjg2MU0tMk5zYTE1U1Z1VUxtZEkzNUxLaXFXUGRQVnhJSmhUbkNUc1JkRjZHNkQwY0NsLTVFYjBNaWZJUmU4OXpSWW9VZlVIMXB6M21oMDhMTVgwa3RUTXZSYnFDSURSZF9HbnE0UDI2UGJkdXlrX0RZR0hRN2xhT3hkbE1YZkdZYXdzODd1d3pGdXdYVHFKYXJUYnlqMWVnYzdPd9IBvgFBVV95cUxNLU9YeEtiZDd3blAxZl9YQXVvVmRDVERXbWQ4OV8wd2MwVjNfVGF1alRHckxPbnEtZTA0RURGYUNEMUdTWDNYeDBpbU12S2g3QUVVV2RWUVlqRkNhalhlLTQzY3lFZUxackdua3VRd3p6OW5nY3FoOE41blZIWmpSWnktUzI5b0l3SUo0ZUlhRE52SjBVYnNfVl9DQnZoY1lld2FuMVAxWHdYRFpRMG0yLXFxTmxKR2prdUVQR3JB?oc=5",
+   "published": "2026-02-25T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan army says killed 34 suspected militants in separate operations",
+   "publisher": "Anadolu",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcEdlQ0thQUNuRGdaOW1pTS1wdVFsVUNBRFl4X1lvNF9LbzBCVE43bzFYN2t1UnNmTHkxa3F3MGlzOGR1a20ybml0Rk9PN0lPZUI5WUo1dXpPU3Nta2xsSnBGRzR4T3JWRGYyeEFwMEE5NmJfMkFPeXZxNlh3ZUJBY0RTR2RxZVJibTBKeWRHTlM3eE1sd05YQXRpUnlzZEdETnJCUXcxRHBoOFB1LXVObF9FekczeG0z?oc=5",
+   "published": "2026-02-25T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Former part-time cop wanted on child rape charges killed in shootout with police near St. Joseph's University",
+   "publisher": "6abc Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdnBpbC1uRmFrR1F2OGI0U2FZblhlSkQtbjNITzh0a1lZR0ZPZmJoLWVqNjhnNGtxMWVxeUM4am5CQllXaUpFc1Z4aWVUUGpYbC03TF9pU1doR1NCN1JQR3NyQmpIRmlCbXpHY1hYYU14cmx1T1dIdEZZc25TbE15WXBrMmwtU3NUeVhNM2V2T3FLUjZoTFFaYWc0M052aHIwbGVlYnk5TFBhNXVJdEhITkNyd01IRHJETUHSAb8BQVVfeXFMTUNweUUyTXpzcV8zV1ZMcU9OTTVsSjBLdzhsU1RpSXhMbnNuTFNrb2J3dzJOcHQ3bzJacHBCajQwWF83WWtmbXBSVktzRTVvdDNFbGh2TWJWZ2xpZm41TVNRZURhU1BPRjY5aVV3SzhsdjR0X29fc0RQMUNGRVd5T1FXYVBQNV83c1ZMd0RLYjdvTGpqenVVSU5jaXBXeDFscS1tYzFJN2djN185eFJneXJEcW1SWGR3c1JNSlc4ZDg?oc=5",
+   "published": "2026-02-25T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Former Delco cop killed in shootout with police in Bala Cynwyd, officials say",
+   "publisher": "NBC10 Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclhzOXRqeTN6VlBIa0gySEFVSU5fUXU1RGhJU095d1U4N2lRd1dteXk4emJ3T1A5MDE0dXY3YmsydzZiZEVhTzVkb21XaHFOdlJCX0M0MVpiNzVKNEh2YzNNc1NGQTBER2Y5WlZsWnc5NG9aSTNkYy13S0ZLWGZILXBhWXBQNVlCd3hkTll6S24yaEFCUEg4RXNkUE9QU0c1OUFycS1jQ1phQ05VajhCOVJIMmpwTmt5djVDR1JEUEfSAcgBQVVfeXFMT3pCY1JNNzA5RmpZTkhIV08wVndyYXdPSHRmMEFBUVFHMVlISmRTZlhhVUl6WE9jRXBYTHVPWVhtS3BubXlIUkJwcWV5aDMwNHVwak1NSEppVW0tOHlGeVZ4dllEQUdHSzVRR25ERG44cENWZURJZHZqY2V2cS1mR2RBN0FSWG9hck5FUE9Kdk5ldGh1VkxMUHJBY2dTLTdLanlsRnM5NzJXQU1Ccmx2d2FTRU1Zbl90T2NNcUQ3OW9qd1U5QzE1d00?oc=5",
+   "published": "2026-02-25T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260225-9dcc": {
+   "title": "4 cops martyred, 2 injured in firing by unidentified assailants on patrol squad in KP’s Bajaur",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1975697",
+   "via_google": false,
+   "published": "2026-02-25T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "India Today": "icons/india-today.png",
+  "NDTV": "icons/ndtv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "date": "2026-09-10",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-ce54605a57",
+   "title": "BLA's Major Offensive Across Balochistan: 52 Pakistani Personnel Killed in 7 Days",
+   "publisher": "Times Now",
+   "url": "https://www.timesnownews.com/world/asia/blas-major-offensive-across-balochistan-52-pakistani-personnel-killed-in-7-days-article-156132470",
+   "via_google": false,
+   "published": "2026-09-10T07:00:00Z",
+   "kind": "claim",
+   "toll": 52,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-de720ee40c",
+   "title": "Two navy personnel martyred",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2628459/two-navy-personnel-martyred",
+   "via_google": false,
+   "published": "2026-09-10T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Ex-Army man held for shooting PG operator dead over Rs 6L dispute",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVHhZTzJXWVJoemxlOHdLMzUzMWNtV2NMZU1qM0FfQnlpVGRZU0U5c0pzY3ZPUktaNUhRSXZ1VTd0MXNPLUJ4Zl9INUdGMlpNMV9yMGtpbkpzS2ItRDFnTmhZRnVrd2k1QlJPYmdkUlltZy1SaDhRZ1hLcjNtRDlWNDY3R0p5endNYkV4QUF2Rk9SYi1jSUlHSEp1TTlVLWNnaVlLb2RDdjZVTnl3LVZYOWYzX0UyRDRua1kxQS1wLVE0dmFsUHlYOHRkRGczT3RfMDBobFdKNNIB3AFBVV95cUxQNmhIRkFIbUZsNlhtazJMUDl0YVJycm4zZ1AwM3NKZVg3T3ViTGdERERtaWdfLTZHNGhVZ2xoSk5FeUF1MXMtcHdXdHJDNWZJRUdJdlF6SXVYbXpVcDB2R19zTzFFZ0xJOFRWYUFRRkRlTzBFVnY3Q3QyN1RYRGJSZkN5TkRDYWt4TkpKNDkxbjBveU94Q0pHREZZQmsyZ2ltNE52TUxneml4c1hSNndKcmQ2eUVtd0otRllDOG5OcU1uV0ZTRlo2YkpTeFdqcC00eV9ielFJMWZCalZ6?oc=5",
+   "published": "2026-09-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Gurgaon PG owner shot dead in front of wife, kids; ex-Army man held",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeVZZaGNROWQ1V09CUXMxN1UyTngxaHRjNlZ4dkFqQnZmZ0htTVhNWjRiU2FzUTZFZ3F3STVtSXlvdmpqS2ttMnk1OHFXTlB1OTBVZi1tNU1JajdST0xEME5OazVuZ2FHVlMtM0pfTUM0T0JBRUpJcVg4bFYwbDEwNmJDNG5HRTNaZnFvWFFucDd6ZXhFaWZORFpKZzZlbGNDQlZzZVpDZjdsdFR5UXpDMXY0MWwwTklBZEdTazBXZFVtRVltMGpyQm95Njd4Q0lPdy13ZW9yNNIB3AFBVV95cUxOZjE1MEFyVFpxV1d4MGFiOXNpZ0lUSVBXcl9IYlBPaUhxREJQc1JDVHJnNGtaeFNVOXV0TWNpZE5EREtjUFJ3VVBUN21fNzljb0x0UmN6TUE4NGh6WTRnbDRod3laa0RPN3BEV2dfZGJWQ201NmVGNGZCRG9pcEVfTEZITEZrNUVRdXVGS3o5WTRkRnlmR3kzYjhZajlqNklkOWJXSkhxSXlyUkpHN01BMXp2TjUyN1FRTVBIMDZXR2NQSG5FVW5GQ2ZCb2w3S2NJZ25ybmgxdU5uWHNn?oc=5",
+   "published": "2026-09-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "28-year-old civil services aspirant found dead in Pune flat; police suspect suicide",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZW9EWl96dGtoYzhlMjRVM1ZDYnRNWjhOZk53UDh1LThhd1RMQWROVnhnUGVlMlVzNlpLLXNiS1BXeWZQVjdzLXN6eFZwYzF2NC1sajY5Yk1aY1JGNEFBTHBXcF9wLWRpSXRtV0ZmanBJODk1Yk1ueGFaUHVOX2dnNTVkV3RGQzRDeUp6RVJqS1VEMW9MLVZKN3lGRENucXZtUXFDT0pWVXhiUVNvVzI3UXpHVmRlTkdKNi1uNV9CLWV1SDNfck5jYVlwY081VjhwSENXQm9USGpKVmFQVEJWYXZsekVkdlBKMnfSAe8BQVVfeXFMUDhyU2ZqdS13aWd3WlVobXc2aV9NaTZLZkN6ZE53VmV2ZDBpTGFBQkZzX0N4Nk8zQzBlQVYwaGdUZERVdHg3QjJHYmVXTHVMWDZHNW1QNVFUdHZMTWtOb2lNOC1zWFVKWFpmb2RHZEpUbDNSWENYZFFoSU9SRVBXWldsazhaeUppZC1vNXBqb2s0ZkdHNlpqUzV5andvbHhQMy03WmhJWHZGc3JIaGZyU0xEM0xUYkxMTFlSSE5SZjVOdTRmb1E5dTdJX1c3NUlEdjYxeTBsNmZrdU50TEhrdElyWDcyVF9SQmNuU19PajQ?oc=5",
+   "published": "2026-09-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Bangladesh: Made-in-China tank explodes during military exercise, 2 soldiers killed, 1 officer seriously injured",
+   "publisher": "Organiser",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOckRaVWRCQ0V4QkhYUFdzTjByREROOFZQX0c0MUpUY1F0RjV4d0wyZW9SN1VxdWtYcWRVdDNNRFI2ZVdZcjdKSjIzYVFRc3F0aWtTWktjNnlNcjhqMVgzNFNrZ2ltOVIyelRzcmhseTFkWFMxZERqVk9rNGM5ZGxlXzVYZ3Bid09FSUczVUlaOHBhZjV5dVRpRUhZTU42SmJfaUFDd1dLcXUzd3BsbEdubFFEeHdMRVBLSnpjaGtCcko5dnFSbXFfYnY3Q2RiaHU1c2lMVWZySmlXaDc5UE9lVzdPanpmaW5SSXMwWNIB8gFBVV95cUxNMFk0SlJMY012aWpiYnF3M2p2YmdWUXJwdzgtU21SYnV5WVp2dWxGeTI0ZEVwYXNub0RrRE5vYXdxN1JDNUZrRU5XVnQ0OFpHSEJ3QnlhMGwyVG9DcjJ4dHRCVUZSbzJjTk9GdzZMeDUybk9KTFE4bk5GU1NSUGo3M3NCZF9JN3RJNUhpZ0ZOZ2g1Q1RrZzI5WGxrUS1QWnI4Vk5sclZyclRCQ29kRTJ5aklXN0RkUE1mVm01YzhKR3V4U0VaOEdmbUFHLUhtbTE2aVQ0dlVwY3pURG1vSl9hOFhaWklkUlBBN3Z1S09kNHY1QQ?oc=5",
+   "published": "2026-09-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Hundreds of teary cops and Army veterans gather for funeral of brave officer killed in horrific A66 crash",
+   "publisher": "The Sun",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdVdqWVNmNUVDbi1HcVZUcTh5dlp2OVlfQ3V6SE1XMnRmM2p0UzJCcUhhczR2VlZUaGNDOVJBNkJtZWE5Sktzc18wUjhVY1ZkQjVqdFBDMlhJWGltMEhTVTlDYXduanBIMjI4b0pPWkhtTGVVRDQ5VzJlTWg5QTJyMHk2M0ROQQ?oc=5",
+   "published": "2026-09-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Four killed as Pakistani forces shell Balochistan homes",
+   "publisher": "Telangana Today",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdm9NTHpHZnJ0Mk01eF9CM25XUkpaWEtrbDAyYzJlU21YNXllWW42cEwyTXVaUUpFTk5ROWtWTVZKa1NJMlZnUFNnTmF2TF82UGRhNG9jQy1HT2o4NFpuLUpPcmtoSTR3azYxNDNscmRsVDZWSGpNUFZzdlY3cXl0RVhiVzhPZXZBQlE?oc=5",
+   "published": "2026-09-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Rowdy shot in leg after attacking police, nabbed",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRDUxYVgzd2tnVkpSemFHeTZQdDlKVEFTVUFETTlLalZ4enllRFhmNVF5Q2ZUS3BaWlpUS2k5U2F6SFRLaHgxZFFmRmJTMFUyOGl3Y0ZwVzRnTFh3T0x1eFZtTzVFNVF2WTVzcUJKNy1QeWtSNm9fVFplTWRxZDRkaWJ1TDE2bC13Y18yc21BZTNJRGdfYlZYUm83bFpMYTduTU40WUVnc2lBN2ZPRHZkWGJQODd3SGdaOWlqZjlSMNIBxAFBVV95cUxOekJWMXNIUnd2U3p6eUpLWnUyQ1BUOFRWcWIzeUNXQXNIbklYdzRzU3BVSlYzenprRkV3WTVvQW1TZW1UUjAzejFVd1ZHVVNSWVhJbTJHRHp1X1RNbGlZZ0xSWW5vQ0l1bngySllxcEJBNHlILURsUHJzdVJnS00yck40NDJNMHVOMW16RkJ2bzNjQnpuSlhQbUlhQ0Q0STFYRUNFZGJqS2NoMmZ4cnhkQzZibVNIdmdISHlLTUVzb2dSZ3ZY?oc=5",
+   "published": "2026-09-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Warm Springs police release video of previous encounter between slain officer, suspect",
+   "publisher": "Atlanta News First",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbktxLWd3Ulo3NDQyaTNxOWJJZDZObkV6QkxoQ3BQSDhlLWFjN0JUQXBlS1Z6YzUtSEs0M0dRUFo3c3lCeUFWNnF0a2lqTlRZMHl2Zy1SNVBIUUl5R2c5VVFSSnJuQXRBVjdha2JMTmJ0M1pYTUNITjkxZUtteHlnTUx6U0FneVphYTVobHFjVGxkNS1SalpKcDB5b1VRZF9OdTlLbkR4bUN0ZGVuaHhKVGdmMzZpY0NJZEt0eGxvWFBKVFI5YnfSAdoBQVVfeXFMT0J4bk11S2RwUU9MOW41djVXOXRBN3JKZ2FacEc1RGF3WmtMaldGMFNra0ZjVmdETm42RjJSNGpJdlU1X3hkYVQzQ1hpcGlielRqQS1GdXoteUZ0NmkzSnA3ZF8tRWo2bEJ1RU91RTdXbVhMR1dnVnpLbEprS25XR1FBd1E4N3BVaU85ZjlxQWFoQ2d2TDFnOFphZGtpcWtYS0p6Mk45eXQzNUZlZW03eDc4NlBYcHZ1UGVLeVBWazNtQ3VWWmZqUWduQVQ3U0REZWU4NGFHREFONUE?oc=5",
+   "published": "2026-09-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Organiser": "icons/organiser.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Times Now": "icons/times-now.png"
+ }
+}

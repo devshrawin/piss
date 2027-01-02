@@ -1,0 +1,87 @@
+{
+ "date": "2026-08-22",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260822-340d"
+ ],
+ "articles": [
+  {
+   "id": "r-dc20201e2d",
+   "title": "Policeman martyred in Bajaur attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2024416",
+   "via_google": false,
+   "published": "2026-08-22T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 22 Aug 2026 in Bajaur; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260822-340d",
+     "date": "2026-08-22"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Man dead after being shot by Toronto police in North York",
+   "publisher": "Toronto Star",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFZ0eWZTNTlrNkRPRklHQ2VOM295VGN5aVRpU2JCektxTHNfam9tWVFtMW52anNjZ1M5MkkyTjlodVE0WTJKaHNEMXhBWWwxUFVWb2FWNXhmd1NXYnhYZUs0b2E5U2U5eVNNSmN1d0o5bGtmYnNpdkxadWxiUDI1LWw4SE1sRTRoYzBUYlFoSEl5S2Z2eTgxZVF2dWlZZ3ItOW9Yck94cndRbVE3OFBFcjhZYkdqanNMRzlYQ3RmWjhOUi0tZEdwZVdVZ281b0ZiN1pCR0dEUG9rQ0ZLZXVUYg?oc=5",
+   "published": "2026-08-22T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man shot and killed by police in Suitland, police say",
+   "publisher": "NBC4 Washington",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNG93c0oyUlZUWDdRUlYtVFBSeFdjZmRnYVJqbThxTWc2dUloQjZMbWx6Y3Q1QVo5VE1UVkxsMlpXTUZseXVpQnVNY1RBLUNrd1RmQmc0YlpTT0tUUURIcDhMZF9haXlHUTZMekxiZXJNZ1hpU0VxeXlOM3N0X3o3Y1FVVjJZR0huYmx4MEYyRFJjT2dRNHfSAZ4BQVVfeXFMTWd1ZGt4Y0NmOVY0Y2Rpa3EtcW5ENDYzSmlJbnpvQ0lNeFRPcjZDeWJubGRSaUpCekRENm91eTQ3cUVfZ1N0dV9ISVVLaU1PZWxIZ25uOXM4dDR4Slpkei1FcGJPQXRaZ0RnRXFFVlRnZDZMazRLX0JNR0FVeV82SnQ1bkVVSzJ2dUZrRDlTTHRQNnlQejQtZ3ZVb3NTSmc?oc=5",
+   "published": "2026-08-22T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Several killed in crash involving UK police car near Middlesbrough",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUTU1VG40MWkwai1VaVZFRmR6cHVtUXJ2d29QTHp4d21Dc2pqXzlxemY1OGgxMmdNaERyRndzbEU5b25FUGczcVFkMDZ4X05EalBFQ2lnblg5N1BsVU1Iak5PT21ENDdGbW9PdmJQVVFSRV9VUkswczF4Q2ZraHhINEtNWVJrMjN5cy1kMFR2SmFOaEhpcG5LUWwyVkJDNjQ5SExqRVVSZmYxOWJxdHZ3?oc=5",
+   "published": "2026-08-22T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two police officers killed in North Yorkshire crash named",
+   "publisher": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbVg0cEN6Z0dqN2tsQjNUTHBwVFpNWmxTd0tYNF9Ba0hlOWt3cUttMmhUQWFpLVJ4TWFsMHE0eGhySTNLQ0xWbGhPaUtrRDhnMEdjQ05kVXMzUEc2X1FFWGpyMS04bFVJc3VkdkJpXzBmeFo5TF82ejZUU2oyUmdBWHEyeWprM3N5Z0NCNnUzV2tzVEVjYXFvVVZibE8wcTZZT0JJV2o5blVvaVUya09QTkMxaWxpb2tUT0o0?oc=5",
+   "published": "2026-08-22T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Hania Ahmed death: Pakistani police officer to face trial over Perth girl’s murder",
+   "publisher": "Nine.com.au",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOUlYVWp3TUZVSGRuWEJUSUVmOFZkZUszd094NHJGdXN2R0lzallwc1BORE1zeExBS3ZWMVFzNkJrSi0tdUhKMWRXeFRvdzNyRXFrMm5OMVFYc05BLS1HS3hXcDVZYWVmTGs0TlZDNW1hbURLb0x5eFJlQTJLaTJFWkg4Y29heVh0UXAtV2dZR0ptbmNjWXhRV2ZJZFRpSld3WFB1d1hlVHdjRkdCRTBDYnFTYkdIdFFDUnZQSXIyNHA3MWhnV1JSaw?oc=5",
+   "published": "2026-08-22T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "19-year nursing student found dead in Delhi hostel room, cops suspect suicide",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMWVZY3paWUxvTlBLdE1DR2VFZTY0Z1JqWlo5UGV4ZV91bXM4YThscHliOGRuYmVSMGhMSGZrb0NiWmJTd1NQZ3FTYVVvOEM4RmJ1WS1lZ2ozXzlmNVo2Q284eGhLS09JZUFJaW5jRGNmc29rQjhuOGJNWHBGR09IVnJRVWpXeDdUMEdhaWM1MHI2NEFfdGU2dlpRRkxaUlg1bkFMOHRCV1ZSVTRKMGNUVGJMQkV6T1FORExyQTlBWEhZamx4ZVR2SENEcTdDUdIB1AFBVV95cUxOTTNTUExJVGVQQ1EyNkw5Um83aUNpNF9ZZi1lNGJ6MXJzYjB6WkNpNWkxX0lLclBxTWhpb1JpdnpPUEZNZ3lWdzREb0JvbVh2aHR3cXR6SW8zbVA1NkFDSmpxMFIxMHNqZkVUODdiX3JWM1ppOTlnd0I5dWd3UllBUkZqY29hWW9EMlNHUGVpbFcwMmxiMVZjUEJtTzZ6cHZfTzhCam40b3U3UUMwVFUxZ04tV1A1eGt5cEcxTVAxb00xMkJ6TDhpdkRIVzU5bEdVakY0Ug?oc=5",
+   "published": "2026-08-22T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260822-340d": {
+   "title": "Policeman martyred in Bajaur attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2024416",
+   "via_google": false,
+   "published": "2026-08-22T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "Toronto Star": "icons/toronto-star.png"
+ }
+}

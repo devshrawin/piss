@@ -1,0 +1,131 @@
+{
+ "date": "2026-10-06",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261006-fa2b"
+ ],
+ "articles": [
+  {
+   "id": "r-10f04ca310",
+   "title": "4 FBR officials, traffic policeman martyred in DI Khan attacks: police",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2035149",
+   "via_google": false,
+   "published": "2026-10-06T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 6 Oct 2026 in Dera Ismail Khan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261006-fa2b",
+     "date": "2026-10-06"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-6e4f0da168",
+   "title": "Four FBR personnel shot dead in DI Khan: police",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/685218-four-fbr-personnel-shot-dead-in-di-khan-police",
+   "via_google": false,
+   "published": "2026-10-06T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a0c89ae287",
+   "title": "Accused involved in firing on police killed in Sargodha encounter",
+   "publisher": "24 News HD",
+   "url": "https://www.24newshd.tv/06-Oct-2026/accused-involved-firing-police-killed-sargodha-encounter",
+   "via_google": false,
+   "published": "2026-10-06T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Security forces kill 5 terrorists in North Waziristan IBO: state media",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vQ2w4U0VZM0VKV2ViUVEtdEdJSzBmSlMtNmtTVlNtamdxVUEtQlA5ZW1EUWtXTlJfUWJzX2MtZ3VmQksyWlIxUw?oc=5",
+   "published": "2026-10-06T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Ex-cop Matthew Farwell, accused of killing former teen cadet Sandra Birchmore and unborn child, now on trial",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXMzRkRtWjI2UW9ZakdGeFAxSGZkR19xV2RMMGZOMTVHNmlnTkQ2SlV6M28yYzBKYzEtUnM0Z3dYRmZacjdGcjNQNnMwcUctVWxNMEJZeERCSWZCeFhTbWRaVUY2UDVYV1MxRGtFTl9tT0hFNkppemkyWWU0LWZqQ0gxX0lTMjJqQ3dDaEZGNW9qclk?oc=5",
+   "published": "2026-10-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Sydney constable killed in car crash posthumously awarded honours, funeral told",
+   "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaTA0YUdqOGxETGJmVEphS2hOS3JwYVFVTVhDVkxOazFleS1ka3IwdVlWUEN1SUMtWjNpNkxOdGtqQ1RmU3FWSFpVT2JFRHp4dFh5SGlSVi1ZYUhrcVA3U1NpT2NQYnB1VktLOUt5dDg2UDhrdlVwazFVM3dnRnp2ZXV4SkJfTEtvYXBjZGtRNmI5aTAxYkpmenRGOXlwYVRyMWc?oc=5",
+   "published": "2026-10-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Fact check: Viral video does not show Baloch female activist killed by police; footage is from Afghanistan",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNU1BYW1feWpSTEpQZ29KZVo5VkVxV1ZrckVEZUpkTVc3YWRfRnZvSnpKcE1aRGJzVTEyMkJIZm5iZUFOLUlQaHNHYmtmWTlHZHJVSnFKQlRSQ1FTcXFEclZ5MFBPY3BTM3ZjdjZ5ZW9IRHV1RWdvY3ItYXQ1d01ITloxUmJrR1M3ZjRtcFlkWlhaNlpLTUY3ajkwQ1QzaXZSWlpjS2lJcEtzUFc1Y2hqSE9MMNIBuwFBVV95cUxNaVhyU0JGdE5ycDhaa05HczA2NHUyN2tzT2cydVlJaU55MW5uNHhRNHBpb3NYbEx2aWdmY2J4SmhLTm9ncEpQZ1dCWVlaOXNQTnZHSXJ5Wmp2QUZtNWg3R3JkS1ZDOHVMSUtsZnc3ZjJoaE5sZlhyeURiNWpHei1qV2RXWDhDOGRCc05NeS1ZZDRwTEdjNlhLTVMwOTBnSWdlOFJBN0VfUms4Q1NEaWk3ZzN1Nk5teGRwaUxz?oc=5",
+   "published": "2026-10-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five India-backed terrorists killed, two injured in North Waziristan: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3RnZXZPM2NReVNQZnlrcjVFX1FtM3NVN1FNM0dLeTJzbTdWZ0FmNzJEQ3ZMaVNpaDlLT1hDR0NjYWRTZHV5TlE4MkxjUExkUTlhblNnMUk1Rm5kdnBXaFNrYmlSWUNwRS1aa2twR0ZQRjlmZ1YxT3hVbjlIcF9acy03Tzloc0sxZlU3VzBPMkNKaUo4TDdGMFcyNi04NTN6cXp2Yk9qd3l6NEs4MV82WUVKcjVDR1kt?oc=5",
+   "published": "2026-10-06T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Jury selection begins for Ohio father charged with murdering deputy with car after police killed son",
+   "publisher": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXFNaDhDUGR0MVl4cHlBSW50cDBPUHhVSFZEcjFWb2FEUUlCRHhTMzA5a1RWMUhLWXQxeGNHTGh2eWlvSjNMeUFFbVN6SjVRNmVKdWt1WG1FOXRqYkc1MWF2MHJaRTRCQXpGRTUxYmdRT21tUUYzclgxZzByaXdVN0RoTFUtRkk1QnYyeFhoMmRQbTVOLTRHREhIUDB2azZwSmJ5ZE9MV3huMnk4SDdpV3FpNUZmTldnUlE?oc=5",
+   "published": "2026-10-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five terrorists killed, two wounded in North Waziristan operation: security sources",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZU5la1I0UkxjSDI5WkRsNnJ3X21WU00xaHU2LXNlZnVOakJ0cUFlNFRWT0hMUU1kNTZDQ0NpNzdVbC10OXJCdVRQSGxodTdkUVY5bkQ3ZFBwbk4wV1h4S2hTVVJFOVpoSGsxcnNqYU9mNmp2Q04zRHd6R1JWUzZXOEhFbTU1NWMwSExiYmh4ZFF5a1F3WS1aOVVoYnlNY1ZzWGFwVjhudmhmbFhVTmJRWXcxZ2V2dy1yeWc?oc=5",
+   "published": "2026-10-06T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "‘It’s very unfair’: Family of 27-year-old killed by Gates Police officer seeks answers",
+   "publisher": "RochesterFirst",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMEpVblBZNkg2ZEFMb2FHY1NYa19FclYzcDVlU0VvVVM5aDkta2c2bkJHb2hzQzl1ME41Nnl2RHJ5dHhUUVNmZ0pUbkszT1kwZm1oZGd1bmx2d0ZoRy1rQ1c1dmZZWkNZZzJfUXotakdNT2JZMFU0QjczRFR5VFFXYnN4b1pwc3Q5a25kcktEdTlhdDA2ZF9ZY1JlZ0w5ald2Uk9HMmZ6UnoyTElBZDh3OVdQdHJJb3VkYW4yNzZyT2tYc2d4S3fSAcsBQVVfeXFMTXhkZlhpLUxCUHZiTGZPSjF3NHl0c1Zpb1BDaEhYZm43amJiSWZfVHF2cFd3OEVKT2JVY3JTYlFfX1hpM05USHpFMEJqbjVyNzFRSVZadk9iOFVnc2g0RjluczFmN3pmOGhCcUlyTkxxNE9KdWp3QUVHdmtXNWJLa2hKdVBzNjNSY19iNVpka3BqeUlzOV9hX0xiMkF2d3RFQ0RMU2R4TjJRa3FUejFyVFA3NTZwWC10d0NNZ1hSRE9FYnlSRS03T0k1dGc?oc=5",
+   "published": "2026-10-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261006-fa2b": {
+   "title": "Two FBR officials, cop martyred in DI Khan attacks",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/print/1441491-two-fbr-officials-cop-martyred-in-di-khan-attacks",
+   "via_google": false,
+   "published": "2026-10-07T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "24 News HD": "icons/24-news-hd.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The News Pakistan": "icons/the-news-pakistan.png"
+ }
+}

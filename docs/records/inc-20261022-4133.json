@@ -1,0 +1,50 @@
+{
+"id":"inc-20261022-4133",
+"date":"2026-10-22",
+"date_basis":"published",
+"district":"Karak",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":4,
+"low":4,
+"high":4,
+"status":"confirmed",
+"independent_sources":11,
+"basis":"4 deaths: the highest figure carried by 11 separately worded articles.",
+"figures":[
+{"toll":4,"sources":11,"publishers":["24 News HD","Arab News","Balochistan Pulse","Business Recorder","Daily Independent","Dawn","Dunya News","Geo News","The Express Tribune","The Nation","The News Pakistan","UrduPoint"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-10-22T07:00:00Z","from":null,"to":4,"report_id":"r-02148a2de8","why":"Dunya News reported 4"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-fd050ce746","title":"DSP among 4 CTD, police personnel martyred in Karak attack","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2636373/dsp-among-4-ctd-police-personnel-martyred-in-karak-attack","via_google":false,"published":"2026-10-23T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":true,"group":0,"rule":"district"},
+{"id":"r-c886abcaab","title":"DSP among 4 cops martyred in Karak attack","publisher":"Business Recorder","url":"https://www.brecorder.com/news/40445535/dsp-among-4-cops-martyred-in-karak-attack","via_google":false,"published":"2026-10-23T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-40f9a3ca6b","title":"CTD DSP among four policemen martyred in Karak gunfight","publisher":"The News Pakistan","url":"https://www.thenews.pk/story/1444466-ctd-dsp-among-four-policemen-martyred-in-karak-gunfight","via_google":false,"published":"2026-10-23T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-d9f20443f2","title":"Four Police Personnel, Including CTD DSP, Martyred In Karak Attack; Two Militants Killed","publisher":"Daily Independent","url":"https://www.dailyindependent.com.pk/four-police-personnel-including-ctd-dsp-martyred-in-karak-attack-two-militants-killed/","via_google":false,"published":"2026-10-22T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-cfa2d417ce","title":"Four Police Personnel, Including CTD DSP, Martyred in Karak Gun Battle","publisher":"The Nation","url":"https://www.nation.com.pk/22-Oct-2026/four-police-personnel-including-ctd-dsp-martyred-karak-gun-battle","via_google":false,"published":"2026-10-22T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"district"},
+{"id":"r-c786181041","title":"4 cops including DSP martyred, 2 terrorists killed during exchange of fire in KP's Karak: police","publisher":"Dawn","url":"https://www.dawn.com/news/2039039","via_google":false,"published":"2026-10-22T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"district"},
+{"id":"r-a2d9ebedf1","title":"Four Police Personnel, Including CTD DSP and SHO, Martyred in Karak KP","publisher":"Balochistan Pulse","url":"https://balochistanpulse.com/karak-police-attack-four-personnel-martyred/","via_google":false,"published":"2026-10-22T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"district"},
+{"id":"r-6078aa8643","title":"DSP CTD among four police personnel martyred in Karak attack","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/dsp-ctd-among-four-police-personnel-martyred-2274591.html","via_google":false,"published":"2026-10-22T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-2a7a515eaa","title":"Four police personnel martyred, two terrorists killed in Karak operation","publisher":"24 News HD","url":"https://www.24newshd.tv/22-Oct-2026/four-police-personnel-martyred-two-terrorists-killed-karak-operation","via_google":false,"published":"2026-10-22T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"district"},
+{"id":"r-24c5e4e079","title":"Four policemen, including DSP CTD, martyred in Karak terrorist attack","publisher":"Geo News","url":"https://www.geo.tv/latest/687843-four-policemen-including-dsp-ctd-martyred-in-karak-terrorist-attack","via_google":false,"published":"2026-10-22T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"district"},
+{"id":"r-0d1eec0a9b","title":"Four police officers, two militants killed in northwest Pakistan gunbattle","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/four-police-officers-two-militants-killed-in-northwest-pakistan-gunbattle-3004992","via_google":false,"published":"2026-10-22T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":9,"rule":"province"},
+{"id":"r-02148a2de8","title":"DSP among four policemen martyred, two terrorists killed in Karak operation","publisher":"Dunya News","url":"https://dunyanews.tv/en/Pakistan/979128-dsp-among-four-policemen-martyred-two-terrorists-killed-in-karak-oper","via_google":false,"published":"2026-10-22T07:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":10,"rule":"seed"}
+],
+"publishers":{
+"24 News HD":"icons/24-news-hd.png",
+"Arab News":"icons/arab-news.png",
+"Balochistan Pulse":"icons/balochistan-pulse.png",
+"Business Recorder":"icons/business-recorder.png",
+"Daily Independent":"icons/daily-independent.png",
+"Dawn":"icons/dawn.png",
+"Dunya News":"icons/dunya-news.png",
+"Geo News":"icons/geo-news.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The Nation":"icons/the-nation.png",
+"The News Pakistan":"icons/the-news-pakistan.png",
+"UrduPoint":"icons/urdupoint.png"
+}
+}

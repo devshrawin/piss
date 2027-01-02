@@ -1,0 +1,129 @@
+{
+ "date": "2026-07-25",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-488c46c573",
+   "title": "12 troops among 15 martyred in Tank terror attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2620166/12-troops-among-15-martyred-in-tank-terror-attack",
+   "via_google": false,
+   "published": "2026-07-25T07:00:00Z",
+   "kind": "incident",
+   "toll": 12,
+   "why": "Supports the incident on 24 Jul 2026 in Tank, but it reports 12 where the count is 14; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260724-da8f",
+     "date": "2026-07-24"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-497dba31f7",
+   "title": "Funeral prayers offered for policemen, soldiers killed in deadly attack in Pakistan’s northwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/funeral-prayers-offered-for-policemen-soldiers-killed-in-deadly-attack-in-pakistans-northwest-2652246",
+   "via_google": false,
+   "published": "2026-07-25T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-5a7a344497",
+   "title": "Car bomb attack kills 15 Pakistani security personnel in Khyber Pakhtunkhwa",
+   "publisher": "امید رادیو",
+   "url": "https://omidradio.com/en/2026/07/25/car-bomb-attack-kills-15-pakistani-security-personnel-in-khyber-pakhtunkhwa/",
+   "via_google": false,
+   "published": "2026-07-25T07:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Supports the incident on 24 Jul 2026 in Tank, but it reports 15 where the count is 14; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260724-da8f",
+     "date": "2026-07-24"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-07-25T07:00:00Z",
+   "incident_id": "inc-20260724-da8f",
+   "type": "revised",
+   "text": "Count revised from 14 to 15: امید رادیو reported 15."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Israel kills senior Hamas-led police official in Gaza, medics say",
+   "publisher": "Al Arabiya English",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZDVXY1ZTTFE2VFFkck05SjRId2tUdGk1a1AydzhlX0ZjalhVMnk5cHR4ZXpVWHR2RlhSeWQtY3NVa3diNlRocmJZTjFBVXRhT3VDUlJSU0daRndiQ3A1b3h5aEZfeEdfMFFXZ1ZtN2QxLXhfVnU0Q0cwQ3ViZ3NfTmJWWWQzSWtTRERXX2RpNUwyWi1fTnNBdlJMdVdUOWtaazBJWk50NnpxdVNzeUUzdEtONDBNcndjZ0xEQlgxM3JYSDM0elFUQTNMRjZ5ZmRxaTFtcFRBck00QdIB3wFBVV95cUxPNl9abGFkaUViYkR6ekdwc1JkNUtaZm8tX2pWenU1RWJzb3BWOXVjLUwzLXhQTXZwZjhIbVhxZGZ4aUlSaFBIRC1OblR6NHRVMDVKdlVWRVJMSkc0N3pkTllVT2F2NnZTWnN6aTVlX2JhVWRWNllWd0lFSDg4aUhJbGFzVTE0eFhtbE9ZR2o1NU1Hdk1jRWxXeTNrNUtuQmFYNElNOEd2T29RQUlqQTFCYUJVWDVBTFVCMzNwemhJT2hHOHZNeEJMY1dGbGlWeERzNFAyNFpPTXhZeVFSVWhv?oc=5",
+   "published": "2026-07-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 4 terrorists in South Waziristan, foil suicide attack on checkpost: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tUG1ZMk9rSFotdGsyRDgtSzdLQV9ablNwNU5MY0E3WWpMdGtWckpNTjdMX29UZTIyaV9tMHBjNWpDenl5aC1GWg?oc=5",
+   "published": "2026-07-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "27 killed in militant attack on security post in KP",
+   "publisher": "Pajhwok Afghan News",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWDRubzZ6dWtablk3aENxZUhQLW9tcHlKa2tnNHNyZlpLeURvNzYwQ3BkVVQ2YUNfX2REWjRwZW1vUzJnY19jZ2NKbWVsWjBHZGJrSnBFRm1WU002RkRBMUktalBiTlJKN2xnRXh6ckxhX1RRT1FmZ3ZuX3BrLWh1N2Fra1JCTVBUUUdr?oc=5",
+   "published": "2026-07-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "15 Killed in Militant Attack on Security Checkpoint in Pakistan’s Tank District",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY2pNenZvcFNJZEYtTUdVSFZ4T25BU0JYZ2RqcV83TTJvU0JZdEUyTlVLUFdrZ3k1YnFZdVBSZjgyZkwydEl2ZUJFYkdxY09GUVB0Y1RNVlFyclV4LWY1X0pqTG9hUXIzVHdiMl9ieVlNZ3MxLUxKaFlyQnJTVmNKNWxXUlVORi01ZVNldFh6RXhyX3BhYm56M19kSXlWYjVmTHNrTkNJQzdkdXJD?oc=5",
+   "published": "2026-07-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Delhi shocker: Cab driver found stabbed to death inside car; cops suspect passengers",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQnhFYWtfX1RaZVNNeG0tLU5JWG51a0wwbXNWVmJXOXNOWDlpQV9nZmRJTFlvYkxUNXc5WF9ZWWZHeDJXcDBNWXFWWVNVWE9oMktRSzMxN05jZGY1QU9vUm9ieGpfTllvMGNjMm4wdXZVVnRWRTNJOGYxRkxKenRUZkswZlNPei16Qm1ObkswRkZ3V0V5YWdyamxXZFJUUVE3aWlaSEN0TW4yZnEzTGVtN3F0VVJEZDVLRVFOZ2d30gHDAUFVX3lxTE96dGRoWXNmN3F2SkI2ME4xeE95OXZMTFVCb1pWOUNLN3RXSXpVSEg1QkJHWE1MdkVtYU5zbmVhVDlPdWI5VWhocEMySF9JcUtfaFRJTWZ6RkRaa0dtX3VPT3liOW9fWkxrckdOaHdXRWFpMnU4S0plVkxxaVo2N091bE41TzU5WnVKVjlnakVoRllja2ZqSDdUcXpKc1N0czlfSDFuZGRQOGs4OU9CQnd0WDNKRlJZN1ZaWFU3Tm1FT2o2Yw?oc=5",
+   "published": "2026-07-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Security Forces Kill 13 Terrorists In Ongoing Counterterrorism Operation In Balochistan",
+   "publisher": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSmVHa0NtVzdGM3ZYQUROTVJQaUQ0RHdITzJPTktYTWlwRC1YZDFERWVJZmtsMzhqaTlWZzRwdVJMSUNLOHV5UHd3NXBlcnVLNFpUWk5kZjFTczNOaFhKVEMxNU1GTlBEQXlrUjdTMHBIQURVa0RMX0tPTnVEM2xfWlNSdGExSGlNcV9sbllGOFlSTG9nUjZyT2xMdm9YVWVEekNmU2lRWEo2ZC13ajJFWTN0aEhDdl9zYUJvQ01XelU?oc=5",
+   "published": "2026-07-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan suicide blast kills 15, including troops; India rejects flood claims",
+   "publisher": "Telegraph India",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLVpXbk5WTUxscGpEUDUwVkdIM29EQV9iUkpPWDZlQ21yUGppZER4TktMbFZRRC1INHEya3gtWEVJdFFkcThkRVY2NWQyLXpFREF6YlhzNzVkajJRVFVnbjRFZlhPTWtrdTdJczZ3THAtamJZQ1N6cU42VUQ4NHpRVGNnaVVMSU1Jd09YTjJNUHY4S3FjQ05LTkVsQkZkZ2JjUHFMVWRNM283eGdNX0h2ZjJKczFlV1B4ZmVYYVFOWUc3b2V1cHhjYtIBzgFBVV95cUxPenlYNWJuLVl0NndMRHppY0dra2xWclNlTkpqWm9lVGZiMDBIQUY0UUxQYTl1SkN0SEpaNkVqZ09oN093dDl3VEJMZWZPZHJrd080ZkhhNFAwOXNyY0ppd3VvSFpSNEg2amVHd3BlSC1rLTJqQkFBTEk2QUdBNGJJb3dpSGp2dXpjUjhoVmhlV095b3JabldGdDkzWFUtX2hnbGV3d3dMQlFUWTBER2VUTWxRNWlURlB1VV9CRS1fTl9EZXRzN3pCR3ZnblBudw?oc=5",
+   "published": "2026-07-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Al Arabiya English": "icons/al-arabiya-english.png",
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "KabulNow": "icons/kabulnow.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "امید رادیو": "icons/omidradio-com.png"
+ }
+}

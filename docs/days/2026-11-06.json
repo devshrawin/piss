@@ -1,0 +1,107 @@
+{
+ "date": "2026-11-06",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "POK like Gaza, Pak forces like IDF: Kashmiris fume as drone strike kills 7",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR3VFMmw2TnpIVXd0WlhkdkpnSGlHY2NmVFA3ZHVuNmo3OHlFZlhQNmI5d0lkdDRnQnoxcC13d1pCQzRtNXJaV2lSZm1XWTdpTFk4MEtIeGtERm1Vak4tNXYxbXB5SjFUMUxzeUhFNmdBNl9MampNcW5JbEFVaDBDV1o5eHNBLUM5SDZPTFl6VlRHMldhZzU5dmpjMlVEV1dXQVVZYWxiYi1QYWowSE42dFViNENmRHhxLVNVOVlvSFFtZ0lRTmxOSTJmUk9tS09IcDNXQXZMNGpYZ9IB3wFBVV95cUxQVW53cE91V3hQRU5CVDV0cVZaTjdrSnYtQ05NdDRlNEJQM18yWFZWNDF0TmtHemdkanB4NWR4VlJfRXhtR2Q1QXVVM3p0OTdWTXcwaHdMR2dLdnpxaVBVdE9uSXQtNF9FVkcyaGRYaHlsOUUyY1pJNW9nZ1RIX2JEU3NMamZ3X3dTNUhVMGVhLUdtdFFUalBEdjRzRE5fSUpZWDdOakpqeHZQaF9kQV8waWhkVG5KUzBXczFCWUx1MmNWOVhEcHBVWEpWTy03Ym5lLUNoS2c3WGZlX0xmcEJN?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "4 Colorado officers shot, 1 fatally, after gunfight with suspect: Police",
+   "publisher": "KAKE",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbHVfSW5CZHd3YllYeHdiU0M0ck9XQkMxc2ZtOU5kWGxmYkU1R2Itb1BTQlZQQkxKWnZTY3I4aXB5UHNZZllHa09VUDFVelkwMUt6WktUalVodG1wS3JaRTF2dGxIVXlVMjgwcExkaGhpbHc0Q0dJNHlBb2piNkhhdWhnek5xaS03VE9aUXEwZUFGX2Rub0pmQmtkTnNDMXYzdmdRTFoxZW9mNGFHeEFwSDNPbUcxQzZOa1ktVTRERkRLbk5PVURXYjJ5ay14czBYdWNqQXhZMEh5TWlUS1NpdHBKdmdMeVlhNWc?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Nadra assistant director shot dead by unidentified gunmen in Peshawar's Hayatabad: police",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCbDVLMkJtVkRic3BiQktpbTc1LXBZN1YySWg1TnFLbWJOdV9TSERGaG40aEJQanJqN2wxNzBqamdMOFQwZkltWQ?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police release name, photo of Lakewood agent killed in shooting",
+   "publisher": "KDVR",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUElEQV9Bc3lpUXFtTExWd3YwaVN5RlBlQktxV3VXdExBWXUwZVlwcDZZcVNuYmY2ZHEwSDQyMnhLMTR5cElmb09EbUh4S1BJX2hRTkJSU0FHWHZENExRQnp1cm1IT2hzb1RVV1dkdHhnMVFqSm9Kd3hSd2E2U2lCU0VTdFNZRk3SAYwBQVVfeXFMTVZIbG9CeTROdWFQX1Fvb1lMQ3YySWMtTExfdWx6bThxS1hTQ3F3ZVV4VDBCTXFUTzBKSGM1cXVRanZ4dGdDRndYVkFLaWwxUU15U3NtX0ctMmdMb2p4LVZqMFo3cEstT0cxUjFtR05SaEJWb3NMdzB2aFJmbHlQMFdNMjVwdWVyeW0zLWk?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Lakewood shooting leaves one police officer dead, 3 other cops injured as suspect is shot dead: Here's wha",
+   "publisher": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTE5EZ2J5dmwyWDZERUN4TjA5bllnUk9MelFXLWtJNlkwdmttMU9mTnl6V2FpZG1qdmhsMHdLQmtheThaMGxNNmlQa2dkVXZhZno1ODE2TnpNRGFFeGN1V1c0VE9CNnZuUkVsdFlBSEFSYjJCbVVZM2RKanRnWllRUUp5Y2Fwemc1VTVwTDhHRUtibURaNXFxOHZrR3FucWhHcGR2dlU5Z2RXM2hvMWF5NlRoa1Q3NGxmWWxHZkJEWC1pVDJLUEllSUJMM3dnUnhwNDRTdGI3c2RONFRVUzBmMTF3ajJHMnExTEpXUnBOUXVxRlRqWENTMWtPZWJoS2RwckxmSjgtTWN5ejJ0UDJV0gGUAkFVX3lxTE5CZ3JaVThWXzZXczFXbGJxRVBUUDc3ZlB6bWxEbG9rN3RHSHNYMlJGQ0lIWmdUMEVsNzdCamVBU2tkUHdlSmxLRV9EeE1lYW1kQWdPZG5xaE85QUtZVGJnN0JlZzlCN0FBX2lYdENPMVJEODJVbWt6bTNJdGkyOTlQLTJKTV9uSFJxNC15TjkwRkkxVUkyakRDcTFZN3BkakJOQnhRSmVTY0ZJVjJENUo2R3M0RFlVeFNOMmdzQ3gwbURtWHNNdHVEZ2RSczR5bFZ6aUFXT1gzSzE4R09QSkVhZTVPM29FZERodDJJOVloRE82d0hubERnb3lpUnhud2tWQmhsaW1YWUE4THh0STdGMTJ1bQ?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Lakewood police agent killed, 3 officers shot, 1 civilian injured in shooting on RTD bus; suspect killed in shootout",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcnpfY0taWVU2d3Q4OXNaUGMtVllxZlNicHRydDEwRWRPdGpNNnQ1NzljUFZEQldpbzFaSFdVTUNrZmM2Q0hwZUV1SGQ5QXNxUTB5VTl2QTZHcDQ5ZHJyQll4ZURDcHFqaG9GYnJOd3dKZHNPVkdsYkdMSmRNYVItY0tyZExiODlERWxYckpIT0FrckVrWnVCa2xvb1c?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Seven killed, 24 injured in security crackdown on protesters in PoK",
+   "publisher": "Connected to India",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1o3Y0xUaUNvTmVCV25HWkkyTDRXRWs0QzRxX0NQc2V4U1dORTEtczVqYklDdUQ3a1c5OS01VENjclVubk9kMlp0MEJjd3lGU2sxM2R3RVI0UXF3UGtIaHdPZ0FsTmFuZnFkNU1zSTR2VXhBaTJmU3FMSVU2UjlEZVkwQ3NoelRLV19IcENaaWRkUFlwTWJGdnliWWFMQjZSUVE?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Disgraced ex-cop killed Sandra Birchmore to ‘clean up his mess’ after years of abuse, affair: feds",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkVGcjlkYThFNk9lVUtLeTlPUG8tX2RLci1qZHZNbW9fZzdSYU1zZ0lGeUU2aE9wM2RabzNMMW9qdlJrNHppdVp6cThaaUFCRjNnWkhHSFlmeEktcFV5U0llRm02Ml8yUHFqUHUwOFZUZi1xZWdBcUhKZ1dRZDIxXzdzRlJPX3VTb1lZMTZNLXlTSGNndVh6TDFKaW1tYVEyZmc?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police identify agent killed after suspect opens fire near Colorado bus, wounds other 3 officers",
+   "publisher": "Fox News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRXJwWnZ6Yl9IUjNZUExDLVJJZVhpeW5tcGtYQkp5RUhtZHVONGRzbXdNVDk2NVZITkFFLXRVOGZKYzkxQVBib2lrWXhhZ1g2RFB1cWlJbC1MZGRLem1pNllVMFBHalhMRFpUdHNiSUtnQUpuV1ZhUFQ3WGNJa2JjR1JUdng1VEFxWG50dldxc2hFUW1CamtnTXNWOE5XV2ttd2xWdtIBqgFBVV95cUxQeS1fcGVreFFLUVJHZ3F1LWVZMndiaUJjQWJjbDVNWDFwbC03SGMxdjNJMURJTXp6dGY4LXVMcGpsMlhLbUpMV2JvWk1SQ3IzRlZYSUwzUXh1ckE5WmhQczVhUnZvdVQxVk1nT1hibnlrd09BaU5JS2tjRUU4X2pmakhjZi1iTDJLeDlRZjF3cnhMbmhGMU4yOS1RQmxucFowT3Y1SHlycFB1Zw?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Jordan Security Officer Killed Outside Sri Lankan Embassy in Amman",
+   "publisher": "Newsfirst",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVmFoQ2RYUVRDY0tja3QtTTJXdlR6QlUtUmZRRVR0VWlHTEhJUGozN1ViOGlzdVhEVUZnY2RVTVVSSDNVQlI3QTBiLXBHc3piZnIxNy1oVW45UmhnTEVwdDZNUnNaZjJhX1F4em1haGxfOFlXSjhVYjZJQ0ItbXdLekdKbEQ3NVJWUFlBOU5NbFpHWlB4Snl6SHhKb2plR3JYRFFGRlJZOGxFZw?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Colorado police officer killed in shooting, Lakewood police say",
+   "publisher": "DC News Now",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUJoMWE4NjZNQXF1OW5SUmJkLXptOWUteFRTekZfTXI5eUlUQmVLSG9zamZ1eHRKcjJVbUR0MGh3M1VHUE45VE9hLWp5YllUeW5MamF6UlQxUDg3YmRGejM5b2RJSlhZN1NxQndKc1ZGZ0YxOTloSFFxRWNfUkZJYmJYWGlrTEJVMHgzeWdtaXNEc1RSU0dHT0VnYVdwTHZZanBSV1lqNlk1YmfSAbABQVVfeXFMTk1HUkNoMzN1d2g3Tk5VTnFBUUw1SXc0V0NyeUdiRmZKeUhGZ3o2aDVlTlhGV1J0aWhnTjlkYnF5eHNHQkxqMmZ0eGtOUjhuaXVpeUJqNVZqb1N6Y01vdmlFVDBKWHVPVFVEV1hXb0J1RGFaVVk2M3RYOFdLVTVJMU0zVkRTYmt2MzV4dmVkZzhybEdkX1FTUHNBVnRWOG5sYzdhVTBibVI0c1VEUDFPVXY?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani Army opens fire on PoK protesters: 2 killed at bus terminal; death toll rises to 9 in 2 days of v..",
+   "publisher": "Bhaskar English",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSV80NlYyVjBIcW9WNEt0TWszeHVzaEtzVkxBZVk1enBFZVVtVU9XRXBEQ1NqQ2NfQ1FVaEp4QVRZZmMzdk8wLVZwT1hsbnJWblJQekktNFc1YXMyajJMTlo0OEpJamZKRExaZ0RxWDBfcmtYY0lSelBJaWhfdmk2RG9PVzJWM2VScXE2SDMwVmNSelUtbF9GSFVpZmZNNXhPU3J1M2dObWdWd281SV9Oa2tUQWdtd3NVTHlHWjhvRdIBxAFBVV95cUxOWXhrdy1QWm5lYTBxYU9tR3FZWVI0dGJ1MTRpOXF5ZU13cWV5V2VSVDlubnhTRGZJODNmUC1nQ2hNZ3VKdXJsN0hGWE1KSFBxSHJGb2pHOXpmNHlTeVdacmZfTFdvS21fb2gwT0N6eDNrSlBjeUJfcTJFOUNFZGNPX1JXeE1NWExHRGJOc29pZU8yRGdERF9Wbk9YVVdId1h3SGFmbzBmaklacTF3c09QdUZWQUFJbEhubDAwNXpPczRMVHRv?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Growing memorial honors Lakewood Police agent Nick Graham killed in the line of duty",
+   "publisher": "9News",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObUY4dTlZd28yc0NNUnZEOUF3QjRQUWdpNTlUZHBRTFV1N04yUE9ZWFpiT05SSUxmcHk5Um03LTBRRjlaYUdQYzdkRlh2Q2RsUW9saW9CdkQwYzZxd1lBTUZuWlRjUzUwWkt1ellDUFhPRHFvSExuVEtIUjNpR1JXX0lNT1NiMGRIUkdPal9POHJmTnIxUmU1ZVlaZG5qMlowR2JraXJEU1h2bmphSVlTamNES3ZQSWhDYVI0eUNmV0gtMC02cUV5Q0FLdFFTazA?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Bhaskar English": "icons/bhaskar-english.png",
+  "Dawn": "icons/dawn.png",
+  "India Today": "icons/india-today.png",
+  "The Economic Times": "icons/the-economic-times.png"
+ }
+}

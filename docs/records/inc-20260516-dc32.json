@@ -1,0 +1,30 @@
+{
+"id":"inc-20260516-dc32",
+"date":"2026-05-16",
+"date_basis":"published",
+"district":"Kech",
+"province":"Balochistan",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["The Express Tribune"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-05-16T07:00:00Z","from":null,"to":1,"report_id":"r-973b2b9bcc","why":"The Express Tribune reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-973b2b9bcc","title":"Lady constable martyred, husband and child injured in Turbat firing","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2608450/lady-constable-martyred-husband-and-child-injured-in-turbat-firing","via_google":false,"published":"2026-05-16T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

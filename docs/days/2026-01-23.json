@@ -1,0 +1,108 @@
+{
+ "date": "2026-01-23",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20260123-d586"
+ ],
+ "articles": [
+  {
+   "id": "r-b81b798f1e",
+   "title": "SHO Martyred In Gunfight With Dacoits On Sukkur–Shikarpur Road",
+   "publisher": "www.dailyindependent.com.pk",
+   "url": "https://www.dailyindependent.com.pk/sho-martyred-in-gunfight-with-dacoits-on-sukkur-shikarpur-road/",
+   "via_google": false,
+   "published": "2026-01-23T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 23 Jan 2026 in Sindh, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260123-d586",
+     "date": "2026-01-23"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Police run over man amid gunfight on California roadway; officer injured, suspect dead",
+   "publisher": "Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbjcxQm1vcG4wblZhSlV5d3EwQXc2SDVtcnhJdzNrSXQxb3dZT2ZpOXY4MWltaUdET3ZWV0VxYmQwUTdqaFdoclZ5aDlubmsza2o2QjBYYVJMY01oZTlFM3N5a1FxM3hXdFVzdF9qQVgtb1ZRTkhkODlXQnpvb1d5TDZvV21XbXptWVY3ZGZORWZBNzlSNEgydlZheXR6d293aVBaZEVueXZScDZTWmZ4MHJadlBqTU1YYnB5YXBDenBnMjJ5OVVoTTJ1OEZjejMyYzU5SWVoVQ?oc=5",
+   "published": "2026-01-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Army pays tributes to 10 soldiers killed in road accident J&K’s Doda",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSzJPV2dVUzR6emxUZ2h2bUlZYlFlYjhxV01xMzU3NFV1bjJ2bXZjNzM5ZEFlTEVQcUNHaEZNMnJYQXZVUU5yU0RpUHRSa0FnUXFncFQtVlJubmg0VkczUGVQTUZ4cy1xTk04X2ZQMW90YUhTREJRS2V6UXF1SWZOdHctcUJ4cVBOTFNoU3A3S0puaGxWNTU1bU1UX1RQWGQ1N2drdDhJd2hMSHlBMmdJN2lSbmpKc2Z4SFNud2RiN1VGX3ZlaGVmMW1MLU40NlgxWnBUZGx3c9IB3gFBVV95cUxNUXVKZ3A3UkpWWWJ5UDVDVE1oeXN3M3dGbi1wV3d1TS1wc1ZjeEg4amwtamVSc3U5MHlOalRhb19sNWFiaU9kZGZlQkVsTlJFYXNlNHRsWnJ0VXlYRzZJQjJ3Nm16TjVabXl5aWNMaGFiQ3FfQ2pKcVNRNlhTY2RiRDVqOVBaT3FCcDBoU29XSzFNS1MwRldvS205RkhaVVdyVlZSZzBSUWs4WndCcFByQlllMnFJclM5R25qT0VyQnBMN2VjYVpoNGhrV1kzWDNyNUN6X2ZJbG10Z2JSQmc?oc=5",
+   "published": "2026-01-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Who was Abu Maviya? Pak-based JeM commander killed in Kathua during joint op by Army, J&K police",
+   "publisher": "The Week",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmFoSDFRQ0dmUVR2Nkxqcndab3Bnc3hlVUhHR1hiN2YxVXBZeURqNS1XNk14OXhjc2N5dkxpZktpY3p2a0swb1ZDVFNGUzUzTmRUaHQxd0QySW8tc0l0cjlUUVc4NFBwQzVYWlVxSVo2M2VPYzA2ZWpQeGtFbDlhYWdKV2E3R3hRVEtsUnBlNzNLT1Q0S1FHakxBc0V0R2NtVzB2T2M4NG04OHhWVFlqSlNKMDkyNzYxQlhTSHhac3puS3FGS0tFVWUxdUpKclBINGtLOGNzRzF0TnBzaXfSAeMBQVVfeXFMT2w2SHFJYWtTbXk1bjFfekJ0ZWxHQmMtS2hxa3JWYmpDZ3BzOXB0M1RoOENqb25mcHNCWmkxNXo5RDZqX2RrdnIyMTlnc1VzZXNEcHp6ZU5fSzVPeEcwV0wya1RFVWlqT2NQVXZvTFNRN0kwZUR1VHdSTkNmQUNNLVBpVm9OVmk0YUx1TFZCbVRnczI1MTVXNy1mc0NFVFkzcFNBUmV6RnFieU8zSWlvdFhzeFNKbndPLXFBdjFIUXhsdkpCMEtlUmNkdGlueVRsOWFkWDVzRXJsbGdxT0pZUTAyZ0U?oc=5",
+   "published": "2026-01-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "10 soldiers killed, 11 injured as armoured carrier skids off mountain road in Jammu & Kashmir’s Doda",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ0pDWnFlNVRuTEZnRlkyWXpuR3V3WjJSOW8talpnQ0FRcngyS180bTREc2s1d3hNVUlsN01hUjA2akpBVnRHVW5YU1Z2NDEwYjQzaVJlVVJaQ0Y2R205dWZEcVV5dEx3U0IxYTFvakdMQ0FvVnE5NVViNnhKUWRrNXIxZGhreXBPZmp4UHRRYkRpRWhuaFQtdjZvVnZXaVJYUEZkVnRHdU5tWkpyZ3VXdXJCYkpWRXV0UjZ3ZjVELVRZMUZmVEJ5QWg5SWdKcDZEcG5kbGNDaXcyN2RaOUFRMGtvZHR5dTlxMW9CeXdXdXpva013M1VZ0gH8AUFVX3lxTE9USFlGT2U3UkRVNjJhQmtsZUxzaWZ1NE1HMFRWaGI5aU1vcVB4TWtTR2xpS3RtX0tBeWVGbnNidnRhdW9wVEQ2ZVlURjJLa3NnNTNXY1ZQTWhxWGNRQlRoY1I4TFhOdHlTbXNZbHRCRlRjRnB6REVMUkthSGdlUXl5SU9SQnFpNVFpRnRGclA4TmpwUDFKN1phcXVvVWpaS1FoUkJjY0ZWUHlSU1JVSUJXckduaWdSUS1henpZZUJSYTlKMzBpSV9mNnRmQU1OYzVNMmV6dExGOWJlTHBYMjNvcUFLVjlFdWpTQ3A3b2R1Sld2M3E3bmhtdUk1dQ?oc=5",
+   "published": "2026-01-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Parents of soldiers killed in Afghanistan slam Trump's comments",
+   "publisher": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EUjY2TTRVNkNIQ2dQSWdla29jb0VPZ0VxUVJKQkV6Q01hejVTNG5EdVZyNFNxMldmQ29tX21wdkl6UlVXUF9OWFFBSVJuc3Z6dXFjY0tmSjdkdw?oc=5",
+   "published": "2026-01-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Six years after UNT student’s shooting death, police chaplain continues fight for justice",
+   "publisher": "Denton Record-Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTXF0Qk10aklGMGFmV3NoamlNNEdzRUR2cHV1MHRPaENmblFZYjBkMU5XWDVHSnlYZ3dRaWtrOHc1VGNDak0tSnRvUDhjb05aRjRram1SZzZyVU41TG1OODE1UTVFMklmWHVoaHFCMDJTejEwbi1FTFEyYW5xeF91RGM4YTVsUnBQVnEyVDZzU1Q0LTlKQlh5a2hKRmJoVUFOQ09SNnRrTm1hUDFtWUp5cFRJQU9VSGdXeFJTN05LQThlMXA4X3BSMVl3X1JBbkp0T1ozR3NfUXlmRkdZVk5HbkRJb2FqOGg4LXR6WTlxNlh6WnFIYVFYcVBraXVQUFVf?oc=5",
+   "published": "2026-01-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'Torture, rape, killing': Former Pakistani cop ordered to be deported earlier from Canada gets to stay",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOczd6eGNnbWYxal9zbWNjM0hFM2JqQ2p2NHEyT3dwN1NFUU0zZ3JKUXR5TWdjcXVGeVBsSGx6TXYxOGhlcmN2bnRhdzlEOFVwaVl6c3lkZW51T2tMaTRWTTJicGxDRmEwczREVm5Kd25kZzFtczg1U3hCbW5HYXBfd2VpMmdVeERmUlk4YVc1bngzNTJwOWp6YW8tLVpYWmpHS3NCYzR3T1pNcVpuT1BTVFQyWUdVbFBXeGtsWFZtVU5sb0Y4cTlzbHFKZDZPREloNFJSRFVHelduMEtXaU5WY3ZibktqYmNnbVhvQXY2eFNEUm9rNE5pSXM2MEd1MjN2R0dRRm1HT0U2SXfSAZACQVVfeXFMUGZCa3J4SThlekoySEkzanRTR3ZuU3VaenlxMUg1Q256VHZnMGpzQU4tNHF4THZsZjdWV1ZkTjZreEItV2pSUDhsOUV3Z1pGU1RBUkJ4cDJRalJOMzVZR2pHVGx1NVNGWktGTXc2T1czZDdIMDdKZGNXcjBJaGpXR2RKbUtEQk1uX05ObkVYRGJjSDBkTnFxMlVtV0k0LWhnMlhMaElLMUxGaksyamZDQ0hUVUw2LXVBR3ppaS1zazNqc2JsOGdyb3h4bjVZd05fV25td0RGT0tpWjNUdVlsTUVickRUSkRSejh6Vlp3MVgwcURrY2o1dWJ0d2VhM2UtYXozT1B5bjIwOS1NWGtBb0w?oc=5",
+   "published": "2026-01-23T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Family of man killed in trooper-involved crash thanks community, asks for prayers",
+   "publisher": "KSL",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWF9HTWI1TUtuaGZPTGdhQ2RwRk45THpOM3J2dWdNZFlZLXdhSC05R1BCUTk5WndLaUh0QXZCRm1heURTUThmLUtSNHVRVWZxMGQ0NG5EeDBKSzhNS21aOHQydDZkbDhxT3FGMUVZY1FzSUtqWEJodGp4SjBMdDNqcVZveTl1eTRZNFBmbUxZZl9jT1MzdlJkVmlEdGYtbF9aZVFYVEZMNFZnbFFleTRDQUtITG13SGs?oc=5",
+   "published": "2026-01-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man killed in Marina police shooting had loaded handgun, Monterey County DA says",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjFweEhLal9rbFdjcUZfekctcGVaVHgwcDJKamMyQ1JDaW5KSHJyZm5iM3AxZ0w3NnFRekhVWHRRbExSQWw3RU5wWF9RSHZRZFZRVVpoRWNPM0ZiWTVYbDBLZjVIUU1zMERNYWsxb0VvZ3UxMTVMUzlFRDZiWEJ6U1VKOG4wMjNTQVpBMm9SU1VwblJxLXZRMjlJcFBKRFVqYkJZYUw4cmp4YU1jdEhQRGFDRXVhdkJ4RFVDMUJjUWRpZw?oc=5",
+   "published": "2026-01-23T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260123-d586": {
+   "title": "SHO Martyred In Gunfight With Dacoits On Sukkur–Shikarpur Road",
+   "publisher": "www.dailyindependent.com.pk",
+   "url": "https://www.dailyindependent.com.pk/sho-martyred-in-gunfight-with-dacoits-on-sukkur-shikarpur-road/",
+   "via_google": false,
+   "published": "2026-01-23T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "The Hindu": "icons/the-hindu.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Week": "icons/the-week.png"
+ }
+}

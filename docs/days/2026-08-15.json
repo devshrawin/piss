@@ -1,0 +1,113 @@
+{
+ "date": "2026-08-15",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-0aabf10066",
+   "title": "Policeman martyred in Bajaur post attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2022860",
+   "via_google": false,
+   "published": "2026-08-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 14 Aug 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260814-986d",
+     "date": "2026-08-14"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-1d83f62779",
+   "title": "3 policemen killed in 2 attacks by TTP in Pakistan’s Punjab",
+   "publisher": "The Pioneer",
+   "url": "https://dailypioneer.com/asia/3-policemen-killed-in-2-attacks-by-ttp-in-pakistans-punjab",
+   "via_google": false,
+   "published": "2026-08-15T07:00:00Z",
+   "kind": "recap",
+   "toll": 3,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-fd423fc935",
+   "title": "Three cops martyred in Lahore attacks laid to rest",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2623929/three-cops-martyred-in-lahore-attacks-laid-to-rest",
+   "via_google": false,
+   "published": "2026-08-15T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 13 Aug 2026 in Lahore; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260813-5f2a",
+     "date": "2026-08-13"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Arunachal Pradesh flash floods: Four killed, five Army personnel missing after landslide",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcmxiTm96Y01OWEpxSmI1YVFFWVNaSDVJY21uc2ZjQ21hdzVZSmhraUpRMjFkd0dyS1lsY2xYQml0dGt6WHZSakxhbVJ4cjZKVnBiT0tqRGNiVGRhakZYX0FYOW1rVDM0VEZaMmxBQm9ISmlwRjFRQ1JicTNDSk5tWnhRNUFzdUdRUElkZy10d1hQdEl1d1hRaUJFNk80SzJhRkVDeS1QZ1d5M1dYUHZRWEtpRENxY0lEYjFWNWNsNy0tTjZwUXBVSElrMmk4anNBU25yQ2tYWXUxVlFIcV9zZGh4ald1MGp3ZUHSAe8BQVVfeXFMUFhIclFmVVJjbEk3cmozS0ZQSk9wYUk3bjl1WmludmxBSkdRN0FNTkdzVm9mMmdmRDBuV1dHZWJjdlNCSHloUDNJVmhJV1h6RWdTaXVYWmZ4aFI3NC1pWGxVZGttbFBrR19EMktuMlZmbDJkWEp1RTdjYXRlaGN5YTFJNXV6aTJ1OW1rN3FOTDVoZGNDNFBEZTFmSk1MNlU1SjFrVUdxb2NHbXRNc21mV29UY3hrWnQ0OEhjVlZoT1BsU2QxXzc1R2psUDFiME03MmVqOURWclJSeWRzQ1VNQmw4bGZmWDZVSEFiNU9rRWM?oc=5",
+   "published": "2026-08-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "US Army temporarily halts Apache training missions after two soldiers killed in Texas crash",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQc2JhbnhDcFJPOWdKdy1sWFhyMkJxbGJ6ZDNwdjVIZWxzTHo3ajJISlJ2YXJTVEFLRXFmbTFCSVBYMGJjMTh6NEk5bTEwNEEwNi1DQzVMUnEwLTAyeDdnVEVFb1VFLTNSQjdWUHRTMDVTYTU4MkRrNDN0SjI0UWxQcjVKYWVBZVY4TEU2dzk5WEptM1BERzVjZXJLTzBpTkJGaXJnZ2pUcnhQLUdhMXJRQ1daZllqTmxFMmxJTjVHa2lwUVBBOExXc2FhcF9wNjFLRy1jSE9Nd0pHVHVZRzFmRWhWNWVQZGVCUTlPNzB0dGtlc2xp0gH6AUFVX3lxTE1RVkVBR1c5cU1ndkhUUklOcUVDN2NmbkdBWUp5MHJEeXRBaXg2eUFmM080LUNncHBhczdkYnJnUVluWFYxSWlzRGx2MkVqUFpueS15NG5EX3RodjZUbUFuZHJBUUpOdDdHSDhPSERQblJsUWJPeUtHZXd6VHFOU3R6LVgwcThDa0Q4aTM1ZFRUWDktWlpnSmg4LU1Pci1jbWw1NHZKX2RrN1dEb3VWTjNVOGNUOC1xSEpqZENMb3NwdlpmZ0ZnVHJLbm5EenFmWkRMOVRlQm11NlhKbWQtc0VRUkNNV1JnT3FvMGROZzB6QXM0M1A3dEpwb1E?oc=5",
+   "published": "2026-08-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "10 terrorists killed in Khuzdar intelligence-based operation: security sources",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFlEUGlGR1R0aWozbmhXaDNiYVJCQXZSRmw2TFhaSjRGeFVzUDBoQWE3T0ZkNHNuZzhPRzhXUTU4ZF9FM2VWUVVsOFI2ZkF3elBhMlp5eWllM1FkRmVZbVlCYUlpaFFuVWF3OG4zUmV2ekRFZlNobmpwcWhCbGppZnZoR3Z0Q1JWeHQtWXVXLXlvRXVKVzJOU2dBOUM2WUd1?oc=5",
+   "published": "2026-08-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "N.J. cop followed speeding car before driver struck, killed teen, AG says",
+   "publisher": "NJ.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd21nRUxUOGxJTzcyNnJMVTVRcWdRYTAyaFMyWnVsS2ppLTFkR0N0U2djcTJsdHZqVFJ0TTd3YzRVWHUzdWJ2T1ZsN3hERmcxWmczVm5ibmtTeDhxY0QzbHlBdjlRLVJya0hfTGN2TkVqaFVPVWRLVTNOMTk3bVBJaVFBZnNfeXFYQ3M3MTZ0c0hna0w2WmEzT0R4NkNiQXBmQXY3TXRuS0VXb0E?oc=5",
+   "published": "2026-08-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "10 India-backed terrorists killed in Balochistan's Khuzdar: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbmhvaF9wMkFxMV9pSmh6bVV0LVhXY1laWDE5VUZmcVBDbmNrWWZSLThVcHhyVU9JaVdsSUpEOG9YYkg4cFVKZENEMnRRblFzeWZ1LV8yWVQ2QUVaZEhnZTZXeFVveUpPNDRYOEpuUU9OOEYtcUVNcEFST29rOHUyYUtmQ0taVEVBRGZtelM5ZTlxSGkyLWt6bnM0M3RhQTJOUTlrb1hVcUowV2s?oc=5",
+   "published": "2026-08-15T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Every home has a soldier in this MP village: Eleven martyrs, nine of them Muslims; veterans fought in the W..",
+   "publisher": "Bhaskar English",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUlpR08yT19oaExqYWxVU3MxYmZvWGFONE5STENGREdCNVF4VjZYeHQ1LVVMck41Zk1yc0UtWXV2ZllBVENHMHlic1Eyc2pPU0RYLW1SbzAtRkEyUGxYYkdGSGwzUW5yeWZUQ3JKdVBlMU1ybGxOTjk0MU1fdkY0dWJ5dDU5ZkE2Vy15YjBVWXBlaVp2V2lUY0ZhUTA3cXhrYVU0eThoQW9CdUN0TWdCUDk5S1pnRkJ0RWfSAb8BQVVfeXFMTWhVZWlSQjBCTlRhRXdtazR0XzA5emUyUEtBSktVaVFnSHp1cDJoYWxSMXFGMmRCLU4xdHFtUW92S0dCZllDRGluUXJYR0ZCRW9PMXcxS19zSVFQeGpJUnRqaGhKVzZxdWpnbVVpaUFIeHVqMUtucEJEc09oX0g3eDIwTEpsLV9CY2EzM0FvYlgzdnhiRi1ybUl6UXBiSXhoNjlLeDdHTE92SnNXZUdqN2k3bGlUMFY4aHpBa0djTDg?oc=5",
+   "published": "2026-08-15T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Bhaskar English": "icons/bhaskar-english.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Pioneer": "icons/the-pioneer.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

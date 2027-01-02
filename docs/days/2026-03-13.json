@@ -1,0 +1,158 @@
+{
+ "date": "2026-03-13",
+ "counted": 8,
+ "incident_ids": [
+  "inc-20260313-3c65",
+  "inc-20260313-cd0d"
+ ],
+ "articles": [
+  {
+   "id": "r-0c9009dfbe",
+   "title": "7 policemen, including SHO, martyred in attack on police vehicle in KP’s Lakki Marwat",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1981674",
+   "via_google": false,
+   "published": "2026-03-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Used for the count: reports 7 deaths, matching the incident on 13 Mar 2026 in Lakki Marwat; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260313-3c65",
+     "date": "2026-03-13"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-0e87429e1a",
+   "title": "Six police personnel killed, one injured in Lakki Marwat blast near police vehicle",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/03/13/six-police-personnel-killed-one-injured-in-lakki-marwat-blast-near-police-vehicle",
+   "via_google": false,
+   "published": "2026-03-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Supports the incident on 13 Mar 2026 in Lakki Marwat, but it reports 6 where the count is 7; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260313-3c65",
+     "date": "2026-03-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-1365aa9bce",
+   "title": "Seven police personnel killed in IED blast in northwest Pakistan",
+   "publisher": "Ariana News",
+   "url": "https://www.ariananews.af/seven-police-personnel-killed-in-ied-blast-in-northwest-pakistan/",
+   "via_google": false,
+   "published": "2026-03-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Used for the count: reports 7 deaths, matching the incident on 13 Mar 2026 in Lakki Marwat; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260313-3c65",
+     "date": "2026-03-13"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-1cad8d4ded",
+   "title": "Abducted policeman found dead in KP’s Bajaur",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1981729",
+   "via_google": false,
+   "published": "2026-03-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 13 Mar 2026 in Bajaur; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260313-cd0d",
+     "date": "2026-03-13"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-5639eee2ed",
+   "title": "At least seven police personnel martyred in blast near police vehicle in Lakki Marwat",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/655468-at-least-six-police-personnel-martyred-in-blast-near-police-vehicle-in-lakki-marwat",
+   "via_google": false,
+   "published": "2026-03-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Used for the count: reports 7 deaths, matching the incident on 13 Mar 2026 in Lakki Marwat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260313-3c65",
+     "date": "2026-03-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-8b5656eb2f",
+   "title": "7 Pakistani Security Personnel Killed in Bomb Attack in Khyber Pakhtunkhwa",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/7-pakistani-security-personnel-killed-in-bomb-attack-in-khyber-pakhtunkhwa/",
+   "via_google": false,
+   "published": "2026-03-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Used for the count: reports 7 deaths, matching the incident on 13 Mar 2026 in Lakki Marwat; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260313-3c65",
+     "date": "2026-03-13"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "One French soldier killed and six others wounded after Iraq drone attack",
+   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTUkyX0tRQkdNMkJNRmFhOGNkTmc4YTg1VVo0M1JTNW5uaWx5TWVsUHRkemtiZVM0WWw3UmFoZmxTUlgtLVZiMllaNHZnTGpra3hqNjdrU2VuN0xRVEl6RGFQdHhlM0xIT0lhSm9UclR5ZTZkUjN2c2RWdkEwZzEyRnMzVTRPRmZ6alVZTDdRRkJZNm95VllMSUdDMUZUSVRiWkZwYnlR?oc=5",
+   "published": "2026-03-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260313-3c65": {
+   "title": "7 Pakistani Security Personnel Killed in Bomb Attack in Khyber Pakhtunkhwa",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/7-pakistani-security-personnel-killed-in-bomb-attack-in-khyber-pakhtunkhwa/",
+   "via_google": false,
+   "published": "2026-03-13T07:00:00Z"
+  },
+  "inc-20260313-cd0d": {
+   "title": "Abducted policeman found dead in KP’s Bajaur",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1981729",
+   "via_google": false,
+   "published": "2026-03-13T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Ariana News": "icons/ariana-news.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "Reuters": "icons/reuters.png"
+ }
+}

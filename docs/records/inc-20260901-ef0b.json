@@ -1,0 +1,41 @@
+{
+"id":"inc-20260901-ef0b",
+"date":"2026-09-01",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"unspecified",
+"toll":5,
+"low":5,
+"high":6,
+"status":"confirmed",
+"independent_sources":4,
+"basis":"Set to 5 by manual correction: Dawn gives 5 security personnel, including two officers, among 6 dead; the sixth was a Customs Department official. https://www.dawn.com/news/2026635",
+"figures":[
+{"toll":6,"sources":2,"publishers":["Anadolu","The Express Tribune"]},
+{"toll":5,"sources":2,"publishers":["Arab News","Asia News Network","Dawn"]}
+],
+"flags":[
+"disputed",
+"manual"
+],
+"history":[
+{"at":"2026-09-01T07:00:00Z","from":null,"to":6,"report_id":"r-4b9ef35b7f","why":"Anadolu reported 6"}
+],
+"overrides":[
+{"action":"set_toll","value":5,"reason":"Dawn gives 5 security personnel, including two officers, among 6 dead; the sixth was a Customs Department official. https://www.dawn.com/news/2026635","at":"2027-01-02T04:59:48Z"}
+],
+"reports":[
+{"id":"r-7ad732f12f","title":"5 security personnel among 6 martyred in Pakistan Customs House attack, 21 terrorists killed across province","publisher":"Asia News Network","url":"https://asianews.network/5-security-personnel-among-6-martyred-in-pakistan-customs-house-attack-21-terrorists-killed-across-province/","via_google":false,"published":"2026-09-02T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":true,"group":0,"rule":"figure_only"},
+{"id":"r-901ac8c083","title":"5 security personnel among 6 martyred in Balochistan Customs House attack, 21 terrorists killed across province: ISPR","publisher":"Dawn","url":"https://www.dawn.com/news/2026635","via_google":false,"published":"2026-09-01T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-51704009a9","title":"Two officers among five security personnel killed in Balochistan attacks, 21 militants dead","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/two-officers-among-five-security-personnel-killed-in-balochistan-attacks-21-militants-dead-3000041","via_google":false,"published":"2026-09-01T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-502f8d7683","title":"6 personnel martyred in Balochistan Customs House attack, 21 terrorists killed across province: ISPR","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2626907/6-personnel-martyred-in-balochistan-customs-house-attack-21-terrorists-killed-across-province-ispr","via_google":false,"published":"2026-09-01T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-4b9ef35b7f","title":"6 security personnel, 21 militants killed in operations in southwest Pakistan","publisher":"Anadolu","url":"https://www.aa.com.tr/en/asia-pacific/6-security-personnel-21-militants-killed-in-operations-in-southwest-pakistan-/4044124","via_google":false,"published":"2026-09-01T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"seed"}
+],
+"publishers":{
+"Anadolu":"icons/anadolu.png",
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

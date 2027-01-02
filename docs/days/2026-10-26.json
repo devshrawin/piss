@@ -1,0 +1,202 @@
+{
+ "date": "2026-10-26",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-0b3d4ede87",
+   "title": "Six terrorists killed, two soldiers martyred in DI Khan operation: ISPR",
+   "publisher": "ARY News",
+   "url": "https://arynews.tv/six-terrorists-killed-two-soldiers-martyred-in-di-khan-operation-ispr",
+   "via_google": false,
+   "published": "2026-10-26T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 25 Oct 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261025-e245",
+     "date": "2026-10-25"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-3bf028161b",
+   "title": "Six Militants, Two Pakistani Soldiers Killed in Operation in Northwest Pakistan",
+   "publisher": "thekabultribune.com",
+   "url": "https://thekabultribune.com/en/0011676",
+   "via_google": false,
+   "published": "2026-10-26T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 25 Oct 2026 in Dera Ismail Khan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261025-e245",
+     "date": "2026-10-25"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-422b4e5e8d",
+   "title": "Pakistan says 2 soldiers, 6 militants killed during counterterror operation in northwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-says-2-soldiers-6-militants-killed-during-counterterror-operation-in-northwest-3005254",
+   "via_google": false,
+   "published": "2026-10-26T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 25 Oct 2026 in Dera Ismail Khan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261025-e245",
+     "date": "2026-10-25"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-7e7ab5dc02",
+   "title": "Samar Bilour Pays Tribute to Two Personnel Martyred in DI Khan Operation",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/samar-bilour-lauds-security-forces-for-di-kha-2277366.html",
+   "via_google": false,
+   "published": "2026-10-26T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 25 Oct 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261025-e245",
+     "date": "2026-10-25"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-99dbb11b46",
+   "title": "6 militants, 2 soldiers killed in operation in NW Pakistan",
+   "publisher": "azərtac",
+   "url": "https://azertag.az/en/xeber/6_militants_2_soldiers_killed_in_operation_in_nw_pakistan-4479270",
+   "via_google": false,
+   "published": "2026-10-26T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 25 Oct 2026 in Dera Ismail Khan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261025-e245",
+     "date": "2026-10-25"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-bb94513f75",
+   "title": "Security Forces Killed 6 Terrorists in D.I. Khan IBO; Two Pakistan Army Soldiers Martyred",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/security-forces-kill-six-terrorists-di-khan-ibo/",
+   "via_google": false,
+   "published": "2026-10-26T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 25 Oct 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261025-e245",
+     "date": "2026-10-25"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-f77afa5948",
+   "title": "6 Terrorists, 2 Soldiers Killed in Pakistan Operation",
+   "publisher": "Ratopati",
+   "url": "https://english.ratopati.com/story/84618/military-operation-in-pakistan-6-terrorists-and-2-soldiers-killed",
+   "via_google": false,
+   "published": "2026-10-26T10:20:47Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 25 Oct 2026 in Dera Ismail Khan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261025-e245",
+     "date": "2026-10-25"
+    }
+   ],
+   "rule": "figure_only"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "'Star' Army officer was killed when a tank with nine faults reversed over him in training exercise, inquest hears",
+   "publisher": "Daily Mail",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN25uaUE4dzFKT25KeDhFMGJicG04c2pNUWJrVzJTM2N2VW5Vd3dOQU1YMEpSRG1DX05kc0dld29aaUIxczdla19WOXFBTzRuR0ZTUTZwU2wyUEI1bUJ6VzdvOUpTVnljSHN6TVozQ3RoRld0SVdtOWRzUGxuSnhkaXBFRWRKczhTN2J5S0ZMLWpJX2txSzlndDFrQ2lpTk1xbUtaRllVcFJNYlRtdjFXTHBxOUFFV0FOeW40cEVBYlhXYlBkb0hra2pBQi1GM19rRFNfcVpCUQ?oc=5",
+   "published": "2026-10-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Taft police officer killed in west Harris County apartment",
+   "publisher": "FOX 26 Houston",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2xaVFRoanNKU2pMZWlQdl9QcWYyVWlzOWxFNlBlamhLZ1FhYXdIMXFsQnhuX25fd1VlaHVzOGFVTDRuT2lxMlE4Ym1keVA2WVItTnVQOEhFTUFiR1lodDdMdHFMZEN5eTlvMzNHMDdiRExxWU5aM2lWbHFmNXJXa3JXMXU0MlpKX2lsNV9B0gGTAUFVX3lxTE5HWHlNenAwWW85UkJsNmFjR3ZGTXpxZFN4VlRwNHE5bTVMMG9zdzJmNC1kTFFRNGw5b0dFQzVzTlBLckE0Tm4xTGpBV3Q3YzNOZ2lOekRzOTdIcGl1YWRtUUR3YVdtRURFa0JHZWcxYjhaV29RMkc4LWJGc3Mta1otaHUwZHZLUkEwUnU2dHBZTmx3Yw?oc=5",
+   "published": "2026-10-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security Forces Kill Four Terrorists in Kalat Operation, Security Sources",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYVFrckE4UnB4N1l1Ui1Hc05uY0tzMlgzanVmWFo2TzJtS3RLUllBdFBadE5iU2pGYXBOeXdESDVLVVhtRURvVmRLNzFvSGxGVnFxQWF3ZDJ1N2diUmhaTlJwU3A3NVU1M2ZXY1RPUjNNaEJZSENWSGhKeVRGMGJDbUFVRmtRVXpzTE9lZ1Zqc3RMUdIBkgFBVV95cUxPYVFrckE4UnB4N1l1Ui1Hc05uY0tzMlgzanVmWFo2TzJtS3RLUllBdFBadE5iU2pGYXBOeXdESDVLVVhtRURvVmRLNzFvSGxGVnFxQWF3ZDJ1N2diUmhaTlJwU3A3NVU1M2ZXY1RPUjNNaEJZSENWSGhKeVRGMGJDbUFVRmtRVXpzTE9lZ1Zqc3RMUQ?oc=5",
+   "published": "2026-10-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "KP Governor Mourns Death Of Former Army Chief Gen (R) Abdul Waheed Kakar",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU3JjYUZGOVVCNzZUeTVwVXpaRjhncnFRSHh6Q0xjSzNXY01CNWxLSGRwNVA0dnFuYUR0R1NWdzViWFE3SzFFSC1PM1BORnI0Uzg2bGROZnYwTVZCTzdpMWotbVBmRjdyTFdYMTNyVTNfMFp6WDdQSFJ5b3NvWEpEcUFZQXhleUFrXzJ3eTAwR0J5SlkwVEFNR085eWs?oc=5",
+   "published": "2026-10-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Army pays tribute to Naik Saif Ali Janjua on 78th martyrdom anniversary",
+   "publisher": "Dunya News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ0ZQb1kyekkwN3IxdHIyOHU5ejZTcmJ4TEVLdS14a2dQZzlnS2NCWXRJT1NkOVZFbjhwOWpwVUVKeXc2UWp6YldMOXhCZWNvODYzcldaTG1FenlTaWttV2RiRjFnSXNfVTM3Y3I2Y29HWHZxbFZxQUdYVFpudEFzdVRRQ0JlMWJSQXZPOUh2eHp6cWx6RnFyZUpQYm9qNkV2QmpiZktBVmE3X0lrUldv0gFWQVVfeXFMTjlmaDZBbFp4bnhkekx2UzJxWmlkV1Y2dEExbGJvZGRySXh2RXVlY3d4VEVDc29RZVowb1gwWGNYaEVTcExGQWNJYi16T0E0alN6QXhydkE?oc=5",
+   "published": "2026-10-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "After Police Killed His Son, Dad Deliberately Ran Over Deputy Who Was Directing Traffic",
+   "publisher": "People.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTkQ3NE53cDhYckxOQnZSMV9HcjBleVBVR3hUZkZhalVQNHp1SXl4blBfcmdTdHpKLW4tX0NKX0xGUzhCcktkZTRnQ2x2QURNWDVNVmFOSGlNTkZQT2F2LXpNaHpnLWphNlZKZERtU2ZlZ3o2WGZzbnNOZE1rM0VpcmdqZnhELWUwNnNmcWgxemZ5Wk4yZHVEakVPTWlwNXJuYUlMUnEweXo4NGJLTF8zVlpoaEo?oc=5",
+   "published": "2026-10-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Death Toll Rises To Six In Guwahati Hotel Shootout, Police Launch Probe",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObnJSM3JQZHhwZnVYTkxxV3A4bU5zajlqdGRYbjlMdk8zUDNYcGMtY1BlR1pRWXJ2aWctbGhjNHczSW1RVkNzblBDVVRCV25EcWVGWTVsb1V5X1lCTGtXeWtZRzFhNGNyV21zNE5VbU9FM1BtZ19iRVFtZXVLSWl0VHM2cTRYR3BqdlBzeURXY0poWWM2Ml9lcnpnZWJnRHZ0dHRzMEpIdnd4QkEyamhfdFJTZjNPNlA2a3l2a3hhYzlBZ9IBxwFBVV95cUxPblVDYkZsd2sxY0E1cjlWaGxpZnpHeFl5Znl1Q3RpZzRtUVNobGpZSzFfY0laVnc3VEhiT3VRaEQxM3NzeVZDMUNnd0hOZUduM0ViNnlGcXE0UW9JVG5jdy0tY1ZXQTkwOHB4ZGE1a0J5aEtfa2dNQ01EeGgwWGtBd3J4NURmbEZ3SkpoRWZuZk9pU2dmUHl3bnAyNzJVYVA5R0ZRZzFtSktkeDFtV3BlZ3VuRUh3OGdkRWtzYjRKNEdyRHBMbDB3?oc=5",
+   "published": "2026-10-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ARY News": "icons/ary-news.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dunya News": "icons/dunya-news.png",
+  "News18": "icons/news18.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png"
+ }
+}

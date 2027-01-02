@@ -25,9 +25,9 @@
 <link rel="preload" href="fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=fe25d059">
-<noscript><link rel="stylesheet" href="noscript.css?v=fe25d059"></noscript>
-<script type="module" src="app.js?v=fe25d059"></script>
+<link rel="stylesheet" href="styles.css?v=f92d620f">
+<noscript><link rel="stylesheet" href="noscript.css?v=f92d620f"></noscript>
+<script type="module" src="app.js?v=f92d620f"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Dataset","name":"Pakistan Security Forces Casualty Monitor","description":"Reported deaths among Pakistan’s security forces, compiled automatically from news reports, with links to the sources. An independent, automated research project. Not an official institute, and not affiliated with any government or institution. Only deaths are counted.","url":"https://devshrawin.github.io/piss/","inLanguage":"en","isAccessibleForFree":true,"temporalCoverage":"2026-12-01/..","spatialCoverage":{"@type":"Place","name":"Pakistan"},"measurementTechnique":"Rule-based extraction from English-language news reports","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://devshrawin.github.io/piss/incidents.csv"}]}
 </script>
@@ -93,6 +93,7 @@
         </dl>
         <dl id="periods" class="stats three"></dl>
         <p id="pending" class="pending-box"></p>
+        <div id="earlier" class="pending-box partial" hidden></div>
         <dl class="times">
           <div><dt>Last news update</dt><dd id="sweep-time" class="mono"></dd></div>
           <div><dt>Page data built</dt><dd id="generated-time" class="mono"></dd></div>
@@ -126,11 +127,11 @@
       </div>
       <div class="panel">
         <figure>
-          <figcaption>Corroborated deaths per day</figcaption>
+          <figcaption>Corroborated deaths per day<span id="daily-note"></span></figcaption>
           <div id="chart-daily" class="chart"></div>
         </figure>
         <figure>
-          <figcaption>Cumulative corroborated deaths</figcaption>
+          <figcaption>Cumulative corroborated deaths<span id="cumulative-note"></span></figcaption>
           <div id="chart-cumulative" class="chart"></div>
         </figure>
       </div>
@@ -151,7 +152,7 @@
 
     <section id="breakdown" aria-labelledby="h-break">
       <h2 id="h-break">Breakdown</h2>
-      <p class="deck">Corroborated reported deaths by province or region. Select one, on the map or in the list, to see its incidents.</p>
+      <p class="deck">Corroborated reported deaths by province or region<span id="breakdown-since"></span>. Select one, on the map or in the list, to see its incidents.</p>
       <div class="panel province">
         <div class="geo">
           <figure>
@@ -172,6 +173,7 @@
         <label>Province<select id="f-province"><option value="">All</option></select></label>
         <label>Branch<select id="f-branch"><option value="">All</option></select></label>
         <label>Status<select id="f-status"><option value="">All</option></select></label>
+        <label id="period-label">Period<select id="f-period"><option value="">All</option></select></label>
       </div>
       <div id="day-chip" class="chip" hidden><span></span><button type="button" class="button">Show all dates</button></div>
       <p id="count" class="muted small" aria-live="polite"></p>
@@ -275,6 +277,7 @@
     <details>
       <summary><h3>Known limits</h3></summary>
       <ul>
+        <li>News from 1 January to 30 November 2026 was collected afterwards, in January 2027, and is incomplete: searches of past dates return only part of what was published. Set against published monthly totals, it holds roughly half of the deaths. It is listed and marked, but kept out of the headline total.</li>
         <li>English-language reporting only. Delays, press restrictions and under-reporting are likely; the number is a count of reported deaths, not an official count.</li>
         <li>Much reporting relies on statements by ISPR (the Pakistani military&rsquo;s media wing) that cannot be independently verified. Statements by Pakistani authorities are counted when outlets report them; figures attributed only to militant groups or foreign governments are not.</li>
         <li>Extraction is rule-based: reproducible, but it will misread some wording. Unclear cases are held back, which may cause undercounting.</li>

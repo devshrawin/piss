@@ -1,0 +1,196 @@
+{
+ "date": "2026-08-07",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20260807-3adf",
+  "inc-20260807-dbb8",
+  "inc-20260807-ed77"
+ ],
+ "articles": [
+  {
+   "id": "r-59d43d8311",
+   "title": "Police constable martyred in Bannu firing",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2021076",
+   "via_google": false,
+   "published": "2026-08-07T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Bannu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-ed77",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-ab5a7f7e95",
+   "title": "Captain martyred, 7 terrorists killed in Hangu operation",
+   "publisher": "SAMAA TV",
+   "url": "https://www.samaa.tv/2087354874-captain-martyred-7-terrorists-killed-in-hangu-operation",
+   "via_google": false,
+   "published": "2026-08-07T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 7 Aug 2026 in Hangu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260807-dbb8",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-ff5ff8a924",
+   "title": "Bolan Terror Attack: Balochistan Police Constable Martyred in Armed Assault on Dosa Cross Checkpost",
+   "publisher": "https://quettavoice.com/",
+   "url": "https://quettavoice.com/2026/08/07/bolan-terror-attack-balochistan-police-constable-martyred-in-armed-assault-on-dosa-cross-checkpost/",
+   "via_google": false,
+   "published": "2026-08-07T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 7 Aug 2026 in Kachhi, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260807-3adf",
+     "date": "2026-08-07"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "30 Yemen troops killed in Houthi attacks as tensions rise amid Strait of Hormuz talks",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNk9aeWJnQ3lOWjhJTkpDdFk5ZW9MUV95VTJMYVQ1aDdnX0xiSXBtaW5IWmpKencyTzR5TjIxd3ZNZHBZTF9SalNTOERrNTlpWV92RFlVVk1HS3dlVjFHMDZJVEJkZVpFbnpnZURDTXFmUXZLbGFCVDNnRzVHVkY4aEJvNTVrZGQzVmFBVjNEYlI5NVk5bjNJRHBvT0NFSGhGTm4yUGlQeWV0alZZaWRDOGl2MUMwSXo1TGZRUXNqc0xVb21CN05qZ25rRW1ROGt6RHpncnZoZll3OXNOdnZocUVOd2JLdWJ6RG9GQUs1RzJfRlNJMlhqZ9IB_gFBVV95cUxPTUZpMHBQbi1qQi1yVzZJQVd0VHR2VWxrWE5ITU0yRWpjMjZCQllSZzdGcmpnX0oxbXVjWlVpZ09UZTZLVnRodG5PZFpEc3VNaHFEcGRmcTFxeGN2QXhHTGhLajU3VEZ0TFR4R0hEd2h3Q25ENDZUR2g1dVF6WW5nVXBrYVByTzdBT0EyLXBVcEdkdlVhT0xEc3BkNThxaXI2bGYwb0l4ZGFOc1R3dEpnRE9CalRBYnNBN3lDSjlyMmFwSURJckhjMlg0UzRVbzFzcUZmMTBHQi1SZnJFUHE3MEdKY29CWnB2RVkyVXNoaXpUV294ZDlfSEN2OEFfdw?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "At least three killed in Sri Lanka prison unrest, troops deployed to restore order",
+   "publisher": "TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93S0VudFlhYUEyZnF2MTdGV1JTYVBpRzBoMFlfYm0xekt4T294eUxjaHJQdXA3R1hMNzNPek1UWXVMM09YdXFUM0RSNlZWTjFUSHN3UGRHcUI?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Houthis say they struck Saudi-backed forces in Yemen's Marib city, killing 2",
+   "publisher": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVTFucnhmUG9JNnlSc2M5QWZBWDYzWmR1TERjTlZGMGgwbng0MkFBcDFLSHFxa2s1c0U5Zm1xR3RIeHZCcmc0OGJZNFd0MGVkdWxUZFc4VWdRMUVKcEVnTmZOcmg5S3MwSVhTLWlEc2o2LUN3ODkwMEVHVXBYZzUwU2hB?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "US police officer accused of killing three people in Mexico arrested at border | Texas",
+   "publisher": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSWl4aTROc2wxUERIT2ZWdlR5ejJ1akJOcmlSYWVualBHYURiRzJMWmsyam4tVWtQTHAxSWE5NGc4NUV2NnNZdzU2LUpEQmZqOGRLcEV2LTJHdzBDdnlrNkljdzhjSy12VHYzRFNzN3d6VjgyYmdqZzM5V3UzUjJQREpuWmplUEk3Ynh0UA?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police say Thai student killed grandparents before school rampage",
+   "publisher": "Scripps News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT29BYnppMjNJNllCa28wRUQtWER3QXdFN3VKdnZia0ZBWHpWR2p3c1RRNUVnVGY4Y3Y2ZXF2bWhjeUJHNm1EdDV2c3YtZWZzazFYMW80c0hCemhDUEJGZVR5QnkwUktmakZTWXZTUGtDSzJxSVhRUEhoRHpaN2U2T2QtdndFaHQwNG5QM1lZMlh6dlN4czVsNkNmakFQNDZNUTVmUGZzWQ?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 12 militants in Washuk and Mastung operations",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVlhpZjF2V0ZuanhNM0pMd3oyTVQtZElXM0c5QlF4UVNHLWIwWkpISEcxM1dyOWdfWHlxNGdVMTlXd2YxSmNlMmpuTVl3bnJhODA3azJRYWJHeTJqQ3QycmZHeWxObG9TWXRWZHJuRXBTMGUwVEhVM1lfM0U5QVpDbzlKM0ZaWUFTbXpCYXlyUk0xVXdNbU05V3h1eFVYSlBpX2FYTjhXT3VZM0hoMTdV?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Ten Militants Killed In Two Security Operations In Khyber Pakhtunkhwa: ISPR",
+   "publisher": "www.dailyindependent.com.pk",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYnlZTlhVUlR6TW1CNFVDR0o2UVpRdjNxZUNpODN6VTZ4V2JaVlZpcDdLdnNxbFhHOVBhc3lPYkUxajhicjduQV9RUGZVQWFWLUx4WmlRTDdOU05vMEY1SzNxdzdYWm5kand0UDhjNXZ1bFR1eVh1YnBMYi1fc3V2TElwdHA4b1lhalBDZ3lfZkRhOUM3dURuNUpJUDRhdkJ6MlZnOG02dUJfeUJ0NFdkZQ?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Houthis kill 58 troops in Yemen, wound 11 civilians in attack on Saudi Arabia",
+   "publisher": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0hZUWVhcDdhTTRUNXZLSGxreUpURVRSeWtPejR6dnVMX2hyRlM1NTVpUWg3VVFSQ3JpRlF0U0tmUHQ4SGk3cnA2ZUhiWTJHSmlWWmpLYXE5dXFZalBpUkhpNUcyRktOTDBzSklhU2NmVkFHYlp3eFdxNjVSZE9CaTQ3b1VDODNfem1LRk1LbEJYSW01X1JDOTlnNFhNN3IwR1FhaTlFdFVVQlMtUnhrc1VJYw?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two suspects in Karnal murder case killed in midnight police encounter",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWR3U18yYXV6aGFVaklwVncyMmkzSlB2dDY0Vk9Zb2ZOR3p1QTlPS1BZazdrYWE3V2lVYnFQc0laZGh1dmdRWVk2TDZGR3NkbGxzb2lPc0g5ekxXMzNsT0hJZU1EdXFCY1F1TGd3OFFZODZyT3prc1lOeVFBLWhYZWl1OFVPZTRHNFczZ2hXQmFYU3dIcGZrVm05TFNWaUd0cGNYYURMREpkSHdSc3JXUEZTSdIBtwFBVV95cUxOczFFU1VMMUFwQWtpWGh4dFpodnZyc2ZESU1EcDFxTUVJcE5yUWJHcElBMmZ5RnZhRlhoajhMVU9lQmxJWXlxaFBPNEFhNkJ2RDVJVGhUTHIwNm9ZU2V2ZDdZSFI3eDZ0bnVQNkZDalBNTUpYcTJGRE5TNEotbFJLZHBjTmRPdkYwZ3c2WndISmpGa0NMN01fdmlPSmxfTEZoNlJFdTczLWNseWhuNHZENUR4MkVveEU?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan security forces kill 10 terrorists in Khyber Pakhtunkhwa",
+   "publisher": "Deccan Herald",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV2tzSnVRbnBtRjlucmVqc3ZtM0F5ODQ5aGZueTR1TDdsUDZvM2ZDaUdYWEpXanlzZVhHWHZPc09lN3U0U1cxRDhrdVBUSTFNS3htbG9udFljQjJTWk5SeGdPNno2RllqYklhRkdZR2dvV2VMZ2Z5alJWXzRHMUUwamVrN0ZqSlZpS3RuaU5sLUQ1WjJNS2p5Sk9VOGJUN1hXRkdyaEJEdFVlTm54VW1QRlEtaWVkZkdp?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Army says 10 militants killed in counterterror operations in northwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUjEyMERFaTUxVk5QWUZ6aFdNM1V4d1llZXJNYzZfQkIwdlg0QnNCY3hESUQ3YjdDVDZNczZMZ3JOVUVpMDlqSFdseDhWeGJ1QVdtcEhkLWQ1VXMwNkFBOVdGdEJOR0h2bmJFaTJYQWR6X3F3R1VxLWJoZWVRMnpNSlROSDR5Z3h2c3dNdGVGOW1PRmNydE42LTFRRGRVdnNEZ3hnQXZrZnd1c0hjZ3RFUGNReFdGaGJZc3NERw?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Family seeks support after Sibu policeman killed in Beaufort electrocution tragedy",
+   "publisher": "Borneo Post",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdzU4dVp1Sk9OeE5xejVtbmlGZFZaNk1pZkU0ZGc2VVBiSVg2c0VmVHU4djl6RkhQSExCLW5QbWpSVm9vRG1VYkZWemNTekswU1E4ZHJLRmNOejlraVU5MVU5cEN2VGVFSHZJT0NQQTNkaVNCc3lKbzQ2Yy1nSlZCYWxybWlMdjZJSDhLTTFHVl9vLUs0WTBabktNa01tYnEyb1hrbGJQVzU0UWJ5ZXY5TmNFRXlPUmhXdGJETTJpSnI1QQ?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Houthi attacks kill dozens of troops in Yemen, wound civilians in Saudi Arabia",
+   "publisher": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORXJfamZ4OGIzaWRGdFg2MUtEbHRHcnBaUUd1a01rVW9NdkNMRFRELV9VMzhQZDBHOHpiNElseG5WTk12Q3JJRlhZVXFpYUZ2YXpzb0hjU2RHTXktb2ZhbGYyb0xOY3hlQlFRTkJVLVNWX1FCRW1UakNXQVdsS0JFd09Md2MzRV9NUGpERmpXek04NTV0dWNOUVZTcUhRWW1SbWdlS0pNeWRuTlZMekhMbDdGa0JXbzN6OUFVbTlGRTY5NUhLdkpn0gHHAUFVX3lxTE1RQTRraFpfeEtxRmFhS1habFRoYTJqTkR2cURrOGJXS1VFZEM2OWQteTdJTVBEVW5UbE9Xci1wZ2dseWJaSXZ2NWFXWnNuYWY5ajU5T0VPMW84WlIyYWJFZG5vZFpKY0RCR28wLTBQeVpEeThoNXZUeFZmc09tMm9VZnZVblBZdmd3blRxdTZIMlNyaG9XS3p2LWtMb1laSEo4WkxNQkRKcW50ZEZDNmVJX0MyYTVGWS1jZ0ZTeEJvck9XQnF2YzQ?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260807-3adf": {
+   "title": "Bolan Terror Attack: Balochistan Police Constable Martyred in Armed Assault on Dosa Cross Checkpost",
+   "publisher": "https://quettavoice.com/",
+   "url": "https://quettavoice.com/2026/08/07/bolan-terror-attack-balochistan-police-constable-martyred-in-armed-assault-on-dosa-cross-checkpost/",
+   "via_google": false,
+   "published": "2026-08-07T07:00:00Z"
+  },
+  "inc-20260807-dbb8": {
+   "title": "Pakistan Army captain martyred, 7 terrorists killed in Hangu operation",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/966868-pakistan-army-captain-martyred-7-terrorists-killed-in-hangu-operation",
+   "via_google": false,
+   "published": "2026-08-09T07:00:00Z"
+  },
+  "inc-20260807-ed77": {
+   "title": "Police constable martyred in Bannu firing",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2021076",
+   "via_google": false,
+   "published": "2026-08-07T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "SAMAA TV": "icons/samaa-tv.png",
+  "South China Morning Post": "icons/south-china-morning-post.png",
+  "TRT World": "icons/trt-world.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

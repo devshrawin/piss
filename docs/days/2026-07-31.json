@@ -1,0 +1,170 @@
+{
+ "date": "2026-07-31",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-34009f5e87",
+   "title": "Pakistan Police Post Attack: 11 Security Personnel Killed Near Afghan Border",
+   "publisher": "Dynamite News",
+   "url": "https://www.dynamitenews.com/international/pakistan-police-post-attack-11-security-personnel-killed-afghan-border",
+   "via_google": false,
+   "published": "2026-07-31T07:00:00Z",
+   "kind": "incident",
+   "toll": 11,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-6eccf1aa52",
+   "title": "10 policemen including DSP martyred in terrorist attack in Hangu",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40432617/10-policemen-including-dsp-martyred-in-terrorist-attack-in-hangu",
+   "via_google": false,
+   "published": "2026-07-31T07:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Used for the count: reports 10 deaths, matching the incident on 29 Jul 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260729-ecf4",
+     "date": "2026-07-29"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-b1ddd0997b",
+   "title": "Pakistan military says 2,084 ‘terrorists’, nearly 500 security personnel killed in 2026",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-military-says-2084-terrorists-nearly-500-security-personnel-killed-in-2026-2652919",
+   "via_google": false,
+   "published": "2026-07-31T07:00:00Z",
+   "kind": "recap",
+   "toll": 500,
+   "why": "Not counted: a running total of a long operation or campaign, not one event.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c530db6028",
+   "title": "Nine policemen martyred, 28 injured in Hangu checkpost attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2019560",
+   "via_google": false,
+   "published": "2026-07-31T07:00:00Z",
+   "kind": "incident",
+   "toll": 9,
+   "why": "Supports the incident on 29 Jul 2026 in Hangu, but it reports 9 where the count is 10; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260729-ecf4",
+     "date": "2026-07-29"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-d3ce3b8eec",
+   "title": "Attack on checkpoint kills nine police in northern Pakistan",
+   "publisher": "Borneo Bulletin",
+   "url": "https://borneobulletin.com.bn/attack-on-checkpoint-kills-nine-police-in-northern-pakistan/",
+   "via_google": false,
+   "published": "2026-07-31T07:00:00Z",
+   "kind": "incident",
+   "toll": 9,
+   "why": "Supports the incident on 29 Jul 2026 in Hangu, but it reports 9 where the count is 10; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260729-ecf4",
+     "date": "2026-07-29"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-db72fcc8a4",
+   "title": "Two martyred policemen laid to rest with full state honours in DI Khan",
+   "publisher": "Associated Press of Pakistan",
+   "url": "https://www.app.com.pk/national/two-martyred-policemen-laid-to-rest-with-full-state-honours-in-di-khan/",
+   "via_google": false,
+   "published": "2026-07-31T17:57:06Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Held for review, not counted: Funeral coverage with no matching incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "COP KILLED IN AMBUSH",
+   "publisher": "Trinidad Guardian",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOSC1yLUdCZ3cxQXdwVTkya1owamhkSUU3M0RCRy1ZUy1lemliT0gtZWp1clRaNkNvWXVYWjM4OVVoLXdELUs3NjR2YkFtVUpNUnRSSHplWGt0STlkS2Z5LWRBUFh0OHFVSzZMOVBLVHFOd3ZkblROUTRqZ1pjYWM?oc=5",
+   "published": "2026-07-31T06:26:45Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan's military rejects UN report alleging hundreds of civilian deaths in strikes on Afghanistan",
+   "publisher": "Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaWpPQWI4dVVOVkR5MERsNkRIY1UxcDd2Mi01cmh6TDUwcGcwQk15bk1Wcnk0eENBTkp6a0xRZnd0YkRKeDRJRXAyMkhSMkVtbFZTSV81VWpiaDJfZ2VmeE1aU01aZHZhZ1EyMDBPRm9BMWNuRU9FMDh0cFpXVkY5OEVTbzRsWjdBdGhPb3c5NldPSWFyY3Y1eEZNandQRGZLb1VQaE5oTDQ0bDBNMlRTdUlFMUM3dHJlZFRlV1dXa0h3dUZ5eXl1eWZXdmVjdllFaVRBSnhJRmkxZHFaaXpZMlV3cw?oc=5",
+   "published": "2026-07-31T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two law enforcers martyred in DI Khan ambush: police",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EVXFtaWYyWXZ0RUctdU1xV18xUjVrdVl2ZmwwYndJbG85Vzg1SEY4bFdpS1hvU09XQjR2WUhCS3JDRUdXU2w0NA?oc=5",
+   "published": "2026-07-31T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Army major killed, 2 lieutenant-rank officers injured in SUV crash near Jaisalmer Military Station",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTXNqRGxtMHNRUWU4Nk5GU3dGbUlLOVY2bEpWVGR5TnhKbzdMZXFFME00RHBwd2JMNmU3VVNWNS1RamxZU2NWa29RbHlZemhpNlh4WUw3T2pvWjE3akVVODM4RXNGai1zNUdaY244Ql9OeXJaSHZuYXoyOV9JZFZUU25Tc1UzTWdISG1SczA0eHQyb0phci1oZV9rU2daaDFLazkyR0VoY1ZGemhMRUlRUDRMYWxrb3MzeXdOMzdCNVZCX2RqLVVvakVPTkFwS2VVUkkwMWZhRDBGRTVEUVVTWi1EbklYMzdNcW9MYnFxc2VQZkdQTHV0ZGlfaldIOXZtV0HSAYcCQVVfeXFMT2pqRTVSdHJ5WnlQMWxIbi1DNUFjck1EU29PN194UGV0UV9JTVRNTjdJRThrN2FDR01ieEUzR3VwU3E0MHpydkJXV2tMQmlsR1lXd1Y1d25iUllDTFBzbU5LY1hTUlhXQkg2blFPZ0xyX0dmVUhISEcxclM2U0FGeG1IS3p2ZUxmZmZEZ1J1NlN5TGgyMDlKRE1PbkM1S1JxZS1MX2NKZTlHUXVxSjlkN0hDVHcyNEVGOTE5bnU3UEF0TVl0ZjF1U05wNnZLZGxrbnlCMGhTbTUzc28xd2RDcXlucTAzdzlZX2pvMG5oVk15dlV2NGUyUkRCX3dqV0d0eXlndUJyRGM?oc=5",
+   "published": "2026-07-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Officials criticize ‘misinformation’ in reports on crash that killed cop",
+   "publisher": "CT Mirror",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0cxLV9XUnZYblh4X3NJQTkyQnpza090NUJ2S21WRWczcmRYay1pWHZGbHZ6N183eFA3eDZKa2ctTF9oN2Zjd1pHRGgyT2k4MU9FTlEtVnltaVR6T0w1cV9qbVJieWNySVB2YWZtdDBrajUzQzhSeGQwT1RTYUhOaVdZakYzR1NYQnNMQll0ak5ZRGd5U2c?oc=5",
+   "published": "2026-07-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police: Woman misidentified online as driver in crash that killed Bridgeport officer",
+   "publisher": "News-Times",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTGV5a3dIVTkzN2dLT1N6UU9zWmIzcHd0NWNJRERabmxqVE44bndnVE1aNEJGVkE4N2VvcGxfZWFLR0dKZzJEOGN6bGZqbmR1NGxfQkZLeUN1b2N2R04xYXJjNkMzeUJ2UDR3ek8tdDEyQnc5TXJMaHNsT1J3QlNuX21QVzBSc0ZKdGJ2dGdXVDltZTRValJZcVVHNWE1ZzA?oc=5",
+   "published": "2026-07-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan says security forces killed over 2,000 militants in 2026 operations",
+   "publisher": "Anadolu",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeGU5ZFdQeDVxQktJVWhwZ1BCWmlBTDJrdGgtdkxaMi1BMzl2RGxQNWpsMmRaVUN2UHJiaGtFQXFVampTNi1ZZjlYUkRYdThPWncwMC1obWZNcktHY3p6Zl94TFF1ZFZ2N2MyUHdGOWVtQ1l6d2l5a2VuZnBNZ0dmbUhhTzRubFRzMlFwV1NqdV9RblJKdTAxcVhMLTZNREhLWGZBRUgzdXhtb1FtbE10OUZOTHNuSFJ3cW9pbV9GWQ?oc=5",
+   "published": "2026-07-31T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Associated Press of Pakistan": "icons/associated-press-of-pakistan.png",
+  "Borneo Bulletin": "icons/borneo-bulletin.png",
+  "Business Recorder": "icons/business-recorder.png",
+  "Dawn": "icons/dawn.png",
+  "Dynamite News": "icons/dynamite-news.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Washington Post": "icons/washington-post.png"
+ }
+}

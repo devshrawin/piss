@@ -1,0 +1,91 @@
+{
+ "date": "2026-05-06",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260506-5d9a",
+  "inc-20260506-5eb0"
+ ],
+ "articles": [
+  {
+   "id": "r-aff21c14ad",
+   "title": "‘Mistaken identify’: SHO shot dead in newly-owned car by police official in Pakistan’s Shikarpur",
+   "publisher": "The Statesman",
+   "url": "https://www.thestatesman.com/india/mistaken-identify-sho-shot-dead-in-newly-owned-car-by-police-official-in-pakistans-shikarpur-1503590563.html",
+   "via_google": false,
+   "published": "2026-05-06T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 6 May 2026 in Shikarpur, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260506-5eb0",
+     "date": "2026-05-06"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-ed02291ab1",
+   "title": "Army officer killed in counterterror operation in southwestern Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/army-officer-killed-in-counterterror-operation-in-southwestern-pakistan-2642580",
+   "via_google": false,
+   "published": "2026-05-06T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 6 May 2026 in Balochistan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260506-5d9a",
+     "date": "2026-05-06"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "The Boxing Match That Killed a Police Recruit",
+   "publisher": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcThNbmFyRWZsZjJ4VEpQVFZvbWZhdjNPZThHaHM4QlRUNzhkWF8zRklzUUV1TWRjUHdQZ2tUT01oXzBDSEU0SjRhT0NwQVZONzRsbEw5Z1dHengzbnF0VUNsUHJxMXVhUm96bFp3ek5UNWpmbERpNWtDN1JMWEswSjY1c3ZkQ1QwbUR4d0ljUU1veGl1WnNMVjdjZVNOWFE?oc=5",
+   "published": "2026-05-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mass. State Police trooper killed in wrong-way Lynnfield crash identified",
+   "publisher": "MassLive.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnFDcU1fdHd6aHU3Rk9IdG9URnV6cnU3V25FZU1aYTNhVjREWjM3QjRNVzBTTGFoaGx1QXdoeU1saXZOS3hORWY3QmRXb21xMzN1bWczUWF0aDRhRmxZa2w1SVdwdTJ4Y2FodUVRSGhXaUptN3QxMlg0YWVJRVRFSFE2dmUzM1FTQXotTjBfcUZyYlZuLXhxMVpOWVBtVnJUR3gzSDFTazd1TGtKNHlYcG4waW1PZ9IBygFBVV95cUxNNEo3VzRLZG5weV9uZVdjQlhMdWIxWkxZV3hWNkVXVGVJelBsak9rS3NoNHhVaUxMQTZRMDd5MVcxMWk4cDRzV21FTVlUNFhfZHprY1dIemNHN2F6UnVTb3dyT2Jzb2RPa2wyUHlQZklmb1lQTnNxYkx2b1JZdDRLLWxWdFFBdlYwNWdNUE95RlFlV1NIZndsM0tsM2ZhR0ZpYjZaOHhRSVlHZkVRYUhqdXg4dDFOVTAzM1lUQlJWRUFlVGFIQnFMTTNn?oc=5",
+   "published": "2026-05-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Massachusetts State Police trooper killed in line of duty on Route 1 in Lynnfield",
+   "publisher": "WWLP",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa2NvOWZiVEVNeUF1U2FQVlNhZ2w4ZHpmX3NfNzNRYy0tVzFtLVpMM0lKbmU4VnZMM2lvdENFNVNJaXYxT01lcjVCcllUd3ZaYVJRWDUyak91Wk5DSHFJR1lqR29yWXZkU2FBbnVYQkhLRVN0NTV5QldheXd3amxKVWpKZjZJdGpqUmxWbTcwSy1pRWFmVTZCb1oyVXhZaXBLZHNTQ0NrdVVhVmpVRkxkX2VMbkRiNFBrMGNzOUtqWdIBxAFBVV95cUxOcVl1Snh2TDc1ZncyLUwxNXFjcVlCVnRLN2FWYVJyUE01cjEzOURPdkRaaUxaaFh5cGY3Y1dzRndsZU1UZEU3dllVdjRjWGFrLW9fQ0k1ellZUGJHQ05YY0YzOFE1enNWR2p5bGhrZ1pCa1NVaXFPUTJoMFZYN0lPU1NSQThBWW1SeUtCVzhiNHljWmxRTV91Y0NyNVAxd185dkw0T1R6QnBTVXVaR0ZpVmliUFZaWjM2X3RpVEQ2TUQ0V3JF?oc=5",
+   "published": "2026-05-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260506-5d9a": {
+   "title": "Army officer killed in counterterror operation in southwestern Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/army-officer-killed-in-counterterror-operation-in-southwestern-pakistan-2642580",
+   "via_google": false,
+   "published": "2026-05-06T07:00:00Z"
+  },
+  "inc-20260506-5eb0": {
+   "title": "‘Mistaken identify’: SHO shot dead in newly-owned car by police official in Pakistan’s Shikarpur",
+   "publisher": "The Statesman",
+   "url": "https://www.thestatesman.com/india/mistaken-identify-sho-shot-dead-in-newly-owned-car-by-police-official-in-pakistans-shikarpur-1503590563.html",
+   "via_google": false,
+   "published": "2026-05-06T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png"
+ }
+}

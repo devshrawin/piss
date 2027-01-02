@@ -1,0 +1,109 @@
+{
+ "date": "2026-10-20",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261020-8244"
+ ],
+ "articles": [
+  {
+   "id": "r-025b920897",
+   "title": "On-duty cop martyred in firing by attackers in KP's Miranshah: police - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2038557",
+   "via_google": false,
+   "published": "2026-10-20T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 20 Oct 2026 in North Waziristan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261020-8244",
+     "date": "2026-10-20"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Cop shoots dead teen son, injures wife & younger kid, dies by suicide",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSmRpTTQ1cFNlZzh6SUZJVHNDUE9aUkU3LV9GRTlPTVBReFp4SmwwVHdRU05Kek1MZ3o0TFV5elo0dTNNQ0lmRVFjc3ZPOE83bzkzWTVlcFJhUWtqWTllOC04OV9xYTBzdnFqMTUxbTVnbFdPQnI5X0xMVWRHUFdOcGdJbm1tSGViSU5GYlItcVl6YVpMZklpeVFvM2FZQzY2ZU1kWVFRN1FkUnhHejZoZlRwZkNlcGZxUEJ5b19xSWFzQ2lUdkJ4Y0xBN1A2cDFKeEtPSmp1djA4U3fSAeABQVVfeXFMUGt1eTVhWWp2b0J1Z1htMVlJbDZvbTA1ZEZxclpEbklRblJyVGJyUXc4NzFUdk5fS05tUVY2NkRiTGxXbGxYemRwQVRJVGZBZThySXdpYjM5OHZQLUp2Z0FvOGRyQkUzTGpMZm1PMUtaZkJzR1I5VFBzRnZhSnk5aGNicDB2THpLWHdIcmxROTlxTFZjOWtYdWVlMHVkNFhPbnZvYVlVeWQ5VGtjQ2F6RjZKNG83UUN1bGNsTC1qMHNlSlBTRExTeTFJWnB0WUpzT3pqaVNacE5sOXFwZjVKQ0g?oc=5",
+   "published": "2026-10-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Main suspect accused of visa fraud in student's suicide case killed in firing by accomplices: police",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qVmttUVN1dHlRZmZfNG0zT0lxVlV6U1pPb3VkSGMyV2tiOElMN1U2eWM3OHh6QTFVZHdHdXIwM0pKcUcxcEliQQ?oc=5",
+   "published": "2026-10-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police Officer Shane Seiber, killed in West Philly shooting, laid to rest",
+   "publisher": "Metro Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWFya09ueDgtZjk3Nzl6dWx2cnZzWmRzQl9ycmhtelZhdllMWWtYemZFcEEyYkRpc0d1ZWtHS1lBXzdIY0hpbXk3cGtuVnRBRUloUms4ang1d2dLdTlxN21CWDAxUUswVDFiamtmdnpjVThvS3dfU1ZRdjVkOThuSFYxMjVJWWVsQVpPQ0k0UHViRENubW5nXw?oc=5",
+   "published": "2026-10-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Houthi Strike on Yemen Government Military Camp Kills at Least 50",
+   "publisher": "Tempo.co English",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOV9ySmFTaFBrOEtxOF9tT1picE9LeWpNM1Y0V3p4YVcwdTFKaEE0SjZDTE1HYm9DQjVyZ0xvRG1jekNfeUZYc0hoQUY2Y0JLT3JpN3JnY1N6UEJfX2xRcXY4X05Jbjk0dEc0TXJjemw5dS1nVTliTXd4Snh2eGtRNElWRFhkYmt3MlgtR1pTbFZVc2c3Vk90Uy1HWWF5UGc?oc=5",
+   "published": "2026-10-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Laiba Ijaz fraud case suspect killed in alleged police encounter",
+   "publisher": "Aaj English TV",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaGJKaTRxcm9ySS12di00eUg3Tm9xUWh4WnhUb2FFYlBWWjJKYjFDTk5wR3dBaFRsQ0VkczBXdERlVEVsa2JFbEdPWllOdG1Cdi1PQkdNQUtNT0FkeTQwTXVsc0VqOFlGZ19BeTdWbWZ3Qk9KTTQyWHFTTF9qRmY2TDVFVkRabDQ3eGIyOVNuTllURG5TYkpBemxDZEd5WHFZclFteNIBU0FVX3lxTE03ZHBBVThxMXRFc3lIOVZBUTEtOWtFQkxGSW1ucHVpQ0NqRFFuaHgtdWQwUjZJLTM3QkJuQ1BGTHI0TUlxRVUzdk90cHMwOGJjSTl3?oc=5",
+   "published": "2026-10-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop on way to Indore shot at in Dhar",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSFlzSlFzdzUwRVRRb1R5dk5kN28zUmpXczVEdHVPYUtyYWFkY3hBZTd3SnVxZFpXZWVFX1BiQnNIbVZmNm4tTGxsYXh3emFiOG1PNXdBbUFXYWZvSkx4YUhJLVp6T19tUVJWMVY2akZXcTN6NV9ndFhEMnpoQXdOdm5ZOTR0T050OXN2U2dESWFIUHQwREpJUGJlZ0FpZ01HWjRHcF9hX3dkbTRfSzdJ0gG0AUFVX3lxTE9sZ2dQNGNrLVJRZjlkSlphX1MtQ3p2cFQ5Wkg2c29KYldxQmkybXQyd3cwYVk5WGtnNHMzWVBFekZYLUd1WklvaWE1RUFSbjVVbTNUWEhRcFdCWDVjR25leFhZcXEzN3VtenVIYnl2cmxBMGVTX1NIVmZIOGNGUy1nQTFMdm9LV0lFQWJVNE1hdENmM3E2NE9fSjF0dkpzSHdHb0U2Q3plR3J4UVp1MmxIZmxDTQ?oc=5",
+   "published": "2026-10-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Attorney General says Mississippi police were justified in shooting that killed 1-year-old",
+   "publisher": "ABC11 News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenBOS05TMzcyRlBwSHZEOVF0eVctRGdhWFFnMXkySHZnN1ZHR1FrdmI1RVJHOFNXd0R5c2plZDFwbTlTbWJGa3FfSmpqRWF4UDhQVjRxUWFEdy1mclNvVW12SmhQaXVTS0pmaXBTWGxDUVNmTUhTNUdnMjRaUm9uczF2OFlxbXNLT1NSVTl5d0kyN2VuZF82ellFQUIySHdyaEFlaXlyOXR6Z21uWFkzSW1NUkM2MVk?oc=5",
+   "published": "2026-10-20T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Prime Suspect in Pakistani Student’s Scholarship Fraud Case Killed in Attack on Police Escort",
+   "publisher": "The Media Line",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNUlFR1dFX281bTJWcnprVGNERl9Vczk3VEQ0cE1ZaW80Y1pjdmpYMUE0QkxEcDdkWUtxTTJyUjFHSnM4RzNadEtIUjRDWXNDclhPVWR6WFBkcWxkLWhNakZGU2V6TURHWGVwSG0wd1l3Q0FXUUVhSGg1SzlyZExKZl9oZUc0QkdMMUpDQm1Dc0xCVGhULXVldk1WZHhiUjVJc3ppeE5CRDFBTUVsWlhvSm8yUU53aHdNMlIxREV0Z2VrdzRzcFhF?oc=5",
+   "published": "2026-10-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan inquiry finds police failures jeopardized justice in young businessman’s killing",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVjQzUzB2VmFiVnltazQwZktlVEpiWFdodmpnUDBfbEhvLTBDMUJKMUlUQjJGbHRSV290ckJZRl80UVAzX3NGY3BzOGtsMEZsdEdlX0R4R2VocjM3SHBoRmhhM3FKTzBBTjA5aUUxaHNucWpkMTlyV1haa05TdG81TmlwVU1EWHFmUFBBMXhqVE9VYWFYM3N1VzhaRDVacHlJY2xOdnplTXFUODI1amxGa2swbVdBQWthOE9GVERoVDNncnRsbzNJRw?oc=5",
+   "published": "2026-10-20T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20261020-8244": {
+   "title": "On-duty cop martyred in firing by attackers in KP's Miranshah: police - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2038557",
+   "via_google": false,
+   "published": "2026-10-20T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Aaj English TV": "icons/aaj-english-tv.png",
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

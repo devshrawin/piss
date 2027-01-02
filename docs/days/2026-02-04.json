@@ -1,0 +1,102 @@
+{
+ "date": "2026-02-04",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260204-8f3f"
+ ],
+ "articles": [
+  {
+   "id": "r-2fd5202cdc",
+   "title": "Widespread Clashes in Pakistan, 255 Killed Including 22 Soldiers",
+   "publisher": "Bd24live",
+   "url": "https://www.bd24live.com/widespread-clashes-in-pakistan-255-killed-including-22-soldiers/",
+   "via_google": false,
+   "published": "2026-02-04T08:00:00Z",
+   "kind": "recap",
+   "toll": 22,
+   "why": "Not counted: a running total of a long operation or campaign, not one event.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-442c523540",
+   "title": "Police constable martyred by terrorists in KP’s Lakki Marwat",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1971010",
+   "via_google": false,
+   "published": "2026-02-04T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 4 Feb 2026 in Lakki Marwat; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260204-8f3f",
+     "date": "2026-02-04"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-b0686663a8",
+   "title": "‘Troops handicapped’: On Balochistan, Pak blames topography, drags India’s name again as over 250 killed | World News",
+   "publisher": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/vast-geography-massive-forces-needed-pakistan-khawaja-asif-balochistan-anti-india-rhetoric-177-killed-101770175389169.html",
+   "via_google": false,
+   "published": "2026-02-04T08:00:00Z",
+   "kind": "recap",
+   "toll": null,
+   "why": "Not counted: a running total of a long operation or campaign, not one event.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Operation Kiya: Two terrorists killed by security forces in J&K's Udhampur",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYzJTajJjbVUwX1ZrcVhDc1BlaHNMVTdjNVRaaHQtQ25UTVZweVZhZEgxRFVkdzNnQ05uYWNNUEJzZEh3OEFEeHF6REN4aGx0WG1HVVM1QldIMGNVRFJhY0lUaVgxakJFM1BpbFFkcTlRdWxxRzhVNTc5YUxUclBDSldJUjNGbzYwa0ZqVnhRY3FacFpaSjZNTnFNSE5GTkhLQUxON3VicEtQWGMzYUFvb3VaYV9lMlVhcnllazlfNnBaZ01xeU16eTdHdHUtcVNNclJJbXNR0gHbAUFVX3lxTE5oRWZ1SmxOMksyWGdvYlY4VzlvTmhUQjBYTzZqY2hud21HMWtLRVlkd1F3S210NENGUDNlUFFsTERlQVBqX29hRi1UbXJWcjF5SW10Rlh2NzRRRG1ESWZmRnVGRHlEM2hrZmVJMG1YbFI0TU9jcmJNanM0Z01TY2c3U2NHNDVFS1B1cWQ5Q19VaGJ6eVpBX0hSZHcwRXVGMDhyS3lfVDBBaHZSVHBFTmxyeFJtaG82a1dhWlhXbU9VY0pjVnJKa0pOekhlOTlpRHRWVG1TUDZTMGJUYw?oc=5",
+   "published": "2026-02-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "California cops arrest teen, man in killing of beloved 14-year-old high school football star",
+   "publisher": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkhVLWFCeGljSTlEZjBiVkJSVDc4WUdkb2NrZkNER0VDWHEyNWFyMGxvS20wSFg0Q3d3Zk01OUI4S0Q4ZUlES3lJUTJmT1hnc0NoQkR4dzlkY2tHNFdkaUMxVkVqU01vd0R4OFNRZ0RHSVFxdzFmaHVNZ1d1VmgyVHMwWWNpN2c?oc=5",
+   "published": "2026-02-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Funeral service set for Georgia police officer killed during hotel shooting",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTFFTZEdaSEduSzluRnZjSWpZYzRESE02ZjFXV0ZNalprWFY2WXIzU1V6U2dQdjl3ZVhXY05pT0IxN01ucHVtRzlSLTlNSVVDTWQ5S2I3eGQwNXdIdkR3TWVKYjhxVGNMMk5BZXBhRVlBblNlM2wyLVp1VmtFNm1zTWJMQ2N5MHZqZnpmckZ3MXRCVXpxMnJiVTBYSC1DSG14Q000ck9Ub2F6WmdfM2hrZGFrbw?oc=5",
+   "published": "2026-02-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Arunachal Pradesh policeman killed in tiger attack",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVWpLdHZtcmdkanotSU9tajZ2akZkaTlveXVpVm1uRm1WVm02S3M4UE9LcmY2enAwY2E2dDdJbFhzQmVBekFsWGdmTlpuRDduTm9OQ1h1bERjSDd5UGxzZDkxQk9vR2x1NTJ3R3RzUGhQb3NoWS1vbjc1SnZIQW42S2hiSFRxTFA0M2xCcklWanVFdUpzbGxWTkJIWldyd25xWTE2blRsMl93eUJqaGNFS19hZUVsbWdKZkpiZUxlZ0c3QkVwYkHSAcwBQVVfeXFMTzJBSFQtYndxVEVsbld2VjNSNV9jT212VlIxb29sc3lMbVBzOHltT0kzOGcxX1Q5UWl1V2tPYnQyZUM0RWc3TDhjd3R4S1k3ck5tR1VkY3lyMHhKWjRLbEMwb0JxS3VIWGE1eDNPc0FwOHVlSG1udzlmQWxwem9NQkNQMmlOTWk0d2ZCVG5yVHRkX0dpNzRvSXRQYXVJejhSOVY5aFA4ZWZSdkQtcERJUlYtT0s5dEc5UFJpclNDbVBhdVdlaVU4cUcyekZu?oc=5",
+   "published": "2026-02-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260204-8f3f": {
+   "title": "Police constable martyred by terrorists in KP’s Lakki Marwat",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1971010",
+   "via_google": false,
+   "published": "2026-02-04T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

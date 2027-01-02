@@ -1,0 +1,43 @@
+{
+ "date": "2026-06-13",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Accused in cop’s death worked for hired-gun network: sources",
+   "publisher": "Toronto Star",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZ29oQ0xQOVg0SUpfWlM5ZWhlbzhWSTZOZGhWd2NQTHpuM25nT0JyUUVhZWZaRnJfMGJudGxXRVd6eGJoWXhjT1FOaVNsOHNvMWlIeWxMMFNhTXh5MmR3U3RxS0tmcDNuLTFrNUNmZzlMM0JCaW9hSFZvV1gtcHR5WWpieFFHZ0lTVHJqT0ctcXB5aDFXNFN1YjJFb0NkQ2NwMGpPMFBQN00xNm1aM3UxQWxXc2VkcE5vbnpGMkQtT3RnMFpCMXNic2tEVklCRWpxdWk5M3lxbERYT2wyZmQydlhIYnkxMUxGenQ3QTlWUXNzaWhuY28xQzFIN2k4d09LaTBHaE1SdmVwN2R6dDZORXA0eFZ4YW4w?oc=5",
+   "published": "2026-06-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police officer in custody after Perth girl shot dead overseas",
+   "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmtTR0w3VjVkelhMS3JNV0N5c0hZYmhKTEJReE5PR2RtdXlUNDBFTHRCRm4xYW9hY0ZSb282OVZJRkxSUnpoWHl5Rm5TYTZ0STc1Z2I0NlB1LTJTVDktQXg5NUtUOW44SWlQdnBFYWZnai11U3h5V0tkaGFkaTVpRVZudjdJNVVjbmJhampuaTNvcGhHNkpJbk9KeHc?oc=5",
+   "published": "2026-06-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five Indian air force staff killed as transport plane crashes in Assam",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY0JwendzMmdJVXNObG1ZNTNvSWREbXVCTU5SSi1ZQTZ5Ry1VQk1KOF9wUTdkRkR1b0ZjREM4Q2FoSWNrV1VzbW85VVVSYlFNdmNKQm5JcV9pN0U3dkFPU3FiaDZFMjlFM0FGdDhVM2R5bGEtNnFsdXdjbnplX3VEbWZCNVJPalA4MW1HckhoUmJNX0swOVdLV1ZSTDFOZ2NRUEh3NHBMN2dfU2FmMzlzT9IBtgFBVV95cUxQbWY1Q3FKeThnUWthRFpOcmlQZjdOUEQ4RFNYWHZOc0pUMVhaaHFKSUQ3cmZrWHJMbV94X1FKQ1lFOUVsMDdBX3VTdGd4c0dWYzA0TkFRNFZURlZ6blhVVV9iOTNkOE11cUtEVmJqak9sTU5wVzBDck1VbWxKbG90UWg1SFVvOFNOa0M1RTVUVTJzVDM2TGszSVRSM2NWQ2NMcVFSc0l4Sl9uWi1qd2dEVDV1RktVdw?oc=5",
+   "published": "2026-06-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 48 militants in Pakistan’s northwest as police arrest TTP drone supplier",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnhiZEs1bE9YaDZ6OEFORWc1UE1qVE5ubU9aVUhHNWlhOGJScUYyWGZnbGRXOXpZODR2MUpzWVdyamxGS1E4RmR0VXVrUXNtM0RkeGtLOXpYSmJxV1V3bzZaNWxVRXVfZWVHT2FiTkhtT3NGS3p6dHFGQ19YS1o4alVsUFg0ekl6ejdWLTEwUVlFdS1RSXk3Zjc2QkF6QlhqNkpDU2NYWVlDN0toaUVXblB6aDFuUGhTeDFRcWxjVWF2ck1vcGR4MzRYVDFsdw?oc=5",
+   "published": "2026-06-13T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Arab News": "icons/arab-news.png",
+  "Toronto Star": "icons/toronto-star.png"
+ }
+}

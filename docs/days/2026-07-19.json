@@ -1,0 +1,66 @@
+{
+ "date": "2026-07-19",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-c24ffdf769",
+   "title": "Policemen martyred in Ziarat attack buried as Quetta sit-in ends",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2016623",
+   "via_google": false,
+   "published": "2026-07-19T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "US military death toll in Iran war rises to 16 after two troops killed in Jordan",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbG1iSUFUUzdYVjRQVWtUT2MtdjQ5d1VPM05ySk93NkdBX21INTFYbHBLa293U0ZKNmxuM3o2aDVuRXVubmFOeWNXUGw1RndwcEdUZ3prcVRGTWtNTXFoeXMzaVpyeUtEOXVMOVFXVkhkdlhjQ29oMmJ2THBvTnRkQ1pJUVQxLXU5Y0t1YWQ2NDg5ZU1ZQWtURlZCRzBLSVkwWFF1NHlJV0twTk8yVWRJTkNBbFNOaUt5TV9Hc3FuMnM1d2VIT3FzRlFpVzhqWWxoSUJSVzV2b2hFYjZwS3hqazFVZ01qd9IB6wFBVV95cUxOZVZNMHFUek85djM0VHZ1Zkd2ako2eC1KZE10M0pKaWtDOWNZRnp1MXdhWk1MZ1lVMzB6MVhCSWRwNVVLc0FSZUNHcHpqSE9MalBpUDBGd1hZSjVfbnAxd2U5QW9XUjFhbHplbk9DYUFaSnN3US1zMi1CR0FlOW14VE9TcUthNld2bHd1UXNjNEllQjF1R2ZFSHFCMHE3dFRUcEdoU3ZVUDhXRGVyOFNlbkJsZ2VqSjViX3h4US12bUdtTFEyeW90cmZ6MkE4MmVqM1d0NmwyOXJuSUc4dV85SnBwb1FiWTlaOTFB?oc=5",
+   "published": "2026-07-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Balochistan: BLA details 48 attacks killing 40 Pakistani secuity personnel; Vows independence from occupying Islamabad",
+   "publisher": "Organiser",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaFZOdlRlblFGZl9SN1VMdFM5dmJUNmlJcGg3QzdzaHN1aHk4SzZkN2FFQ0hQLUxBa0VpQVRYTnE2MGNoZE5NdWw5azliNUMySzEybE1JNkl6MDR2dVNkSHdsMG1LVW9OeGJabjJPX1RRanJSUzNlaGoyMFdpMFQ2ZXFtTlJNS25DYzBidU5vNGNiWEJJNEFNOG1BZDBtblRsREMyRDFvRGthMU9xLVNUWEo0OUpfQ3c4ellNaG52dlk2VUVKZExIbFN1dkVFalZGYzg0QVBNNXhGYWR0MVNFUHFPWW9QUTFTcDNYRzFBT012aWxIeEHSAfsBQVVfeXFMT3Q3OTA0eHVzUXAxOVdXdk5xRE1vQVp4MHpfejhuS3VzRVV2emNwa1N2dTktS0pCYzczUzRBZURxU2VHR0pvRUJiQTRsMDgxODYtV2tILTNqakFYZEVmZnk3M1R6elFpM3hqRzF0U1BVakE5WXpCWlFSM21RSG5OdE1SUG5FNUppX0wxUUt5RS00X3hhR2VUZFJmWTBtNzVoR2pfbm5sSkhzdG1lWUl3LWVWM19Wb194NG14M1FLYXdpXzMta3ZwM21mT2tydkw4WUk4b2hldG0tejFTMEVmU1BCdjJUWnhiVHR0Z2htb0tXODJMYjNzb253Rjg?oc=5",
+   "published": "2026-07-19T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "US troops killed as Iran expands Gulf attacks",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVTGVYZjc5QjRkZkVMVWZwNTA1ZjcweHlkLXExaWF2SXhwVVlpNU14RjBZdkExaTdEMWZUQjJ5dUFKNVM3Mk9WcA?oc=5",
+   "published": "2026-07-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Iran suspends Islamabad MoU, kills two US troops in attack on Jordan",
+   "publisher": "The Nation",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXphbU5QM21OUjZKR0l1Zm9DajMxMDNRMzFpMVIyYk1rTElQYm03eFhrRFJLMHZlZDdnRkRVYXE5NHBqQzJWcEU0cDBIQ0ZjbnRic3VseHg4dng5cVBIazBRRWlsSTMxbWpRTDJGek5rX2hocW91d3lpVjhOZ1c4akF5R3VVaUlaajFkVjRUS0JOZ2hCbnkwRDFmY1V4bG5i?oc=5",
+   "published": "2026-07-19T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "US Launches Fresh Strikes On Iran After American Soldiers Killed in Jordan",
+   "publisher": "Eurasia Review",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS2tpdXF2NUN0UHNZTVAtWXhDejQySkNMUUo3SlZZcW1PTXduQXhOQ3dLN2U5R0Vzc2RDTUl5V250bXBZSGlsbWplZHVMOFZJMEFjdFZjcTQ0bmlwOTZyUHBUTE1sYmFvVXE0bzYwYXgwU3lhdDQ1Mi16eUZtOGI3WmJGMWwzeXAtWUVnQjBzQXY4aDdLMUVnZmdlaTVBVndMSVZ5dDlseWFfUFc0dmJkYTB3eTI?oc=5",
+   "published": "2026-07-19T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Organiser": "icons/organiser.png",
+  "The Nation": "icons/the-nation.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

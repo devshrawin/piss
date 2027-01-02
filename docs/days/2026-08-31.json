@@ -1,0 +1,129 @@
+{
+ "date": "2026-08-31",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260831-1532"
+ ],
+ "articles": [
+  {
+   "id": "r-0e3df6205f",
+   "title": "Police constable martyred in IED attack on police van in KP's Karak",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2026396",
+   "via_google": false,
+   "published": "2026-08-31T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 31 Aug 2026 in Karak; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260831-1532",
+     "date": "2026-08-31"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Honoring the Columbia Police officer killed in the line of duty",
+   "publisher": "WLTX",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLWY0NDNVTnU5b2hNRVdQanF1ZmVjTVBxRFNfUUtoSU1kd0VWbk5XRmI5cC1yX3dfSmpfTW1jWUtTY0lQeVpGdGs3SU9NN01xX1ZvNXcxNGFkUGNiSUdZZHlzeFQwREY5Wmc1VkxlUTNCa2ZjTlNBTmduSUtrRTNwd0JIVTVhWFYyb1BnMDhoeW9GLUE4UVdER1dmWWlIcFJ2MXZnVzk5UHFZT0oxWXphZ3RiOXd5TWVST3JwSWdCZEhyYlp5c1FBRTVBbDhUVmV4aDhPMHhJdmlzQQ?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "South Carolina police officer killed responding to domestic disturbance",
+   "publisher": "Greenville Online",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORjNpLTNybmdxcjNrRnduNjFuLWZhdnVLTlNUWTZNVmNPZFVoZ3dKMkRRZTYxLWpWU3hPOXBXRHpXUS11RUdJdndIUjlKREhsS0FQdjI3N3pGcXBOTHozZzNMTFRuV3ZNQXJuU2hpYkMwaF9HSmJiTWlHdDhzUXh1WTEtbVQ2dEdaUEZoSl9TZS0yZkV4Wk5KVVhUZ2VJX3VUOHFyMWp0VXNRZkFsVF9GUk54OFFnb2tDVkMweG1VNW9JT3pWeTl5dUV3aFdnczFEUkkzTm9SZjZJaWtaZDVGeDJR?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "SC police officer injured in Columbia shooting that killed colleague released from hospital",
+   "publisher": "South Carolina Public Radio",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlhuVXhwNDkwS2U5MFpWZmJuN3VUVmpmOFozTUxwQ0FrOVdEc09Eb2o2WHFrMGZNbWsxcW4wTlRNZlNielh5RVBVcURHelhmaE85Qk54clprWU9ocngxOUJNcVp2NXNKS1B4N2xfbjNXODFmLUpQcEhmaEw5Q3VoS25ud1BXN0FKY3VtbFNuQXZ0V0p5ODMyQTBITkduNmo3VEJWVlVaV0tpNVB0QzVWelpkWVN3MHVmY2J5Q0NETUplZzFUZnZ1Zzk5OEp4aTdnUTJwSUtUeGtJb3pTQzROQVhzTnNLZw?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Funeral services finalized for Columbia Police officer killed in the line of duty",
+   "publisher": "WLTX",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZXRReEZ4cFlQbVBwc1B1a2pYcWxkM3U3MDd0cDJreDZ1NElVQlVNdTdXWGdrWG1BV1dNOTBDaDVrWDRaU0ZESWJHUDlIcVZoUUotZEJnMloxMk84cmUtV2s1Mnp6aUVseXhjY3o4QmpYdWFFWnNaUTFjd3BDUkJwRjg1ZUl0V0gwQl9VaDhSUWdIY2ZCLXUzOTVuUHprX21SeTc1b29rNnJDQXBDeGlFOS0zME8wenMydGF3S3pNWXJUd2NEVHlMOWJrRURLUWRRdmlUUWM4QXMtNXkxT254MlBFZXVQSXpSZHFwRWhKdGNNZw?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Columbia police department holds press conference for officer killed in line of duty (Video)",
+   "publisher": "The State",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TQ0YzZllvb25pQ280akxyQnBlbkFZQ25rNWRNSGhvdkVQNXpyOWFMcFg4SFVDNVBTUU1xblhTQUFzWTE0Vlc5ZkNsSFR1LUhEMTBtNm1FV0RHbHFiTmE3Sk5tbmFOVWV4VU5ZdU5WdzQ?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Petition · Justice for HeeHaw, a baby donkey shot by police - Canada",
+   "publisher": "Change.org",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2M29SelMyT0VwZzdPMnozSkxGNXZ4WmlGQkNLeFlZak15MzJ0QTJNWDVlc18zdHp5dUt4SEdmOXFjVy1nQWpQbXRmbTQtTXhsb3ZUWS04aDlCTXBrZ2JrVXdOSWw2LWxGcGdDV045NzlNenlrOHF5Q2cyTlE?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cedartown Police chief releases video on 'tragic loss' of HeeHaw the donkey shot, killed by officer",
+   "publisher": "11Alive.com",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNei1may1SMEphWFN3WEQ2ZDFiU2FqcF93VUJhVEJwbU42VmdMM1VWVGlyVTFFYmhoSXlWMWhZS0ZuUGJmMVY3OTFwZ0doRThObXBfTmxia0ZVenM1NHJ6dC0zQUVvamVrMmw2R1IxcEdJZk9mUGNFdzFQY1ZwNnUwR08wbzNEcmxXaG9DOXVUbmQ0aUlERzFodkkzanl2QWVLN3Z1R2VYZHpKQmFqS01UV2VVbU5JTi1wbUJlUHNmS09FN1g2c2dxa01fbDJ2aVRFdUFnUWcwTXpKY2IwTWFOTWNoWW5LUndSSXlTZVRvbVZKSGNPVjJfZm4tZG5rUUhCdGJOVktsZw?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Georgia police officer put on leave after family’s pet donkey killed during search",
+   "publisher": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdUVvdzNscmYxUnhlelRJNFUzbV9pVkFGOUJ2bXVxZnBILXBvZ0FTWXJiNC14aTh1b0gxQ3lob0F4X2MzdjVMM2dSdXF4eU5UOWFGUEpmYzdyRnFkMmJGRkNMcVJuRzh5cmRRX1hUTDNuV2FhUGMyb2NGQmJEUnIxbUdIUTljeFh3OWUyc3VGR1lab0pVRmxVbg?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Iranian Official Claims More Than 1,000 Israeli Soldiers Killed in War with Iran",
+   "publisher": "8AM Media",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdzFiZDF0R3QtemxYY251ZUVQVEgtOTU1eU80TGpteHVsZllFQURXR1N6M3ZiZjMxX1FkMF9neVhzV2t4TkFtQlpxYjZtR29YTWJQY1lvbVpUTG84NVF4b2Jtbzk3YTFEMlRJV3VvWUhxUUc1b0hpRDVWaW9SWUFCRFhPcVVlSEZScUNjejV6UTVBUWZXM3RKbHU1WG5tLVRfWk1kaA?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two terrorists killed during Washuk IBO in Balochistan: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0thNEpQczFESGc1WEEtbGo1U2ZpNDJUWHZ3OUg2cVdhYUEycFRsem9IRHhaRWVuLWVKejVMZHBJRGVhUjlGWVh1QWtQYmlmVTFzLVI2Z2x4T1YybWNXVlcxUHJQQ3NIUm11QUMydGFXNG11bFFPYnlnQ3czc3N5WFY4V0pCajZHTGx2Wm05TTcxMWF2dVc4NjU0eVhJdG9SSnZaZ2lrVQ?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "New York City shooting: Woman shot, killed by police after stabbing 2, 1 fatally, in Times Square, NYPD says",
+   "publisher": "6abc Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ3I4TV9TNTRISEEwRHZ0TmRHb3EwNnJaOWpqV0ttTXBlVnhjSVFRLXJwY1BWTi1SU01OeldLQUZTRmFnMHdPel8tRWZoTzVjWlpkb0x0M2FOTGg2T0gzejl3Rm9zQ3JOVE9jelpUSWt4bnhCblBfYngzczdPUV9RdkYxVmxBWVVPTUZtazlLeGxPLUk2Vl8zajZ4QWxESVlpWFJaMFM3Y3cwbG8?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "At least 1 killed, 3 injured in explosion at Rivne police station",
+   "publisher": "The Kyiv Independent",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUl6VS1aN21FSkhnMTkxYXN6eGdmYXp4OVhXWjd4bGpiOFB1S1VaazVvT05aNnJxXy1KNlVtTzNPb0hiUzdtYnhocDJoMlBNZFR2bWVRUG9ZWC00WnJpR0IwZXhxV3BHTVlZbzA4NHZWbVVJYkhXem13NExVbGNWZjB5TGVENXc4cVAxbW9MTTBSR2ZVdmdveGhOMHRIbjVKSVNRQVd6cjE2enJn?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260831-1532": {
+   "title": "Sub-Inspector Adnan Ghayoor embraces martyrdom after being s",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/09/03/ccd-cop-martyred-in-rawalpindi-shootout-with-most-wanted-offender",
+   "via_google": false,
+   "published": "2026-09-03T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Pakistan Today": "icons/pakistan-today.png"
+ }
+}

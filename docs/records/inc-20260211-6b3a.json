@@ -1,0 +1,42 @@
+{
+"id":"inc-20260211-6b3a",
+"date":"2026-02-11",
+"date_basis":"published",
+"district":"Dera Ismail Khan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":5,
+"low":4,
+"high":5,
+"status":"confirmed",
+"independent_sources":5,
+"basis":"5 deaths: the highest figure carried by 2 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":5,"sources":2,"publishers":["Dunya News","Pakistan Today","The Express Tribune"]},
+{"toll":4,"sources":3,"publishers":["Dawn","Geo News","Tribal News Network"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-02-11T08:00:00Z","from":null,"to":4,"report_id":"r-0383150d28","why":"Geo News reported 4"},
+{"at":"2026-02-11T08:00:00Z","from":4,"to":5,"report_id":"r-6dad49e81f","why":"The Express Tribune reported 5"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-390fd111e3","title":"Terror attack in DI Khan claims lives of four policemen","publisher":"Tribal News Network","url":"https://tnnenglish.com/terror-attack-in-di-khan-claims-lives-of-four-policemen","via_google":false,"published":"2026-02-11T14:05:48Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-f1da591afc","title":"SHO among five cops martyred in DI Khan terror ambush","publisher":"Pakistan Today","url":"https://www.pakistantoday.com.pk/2026/02/11/four-policemen-including-sho-martyred-in-militant-attack-in-di-khan","via_google":false,"published":"2026-02-11T08:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":true,"group":1,"rule":"district"},
+{"id":"r-a91f31c5da","title":"4 cops, including SHO, martyred as terrorists attack police party in KP’s Dera Ismail Khan","publisher":"Dawn","url":"https://www.dawn.com/news/1972544","via_google":false,"published":"2026-02-11T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-6dad49e81f","title":"SHO among five cops martyred in DI Khan","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2591972/three-terrorists-killed-nine-wounded-as-police-foil-bannu-post-assault","via_google":false,"published":"2026-02-11T08:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-3dc3098393","title":"Five police officers martyred in Dera Ismail Khan terrorist attack","publisher":"Dunya News","url":"https://dunyanews.tv/en/Crime/934806-five-police-officers-martyred-in-dera-ismail-khan-terrorist-attack","via_google":false,"published":"2026-02-11T08:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-0383150d28","title":"SHO among four police personnel martyred in DI Khan terrorist attack","publisher":"Geo News","url":"https://www.geo.tv/latest/650310-sho-among-four-police-personnel-martyred-in-di-khan-operation","via_google":false,"published":"2026-02-11T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"Dunya News":"icons/dunya-news.png",
+"Geo News":"icons/geo-news.png",
+"Pakistan Today":"icons/pakistan-today.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"Tribal News Network":"icons/tribal-news-network.png"
+}
+}

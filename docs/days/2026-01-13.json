@@ -1,0 +1,107 @@
+{
+ "date": "2026-01-13",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-5aa2ea1966",
+   "title": "Seven Pakistani police officers killed in bomb attack",
+   "publisher": "The National | Your Number One Daily!",
+   "url": "https://www.thenational.com.pg/seven-pakistani-police-officers-killed-in-bomb-attack/",
+   "via_google": false,
+   "published": "2026-01-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Used for the count: reports 7 deaths, matching the incident on 12 Jan 2026 in Tank; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260112-e099",
+     "date": "2026-01-12"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-5c08e81c0c",
+   "title": "Pakistan: Seven Police Killed In TTP Attack In Northwest",
+   "publisher": "Eurasia Review",
+   "url": "https://www.eurasiareview.com/13012026-pakistan-seven-police-killed-in-ttp-attack-in-northwest/",
+   "via_google": false,
+   "published": "2026-01-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Used for the count: reports 7 deaths, matching the incident on 12 Jan 2026 in Tank; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260112-e099",
+     "date": "2026-01-12"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-5d0b10a221",
+   "title": "7 policemen martyred in KP’s Tank, D.I. Khan attacks",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1966697",
+   "via_google": false,
+   "published": "2026-01-13T08:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Used for the count: reports 7 deaths, matching the incident on 12 Jan 2026 in Tank; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260112-e099",
+     "date": "2026-01-12"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Man killed in self-defence after luring woman to property showing: Calgary police",
+   "publisher": "CityNews Calgary",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc2NhVmRYQXQ3TmtuYWNNakFGcW02TlVzT293MEwwd1BFbWpIbGUyTm5nanVQLVMzVUdnWC1aNFE4ZjN5d0d3dVdTTUNQVXhBZ3BCbnd5bkI5VzFrSWNBTDZrYVpoa0M3UjJjbnB5X01mWkViczY3aV9EbTI0ZHB4bFZ5NlZvcjg?oc=5",
+   "published": "2026-01-13T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man shot, killed by Gastonia officers was ‘waving gun’ in store, police say",
+   "publisher": "WBTV",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa0twT05wWTVLc1BmbzdJNGRLU2NxcWlHaXRNMnlybk9FTHJmQ2h3SWJOdVoxSjVkN3NVSjBDUEN4T0JyQmlFVS1XNThDcGR3SW82TkJ5YVJGUFhwNG5uNi1WNVJLZnBfVExhdndBdjRaQW5hcWRNVHJ3QTRkQjY0TjNGN3dwbVlXdHZVWGhoZU4tYjlFZ0dqQjdn0gGuAUFVX3lxTE5FN2p2ZmJtUnNJYnpkM3hxVHkwNXJSVlJqY0NzTHB1cWJTdHJCNlBERkZoZXM1c1VCY05JNG1ORDZlY3Brc0R0OEU3TEstOEFzUDhocDV2SkJTQnZSRnZuU2hiZmhFRUpMc3Y2RnpaRGZBRXpqa3gxZjN5Mjh1WjJDVzdsOGI5VFhORjVON2hoU3lRSjd4cWFWVTBlcEZkMm5za0J5Z1Iyc0RyM3UtUQ?oc=5",
+   "published": "2026-01-13T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Victim was ‘lured’ to Edgemont home, killed attacker in self-defence: Calgary police",
+   "publisher": "CTV News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY3VvUGRndWF0Q3NiTjlzTmpxVTh5QVpmc2lUWXNJMDJma2pfOENIWV8xTlI5WkJHclNvY1FjVmIzVkMyZ3dCZ015VklZaHBRdmNxeVJjTlpwcGN5Y3dUeFRQOXdpUjlQMkg4d2k4eHVBYnBuRnVKNjdrVmRIc3ZXZWhwcGhFWVpicjB1QllvbHVrbWRFT29DWWRsd0ZvdkhjVTgxSmJNQXZlUFE?oc=5",
+   "published": "2026-01-13T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Militants kill four peace committee members in northwestern Pakistan— police",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLU9rQXduM1N2Vm10SXVaZlNhaEdiZ2RhU2hPXzRTRzl3N190cm1SSWhkWXhpYkU2ai03SWZXZ29sMXhSSGN1SjNIb2VrTmxBaHFMS2gxeUdDWUc5dTdPTUhDU3ZXeDVfZVBHTFY5OWlVMHV6VUtDY1VnMUZ6LVp1OF8taERqekl0cS1WSW5BQmprVjJfNm5hR0hmOVJMRHBjMnZlTUg2RUtmelVMcjlQWHVtZkZObUE?oc=5",
+   "published": "2026-01-13T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill four militants in Pakistan’s volatile southwest, military says",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeXRmVnc0ZUxSMlQ0WTY2bWFUU1BPNF8tY2g5aWlJTzJGS1ByRERTUWJkNHl2YXNCN3JOMFNJdEluWWUzRlRHNXpFZDZjYUNXUjlfcVduRHZBbm5yem90T0lBanFPZ3hmNnlDMm80XzZlV0pxMklibUl4SHNCTzF2THYtcGMyeVpVUE1fVC1BdE9zbHNfVnVrT29PbVZ6SHVxak1xd0RYVE80XzdMWW9tN3dYRzJ4eGFGYWdVaHhYcw?oc=5",
+   "published": "2026-01-13T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png"
+ }
+}

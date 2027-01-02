@@ -1,0 +1,30 @@
+{
+"id":"inc-20260119-e521",
+"date":"2026-01-19",
+"date_basis":"published",
+"district":"Kohat",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["The Express Tribune"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-01-19T08:00:00Z","from":null,"to":1,"report_id":"r-2e348c63ba","why":"The Express Tribune reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-2e348c63ba","title":"ASI martyred in Kohat shooting","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2587832/asi-martyred-in-kohat-shooting","via_google":false,"published":"2026-01-19T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

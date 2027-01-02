@@ -1,0 +1,251 @@
+{
+ "date": "2026-09-24",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260924-ebee"
+ ],
+ "articles": [
+  {
+   "id": "r-627383be34",
+   "title": "19 Terrorists Killed in Security Operations Across Balochistan, Soldier Martyred: ISPR",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/security-forces-kill-19-terrorists-balochistan-operations-ispr/",
+   "via_google": false,
+   "published": "2026-09-24T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-767ffc019b",
+   "title": "Pakistan says 19 militants killed, soldier dies in Balochistan operations",
+   "publisher": "سانا",
+   "url": "https://sana.sy/en/international/2345611/",
+   "via_google": false,
+   "published": "2026-09-24T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Single death with no district; could be a different event in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-99eb2711b1",
+   "title": "Cop martyred, 3 injured as terrorists open fire on raiding CTD party near Peshawar",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2032346",
+   "via_google": false,
+   "published": "2026-09-24T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 24 Sep 2026 in Peshawar; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260924-ebee",
+     "date": "2026-09-24"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-9b48b3f906",
+   "title": "Constable Fazal Ahmad martyred after being shot during a rai",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/09/24/punjab-polices-constable-martyred-in-kot-momin-raid",
+   "via_google": false,
+   "published": "2026-09-24T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 24 Sep 2026 in Peshawar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260924-ebee",
+     "date": "2026-09-24"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-dbafe171e4",
+   "title": "Conflicting accounts of clashes in Balochistan; Pakistan Army reports killing 19 militants, while Baloch Liberation Army claims killing 18 soldiers",
+   "publisher": "خبرگزاری صدای افغان(آوا)",
+   "url": "https://www.avapress.com/en/news/366250/conflicting-ac_counts-of-clashes-in-balochistan-pakistan-army-reports-killing-19-militants-while-baloch-liberation-claims-18-soldiers",
+   "via_google": false,
+   "published": "2026-09-24T07:00:00Z",
+   "kind": "claim",
+   "toll": 18,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Wanted Gresham homicide suspect dead after police shooting in Portland; police K-9 killed",
+   "publisher": "KATU",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRUVrT0syTVBZTE02dlpWeElLSDRPRnRiOEdXSmx1WGw1V1o1RWIzejU2UHRqZlV4ZTdxakdqaGotZ0phcHdpTk5hYWVWRDlKY1FNUGM2cml0SC1kUlVRODhNdkxhYzEwRE52ZWttRUVjVHJhbmZqRFloM0NkWlE3cXFKZlF1dGtzbGJoanNlcGQ2ZFVZUVpJdnN6SzJ6blNhRzNUTEJudVRDdHdSOEVvdktyUlMycEdvV1BTdTFKLTZQMVEyNFRtU3IzLW5FN3JnWnlaTzRCbDV6b3pmVGY4UXRNOUtPRjVZd1ZiSURvcEM3MklCUjVOMVBn?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "NSW cop asked friend ‘what would you do if I told you I killed somebody’ before alleged murders, court told | Sydney",
+   "publisher": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQU1BZlh0VzAtVzdiQmpSa01tT2hGSHFFN1BfVGRSanNOU1NxWXB0b0NHWTRBQnJCX0xCVlNBZVpTOEVac09IQkl3R2tVLWE2cTI0ek5mRHJDLWNxbmNTQXdDQWQ2UUsxVU5sLVk0LWRRUENpbTliWjFNUmxHbTVxVnlPVlE5LTFrS2pobW4wSFhES2V5dXBDbUlKTlRyOXJNMUVJaC11ekdIMDNZMkh1dzJFOWpkeThSZzhSSnBKVjdGZVhOejNaNldya01tRDgwN1B0bVpNZEhwQ0E?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Family of man shot by Galveston police seeks unredacted footage, weighs civil suit",
+   "publisher": "The Daily News | Texas' Oldest Newspaper",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONG9pSmJ3LU50OGNERG80VDg5al92bU5mZWtBNUgzUzBXeFZ6M21WUEE0bVRwU0NEcm1ya0Q0bFFDMldzLW1oTElnci1fTnJkcFE0cWJDMzlnWWM5SFRxcmJQc3JfWWtEcW00R3JLMk1ES3h0XzB2bHdYTmRPTWZpZTlMNHp3U0lFczU5WnN5Y1hBbUpILUxOUlNnWXN6WGh0LWZMWHZOa3RJS2VYZXpkcDE2MHlHUXJ3c01xWFVjMTlSdC0yNmdCUk1hYmMzSGo2SWxTc2NqLVkzX1kzbGtJZjdUQzRPNVhheVZ4SnBLT1VDSTQ?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "‘Devastating news’: Police officer killed after patrol car crashes into tree in Sydney",
+   "publisher": "News24",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUkNyVHZOTWVfWW02UVpfZENOV2VuOV85c0t4cXdSZ3FzUmp1eWlpeWtCd29hdDhLZnlWUUxWVWp2dFBnTnhoRVdHUGVwd21mbjhFYmE0MXpTOHh2cXBqcDU3MlNqVktPaHFxTGJVNElhdWZMU00xdWZDUzd3dDNWS1EtLS1Nekt4Y2lHLWVqTGNNendyY1ZMMG5kSlFHem5mWXhxdzdiNy1jbW1kdHBNWHlET1ZOZG5qcTFlMXEweW1IQWFZck9ZdGp6Wks5ODNZMHUzMnpJNXlPMndkRDNlanJpNEpTSVpvNEtpNktwNkxLdEd5ZmfSAfsBQVVfeXFMTTdVSXFoQjdaaXFTX0p1V0FHWC1SMF8wQXpWR1V5MkFWdnBuOTltVFpOb2NwNXhJNkp2bXg3SVBnRHlLdkJCVG0tbVR2bDhWS05fLVZsQ28xcExKbW9XN081cFc2bTUtRmZtNWpZeVJGYmlkMVVldlpsNy1wOW4yeVZiOWpFbFk5Um93TW8yMkc2Q1Q3a2pjdTJWbjdvc1J4cVhiTkFabFYyRFVaRVJ3YjRaNUZLNjJIZzFMbFZLNGwzMzhkUjQ3NmlHY25lanBKUDNrVVdvUVVaZnBtV2Z6OW9HaHNRVUg2M1dpVWZZcExCX2lNU0RIUUZVT3c?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "8 terrorists killed in KP's North Waziristan: security sources",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05NW1xNDNWZFI5Zm5zZFZ4Tl9JZFUzaGRMZnc4TnZOS1Nod1poa1hMLWpvSU43TjRZT3plVllkbDhEXzdSRjZVMw?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police SI dies after bike hits him at Hyderabad’s Tank Bund",
+   "publisher": "The Siasat Daily",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFduLUhSUENTWFB2VmxfVTdDZEF1SXdoZXVIYW8tSGExNFNlVEhuWnVsbGd6OFhMRmJEWk1uLVdGaGNCTE0xR1NXSEFGaXI5WGNscHNxbmp2dlVBODNjMC1zYWdpclRBNHNjSmdLcWlBaVQ2ZFgwTzUtVmxadktpbXhXTXZXOEdjSGluUkpvZmdobzFo?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Sydney police officer killed in Redfern crash",
+   "publisher": "7NEWS",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFVTSEhrY3hreFhqSnY4OXhqSXZXdTlkaEgwbUFNTW9nNWxrOWlOa3FzTzBROHBuMW42UTE0bUI0YS1JUnF0Wk5JR0dNMUp0NkYtYW9ROGhFSW0yODQ3VUZDMEpWek5zX2Y0VzNMTHo0R3B1U3RvUVB5UmVrX0t5c1hjeVc3b01fYmVIdzItSkdXNlFXbU9xaER3?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 J&K cops found dead in car",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWNMaUZTT0JfdEVIVnFqX2NMWHhMNnJHZmVoNm45Nlk4cmNnNlpNczZZSTRPbkZDemw0cEpwY09QSk5HR2V3dXhVTnJWSDNlMVM1NTZnNzkycHlYTGZ5cXM4YWhWYXJTX09ISnIwT2FySUNBdTNlUlRJMGJUUnVkVlFqb1BSUVoydnR6OWszNzNxRTlsLUcwZFJEa9IBoAFBVV95cUxQLW9vSkFBakxCbkNWRWtRNWt0VHhyc3UwYmEyZm8yZFZVUWRmcW5rcmtNX1lIeDI2Mnh1aldkUkUtb3dMazBHaHJCRnhoOTR0UGpoY29RSkRyQVB3eS1RWlRPN055V01sSFd4Wm53WE1FbEUxVEFKTTdQc0VPYzlEdG5DT2QtZGhPdDlPR1V6Z245M2t1XzVHcXJ0LUtuVGJI?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Portland Police Bureau K-9 Kylo shot, killed on last shift before retirement",
+   "publisher": "KATU",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaXJud1lDQWRRcjg4cVF3VUtnT3FJNkVLRHpCR2ZnLXlzVlNMU0R5QjdmSHJONm5Ra3FwZ0doQ2t0cjFXYWktNEZySTVYQWZiZjlLZFZRWi1iMWw5Q3RLNHlqMkxndmhFbkdxUThJV2JjT3UwV1RVQjc3VDRuVWVsQjl5eUdfR3NVaG1tZm1DME83M3ZtZ0dUbEpSQVE?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'Dark day': promising young constable killed in crash",
+   "publisher": "The Canberra Times",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2FuVElZbFo4TXFyOUhjLWtadEYxem1OMUkySmotWktCQlVIS3FNLTBpcFE2eXpLTGpnazBldTIyWUlVOEtrR09ZajllNGNvUG1UcmE0eWh4YlNROUdxVGgwYlZETkxZUzhuVUlnM3JodnFhMEF4dFVTa2R4cXRsM3E0ajNJZGhqYk5ydlBaQ2pqcGtjQ3hZNG5pWUtrVzQ?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Multiple Afghan Taliban killed as Pakistan forces foil border attack: sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSHRwZGdtWTktQkczZ0Z2WmNhX3pBSWgybXBmX3lzWkpmQW95UFlLcFR4RmJWWVQ0bXNCTVllbXNfRDEwZnRmMlBFSkc3TXFGUERCelpIZ1pCaWZPUGE1TjluZGFFbEVxVzhNdFhaUUlpR0YwLVpTenNDOWY3dHF1blM2QU1MTFAtaHdTY3IyTjh2QlYtUU5VMnF5VnFENHFIbXhlMU5STEpmbmFBSGc?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "CISF Constable Killed After Being Run Over by Truck Near Dabaspet",
+   "publisher": "Country and Politics",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnRlRlh0aTlXMERQaXFFVGROa0FRVkZtNFpTV3BmMFVyZHdBcDEzLXhFUnhJWVZDejRCN183T1dMeTlISmJyb2R2T1FYaGtRTG96S1N5TnVtMU9WRGpyZWFRZDREX2U0bW5sVkJjazBnREt6R2RrTC1TX1RGWnBicVFwSERaV1B1LXBJNjBiZnZ5VV9CYmpSX1dESWlrcjNjZmVJa3AtX1N3OUNEaEVydA?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "NSW police officer killed ‘instantly’ after car she was travelling in crashed into tree in Redfern",
+   "publisher": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTnJPNk1NbFY4eHotNGxYUWMzR2FkRWhNTm9EUkk3RW84dUNfRlJJMnh6UVk0SmY5LUJaM1FZcUV4VXVlSnhwMU5Ub2owQlZOUmN4ODdkdUEtVTN4QU81cGwtaU51VEhlaUNXY01RUU1jNWExQkUtbWtXV2tZMzJxdWtxRXNGcEotdDAxLXBfVXVHU1k4ajdYRTFkdEh0UXZnZTNhb0hJQTRhVnNzaU5sZ2lR?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police officer killed in Sydney car crash",
+   "publisher": "Nine.com.au",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1lESDlid0lWUTVIVUdkcmFMUnNtb0tFOG1zNUtCeWdlNXZvTkdNb3l2QWZiY0o4MVZPZTYwdnd1RnlLTGRvQXViLUxzOUFiS2NHUlZPd2JxOXRIM3p3bzJRdmV0S3JIRG40M1lqMzRDYUJwZHJjMDdpRl9LREpBRTlsYUZnR1QzU2tTQkE3MDZzUDUzUVVkVUpZU0dlTk1wa0xfUGdhblowU0xJTTcxVnExOA?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suspected linked to murders of 2 Crime Intelligence officers killed in KZN police shootout",
+   "publisher": "EWN",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0piOHg0RzhMdi03YXR5TDIyY3RYaGk5R2ZRY0xGTWMxMVdwaXlYc3RCdVlxNTZiaXJuY2VKZG9VTGdtS1A5amwxSEJmS2FraXQxZEIxZXlFTzQtUFhDSGh4UDlzQ25qVVpQX0YzazYzWXN5WXNVMi00dzZjbENyNXdpR3BKTFZKWUg3Q2pxUjNVU3daak9hTFprOHFOT0t1T25WX3lqVTBlSGZ5cWFCNWFMdw?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill eight India-backed terrorists in North Waziristan IBO: sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaFJIM01SSnZyaGh6NzZHY29fdzNNRDc4YVYxQmV0M1dpQmZkU0FxTWw1aHljdjRmeW1tbnRCMG5jZ080RzRfM3FmcEFvZElsdmY2eUE2Z1pocml6U0ZlSWFvejV5bVVBLTljTG9vMG5wVzFJXy16aTNUamVHTVFlbzRrM2d3TmJIM3g1aWIwZmFWNnVhYWVCSWdNLTJnNlp2WGZ5MEllUWYyal9CMDZSNVZpbUZjdw?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Polish police make arrest after stabbing at Catholic convent leaves 1 dead, 4 injured",
+   "publisher": "EWTN News",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSXhCYU5yTFBnb1RJX2xNQl9ZLThfUldjV2hHaVBlRTFucFI2WldjdTQ1QXZUVFRqSnRiLXRNSlVSbDhDTzJ5UXFIbGIzY0Jnbk0ybFozZHV2Q0o3SHVWcDcwSUlCeHZwSzJfWHBkZVd5RERqQlc5amlJNUp5RnJMY2dyZDZETE1JOE9FaEVBU1ZWMjU1cEpjLWpscTFMel9jeDRjc3BLQXQyYkFJN0h3bGRDdXo1TG1DLVgtdS1adw?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "20-year-old Australian police officer killed in crash while responding to stolen car",
+   "publisher": "Stuff",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV2FWVEhVVU9YaFlvZEp0ejJ4Wkt3b2R4b1FfQ0lZc01SSXFVNFlfWWpGS1pGQzR6Q1hEU3hNQlRvQ29iUDZTUlAxUS0yRFFxMGd6a0wydW1rOVNlTkxpNWxtbHlDWUZyMkswM1NPSWM1djdGeTZJUVVpT245WEFIalN2Y2puQUhCc3dDb1BkYmpkZ01ZSnBmYW15NGlWVFRwaUdYTlAwWnk2c19LMHE0MVBNWUtoUkpHem5NV25hUEE?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Eight Militants Killed in Security Operation in Pakistan's Khyber Pakhtunkhwa",
+   "publisher": "Qatar news agency",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV5c3k5emtBRjlmRWVpVjh1cms2eFkzcE9YYTFJckV6dUFNNDk0RVU2VkNON3k3V2tmby1hcm5EQWNYRC1IdFNYVDdfVzdyWUxHQ1RYV0Q3WkVaSnEtSWRfTldkMVdBVUJLYkZlTHJPa0lwcm1yNmtpRmMydDNocFI2ZkI5UEZHaVRoZVhkWTJXaE4yZVN2N1Z6djF4WjlHQlRqNXZQV1JIRUt1LUFkeVZFR1JaaVpTQ0VkMnU5N2M?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Today’s News Headlines: NSW police officer killed overnight",
+   "publisher": "News24",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORjNrRzUyWWhIVXBMUno2X2lsYS1ya2ZSLTdHUUphVUt4T2dObTlsQ1JaZTl4aVpselQwdkFKV2ZXN3hRd29BOVRiZFJFTjVEbTFkeldLUERHMGtvZGttVTdZTDVMOTdUTnNQcl91M2dlSURxblp2VWtyUUxkTzRrSFlyUXR2OVM1VE5fQU5oUEJxZEZxWWFTVkZfNDEzNVdHS3JRUExRNnZOMlpjalFNTUZ4czRNcXpMN2tQeUlTRENMRGNIb0HSAcsBQVVfeXFMUHdCMDZMOVNCMzhKanVFMlpmWlJiUElzbUJoZzdYZTliR0NQUzZsck9zRGxmYlA1b3RnbUZXN2dNVkdnN0dmT0Jia09nNlJjRWFiSzVENkh6dTJvRGJBMW5fWDlNM0NOdXByU1pzN1Nxa0pYZEt0RVBBTkFCeElXOE5tSGhjWkdXU1Vrb0FKMWp5NFh2cTRNUTB4a3RkTHRCNGpxVmpNajhZRl9vREhnR3AxWXZEVi11TmlSNzlnWU1JaEhWSmZVNWNVM0E?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260924-ebee": {
+   "title": "SHO martyred in gunfight with smugglers in Malagori",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2631720/sho-martyred-in-gunfight-with-smugglers-in-malagori",
+   "via_google": false,
+   "published": "2026-09-27T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Canberra Times": "icons/the-canberra-times.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "خبرگزاری صدای افغان(آوا)": "icons/avapress-com.png"
+ }
+}

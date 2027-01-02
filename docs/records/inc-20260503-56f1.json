@@ -1,0 +1,30 @@
+{
+"id":"inc-20260503-56f1",
+"date":"2026-05-03",
+"date_basis":"published",
+"district":"Lakki Marwat",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Daily Times","Dawn"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-05-03T07:00:00Z","from":null,"to":1,"report_id":"r-fb07e27ee4","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-777df22bc9","title":"Cop shot dead in Lakki Marwat; social activist killed in Bajaur","publisher":"Daily Times","url":"https://dailytimes.com.pk/1488068/cop-shot-dead-in-lakki-marwat-social-activist-killed-in-bajaur/","via_google":false,"published":"2026-05-04T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-fb07e27ee4","title":"Policeman gunned down near his home in KP's Lakki Marwat","publisher":"Dawn","url":"https://www.dawn.com/news/1997202","via_google":false,"published":"2026-05-03T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Daily Times":"icons/daily-times.png",
+"Dawn":"icons/dawn.png"
+}
+}

@@ -1,0 +1,225 @@
+{
+ "date": "2026-09-29",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20260929-d776"
+ ],
+ "articles": [
+  {
+   "id": "r-833174c4eb",
+   "title": "KAAD: The new female unit of Baloch rebels claims to have killed 9 Pakistani soldiers",
+   "publisher": "Firstpost",
+   "url": "https://www.firstpost.com/explainers/kaad-the-new-female-unit-of-baloch-rebels-claims-to-have-killed-9-pakistani-soldiers-14049203.html",
+   "via_google": false,
+   "published": "2026-09-29T07:00:00Z",
+   "kind": "claim",
+   "toll": 9,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a4db245891",
+   "title": "Baloch rebels unveil women combat unit, claim 9 Pak soldiers killed in attacks",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/balochistan-liberation-front-womens-combat-kaad-unit-video-claims-nine-pakistani-military-deaths-turbat-kalat-3005324-2026-09-29",
+   "via_google": false,
+   "published": "2026-09-29T07:00:00Z",
+   "kind": "claim",
+   "toll": 9,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a78099d81d",
+   "title": "Balochistan Ambush: 8 Pakistani Personnel Killed After Militants Strike Vehicle In Dera Bugti",
+   "publisher": "Times Now",
+   "url": "https://www.timesnownews.com/world/asia/balochistan-ambush-8-pakistani-personnel-killed-after-militants-strike-vehicle-in-dera-bugti-article-156243438",
+   "via_google": false,
+   "published": "2026-09-29T07:00:00Z",
+   "kind": "incident",
+   "toll": 8,
+   "why": "Not yet counted: it belongs to the incident on 29 Sep 2026 in Dera Bugti, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260929-d776",
+     "date": "2026-09-29"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-b1b5266489",
+   "title": "BLF Women's Unit Claims 9 Pakistani Personnel Killed in Balochistan",
+   "publisher": "Mathrubhumi English",
+   "url": "https://english.mathrubhumi.com/news/world/blf-womens-unit-pakistani-personnel-killed-balochistan-s8h5d9q8",
+   "via_google": false,
+   "published": "2026-09-29T07:00:00Z",
+   "kind": "claim",
+   "toll": 9,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-09-30T07:00:00Z",
+   "incident_id": "inc-20260929-d776",
+   "type": "revised",
+   "text": "Count revised from 8 to 9: DNA India reported 9."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Assam Rifles jawan killed, 4 injured in suspected militant attack along Arunachal Pradesh’s Myanmar border",
+   "publisher": "ThePrint",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWV9zR05rd2R2V1RSdjQ3ZVNtWk5DUTVoa2hhZlBwTlBhTHBndUhvRlc3SjdUb2pLMWJZMVpDMkREd0FhM19IU0NvdS1rSFBReUNoUzNSc21FNUhCa2NpTzNmeDlrMzBkQzFqanF1enFTODY0U1pkYVF0TE91NnVLblpuSUI5ODdNZ2pfZHVoeTBWR2ZjbzE1OUJCQjdqZkthRUZCRnpYQTRRWHBWOHJUekdKZFgxU19WdlBMT1NsX2s4M3lzS01aTTl6RmpZaXlhM1RpMThR0gHbAUFVX3lxTE1EU1FEcHRWZkhwWUEzbE1wdGVmWi1oTXNSeHpsd2ZXRDNJWlVLajJkVDZhOFlmUU1fYWlmWmRfd2pPRkNuUnN2UnptYVo5R1BFNjBIT1ZNZ1JqcWc5ZG8yb2J0dnQ2Z19vb3BqSTFLSW9YWlRuMkFRR2wySDhucXZ2c0VzSXVMYjRnLXBLeTRaenZGRWFMeWllZ1N3Q2piZ0s5N2w1Q3JtMkxxYzd3NS1BN3ZaSDBxYWNwUHg2ZGdENktoVnhGN3lJZ3NUOUhWRDc4TGJVclh0T2V2WQ?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "CISF Head Constable shoots four colleagues dead at hydropower project in J-K's Kathua",
+   "publisher": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSUsyRDdEdWxJUHNKbmZDbHR4bjhsRklvcE96Z0pJTGNoNjljWkZPUXBLcVRGbTJHSlR1bDJsMjg0Z0xWN3VuMDl2NURMSVN3QUtQcWZBZXJGNW9TbU9FY2tFR1ItdGp6cHh0X1NQRkNKbEpnWXZrTXdncnFaX1RaWjhGY1IxQW11aGhDeWdOV0JRc1ZnbGJucTQtaExNbkVwbkplNFd2TU1WSkhqMzFLNzJtdEpmbzBTSHA2ZDBzUzc0VnRYd1NUYXctdlNEWEhEbDNwNXRtUzBmcUw4Rlh3VzIxb9IB6AFBVV95cUxNWVJrWlJuRHBZYW9XWUh2eGVQNU4yNDVQbGpWZHd2TzhyY2padmNSaEdZOHRsNUp1VW5MeGlsbXRBVThsWVhoOGlZOVYwVl9pXzZWenFkUmdPVDY4Q2dCUkFYTHdXYVl3NzlScF9rT3FrZXRDNW5ieTVQUXVMbnNSSkRObndyYlA2dWprWjNCNi1xQS1FU29GT0JPVXlpMm1FNlJVT0hTazJpSjkwczVzR1drT3VYd2pLVXQzQnhlTTQzbHp6RzBocnhWa29RVTh5cFRyWFR4MkJMbkt1dm1sajNrNktXV3ZM?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 5 terrorists in KP IBO, 2 eliminated in Balochistan's Chagai: security sources - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BYjBjTFhSOHNjRllfRzZGMmJEWUxoelRHVDVwel9mZ2lZN2NxQ1BFSkJaX01EUXF2V2N5TzB6aFRNNmhUTzF5MA?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "33 killed as Myanmar military bombs market in Rakhine state",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42akphX0ZSQjNEZUZ6TFdxVmgxdldRMEdQRTVNUjRBWWNBWHBycXlKZDExbnYwTmtJU1Fxb3h3X2ZQZ0lSNTlmeA?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "BLF’s newly-formed female unit 'KAAD' attacks military convoy in Balochistan; claims nine killed",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRmRzYkdHNDkxU20xSGFWek45aEViT29TZzFXRzFsbE5HZUExclRKeEgyTExvZDZrYTduVjhvYWcwZ01IdkZ4T3lMTHJneWh4eXlSLWx1WWotQndCX1RBR0ZOUWUxUjJXb1ZidVR6N3pRNWtOZkJ0ZTg1bFJjTnk4WTNlMkNnNHFjcTlTcV9qM3ZrQ2czUkJya0RvdmJLVmREaE1VcjF1aGxBWjFiU2Vzd2g0QlhEZ1pQaXpMLTNhaU55VGlaUFlvME5xYlViODZrM0p6amt1OHdsaVZUaXNiMUxrUmp6aDN0REk4NnFYVE12dGxkZjd3R2JyNm1LUdIBgwJBVV95cUxQQXBLOGRBbGJpUnRUTGNpOGN3ZFlfWGtvSTkzOXNxUG9RR0l4bE1LZFNua3NYNkZ3WUU2eURrSURxd21FVGFsb2FTcEJPZldKZjRYZWVncmRIYVNtZlNoMjlDY1JrR2lkR1FqaUV3THVPZXlXTHpnSkNUQUFwTkdTMzFmSUQxOVRES0EtSm5kYnM3LXpVRTRFSnltQ3dZNTc1ZVVwb1phdTFqVkVHMkhGWDU3azBfT1duZ1JFV0VoZUNJQlRYcGExTU1rOHBnWHRiRGlCd1AxanpaTVFMT29VVHBBeEVzdW9oaEF4LXVzamlfWDJFbUc1WnVOZmUxbVZTRV9r?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Military airstrike kills 33 in Myanmar",
+   "publisher": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvLWg4VEUtOVpFeDdENG94S0dQSTVfbUZySXhMMmR1VEdOVnZDWDg3cTdBZDRvQTBjTkxPS1lhVEZUeHFfNVB5ZFRHUXY1LTJBQWJrTEtQbWY3VThVbGZQNzZLM1NkOHZicWw0X0p5NzNRazVT?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Assam Rifles jawan killed, four injured in suspected militant attack along Myanmar border in Arunachal Pr",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVUZOYXdManBtX1ZQVEhzMWpTdktWX0VIRVY4QjlHcU4ybF94T2Z5VWk0RnREZkVXZ09jVkxUSWlrOUJQRmlIdlNIOEQwdmdaT3FSWEMyeDdTUF9iRkVzNzVRa0c4WFpzWVZkT3N1TzAzdjkxVEszU0NKOXBGZkZoUTQ0ODJRU0kzT3pIVEhxMVF5MUdWWEQ0czU5TGw3VVJzVW9nR2dTWlJOQXF6aGtvYWk4dkd4dXk0eXZPSG14NGZxR2hNVF9ZUFRUU2RHLUl1OVJ5YVZYbmstM3d3S2tENFdHLUtsN1ZBbWtfMExzZHdYbmJ6TW4yejU4V0NCVF9oM25GbTBndEnSAY4CQVVfeXFMTnN4dmNBZXBZaEh1MmhIZTl0R0l4ZG1fMFFmOF9Ya2RnQXVJSU5adGstQ2NiRzdiaWRlejdYRFExb1BwVUhqYjJXNzNYbTljYkh3RGlaWE05M0c4d05PUUtMbWVhZG9UYUpldkg4OHN4aTEyaGhaWU1fV0ZyZGk3WlVPbnE2czZsWFNrNGxhNlpyQlh4UWlyMjVCZ3Fod0xOVlZTY2tMRU9STFdkTnRGT3JFaElXMUtiNU9xUTRfZ0RsMFpUS3lOT0RvQTJzUGhMZnk2UnR6NFdreklUOU1CSUQyTU9tNkZGY3JHS1dtdVRXbDRpMFB4Y1VQaFNjR0NwN1Q2MW9nUVVJakZ2OUZ3?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Four CISF Personnel Killed in Fratricide Incident in Kathua",
+   "publisher": "Kashmir Observer",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDd3TWd4VDdfSnI5LVdJWHhzMFpuaGNXY1FfNnIyM3Bna0MtYnNRWWhQX2M2N29JZ0paLTdtNXFWaTFxT0NrN3VYUktaQ3BVZ0dLdzNVQ1FiMldJOERrTWhzVTVHWjJINGVzSDdSZXlhOERoVS13Y3F1UWhkSW9ocHZrdGJTNi04VE0ySENwd2RzVE5YYW5fOUN0RFRKNEZN?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill five terrorists in K-P's Bara area: state media",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdDllZzJRMDBZUEp6NmxVdDBGWmYwbE5lWkdsRGZZRnl2VHB6Znp6MFV2VmtwS3hoYm5sZlF5dmtUbU91S3BLWE1UUmtqbzJKeVhYRzNBSFJYWTFuVHRNa1BGRnFfQ28yZVY4YzFZMHYxM19DbzFNSkllYlhGVWdmbjB6UXU3MTlxVFAzQ2pUeUJfbmlMaXBOZW9DVk9Ya09mUlRDQUZ3?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Death Toll from Myanmar Military Airstrike in Rakhine Rises to 50",
+   "publisher": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY05lRUdJbWRpUmpQeEZiVGtibHowd19BZDVkNVR5NHJfTzVJYW5qMTV1VkZKTFRKOV81UWdDTWRaVHJTZFl4cjB3cU4wZlAwR1VUbS1sN0dxeUNDam9CeVJ4ZEExZVltM2VVSHdGeEFNTjcxazRwbkJBY0JTNWlBZzZiRXQ4QkZXUlcxUHRzWWk3Q00yMWp0SkE1S0VqWHRSVVVMQzBR?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "4 CISF Jawans Dead After Colleague Opens Fire In J&K's Kathua",
+   "publisher": "News18",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWlDRlVIUmdHeFhNWC1ieWs5Rm1oeDBNNGRTTzlzakptUnJEa1A5Q1Zxd1ZUNUw5YVlGbE4yRVllV05vdThkMDBURDVxQjlZRDZ5dTZIdzIwTXpTbDVKelVqQkgzNWxmX2l4SU8yZVlpU3dyTlhYUFBISjFicWZwN0x4dHd4bnJHWHZMNG5jcmpyVUdPSWJaNGdoY01iUE5LTDI3aDZMOHk1UdIBrwFBVV95cUxPMFIwZ3RyMnhnQjlIVGlzQWZkNFJZWWRneUJpSF94MU9XOUpqbmMtTFFyaW1WVE9SbHlPR3lWY0d1bkJiQWVVZ2ZwNjFzYzZZV3dNUzY3ejd1WUYyRllVWU9pNDZBNlM0OUwyRmdMbGNWVWNLZkdaLVBGT2JJb2psSFA2YS1nTEZhM1VrZ0NyZ0pnZzlEeFRlbUZ2d0xaOG5ORXVFV1k2SHZXMWw1M2Ew?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Seven India-backed terrorists killed in KP, Balochistan operations: security sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQnJ0QXVWM1AwTEVQTDNCdlVpMXFvakZUVHZscnJTWkR6R3EyX1lTRU5ZVWZnaXZRWXdWbG9XY2prZVBwU3VXTWtYTVAtSjhZUUljaHlXUWdueTM2c0Q2T2VFajBmQXQtVDRkelhvRTNkdUt4QTJVUG8tbmlhZm1JbjhEOU1IVm4wNGlHUThzWW1rVmJLTFdKd0NNdXViTUlWMkhMSDdrdmN3T0F0b0tqaEhsNW16QQ?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "CISF jawan kills assistant commandant, 3 other personnel after ‘argument over bringing child to site’",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWFJCRHdZV0FXcTZJbnRjZUN4MnVEWmF3b2pnS0RPd2Vudll3SmtpRkItNjlrUDItOXN6WlJKSzJvdHlKeHBtYlhXZ196NHlhMFhES0trbDE5UlZUWWZuZVFVT1lxYTFST2VMdlhzQ3FLdGZfT3JLSEtxSHBtUDl6RW9ndy1ubmU3dzFOenlWQWNzYlhzMngwZzBpVl8wenRTWkZWVVAtdmJwdDBUSlY0SktlU0VXQWhZN1R0dlE4MUhwd9IByAFBVV95cUxQcmk1bzVEcUNLcVVETjNjel9GS1dPWUhEOWRlX3d4WlNPQjh1TTVoUE9KcWlDbm9taWhIVWx2ZU5aazhjM3pWb1FjV19XRHdLNkZFSzJmSVJEQmpaZWFlaWZIbkFWRE83OHo0TVR6LWxDeFNYYjJCWGs0Y254N2h6bEhfREZNZXdXUXgzRU4wSGlTeWx2MUl1T25CYlBTa05ma3ZhdTBkZzdoMGI5UTM0RGxJcTdIblFWTTF4R2U2RmYzN3BkcFp1eQ?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Constable’s husband shot dead on Keonjhar road",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObEFpRE9rdnZubjFjanVtQU50Y0RSQ0xzc2tiaDViTzBwOXNpaHI4QXE3LURrNjJzdkZKZTVENEpwYUdWUEh2c2hrU1lqcTV1aGx3cHVNVEZJYjFFYWpwWFBrSmdhZEQ4RFk5T1JCRWpkNnREZmlWRXRucVRVc1dMUWExSTlzVzhKNU5IRkRReG5iRl90SjJnenoxZlcxNVR5MXpjU19KVkpqdEh5eThnZmgtNnlUTDdoZlZMM3lhby1sUdIBxwFBVV95cUxNTVp1Wm92X1d4OHRFYU1mZ015TVZQa3dFX19HeVpoLWJfSk9sbjRqRlY2NVc5QXR4MHpxcjYyd191TzAxUTBkeGtuVWF6bFlWM0RQbWh0V19CdUJ6d2haRlVxSDNmZnJSYWhUMUlqZjlxU2FjQWM0bVY3SnBOU3lPQTU2U1BiakxWZ19uRFNlV1EwYXRwa1ZQT3gwM3NQX0pOTlRXMzBjU0pCNFpFUUl0Ulp2TmZEMHE1VlM2Q2ppSldCWUNzSkZZ?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "9 Pak Soldiers Killed After First Woman Unit Of Baloch Rebels Attacks Convoy",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTUd6MGlGNHREUkJrLTR4VUZJSGUxeHRFSzhFT1FpbmxXdW5jbEM2N2ZzLVVDQkVfcGE4VGVkMzR2ZmRrdm1XOHdNYjRFUWdURUR0XzhxTkdFWkd2OHh2U2VIelRVS0Z4eENiSFp0bVhuZEtuYV9UeUxoR2Zjb1RQOTZBUXp2QVRSOFJVbk5sc3NSMEtBaDJRdDFWZjVIbC1LQjhSNXMwTzdseDJkSVNRTExFLWlQbHFINlhYY28xb3BySGhO0gHMAUFVX3lxTE5sWE5HMUROU3h3WjVBRlpRYTFtemY3ejFGa3hNeDNCc1lSMzJUTnlKSTZ2eXBrZzF0ZGNZaFZ2Y1RPOERkeE4zenczUWZuOWVWTkZkN3lBY0FLZlpuTjY0TS1Ha3FNdW5qSGdNRkVXTEtLa3I1amY3Mm9kUldPVkE3bWlXaEg0VHc2MUd0SWRubFg1d2dMNGVVNG15d25zTWRLRFR4ZFRwdGhHTDVqVTBabFo1alNtdXp5UklzSnYyRTNMQTViZTJiSk42LQ?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "4 CISF personnel killed after colleague opens fire in J&K's Kathua; officer among dead",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQmRsSkNILVUzOHRDZTkyczIyQmdpVldHMXN1Ui1xaEljYjAzZS1WelZXZ2tyUEpaakFhU0F2TjR5ZVlrV0RLUjVIbm5jbWFNRFVOaUtLem9QX1NEd0M1SU14b3NPUnpEdkMxYl9YZExlZGJfLVpjRW5oRkFEVHNkbzhQYlB5OFl6aVp6R2VNY2VXRHAyN3ZvbHEyY0taWkhoQTRyZ3pnbGd2T2Y1LTdwNVdaUncxbUhzb0Zjb2JRdzVEWWphM1lj0gHMAUFVX3lxTE9wUHRqdGEtNVRMODF3Rm9rNXFNNUVQazRmZ3RlYmZKVi1WQlBJLXNkUGhSRTZ2LXg0OTJiMFRHUS1GVVYtTWVIR1ZmMEpVeTNEcmNNNjFWa2RwNzFZVTFLQ0ZBN0JrNEhnUFlLMTJVU3lmeUlVTXZQV2l4Rlp4NmM3Z1NxaEdhRGFjb2ZNeDBzUGZQYkZ5bExxaXdHaFNycWdpTHZqSG9GZEs1VGRQYVJUdEtzMTJ6ME1COEFNQ3EwdHg2UERYaDVSVDNTeA?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "4 CISF personnel killed after colleague opens fire at camp in J&K, accused arrested",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdFcyQVZ4UF91MVdLbkdwNG9Iemt4b0s3Z29icG5KRjZKUHlDMDdIS2FJQ2p2eHRDZ0hlUGctbjVoY1lpVi01Q184Wjd4eDE4QkpEbW02M0lGUVJVc3NCdjN0LXUyZnBiMkxhS3g2bzZjTWxSb2xwNDB5YWplS005SWFYVE9GOThxTTlkNXZMcEZYMURjZi15VWpHVUFIdHlnV2I5RGdmWTJTc2FFZEM1Rm43eTIyZ056T1ZSSDhuUjZfS2h1aTFySTBLejZqVFHSAdQBQVVfeXFMT3hGdkU0TjctNFJpMWVIdERyMVdVeHM5V2h2Z0xYdG5na28wWG5XR2h6LUVzcnc2azVzblMyblhDQUxScVpXMmdaZE1Zdl9qb09xMWUwRmowTjNPMm9jdGw4ejlSWjhBeGkyVjVwUDN4b3NHWl84cElCLVFOa0JSNmJzOGg0Q1lMZGxiT3NTaWx5bEJ0dmRRbU40T1hJUUVuakhEVU5tUE1sbXVreTZFcVhvZk4tanJuRFNFOGV0WEc1blZITjJtU0FDMTAwSHVRX1AzM0g?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260929-d776": {
+   "title": "Pakistan: Baloch women take up arms, 9 soldiers killed in BLF ambush in Balochistan",
+   "publisher": "DNA India",
+   "url": "https://www.dnaindia.com/world/report-pakistan-baloch-women-take-up-arms-9-soldiers-killed-in-blf-ambush-in-balochistan-3221443",
+   "via_google": false,
+   "published": "2026-09-30T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "DNA India": "icons/dna-india.png",
+  "Dawn": "icons/dawn.png",
+  "Firstpost": "icons/firstpost.png",
+  "Geo News": "icons/geo-news.png",
+  "India Today": "icons/india-today.png",
+  "Mathrubhumi English": "icons/mathrubhumi-english.png",
+  "NDTV": "icons/ndtv.png",
+  "Nacionale": "icons/nacionale.png",
+  "New Age BD": "icons/new-age-bd.png",
+  "News18": "icons/news18.png",
+  "The Economic Times": "icons/the-economic-times.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "ThePrint": "icons/theprint.png",
+  "Times Now": "icons/times-now.png"
+ }
+}

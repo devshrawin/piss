@@ -1,0 +1,42 @@
+{
+"id":"inc-20260513-291c",
+"date":"2026-05-13",
+"date_basis":"published",
+"district":"Barkhan",
+"province":"Balochistan",
+"branch":"military",
+"toll":5,
+"low":5,
+"high":5,
+"status":"confirmed",
+"independent_sources":9,
+"basis":"5 deaths: the highest figure carried by 9 separately worded articles.",
+"figures":[
+{"toll":5,"sources":9,"publishers":["Arab News","Dawn","Dunya News","Nepalnews.com","Telangana Today","The Defense Post","The Express Tribune","The Hindu","امید رادیو"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-05-13T07:00:00Z","from":null,"to":5,"report_id":"r-65649e6eb7","why":"Dawn reported 5"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-f38e13c2a4","title":"Five Pakistani soldiers, seven others killed in Balochistan operation","publisher":"Nepalnews.com","url":"https://english.nepalnews.com/s/south-asia/five-pakistani-soldiers-seven-others-killed-in-balochistan-operation/","via_google":false,"published":"2026-05-14T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-f27c8d8111","title":"Five Soldiers, Seven Militants Killed in Pakistan Clashes","publisher":"The Defense Post","url":"https://thedefensepost.com/2026/05/14/soldiers-militants-pakistan-clashes/","via_google":false,"published":"2026-05-14T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"figure_only"},
+{"id":"r-d51e9613e4","title":"Major, 4 soldiers martyred in Balochistan operation","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2608027/major-4-soldiers-martyred-in-balochistan-operation","via_google":false,"published":"2026-05-14T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-c370e4f2e7","title":"Five Pakistani soldiers killed during operation against terrorists in Balochistan","publisher":"The Hindu","url":"https://www.thehindu.com/news/international/five-pakistani-soldiers-killed-during-operation-against-terrorists-in-balochistan/article70977061.ece","via_google":false,"published":"2026-05-14T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-2bc5098a20","title":"5 Pak Army soldiers killed during operation against terrorists in Balochistan","publisher":"Telangana Today","url":"https://telanganatoday.com/5-pak-army-soldiers-killed-during-operation-against-terrorists-in-balochistan","via_google":false,"published":"2026-05-14T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"province"},
+{"id":"r-2b8ea479ae","title":"Five Pakistani soldiers, including a major, killed in Balochistan attack","publisher":"امید رادیو","url":"https://omidradio.com/en/2026/05/14/five-pakistani-soldiers-including-a-major-killed-in-balochistan-attack/","via_google":false,"published":"2026-05-14T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"province"},
+{"id":"r-bae8045190","title":"Army says five soldiers killed in counterterror operation in Pakistan’s southwest","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/army-says-five-soldiers-killed-in-counterterror-operation-in-pakistans-southwest-2643469","via_google":false,"published":"2026-05-13T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"province"},
+{"id":"r-807b6e2007","title":"Pakistan Army major among five martyred during anti-terror operation in Balochistan's Barkhan district","publisher":"Dunya News","url":"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSVNIazN3YVVmTzVzWVdyem5hSmt4ZElnZ0dfZHBvTHRhWmtHRTBPX2wtZVpSTk83djlxdmU4WkxGTnVuSTFJMGttdXZMVnppZUs1ektxaDRvQWppRlVhSkhzWkJNT0FuUVk5VW5BaDM3RTNLZkUwVm9TTkNCa2VtYVpNNHJfOU5LTkFQQlNDUmw2aGhlTUVDMExjYUJrWWg0bnk4aEk3VG81a0hCOVZ5eE1KRnBDaFdOYWFmcVFNNE9FV29yUnNxWjVfaDgzeG8wVU5nMlVPR1Q0Z9IBVkFVX3lxTE9yTkFnVEFNS0lDSEJ5QW9vaHI4RXRING95NjBfV25rQWNJR1gzS01wa210RTlIMUZ3SEpCWDFOU1g0bXdCdkU3RGNEOExsaW1WaWQ4d0VR?oc=5","via_google":true,"published":"2026-05-13T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"district"},
+{"id":"r-65649e6eb7","title":"Major among five soldiers martyred during operation in Balochistan’s Barkhan: ISPR","publisher":"Dawn","url":"https://www.dawn.com/news/1999982","via_google":false,"published":"2026-05-13T07:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"seed"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png",
+"Dunya News":"icons/dunya-news.png",
+"The Defense Post":"icons/the-defense-post.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The Hindu":"icons/the-hindu.png",
+"امید رادیو":"icons/omidradio-com.png"
+}
+}

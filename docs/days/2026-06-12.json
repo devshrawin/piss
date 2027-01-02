@@ -1,0 +1,100 @@
+{
+ "date": "2026-06-12",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20260612-56d0"
+ ],
+ "articles": [
+  {
+   "id": "r-fd07e5877d",
+   "title": "2 policemen martyred in separate 'targeted attacks' in Bannu",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2007254",
+   "via_google": false,
+   "published": "2026-06-12T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 12 Jun 2026 in Bannu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260612-56d0",
+     "date": "2026-06-12"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Young Australian girl killed by police in Chakwal, Pakistan after family mistaken for robbers",
+   "publisher": "The West Australian",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMVhVS3JTNDlBZ3RiaDEzbklzUlItcU1FWEwyWTFPb2FlbEhBcGlIVThYU3ZmVGQ0T29HRFdxOWFabXJTaVEwQU5WamptbDZLZFctbjNOT0F5WXJCSE9kUjRiXzFQRkVoVDZreXJLck9sTVFhQ3lWUFNDaUloUUVvNkdEOHVLQkFLYVdXVEFjR3Zub3Fac0NUdzFPSURVQVVCLTR1a1hnMk1MTmhsUUdCRGNIZGFvdzZSSExLcW5JQ1ZVSDFGM3ZPelpLWGRJaDduNGM40gHYAUFVX3lxTE4wenBCNWl2R2pnWUZYeExoZlFkZ0k5RlJINDJfcHlBUXUzd21WQjNNdUtWWVNlT3czQ3J4RlJaVUFIV0J3ZW1sQVBNcXBhY09QTXlQVWVBYmF2SDlxTlg3ekRfbHN3cFM0X2FUVVNabVhNVjdTSUFBTU4xcnRCV29BdV9wdlVqQWpQaGFmbjQzWXllTFRjTXBFVHYwakFLdzEtbXZVMkpBT1JwQmVoeWlpa3VHM19HaU5UOVhQSjA1aDhGOTFWUDNUNWNxa1VGdHcyMGZVMnY4Rw?oc=5",
+   "published": "2026-06-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Driver pleads guilty to horrific crash after night of boozing that killed beloved Long Island cop",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWll2bmxfX0JuN0JSXzRFLXNXczR1YnhvZjY5MGVidDdvVW9uSmlCeWRXU0E3ZkZtYVd1cHhDN3NZZjVBWkRlNW9MUi0yS3JpT2hGc01zTFpSX0dGYkIwZ3pLcnZzNWxSdFFYTG9KdW9UWURkTVlEOHJEYWRDU0pQbWxlUVlwYmg4MnpkSlhUVHVhWHAyN1d5cmJhOTNMbFlVQzlYdmZJclN1b3Aya256M0hGWnVxdlY3UERwRk02VmhHMk93bGduTXRMVFBmRmgzRmZfbEE0ek5DM0VDSUpGS1k2aw?oc=5",
+   "published": "2026-06-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Minor girl killed, two injured as CCD personnel mistakenly open fire on car in Chakwal",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NcWdvUThmbkFGdC1tcTc3LUlRQmk5TDBJcjVMMEwyR29qYjMxV2RiM0UtcWZabmJTaVZMRzhnajZidjBRUnY5Qw?oc=5",
+   "published": "2026-06-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Toronto police officer killed by teen in raid linked to US consulate shooting",
+   "publisher": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lY0YwX0s3TG11THFKTTlIWXN3V2dvX1VhNFNobEdONXlZY3hGaXM3dVFvZHVnQmxlVGVIZEhYSFY3UWljWUwtWUVBU21SOFRzQ3JmbTl4b0J2QQ?oc=5",
+   "published": "2026-06-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police officer killed in crash 'wanted to make a difference'",
+   "publisher": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GMzZvTEt6bTA0MkJaNFlUVE51WkdjcGlpRU5ZQkdjU25XaE1XYWNoMkhMNHQwODlkVkI3dVlTQ01Ia3dvcWZkdUx6UnRxOHRjU1FscXdvRXlMWUNJ?oc=5",
+   "published": "2026-06-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Teen accused in shooting death of Toronto police officer appears in court",
+   "publisher": "Global News",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3QzZxVjk1b05McW1SVEQ3bDhtd1FhZkhoWWNMU1VuNG91WjBTZS1tRnZVWEU4T3dmajF0OEcweU1YYmp4TDlTMnVxcE9wY1ZJZlNmU1Izc2pGbVpQREs0Rk55Y0xyTzUzb0xjb2dhNlB3Rndw?oc=5",
+   "published": "2026-06-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'Our loving family is shattered,' says mother of slain Toronto police officer",
+   "publisher": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSTFkMnpIR2dDa1JsSzIzaXRmYjZCa093YU5PQmJfN1FNVkRFUjV1Z1ZTRTMyNnA1ZHRQaWE4V3dFYkZlZUhMWWVqZHlsNjJHMzBsdWxDMEFVZ2k1SzdMdmU2VERPeHZkc3ZMS0NRaUJYMS16MHRDOVdad09OLTB6a1lOYUZNUQ?oc=5",
+   "published": "2026-06-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Canada police investigate whether Toronto police death linked to global terror attacks",
+   "publisher": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbGd0WllvaDNoM09VYWlxTlhtbVBDZGdkNGV5Tl9OLWYxWTVldmoxVl9lNG96NUQzMXlYQWdVMllseTJKUW9hRnZIc2F5bWwzck1fMjJpRUNLb2ZET0hBWWZrNUtJdDd0alplS2k3TlRVRTl4dXR5YTBjTU1Sb1RQaUhwc0NxSDlnSnZsbjZmeDJZNzlXT2plS2hQSXhpUlNiRHp5aVNwNHpTeV9RMl91ZXVTeGo?oc=5",
+   "published": "2026-06-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260612-56d0": {
+   "title": "2 policemen martyred in separate 'targeted attacks' in Bannu",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2007254",
+   "via_google": false,
+   "published": "2026-06-12T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Global News": "icons/global-news.png"
+ }
+}

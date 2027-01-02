@@ -1,0 +1,31 @@
+{
+"id":"inc-20260412-edd2",
+"date":"2026-04-12",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"paramilitary",
+"toll":3,
+"low":3,
+"high":3,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"3 deaths: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":3,"sources":3,"publishers":["Arab News","Marine Insight","The Economic Times"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-04-12T07:00:00Z","from":null,"to":3,"report_id":"r-634b12dbbc","why":"Arab News reported 3"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-05abf9063e","title":"3 Pakistan Coast Guard Personnel Killed After Militants Open Fire On Patrol Boat In Arabian Sea","publisher":"Marine Insight","url":"https://www.marineinsight.com/3-pakistan-coast-guard-personnel-killed-after-militants-open-fire-on-patrol-boat-in-arabian-sea/","via_google":false,"published":"2026-04-14T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-be4a291bf3","title":"Pakistan: In a first, Baloch fighters launch sea attack, three Coast Guard personnel killed near Iran bord","publisher":"The Economic Times","url":"https://m.economictimes.com/news/defence/pakistan-in-a-first-baloch-fighters-launch-sea-attack-three-coast-guard-personnel-killed-near-iran-border-gwadar/articleshow/130224317.cms","via_google":false,"published":"2026-04-13T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"figure_only"},
+{"id":"r-634b12dbbc","title":"Three Coast Guards personnel killed in separatist attack in Pakistan’s Balochistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/three-coast-guards-personnel-killed-in-separatist-attack-in-pakistans-balochistan-2639662","via_google":false,"published":"2026-04-12T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"The Economic Times":"icons/the-economic-times.png"
+}
+}

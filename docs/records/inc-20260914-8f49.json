@@ -1,0 +1,32 @@
+{
+"id":"inc-20260914-8f49",
+"date":"2026-09-14",
+"date_basis":"published",
+"district":"Bannu",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"1 death: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":1,"sources":3,"publishers":["Dawn","The Express Tribune","The News Pakistan"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-09-14T07:00:00Z","from":null,"to":1,"report_id":"r-62d5cda9ed","why":"The Express Tribune reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-f2fdad87a2","title":"Cop martyred in Bannu firing","publisher":"The News Pakistan","url":"https://www.thenews.pk/print/1437461-cop-martyred-in-bannu-firing","via_google":false,"published":"2026-09-15T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-1676c6d3dc","title":"Policeman, civilian killed in Bannu firing incidents","publisher":"Dawn","url":"https://www.dawn.com/news/2029952","via_google":false,"published":"2026-09-15T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-62d5cda9ed","title":"Elite Force constable martyred in armed attack in K-P's Bannu","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2629228/elite-force-constable-martyred-in-armed-attack-in-k-ps-bannu","via_google":false,"published":"2026-09-14T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The News Pakistan":"icons/the-news-pakistan.png"
+}
+}

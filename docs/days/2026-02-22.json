@@ -1,0 +1,137 @@
+{
+ "date": "2026-02-22",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-141c4c23be",
+   "title": "Two Pakistani soldiers, five militants killed in Khyber Pakhtunkhwa clash",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/two-pakistani-soldiers-five-militants-killed-in-khyber-pakhtunkhwa-clash/",
+   "via_google": false,
+   "published": "2026-02-22T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 21 Feb 2026 in Bannu; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260221-59ea",
+     "date": "2026-02-21"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-351846c4b9",
+   "title": "Lt Col, soldier martyred in Bannu suicide attack",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2593934/lt-col-soldier-martyred-in-bannu-suicide-attack",
+   "via_google": false,
+   "published": "2026-02-22T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 21 Feb 2026 in Bannu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260221-59ea",
+     "date": "2026-02-21"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Two cops shot dead inside Punjab outpost near India-Pak border, probe on",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObTRlNVBKUGoxN05sZGMzZWpBSXdtaXJLNm5vQXBGNmZwTlJVUTk4cVd0a2Q3Y1lPNHoxVndJNkZpa3hNeE4ySU51TC1JS0ZaaWF5cEpSRVlHYkk2R0d2ZDVwdjRocDRyVFRpeTcwU2VuSFh2c3FRUUwzWWdUWlJXTlBjSHJZS1FmR2U1NTNTTll5N3FaX2MxN01lRldNVjZaLVB4NlRlM1dTQ2lhSmlVT2dUTGd5SGNQazR4T2YzWUo2c0hRVmdXYk1BYUhhVnh1T0dqb19NRjFXN1dKclBQa2FOZm1HUdIB6wFBVV95cUxQODItVXZNM0NJS1JCSHZrWmQ0RUZPUWI5cGFiYWRPWGF6NUtMaC1rbnBwazgwTGpSV2FWckcweDQzNzFNYWxlTDdQbnhEMG5vNUVXeGU3cWdQTVpmb2hhUWdCVjZGVVVidHNpcV9Da1RiWl9fblU1VGRHb2FYZTZwQUJuVnJsbHY2TEE3TXVYS0NMNWVJX1FRd2JNSDBlR1dEeFltNk91S1JINl9oRnU0UURQaUsxY2M5UW1uMzJrWEpCUWhhQVByUF9wRm1pQzBJOFhWYVhCX0hoS3A3ZlNydUMwMExKQnYtb21J?oc=5",
+   "published": "2026-02-22T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Over 80 terrorists killed as armed forces strike 7 camps along Pakistan-Afghanistan border",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPeUVDdjh6SmJHRkIyMVNmeF9zYXpWb3Q5Sl82Zy1UQXNmMnRuaTRkYzlrOHM3aVhFekI2YVBBMkVSWWZKVDhNMw?oc=5",
+   "published": "2026-02-22T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "CTD Bannu foils militant attack as detained commander killed during exchange of fire",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVdjBsVllwZzlZZ0pEUHZBbGZ1XzJkYTBRaXNPTUFZLTg3cVJFUk9Mek9oM1VVM1FpaXdKUUhOSGJuSnNTaVlQeA?oc=5",
+   "published": "2026-02-22T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Five Terrorists Killed in CTD Operation Near Sur Khab in Pishin",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mM2lRLS1KZUk1c0dDNXdDSmU4UFBlUWxDem1KOHFIZmhYUHcwWmVGZXdqX2xudTZlQkVOVjByeGxual9ZSmJjUGc1M1hxLXp4QlV2c00tNzE0T3lNM3lKQ08tdVZZSlhjdlA5a1VQcExQaFNHN3ByTk5XejI0Z9IBfkFVX3lxTE1mM2lRLS1KZUk1c0dDNXdDSmU4UFBlUWxDem1KOHFIZmhYUHcwWmVGZXdqX2xudTZlQkVOVjByeGxual9ZSmJjUGc1M1hxLXp4QlV2c00tNzE0T3lNM3lKQ08tdVZZSlhjdlA5a1VQcExQaFNHN3ByTk5XejI0Zw?oc=5",
+   "published": "2026-02-22T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Who Was Viktoria Shpylka? Ukraine Cop Killed in Suspected Terror Attack",
+   "publisher": "Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb1J3cDdYdEl3YUNPNGVuekZJNHFUcGE5NXRDVGl4RFNDZGpFblQ0WHp6aFJwaDkyMFJ5V21ZcUlnM0h2UjV0TkNzaUZ2ZWljS3N1UjZBc2puMzI5aXJINjU0d21DZTl6MDNjWGFZWEdWVHpKb3owamlsZmE3NnpsU2xSWnYzUWMybmhpX0NhWXVoQjJFanVnVmZ4ZHRsb3BzdXlONWhYYw?oc=5",
+   "published": "2026-02-22T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 Policemen Found Dead With Bullet Wounds At Border Outpost In Punjab",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnY2cHMyeHZNNDh5ZjJLaFI0QWRzWm9LWkg1Tm5oZWNpZ1lzbXdXSWQ5YnZ0WnE1aEJlTnVObDFiMWFLaW91N2RVM21TNGgzdVJzcjJLZmpyek9ZWkFNem8xcFVpdElSQk9VV0dJX3ZCVjctOHlOTmliNVJUOVJCSTZkckU0RlBJQ2tEUTYxNnVBSTJKZzc2d3dpV19QdXBXRXhSR1RJUXlsSTBCdkJR0gG3AUFVX3lxTE5KTkRYOVZSR0VBLS01V1VuRVlaX2pKNUZaTV96UjByWnhGcGVqUjNtdnNQWVEtVFlsVjRGT3pzcU1VNlFLb3JWdWtlRUpJY096ek1sUUFTUXpVVDc1R3h6QzNYSlV6Q0FmQmNUbFg5czZmdTBvdEE0XzdGME8wNmRIcVl2cXo2YVRyVXVvUEVRRTZMcy11WnROdkx1NE5NN1lPaS1vLWxmVFdlM3Qya0RCamFKSURfRQ?oc=5",
+   "published": "2026-02-22T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Posters claim Pakistan-based Tehreek-e-Taliban Hindustan behind Punjab cops killing",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2dRcE1Ka1NtT0ltVFNvYjhFZ1NzZ3lVb012VGlYQ2RMdUVMdnVyVDh1TFlya1hfSFNJQ1Nta0lxenZXT1FUeGxhdmxLeENjMmVrOExWNUxFX0xyWTNsUEJtUkZVcmRaWkFtYW5LQnJRM2I2VXZROXZwZWlGdjFNOC1pOVQ4S3Z4S0pOYlJNV2FSTDdVU2prQ3JEbWxlNlZpcEpGalNjOUxrb210eEVmMjVsamhtM3dGeEHSAb4BQVVfeXFMUGtYRHNrZWlkTGVOeVU5Tm5sR1dlTjBTNW8wVTZZVklxeTc3ODFHc2ZyOExlZmhld3BCMVF2Tk9jVHNuYVdZbTRObjlQa0dXX3ZCWUI3bVZxVTJJamtEb1E0YTYxY09GbV9BbU1nbHp2aWJZNWlvN3VEcG4tbHdMWHd0c29YQ3V3Uk9LMGpFWnE0a2VHUmEzLXBWbzFpVkplOGRZSmJTRm9CM19wRlplU0hKTzhiSVJab3hlSmJ5Zw?oc=5",
+   "published": "2026-02-22T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "2 policemen found dead with bullet wounds near International Border in Punjab’s Gurdaspur",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ1VGa3ItYnJfQlFkalBDa1BMcDAyMDR0OHc0RHctUWhFZEZvenVYd1VRMmZSdUo4aGtzR3BNZ3NVdlI2SmtXZnpocE5faWNfTk1LTVBPY0ItbE5BVWtEeXdnenlJUDk3Zk8tcEpuSkVFOUFkekxEZ2RBUkJIZ2xKM3Z2aTRMaXF4V2ROOFFqczRsd29iRkVOOFd2WVhsa3Izdl9TQW52dU5yR3VBOEV3MUZSdmFBWFR0LWNMQWZ30gHCAUFVX3lxTE5aSUlfOXFGS0VCTmZEOGRWNTczNXotQUxiYU5NWmFuQmhMVExrUlFxM1hqS0xrOTFFQ3dHVkNRSDB6YmktV0p0X0hnbVpaUWZfYXJfb1NCTjloeFd1WlRCYUZ2T3pBc1lOM29WZUdrREc0ajM4eDRRaDBfMlY0eWJ3ak1MMHJKZjFtbXZGNXpKTXh0ZFg0a2FIU2o1Z2Nzb2xpZTM0bnZNNjQ4YzBDWEZyWm9CdjZEVkdGOTJUdTNuRmZn?oc=5",
+   "published": "2026-02-22T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 Punjab cops found shot dead at a checkpoint near Pakistan border",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOTUxaWxXOUxzUnlJUVFQbXAwUlBsbGNlNHBJdGVFdW0wYWx3czRZNUJKMDNqODZacU1fZWdIdjg4OUVmcGJycXdzZi1HYmlSQ0pOdnh2b0JHS01pOV8zdDNTNkxhZF9MLXV2RzI1cDUzeGpXWFQxS2p5b2l0Um1NNFNDZ1lXb0lqMi1QenE1U2N5S2RtaDVkcjRYektIRmhmeVZpUWk3ekdGa0hfTHBkSENWQmlzdW1aLTRpOHFDRDRKSFBwSHZN0gHOAUFVX3lxTE1mTngtUUR0OXZQejhxZGd6bGJXclUxVDlGczRfZlZLdW1kamN4X0tWY2cwWU5acmdXalIwME9UXzVQaWFJN09BU1ZoUmVURmNUQlNzR3VmYUlNTVdLSVhGYkNWbndCMXFDNlgtUHhlVkEzUWJLc2pLTE1ndGJaSTlwM1lBc2E5M3BDUXBRMmJDN0RTeEpZbVlDeGRlaUQzWExjS1pFemZ5WHd5aG5za0JHbkJUQWl2QnllN3lvM1AtYWZLSkFDVF9iR2RGSzBn?oc=5",
+   "published": "2026-02-22T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two policemen found dead at border outpost in Gurdaspur, Punjab",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeU1TY24tNlVnSXVUMkl0V2U3dTJaM2E2SUZJRVAwVS1neHRUTmJkem5OYjZyd0VfN2lOcHZVQ0xfdHZoaHpmYlhmdjVPSkp3Z0RFSWcyTHlHVzQwYW8tdWlHVlU4X0g4c3FJM2g1U1Itb29YZEgyNzhyTy1vWGNiSVNVVnVkc2NnakpLLW0tLU1KdnV2M0lFMENKalcwNWd4Tmowc2pDTnlnbGk2YVBoOVV0RVZMQU5WUU9uaWczRFVCb2NYalln0gHOAUFVX3lxTE15ejljTUFaMjF6SXN6TmZCTVN3ZmN0ZVlaSkVHTnUyOWEySlpXWG1KN3dVWVZ3SGpJd0xiS1F3azliT1pSaUZnRGliTmpIVThOeE90VGdJY3hCaXhsLVp1b1g5WFBaOUtjamdsa29FTmg5VEhYbXIzTFZNUjJjSmxVYV9oWjBBQllacVNnQVQ5YlhzeUNqeGxfdFMtQUJnOTg1MFNxT1cxdldCTW9iR3Q5R25QcDR0a3ZuSGhja212UWdpR1Rjb3Q0UW9fcmxR?oc=5",
+   "published": "2026-02-22T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two policemen shot dead inside a police post in Punjab's Gurdaspur",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYXBDTGtSQkdlVnFOUkxSSmJXeHF3d1FaWjA5VGVvU1hwb2Jsd056NlJKZjNQOUx3TE5XZUExRFU2a1JYSkltNHotWnFXRzRHVjJ6YWZMLWVUb0RJVW41Q0RWSGR5VUZmTU1XQVk3c3JqeWQzUlFiVXRxaTI0M0Z2Ql9YSnAxMlRkRURScWNkcDJ5Y2U2Wk5NN2szMlBhS1k0OGFQdXFsM212dDEtNVFWblJLMmFnZnFwRTNRdTNBYnBfcnVIcWpOeEthZ9IB0AFBVV95cUxNWDh4bTRlSTZ4dldXdFNEVi00ZExjZEpvc1JBa2xvdjZWRGs0aWJrSm1BMzVDd2xZSWNETmZ6ajVPMkE4UlFGME9PSDNYNEJkNVlmXzVwak4wZWIzbktSZW8xZmp5M2Q4MjdCbEEwTFk2dnJockcwUF85aUdjU1RKNklNYU52NTJTQ1d1UFgwdkFiMGx2d2c1SmJjZHpxUm5UeUxNdDY2bWJ4NFgxVkFua0JLemtETDgwWGNzaDNhMmE4dFB5THF4TnM0cmYzMEI1?oc=5",
+   "published": "2026-02-22T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "India Today": "icons/india-today.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "NDTV": "icons/ndtv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

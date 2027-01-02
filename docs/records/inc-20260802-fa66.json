@@ -1,0 +1,30 @@
+{
+"id":"inc-20260802-fa66",
+"date":"2026-08-02",
+"date_basis":"published",
+"district":"Swat",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":8,
+"low":8,
+"high":8,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":8,"sources":1,"publishers":["Organiser"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-08-02T07:00:00Z","from":null,"to":8,"report_id":"r-fe0a0f5cda","why":"Organiser reported 8"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-fe0a0f5cda","title":"Pakistan: 8 policemen among 14 killed in suicide bombing at Kabal police station in Swat district, 22 injured","publisher":"Organiser","url":"https://organiser.org/2026/08/02/373171/world/pakistan-8-policemen-among-14-killed-in-suicide-bombing-at-kabal-police-station-in-swat-district-22-injured/","via_google":false,"published":"2026-08-02T07:00:00Z","toll":8,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Organiser":"icons/organiser.png"
+}
+}

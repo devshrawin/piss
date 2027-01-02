@@ -1,0 +1,42 @@
+{
+"id":"inc-20260928-33ea",
+"date":"2026-09-28",
+"date_basis":"published",
+"district":"Tank",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":3,
+"low":3,
+"high":3,
+"status":"confirmed",
+"independent_sources":7,
+"basis":"3 deaths: the highest figure carried by 7 separately worded articles.",
+"figures":[
+{"toll":3,"sources":7,"publishers":["Anadolu","Arab News","Associated Press of Pakistan","Dawn","Geo News","SUCH TV","The Pioneer","The Times of India"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-09-28T07:00:00Z","from":null,"to":3,"report_id":"r-01cdb242c0","why":"The Times of India reported 3"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-e564469bf6","title":"Mohsin Naqvi condemns Tank attack that martyred 3 traffic police personnel","publisher":"Associated Press of Pakistan","url":"https://www.app.com.pk/national/mohsin-naqvi-condemns-tank-attack-that-martyred-3-traffic-police-personnel/","via_google":false,"published":"2026-09-28T12:56:35Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-e89e6ab541","title":"3 traffic policemen martyred in attack on vehicle in KP's Tank","publisher":"Dawn","url":"https://www.dawn.com/news/2033254","via_google":false,"published":"2026-09-28T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-a4a9619f29","title":"3 traffic policemen gunned down in northwestern Pakistan","publisher":"Anadolu","url":"https://aa.com.tr/en/asia-pacific/3-traffic-policemen-gunned-down-in-northwestern-pakistan-/4071601","via_google":false,"published":"2026-09-28T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-816a9fd406","title":"3 policemen killed, 2 civilians injured in gun attack in northwest Pakistan","publisher":"The Pioneer","url":"https://dailypioneer.com/india/pakistan-tank-police-van-gun-attack-three-policemen-killed","via_google":false,"published":"2026-09-28T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-440a4444b9","title":"Three traffic police personnel martyred in Tank gun attack","publisher":"Geo News","url":"https://www.geo.tv/latest/684020-three-traffic-police-personnel-martyred-in-tank-gun-attack","via_google":false,"published":"2026-09-28T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":true,"group":4,"rule":"district"},
+{"id":"r-3f62d90cd0","title":"Three traffic police personnel martyred in Tank gun attack","publisher":"SUCH TV","url":"https://www.suchtv.pk/pakistan/kp-fata/item/136886-three-traffic-police-personnel-martyred-in-tank-gun-attack.html","via_google":false,"published":"2026-09-28T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"seed"},
+{"id":"r-3eba50fdc0","title":"Three traffic policemen killed in gun attack in Pakistan's northwest, official says","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/three-traffic-policemen-killed-in-gun-attack-in-pakistans-northwest-official-says-3002561","via_google":false,"published":"2026-09-28T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"province"},
+{"id":"r-01cdb242c0","title":"Motorcycle-borne gunmen kill 3 cops in Pakistan's Khyber Pakhtunkhwa","publisher":"The Times of India","url":"https://timesofindia.indiatimes.com/world/pakistan/motorcycle-borne-gunmen-kill-3-cops-in-pakistans-khyber-pakhtunkhwa/articleshow/134539045.cms","via_google":false,"published":"2026-09-28T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"province"}
+],
+"publishers":{
+"Anadolu":"icons/anadolu.png",
+"Arab News":"icons/arab-news.png",
+"Associated Press of Pakistan":"icons/associated-press-of-pakistan.png",
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png",
+"SUCH TV":"icons/such-tv.png",
+"The Pioneer":"icons/the-pioneer.png",
+"The Times of India":"icons/the-times-of-india.png"
+}
+}

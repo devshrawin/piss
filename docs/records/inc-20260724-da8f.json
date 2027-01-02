@@ -1,0 +1,52 @@
+{
+"id":"inc-20260724-da8f",
+"date":"2026-07-24",
+"date_basis":"published",
+"district":"Tank",
+"province":"Khyber Pakhtunkhwa",
+"branch":"unspecified",
+"toll":14,
+"low":12,
+"high":15,
+"status":"confirmed",
+"independent_sources":8,
+"basis":"Set to 14 by manual correction: Dawn, reporting the ISPR statement, gives 14 security personnel (12 soldiers and 2 police) among 15 dead; the fifteenth was a civilian. https://www.dawn.com/news/2018066",
+"figures":[
+{"toll":15,"sources":2,"publishers":["Minute Mirror","امید رادیو"]},
+{"toll":14,"sources":1,"publishers":["Dawn","Geo News"]},
+{"toll":12,"sources":5,"publishers":["Arab News","Arise News","Gulf Today","Khaleej Times","The Express Tribune"]}
+],
+"flags":[
+"disputed",
+"manual"
+],
+"history":[
+{"at":"2026-07-24T07:00:00Z","from":null,"to":12,"report_id":"r-30fb26a4f5","why":"Gulf Today reported 12"},
+{"at":"2026-07-24T07:00:00Z","from":12,"to":14,"report_id":"r-aaab9d5c7a","why":"Geo News reported 14"},
+{"at":"2026-07-25T07:00:00Z","from":14,"to":15,"report_id":"r-5a7a344497","why":"امید رادیو reported 15"}
+],
+"overrides":[
+{"action":"set_toll","value":14,"reason":"Dawn, reporting the ISPR statement, gives 14 security personnel (12 soldiers and 2 police) among 15 dead; the fifteenth was a civilian. https://www.dawn.com/news/2018066","at":"2027-01-02T04:56:59Z"}
+],
+"reports":[
+{"id":"r-5a7a344497","title":"Car bomb attack kills 15 Pakistani security personnel in Khyber Pakhtunkhwa","publisher":"امید رادیو","url":"https://omidradio.com/en/2026/07/25/car-bomb-attack-kills-15-pakistani-security-personnel-in-khyber-pakhtunkhwa/","via_google":false,"published":"2026-07-25T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-488c46c573","title":"12 troops among 15 martyred in Tank terror attack","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2620166/12-troops-among-15-martyred-in-tank-terror-attack","via_google":false,"published":"2026-07-25T07:00:00Z","toll":12,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-fcfd4071ca","title":"Military says 15 killed in militant attack in northwest Pakistan, including 12 soldiers","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/military-says-15-killed-in-militant-attack-in-northwest-pakistan-including-12-soldiers-2652170","via_google":false,"published":"2026-07-24T07:00:00Z","toll":12,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-f71919d793","title":"14 security personnel martyred, 27 injured in suicide attack on Joint Check Post in Tank; curfew imposed across district","publisher":"Minute Mirror","url":"https://minutemirror.com.pk/14-security-personnel-martyred-27-injured-in-suicide-attack-on-joint-check-post-in-tank-curfew-imposed-across-district-597673/","via_google":false,"published":"2026-07-24T07:00:00Z","toll":14,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"district"},
+{"id":"r-c9614d45cb","title":"Terrorist attack on joint police checkpost in KP’s Tank martyrs 15, including 14 security personnel: ISPR","publisher":"Dawn","url":"https://www.dawn.com/news/2018066","via_google":false,"published":"2026-07-24T07:00:00Z","toll":14,"kind":"incident","funeral":false,"syndicated":true,"group":3,"rule":"district"},
+{"id":"r-aaab9d5c7a","title":"Terrorist attack on KP's Tank checkpost martyrs 15, including 14 security personnel: ISPR","publisher":"Geo News","url":"https://www.geo.tv/latest/674591-12-india-backed-militants-killed-after-attack-on-joint-police-check-post-in-kps-tank","via_google":false,"published":"2026-07-24T07:00:00Z","toll":14,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-a3731c5e75","title":"Pakistan Suicide Bombing Leaves 15 Dead, Including 12 Soldiers, Military Says","publisher":"Arise News","url":"https://www.arise.tv/pakistan-suicide-bombing-leaves-15-dead-including-12-soldiers-military-says/","via_google":false,"published":"2026-07-24T07:00:00Z","toll":12,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"figure_only"},
+{"id":"r-72c2a80c2c","title":"15 security personnel martyred, 15 militants killed in Tank suicide attack","publisher":"Minute Mirror","url":"https://minutemirror.com.pk/15-security-personnel-martyred-15-militants-killed-in-tank-suicide-attack-597999/","via_google":false,"published":"2026-07-24T07:00:00Z","toll":15,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"seed"},
+{"id":"r-5ff54d084a","title":"15 killed in Pakistan, including 12 soldiers, after militant attack at check post","publisher":"Khaleej Times","url":"https://www.khaleejtimes.com/world/asia/northwest-pakistan-militant-attack-at-check-post-several-killed","via_google":false,"published":"2026-07-24T07:00:00Z","toll":12,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"figure_only"},
+{"id":"r-30fb26a4f5","title":"12 soldiers among 15 dead in terrorist attack on checkpost in Pakistan","publisher":"Gulf Today","url":"https://www.gulftoday.ae/news/2026/07/24/12-soldiers-among-15-dead-in-terrorist-attack-on-checkpost-in-pakistan","via_google":false,"published":"2026-07-24T07:00:00Z","toll":12,"kind":"incident","funeral":false,"syndicated":false,"group":7,"rule":"figure_only"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png",
+"Khaleej Times":"icons/khaleej-times.png",
+"Minute Mirror":"icons/minute-mirror.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"امید رادیو":"icons/omidradio-com.png"
+}
+}

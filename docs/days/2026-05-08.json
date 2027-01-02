@@ -1,0 +1,85 @@
+{
+ "date": "2026-05-08",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-8db211f203",
+   "title": "Operation Sindoor: Indian forces say 100 terrorists killed, 13 Pakistani aircraft destroyed, 11 airfields hit",
+   "publisher": "Asia News Network",
+   "url": "https://asianews.network/operation-sindoor-indian-forces-say-100-terrorists-killed-13-pakistani-aircraft-destroyed-11-airfields-hit/",
+   "via_google": false,
+   "published": "2026-05-08T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "50 secs, 8 bullets, 1 death: Cops hunt for 4 hired killers a day after Suvendu Adhikari's aide killing; s",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTlFoVEM3SXJra2JiUnlNbUdlRmN3NmM5MzBpVVFhMGYxb1N4Z3kwTEtTWFZZSWVuRkFUdUJiaF96ZXc0TmZSTjFHN05SeE8taXhDWjFCNzRWTy1MejNKalVwS19YRkpkdG9GUVhTclEweGV4anFtWk9wcDI5cWxXRzgxWXJPSjdEXzBjUlZpdkx4cENzZEpFdllCME9XZk1oc19ka1pUVFhzM0hRZUpNQjVkVGc3ODRxRFBJaXdqN1o5emhlTXNHeEU5U0R6LWZkeXU1NlJhM3FtdEZJSHfSAeMBQVVfeXFMUFlNY0F3Y0YzSXBDZ1czSS1pSW5wMlEyaU4zOTRPc0xYWDFKQk5HdmprdjVObDBqamt3bkNXYlJod0hyU3FmczduWF8yRXN2WnZvVEpGbnRXaVFxWHRPREVzdy1FUFVoWkhQcm9qWjhlMERmY3JiSDByb01JU1dvd2YwTnZzeEd6cUJ5WTJ2RjZWNDdkbVBGaDRXdlZCV05KR1dVOHIydGo2MmZzYVdpV1VFZUlPTlp6bmk4czY2clp6ZVdHYzdSQTg5NW1tN0g3SFY2d005MlNLWXF1UFNkNGhnams?oc=5",
+   "published": "2026-05-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Southwest ISD police corporal killed wife, then self in murder-suicide on Loop 410, medical examiner rules",
+   "publisher": "KSAT",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdVctSXpHdTduV1lsdXNoNFdkZnh4OVA5OUJGby1hbnZEMEtHWmpYQmppbEF4NDlGTHFpbVhQV0laaHFzQWc5TVVQMDc0UzFtU29raFhfbm42QngtMGxINDVyRVRBVmZIRjhUQldMUzVjbFlaZGhiX0tEU0Y5ZWduLURtWlBDblI0ODVWd0dfNVV6M2VRc3JKd1hmUlViclNzSjhxRUdBSVdRZHB3WjhBVVJEdXhQWERocjBzVVVCbVJDXzdUTjdwaXVuUG91WmxWS0Q4X0dVaUx3Tk1tWDFUZjBiVQ?oc=5",
+   "published": "2026-05-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "High-profile terrorist killed in Bannu was Afghan special forces member: security sources",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ReEZIR0xkbzE1WXhTTWpsNkxPNS1HZnptN0Q2VUQ0UTFfVEZvZWlSSXd4YmozX0owRGFxZk81M3BzNWNKTUdITw?oc=5",
+   "published": "2026-05-08T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill five terrorists in Tank, DI Khan in IBOs: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBMUVQtTGEtdXBDSHRpNXBzUmpfVVJhMHBlMVBIdFdRUUdwWEhJLVMtaTZIbVhIZ0tydDZfdTVMZGhsMjJ2cVlTRg?oc=5",
+   "published": "2026-05-08T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Cop killed in Surigao City buy-bust",
+   "publisher": "Manila Bulletin",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZX3VMYUo2M3kwLW9HVDd3cHpsQ25zNVU4NzJYY0ZBX25ybHRjRVlVZWx1VTZjbUdIam5XMDhidnJ2TTJ3MW15Mi15M1lDQzRpUGpJMXJMbUtNREI2N3BzWE1FdkFtVWt3aXY5d2ZvQmZOQQ?oc=5",
+   "published": "2026-05-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop killed in botched Surigao City anti-narcotics operation",
+   "publisher": "Philstar.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZnpVZDBIVE9FS3FfYlRnSDMxelp1R0FVenBZVVVCYnVJdXE5SER0WDBlSlRPUVFwZjFIa2NCcC1Fb05VYWdDRjlBUjBDUGhRMEh1NnU3US1VaDJMYUpBbmNtak9OeDZPYXA1eFRnNVF0QnphREtZcUdielU1emlTcHNESG5MaVlXZmYwZ0ZJcVdzenoxbHV0ejVGd2F5R1NydnZTaW1MbDZvLVnSAbIBQVVfeXFMUGlzTWQzek5HSk9SSE1vVzNQTzdSZG8tZlJyVzZkdVpIalF0WF9YdlZWOTZEcmFIYWNZcDI2dHA2YlhnWFNQVU9ka2JRRVhha0V5NFdBRjBodjhvYlRvVXRsYWZ4eHBtZXNidDh2aHNBM0xEME5ITWV4a28tenZKN1hXNEpyakRZWHlFYmJMLUpsZnlLZEVuNHAxcnUydkNzTUVkRURLZHdYbTZ1SmVUU2syUQ?oc=5",
+   "published": "2026-05-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "La Mesa Police Department honors officer killed in line of duty",
+   "publisher": "KPBS",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTlpUTjZPSDZGWEx1dzZkZ2p0NmpQaXg1SmdLN3U0OXJIb3BPQ1IzajNva29lbDFSYjcyX2JsQWU4YVV5QW9mSHNfcG82NVBEX2FYc3BQVjctVHNGRjNES1F0bEF4THJLZFBXRVNRSWxxV3Fab2R2SmhGcWNpRlYxbVFOLXJYZ0RpX1M2THJWUFpDRW9ZdlpNVWx5WHYwVVFuQ3d1eTRiX0dNMzZQNm5kdnc0MWc?oc=5",
+   "published": "2026-05-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Funeral held for Chicago Police Officer John Bartholomew, killed in Swedish Hospital shooting",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYzctdDhwMWJvNXdvQTlpUjN5OXRvamFuNHBnWk1UVl9PaWZlVVVaaWJsdnUwYkpZV0tad3otWGRZSmltaHdRRWNLcXltQXFEYzk1STVXajBxckdQUVZpMGRqUlAybE9qT1B5ekFHX3diLUlhZV85aGdYYTlEemQ0bDRlcFJsZ0VfTUsxQXRHY2t4NHBwajNrT3YwUFRHemdFUEhsV25oTU9iM3NudWJNNDI2ZWpaOWozeUE?oc=5",
+   "published": "2026-05-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

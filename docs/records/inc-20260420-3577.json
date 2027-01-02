@@ -1,0 +1,30 @@
+{
+"id":"inc-20260420-3577",
+"date":"2026-04-20",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"police",
+"toll":3,
+"low":3,
+"high":3,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"3 deaths: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":3,"sources":1,"publishers":["Dawn"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-04-20T07:00:00Z","from":null,"to":3,"report_id":"r-2de7a133ed","why":"Dawn reported 3"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-2de7a133ed","title":"Policewoman among three cops martyred in Khuzdar, Mastung","publisher":"Dawn","url":"https://www.dawn.com/news/1993389","via_google":false,"published":"2026-04-20T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png"
+}
+}

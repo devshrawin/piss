@@ -1,0 +1,30 @@
+{
+"id":"inc-20260820-87b0",
+"date":"2026-08-20",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"unspecified",
+"toll":7,
+"low":7,
+"high":7,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":7,"sources":1,"publishers":["News18"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-08-20T07:00:00Z","from":null,"to":7,"report_id":"r-27c8b21600","why":"News18 reported 7"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-27c8b21600","title":"Baloch Separatists Target Pakistan Military Convoy In Balochistan, 7 Security Personnel Killed","publisher":"News18","url":"https://www.news18.com/world/baloch-separatists-target-pakistan-military-convoy-in-balochistan-7-security-personnel-killed-ws-l-10283426.html","via_google":false,"published":"2026-08-20T07:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"News18":"icons/news18.png"
+}
+}

@@ -1,0 +1,197 @@
+{
+ "date": "2026-11-10",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-abc86ed925",
+   "title": "BRG claims five fighters, including commander, killed after Pakistani military drone strike in Balochistan’s Kachhi",
+   "publisher": "ANI News",
+   "url": "https://www.aninews.in/news/world/asia/brg-claims-five-fighters-including-commander-killed-after-pakistani-military-drone-strike-in-balochistan8217s-kachhi20261110141929/",
+   "via_google": false,
+   "published": "2026-11-10T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c578d847be",
+   "title": "Policeman martyred in Shangla blast",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2043352",
+   "via_google": false,
+   "published": "2026-11-10T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 8 Nov 2026 in Shangla; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261108-fea4",
+     "date": "2026-11-08"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-c69a37f1f9",
+   "title": "Pakistan checkpost attack kills police officer, three abducted personnel rescued",
+   "publisher": "OrissaPOST",
+   "url": "https://www.orissapost.com/pakistan-checkpost-attack-kills-police-officer-three-abducted-personnel-rescued/",
+   "via_google": false,
+   "published": "2026-11-10T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ec72aec760",
+   "title": "One cop killed, 3 abducted after checkpost attack in Pakistan's Khyber Pakhtunkhwa",
+   "publisher": "ANI News",
+   "url": "https://www.aninews.in/news/world/asia/one-cop-killed-3-abducted-after-checkpost-attack-in-pakistans-khyber-pakhtunkhwa20261110135236/",
+   "via_google": false,
+   "published": "2026-11-10T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Nov 2026 in Hangu; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261109-f73b",
+     "date": "2026-11-09"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-f19101e198",
+   "title": "Hangu checkpost raided; one cop martyred",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2639553/hangu-checkpost-raided-one-cop-martyred",
+   "via_google": false,
+   "published": "2026-11-10T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Nov 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261109-f73b",
+     "date": "2026-11-09"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Israeli forces kill 14-year-old Palestinian teen, wound 3 others in occupied West Bank",
+   "publisher": "TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uVzA5emViSjdTa3owc0JiTXptWXlWaUNNdG9rUEdURVdtNmpHN0pGaktPdXlmWC1pY1E3TENmV21zUlViMDgxdHVtRE1SMGxzWkNXQVVZQ3o?oc=5",
+   "published": "2026-11-10T04:09:58Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop killed for questioning youth bursting crackers on road in Theni, six held so far",
+   "publisher": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTEVBZElOR2pzc25QY3NpLUhERTlxamtiRTRzbWc5NkpXdFFKcUhiT1J1aGh5eE1XQ0V6d3h1RGhaUTRwWEl5bHZseHNybGpWdjRENG9VWFk0d3BGZVdZWlM0d3BPcE16am1hWTk5UzdfbWdpNnFObm1zZ2lRc1poMG1aTmdfX0x0QmRtS1RmWWV5R29qQzNQTmhZaFBHaGpBSFhBbXNyanN0OWN5WUhWRXl3R3IyZlRNYThFcTgxUFBHellFUWEtYmV4aGpTRVNIU2prellNdmxINk8yTElZ0gHsAUFVX3lxTE1tcjRReXBUX256UkhVNWdEVU9SX2M4QXNsQWpRVmpPdGNJa1FjRDZnNUh2SlRWZnNZRURiRUc0ZFhvNmRPVWlOQW1XZVhtNmpGS0NkeGpNS202blRlZFpjaGpiZEpEOF85dFhjUTFTMW03RjRBdk9XeGxTVFlVNkkzNk5rWFNiS3o2aFd4MTVIdUR6eE5DZDhzaGhILWRwZFk2Xy1qcEt4ZE1wWDBibTA4VHVUdlFTc2lha0dQZVBLNHZiMkVldXBuX1JSMzdfRTNKeGlRMXVIMUo0VHVrZXBtWTdvYjR0V29TckJT?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Israeli forces shoot dead 14-year-old in West Bank: Palestinian officials",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55SU1VUzhCV3dFTlJma2lPY0RzcU1RaXJBYnlGWmUtTGo2WXoyNktBbXoybTB0aXZ5VEpxWkpXWi1iRERPQkdfdw?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Former Afghan Police Officer Found Dead In Sar-e-Pul After 25 Days",
+   "publisher": "Afghanistan International",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XSFd5bmkxTlpfa2tkbGczQ3hFMUdRREhyQXM2aGpqR2FfSmI5QVBadkhIR3BLcUM4NzNIOHVITmJPUWFrajZKSFhQeGRYbE0?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "A Detroit cop killed a fleeing teen. ICE hired him anyway.",
+   "publisher": "Detroit Metro Times",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUd0SWdPWEh0RWFKVGZwSExjMlFwaU0yRlljOUo0SWV0SW5CNlprWGFGd2pCQ3hTX29LX3FoVEZaYWFNNVdxSVJndDJGVDF3U2psT093RFJMa21zdUdpRmZuazhHZkU0M3FpVE9GVkltY3prWUZmSVBvZkFaVWlDSkJ4ZC1lNy14WjBCUVFDQ2NYZDg?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Kyle police officer among 2 killed in Comal County crash",
+   "publisher": "Austin American-Statesman",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQkdxUmtsZm84QkxKRXpBTDc4YVEtd2VyQS03VVNENk8xZndLN1JjZDJPV2NZR2hRWkJiQ21kRzlyQm1mRDZQT1RPN1NvM0FBVjNmMkJmTjc5V3JJR1R6SEJDT0JDNWx4Ymo5cmQySk9FaDZDb0JqZjFwUzI2ZnhPeEtiVDFJdWFjUzl5THJfOExfX0dV?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Kyle Police Department mourning death of officer killed in crash",
+   "publisher": "FOX 7 Austin",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeXNkNWF3bDZELU5IdTRfMXdjV3JqYjJIOWRtS3M5WXQxYW1LdHVtYVZfX1UzWFlTQVhxT0tzS0NaRVNjaXUyZzVqMG04ZFZPSzB5LU1CTU5Vem45LW1hbnBwNkVoeFo3eXl5Y2tMV2ZXVUhROXpKM3NlWEJLODdCbzljTjc0ZG5JbXhqYVdvdXR4eDVx0gGaAUFVX3lxTE55VkdSaVdaWXpOd2lKRXhmX2Q1TWVISUd6OXk4enBKaUNISkI2ZmJNM0lHcnNONFZmdzN0ZTItQXIyX29ybG9CUTBXVGZpMFBtUzhIN0ZsRW5MN1k3eG1RZExTMnlFR3pBOXp3ejUxWGlJQ25QY3NVbGN3dW00UUhBTjZFLUF0ZmNCczkwbzdwUy13NHd2bzMwWEE?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "AJK PM Gilani Pays Tribute to Captain Hussain Khan Shaheed on Death Anniversary",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQjBTa1VUbFB2UVZ2V3o0dndkdFNidzJZYnAwMEJ3ekVibmoyQ2VYa2paa2ctWkQzeWlER1pKZFRiVGlsZ2NEWWxCRVpfT3dvYWd5d01ydE90R2pLeVJ1d0VkYVdnakFyU2dSbGI3WHZ3ZEh1Vi16ZGlwd1hFZVJGb0FSeXNkdW1QVzlObUlOTlYxeEs2cV9oaG5zcw?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Kyle police sergeant among 2 killed in Comal County rollover crash",
+   "publisher": "KEYE",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeGRZTDV1akdfWnNrM2Zab3BFb29HWGJQWXkwU09WRWxjaWJ0SjFLWGlCWThYU0p4NHhGdnhkQVRnZ1hzcVl6bmdmZHdadEdTcXZSX1RWd001TTJZTUkyYWFJaTVadGRHY2Q5bENiWnh2Q3diMlNOWUc0R19zaERlaWNGZTlaVVpOTWNxOGItRFVxWERlNng4MF8zUzhVaVE0LUE?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Rayville woman demands answers after she says Excelsior Springs police officer shot, killed her dogs",
+   "publisher": "KMBC",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnI4R0F5bF96YWloVWVHMERVQ2d1MTZZWXc4SFF4UEc1SU5QcGVjaGRHMGcybmh1YU5CcnByV2xVRktnMEhfQndXbjlSNm5QUUV3WDNMMkpHRkdRMUpPRHFpYkdwX3NJd0t3R25MUUF1cUhmOTBnZ0NiY0RMMnk5OEllQmNjb0RERk5qMTAtR0JucXV3RW1FenhhaW84dVpVQVd6bQ?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Abdul Majeed Achakzai Sentenced to 10 Years in Traffic Policeman’s Death Case",
+   "publisher": "https://quettavoice.com/",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOERHeVFQUGJGRGp3QkNMbGtZU1QtYjUxNWlHOUpaeFVtOEd3Y2ZrVUVZbWNvMGR0ekVteW1xSXY5UWRQM0dtWlVmeE95Y1E5NWk3SFdCX0cxcGRPV2tDSVVuR21Fd0ZWajhrOGV1ZzVPTVdtMW11Mlk2YUVYYm84OGZDQ2liVl9tVThNRDVDTDgzZlBveWpEbTc4UzJnMThxemE1RmpvemRScl9YeUFoczJB?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Policeman and dog killed and another cop loses a leg after bomb explodes in Spain following shooting",
+   "publisher": "Daily Mail",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR3JJbHZ1cy1qX09ZcS15YlFCazRobmlTYVpXS2pyZmJ0Y2RjVjhURTRIN3V1b0pZS2VMMUEyM1FUdFM3ajFrUDRrNUdpdlhfZU9ITWZMQmZBNEJhTW81UjQ1cGpCdzZCNWpPZnBNXzFvVjVERi1kcEtrTm5KRl90UHhnbGp2YnBZQlJpSU9rNWxTVERBSEd3NGFSbmhnX0l4aUpyWHJQSXpJSHNjQkNfYzdqZ2Z4M0JvWmgzN0x3?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Former NYPD cop accused of killing jogger previously killed his family's pet: report",
+   "publisher": "WJAR",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNdEhwWV9GdFdOYlhBRFlNUEJzWDVyaEZQNDFmUkxxRHppV1dwZzRfSFBIOXZRbnJ0NEUzNENiR0k1eE4ydlVIR29DYzk1RFdQaDlPbk8tdS00Q0ZVTVJpWmdfZ0JfTldRcXJkRjd4X1VCNmtmRkFHZDVFamZMU0d6TDhlZU5zc0pXQks1dVhTN1B5TFdRWXVkaWpOTHdrYUV4VkwyN2ZXN3IxOUZvLThBYTlNUVFOaDB2NUF5VXFoM09IbXR5emNBcWFQZWt0TGZ6WmtlNDZSeTd4NEJyc2NGdTV1VlRpSGVmYTV0U1VmY1prdC1wREQwWDd6STl1d1FZeThqbktWeEl6bU9CWHItWWF4bzc0MDV1cG91Wnd1VmZrX0lFR3lhWTFMTUFNSzI1TkZFVVNRRTZkVzRDTEFKUy1n?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "Afghanistan International": "icons/afghanistan-international.png",
+  "Dawn": "icons/dawn.png",
+  "OrissaPOST": "icons/orissapost.png",
+  "TRT World": "icons/trt-world.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The New Indian Express": "icons/the-new-indian-express.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
+}

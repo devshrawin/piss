@@ -1,0 +1,279 @@
+{
+ "date": "2026-09-09",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260909-e0f8"
+ ],
+ "articles": [
+  {
+   "id": "r-023d67f8ed",
+   "title": "BLA claims 52 Pakistani personnel killed in 28 operations across Balochistan",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/bla-claims-52-pakistani-personnel-killed-in-28-operations-across-balochistan/articleshow/133974496.cms",
+   "via_google": false,
+   "published": "2026-09-09T07:00:00Z",
+   "kind": "claim",
+   "toll": 52,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-04263cbaf2",
+   "title": "Two Pakistan Navy personnel martyred during sea patrol",
+   "publisher": "Minute Mirror",
+   "url": "https://minutemirror.com.pk/two-pakistan-navy-personnel-martyred-during-sea-patrol-627404/",
+   "via_google": false,
+   "published": "2026-09-09T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-0d38b3b80d",
+   "title": "Constable martyred, another injured in attack on police vehicle in K-P's Karak",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2628286/constable-martyred-another-injured-in-attack-on-police-vehicle-in-k-ps-karak",
+   "via_google": false,
+   "published": "2026-09-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Sep 2026 in Karak; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260909-e0f8",
+     "date": "2026-09-09"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-1ee5321146",
+   "title": "Army claims killing 11 militants in southwest Pakistan",
+   "publisher": "A News",
+   "url": "https://www.anews.com.tr/life/2026/09/09/army-claims-killing-11-militants-in-southwest-pakistan",
+   "via_google": false,
+   "published": "2026-09-09T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-337d94b21c",
+   "title": "Two navy personnel martyred while performing patrolling duties at sea: DGPR Navy",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2628387/two-navy-personnel-martyred-while-performing-patrolling-duties-at-sea-dgpr-navy",
+   "via_google": false,
+   "published": "2026-09-09T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-348a9450d4",
+   "title": "Two Pakistan Navy personnel martyred during maritime patrol duties",
+   "publisher": "The Nation",
+   "url": "https://www.nation.com.pk/09-Sep-2026/two-pakistan-navy-personnel-martyred-maritime-patrol-duties",
+   "via_google": false,
+   "published": "2026-09-09T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4e363aa758",
+   "title": "Two Pakistan Navy personnel martyred while patrolling at sea",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/09/09/two-pakistan-navy-personnel-martyred-while-patrolling-at-sea",
+   "via_google": false,
+   "published": "2026-09-09T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-6135a037d2",
+   "title": "BLA claims 28 operations across Balochistan, 52 Pakistani personnel killed",
+   "publisher": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/world/bla-claims-28-operations-across-balochistan-52-pakistani-personnel-killed/",
+   "via_google": false,
+   "published": "2026-09-09T07:00:00Z",
+   "kind": "claim",
+   "toll": 52,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-860fc73731",
+   "title": "Two navy personnel martyred while patrolling at sea: DGPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2028639",
+   "via_google": false,
+   "published": "2026-09-09T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8a39cf7e4e",
+   "title": "Cop martyred, another injured in attack on police team in KP's Karak",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2028578",
+   "via_google": false,
+   "published": "2026-09-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Sep 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260909-e0f8",
+     "date": "2026-09-09"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-ff04e5dcfe",
+   "title": "Police officer killed, another injured in attack in Pakistan’s Karak",
+   "publisher": "Free Press Kashmir",
+   "url": "https://freepresskashmir.news/2026/09/09/police-officer-killed-another-injured-in-attack-in-pakistans-karak/",
+   "via_google": false,
+   "published": "2026-09-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Sep 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260909-e0f8",
+     "date": "2026-09-09"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Hundreds of police line street for funeral of dad-of-two cop killed in A66 crash 💙",
+   "publisher": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX2VzZThtMUxMZFlialJIQUx3X2VGUG01REx6YmpqZ09jaHRkb0pLNEx1RXFqWTRpeFNfZy1SVEdiVFF2azZ5SUtobzVfUFhtSDZOMVYzM0FVUjJrRjJ2dm1FMVZrYVF0cGNGdVBJYXVHYnIySXFfb2hrb1JmUWlTVmhqWTNBaTJtRTRYV0o0RGlXVWJ0b1lHLWdFZjdpSGhtSG5BYTl0TlF1djFPOV94SDU3TmNtSUVqOUU1b2xoWEstYkhZVko0OHRhcnBMSTRwUy1pSk9LaGtyOTdaaDhQVzRCVUdoZw?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Policeman kills teacher wife at Thai school, kids safe: officials",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xa3NpUXNiTWRjYW5FdWNrVWhyaTlRbWlOa1l6S1A5UkxHTDUybVZ0dmJlMkdzWTNsdzczOE1EM3RZY19QcmowLQ?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 11 terrorists during IBOs in Balochistan's Kharan, Washuk districts: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DUTNqMVZuZkhCVXprR2drVnhZWEtHdkE5X3VkNngyal81ckgwSHVCMi1tRkR5TUZtczhnVDFYeUQtUk0wejdiVg?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "‘838 US Troop Casualties’: Pentagon ‘Fact-checks’ Own Boss As Iran War Death Toll Quietly Jumps",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTmZaVUV1ZE9Rdl9IUHQyTmhrVkI0YW9wMHh5TDlKYXEyR1dlQWl5bWR3T2R3elU0Ny1KcEdXcjB0ZGpqOGhnZHJ3NGwxS2F0YUZ3eWpsS183UHZUd3RFRG1hc0FJSzBzSUpTSlM0ZjFDdWpNeUM2YkM0U3psamExU3NPUTFGeHVUYzJGWU5CU1lkeldscV9wOHRjR05vdThpNVRFdG13UF9zV1hsWHNDRVRJUXpNNFZPYV9kV1Z4cWh3ejdVajFBeVdYYkQwUzVvVTRQeDVmN0ZaeHRjR0lYRFlBdkdLQzdQY0tUVXp4WVRXN2tOaXdmd2IyNlB6cF9r0gGGAkFVX3lxTFBHZWc4N1N5cEZhY1lfNlptUV8tcHQtYWFFNGdJdFMzX3ZEemN5WS1jTEZxbXVUN19FdlF6YWJ5REtwakFQM0gtcExaOXFEYlplQjdHbmQtNm5Mc3VsZ1RlUFUzYm5iMUlheTN1dHUzMldoZ0RHMXZOZlN1bjJRZlVsQzBpbERwMFdzdFRZUVI1bGhzVHFkWUZudWMxbHpMUTRmSzNVR2pOQlRIamcyWWxzalFwQWRvU3drY05fYXppd2g3aHdiYnNReVJBX1dhaXpvRnQ0QkM0U1FVM1Vrc0MyeUJFR0R2QVJ6dVJ5aUhhRlJzdGJweUxSbHU5eXJ2WTFVMXl2ekE?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Funeral for cop killed in A66 crash sees hundreds line streets as 'dad' laid to rest",
+   "publisher": "Daily Star",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZTloMWdsUmRKVEU0cDNIYlFFMWpWSV82T05DbzhQMGhSYXBQRXJUMm8wVThWZlN4STYzZEdZU3NYampxb01lOWZKS1NYQmtIM3RRYWg3TV9ZUkUzM2hjOUxZTzJXNm1jNEdQTXZtVjJwYU1jMm1FaWF6bkhoRm9veFNuNC1uQUtBSW9wRjh3?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Hundreds of police line street for funeral of dad-of-two cop killed in A66 crash",
+   "publisher": "Manchester Evening News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMlJWZnlmeFBiTHJpNnUxTVpTYzJjeWM1RjFUdUlJYmxldmRZbFlmaUFOdk1jNXB0eXNPc0hSdHdfSWZ5QmhBazdwb3lvZy1ReVI0TWVRV0Y5dDZ6SkNBbzVHd19qYlRyTXpQN2lfd1BRUXdQcE9RT0xlSHNiamtuaXFfeFpkSUwzNzJBMGRWRUFFbnVra0Z2Tk9B0gGfAUFVX3lxTE9yWHBMd1BCSmZiWXFuWmxoeGVLZzVDV1dpSGxYZEx4UGp2R3ZLSG5KcU8ybEo1WU0xTGFTRW1yQVRKLWJpY0JOdTJXSFhHME5GXzhXUlBjWUhmclMxRWQtYkN3WTUwWVlHTHhLY0xON2NpVExsQ0pjU0lZakM3Uk9Fd0lDanE1eDFuaGtqNHVCR0FqdmJSbS1CYUZaal9LNA?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Military says 11 India-sponsored terrorists killed in Kharan, Washuk IBOs",
+   "publisher": "The News Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZEpKeUlZbEFWUmp4Y09MYW9YNXpOWFhFQlEzTHNUSUdVSnkzOFdleGlFVDBudTEzSVRYTklGMVdSemlQdUFVME9SdFd2OEVSblJaZDNIMTU0ZWtBQUpWajBjVGRRNHQ1SzBfRDRHZEdvNjdMSjBVTG1jNURETzQxbDlHNEVrWjdhMi13VWhyQTRGNWN4aGZ2VW1kdFlhWlFpY1JyNjFUWERocGNBbXc?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bangladesh’s Chinese Origin Tank Explodes; 2 Soldiers Killed One Officer Injured",
+   "publisher": "Resonant News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcnBYLWczeHBaVTVFZ05kT3IzMURtQkhpUnRjcHFLSnZDX3hQXzMtVDlwRWEzWEFBczVuN2FZZ2RWeFo4cW93bDlqVmVjYjRnc0JJdktSb0FzTGstUUVKMmxxM0JRclg1Q1MtOWVtRmdTTUdmNXpjNW9OaEd0alJ2OXF3YVJ0MDlfcGxRQmxnSGN5U2R3R2tBRGdTTDZ6bTgzZjliWmpXdGtUU21NY1VUcGx0YzB3QdIBtgFBVV95cUxNcnBYLWczeHBaVTVFZ05kT3IzMURtQkhpUnRjcHFLSnZDX3hQXzMtVDlwRWEzWEFBczVuN2FZZ2RWeFo4cW93bDlqVmVjYjRnc0JJdktSb0FzTGstUUVKMmxxM0JRclg1Q1MtOWVtRmdTTUdmNXpjNW9OaEd0alJ2OXF3YVJ0MDlfcGxRQmxnSGN5U2R3R2tBRGdTTDZ6bTgzZjliWmpXdGtUU21NY1VUcGx0YzB3QQ?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 11 Indian-sponsored terrorists in Balochistan operations: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa0VCMVFELWNPQWxRd1RjMDlLRFZ1RVU0b0xzM21ldkVXNzgxSGF5TVpnVGRmOTV1RFE1RklBcEtlTHo3N3FFakFuUWFiNDhvODloVXl3cUVpUlhybXN0dWpNNmprWmk4TnpsZHlFa0FYTWpNRGVRdTZpbndzdzBrWW5XaU43WkJPVzJCUENKaFNkTFY3dVdkNVdQNW9SSDBKOEdjUkR4ejN0a19oWGJya3NWN2wyT3R2dElj0gHDAUFVX3lxTE5YaEREa0RtQm1XdmtVRUxIV3R2bUR6OUs1Z084LTlaUms4MGZ6YnBrVzZfVXVkRThpcXhNRG0yazAtVkt2Yzl3VDdxd1VhOHJiVVdvbXRyYTlVd1lERmVxaW8yX3B5TzljM3JFNmREQU5qS0xqWVNPRXZzc3YtM1c0U1V2RGNsSlkyZXN6dW14SVFmSnF1b2EwYWJxR0l0MTAzRF9vTExHOS1Sbm5IczliOUttRURtYUYySDdPQjlqZDhBZw?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan military says 11 suspected militants killed in Balochistan operations",
+   "publisher": "Free Press Kashmir",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTkNWcnNWSXQ3Z2RTMVRmOXM5UEdwR3pMWVEybG0xd2J2cUpZQ3V1MVhVbHpnRlJpV3dYWkViQUF1UlVZUDlvWWJqb3lUbHA2ZWt2QnNGTGdqZzJkOUs4OE5YbDNETjBCQ01NbkNsTDFUWkd3WndCS2NNRU5IQ0NYREYxLU9FY0hiOUhZak5KRHlPRFBDUktzQlpjeTlnMVB2TXZYSTlkSlQyV2IyNldNMVlnY1JWRG1FQWZzQ9IBwgFBVV95cUxObUw2N3ZaeDdwU0RGbVNzR2JGdzVKQklnVFhTdm53SEFPbU5QME1ab2x3T2lEbkhqUS1EUUs1T1VzOVh3a2pIME02UDljcjk1OEtncjIydHNhSlp5RFRBSXVVblNrUF80ZjUyTEZmT2pQdkpLUXVnbWt3T2xsb1pyeGhhbU5XckZrUnUzYWg2aVJkMEFXMF9LODBwNUxWbUtLQ0piVHYzREVQUnRQb3VhbnJYd0d2cm82eFR1dGNYYXFOUQ?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Military says 11 militants killed in southwest Pakistan, 2.9 tons of explosives seized",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU1lRQm1FdHNYWWdWc1JKZkJPdzdzbUE2dzctUWtsNGtUUmY1WVJicmUwb3JVXzZCX2FsUjF6ZFFacDZSTWJLY2JoTnBHLXVDSDFFS3NSM0FqMjVkY2tDVk13V2s5OFpyeDJDa01FVlFTZHZtVzZPRmE5Z1JVZW9IRnVmazVfZFh3eFhWTWhMbEpxcl82bUhFN3UxVjRIN3JvRTd1aW9lSHBnZHh5bzFuS0tYdHpIZElLbUlwaWNvZXhoMUE?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260909-e0f8": {
+   "title": "Police officer killed, another injured in attack in Pakistan’s Karak",
+   "publisher": "Free Press Kashmir",
+   "url": "https://freepresskashmir.news/2026/09/09/police-officer-killed-another-injured-in-attack-in-pakistans-karak/",
+   "via_google": false,
+   "published": "2026-09-09T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Free Press Kashmir": "icons/free-press-kashmir.png",
+  "Minute Mirror": "icons/minute-mirror.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Nation": "icons/the-nation.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

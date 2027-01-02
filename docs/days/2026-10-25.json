@@ -1,0 +1,125 @@
+{
+ "date": "2026-10-25",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20261025-e245"
+ ],
+ "articles": [
+  {
+   "id": "r-3439651033",
+   "title": "Six terrorists killed, two soldiers martyred in DI Khan operation: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2636867/six-terrorists-killed-two-soldiers-martyred-in-di-khan-operation-ispr",
+   "via_google": false,
+   "published": "2026-10-25T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 25 Oct 2026 in Dera Ismail Khan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261025-e245",
+     "date": "2026-10-25"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-a13643d29a",
+   "title": "Six terrorists killed, two soldiers martyred in DI Khan IBO",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/688240-six-terrorists-killed-two-soldiers-martyred-in-di-khan-ibo",
+   "via_google": false,
+   "published": "2026-10-25T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 25 Oct 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261025-e245",
+     "date": "2026-10-25"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-c9c6d9b80b",
+   "title": "6 terrorists killed, 2 soldiers martyred during Dera Ismail Khan IBO: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2039748",
+   "via_google": false,
+   "published": "2026-10-25T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 25 Oct 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261025-e245",
+     "date": "2026-10-25"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-f3ca87cbe6",
+   "title": "Six terrorists killed, two soldiers martyred in DI Khan operation: ISPR",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40445869/six-terrorists-killed-two-soldiers-martyred-in-di-khan-operation-ispr",
+   "via_google": false,
+   "published": "2026-10-25T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 25 Oct 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261025-e245",
+     "date": "2026-10-25"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Highway security officer martyred, another injured in armed attack in Daraa countryside",
+   "publisher": "سانا",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IWk5yazVMWVZhQ1NqVFM0LUpRVUk2dmRuT3NjOUtlQ1RRNWY4S0s5NnBPcG80bmtnX0hMZV9nczZ1c2hQOTV1bQ?oc=5",
+   "published": "2026-10-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security Forces Kill Fitna al-Khwarij Commander Adil Shah In Balochistan Operation",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlZSaGE2Tk5rZnV3bDZER0M2XzFLTFYwX1VYRUJTaXVEay1jSzNlT0ZQbnpROFRfeGhvaC1taXhYNDNzbUNkZVNMek9MMXNZbkNHMGtqeEQ5UkwxcHRabVZud0lLeVFUQkVJbDkwU1VFbWF1MWpCdWhVMnVaLU1QU090S2Q1OHdpQ0JWbENLay1GSzZJcFRjcmx1ZmU?oc=5",
+   "published": "2026-10-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Female rapper 'Bandit' charged after police officer shot in foot in Nottingham",
+   "publisher": "Metro.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1U2RVM3VnpzcVhmSWNHdVZuazNHSUNDcUhIME5NcGhRTkZnYWxfX0U5ZGdfN2hPWVFab1ZZb0dxUTNpeWRia21zejU3T1JRcjVoQWljRk5xUWRicldyTHRzMEkwVVdCVTIwSGJpUVA1UG1yeF9pTXhKQzdGU3NSZjZ2NGdfaWIwQ1oxOFhGU3VwMkV2MHdvMV85SFFOX2V1Yi1IY0VXZk7SAa4BQVVfeXFMUHN3MDhRYU1hV3dpd2dOemhhaE1qTUhhcWZVWEpnYlh3TWRXdHFkMlVrYWtQbndhUlZ5RUhZXzFtemM5NVlRQnFKcDBVOU5KQlVjU1ZmR3JfMURLSmhyS3NuVzY2Z19jbUlmNEtaaUt6RDF1WW5hSEp3YnczbC1sVGpXdEZKb3R6VGNnb2JxNzlROTVCLXpaYWMwNWlXdkNCbGZ6VlFVdEZVRXRqeXdR?oc=5",
+   "published": "2026-10-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261025-e245": {
+   "title": "6 Terrorists, 2 Soldiers Killed in Pakistan Operation",
+   "publisher": "Ratopati",
+   "url": "https://english.ratopati.com/story/84618/military-operation-in-pakistan-6-terrorists-and-2-soldiers-killed",
+   "via_google": false,
+   "published": "2026-10-26T10:20:47Z"
+  }
+ },
+ "publishers": {
+  "Business Recorder": "icons/business-recorder.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
+}

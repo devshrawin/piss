@@ -1,0 +1,31 @@
+{
+"id":"inc-20260824-75a0",
+"date":"2026-08-24",
+"date_basis":"published",
+"district":"Peshawar",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Dawn"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-08-24T07:00:00Z","from":null,"to":1,"report_id":"r-3702deeeb8","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-3702deeeb8","title":"CTD official martyred in Peshawar attack","publisher":"Dawn","url":"https://www.dawn.com/news/2024890","via_google":false,"published":"2026-08-24T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"},
+{"id":"r-30a32da695","title":"Two security personnel killed in terrorist attack in Pakistan","publisher":"The Siasat Daily","url":"https://www.siasat.com/two-security-personnel-killed-in-terrorist-attack-in-pakistan-3529601/","via_google":false,"published":"2026-08-24T07:00:00Z","toll":2,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png"
+}
+}

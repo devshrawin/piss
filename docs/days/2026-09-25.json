@@ -1,0 +1,175 @@
+{
+ "date": "2026-09-25",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-9ffec4d711",
+   "title": "Constable martyred in encounter",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/print/1439225-constable-martyred-in-encounter",
+   "via_google": false,
+   "published": "2026-09-25T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 24 Sep 2026 in Peshawar; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260924-ebee",
+     "date": "2026-09-24"
+    }
+   ],
+   "rule": "figure_only"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "13 Afghan Taliban personnel killed in overnight border clash, Pakistan says. Kabul denies the claim",
+   "publisher": "FOX40",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdnZmemx0UUt5MC1FZWd3MmExVi02Q1R3NExXeThTNUdxcGl0dE11cEVVRHRRd3FRTkRCRW5aQ0h3RzRxSWthZmVsdW1MZWVycHluMHBLeWFBMTlHc0YzU2R6Nm5xZjhTRzczWG96QlVoWUIxVjdLU181WjljaDdhaGJtMmVjWXlFYWJNRExmVEpQU1BsclplTHBpSFpOMThqczBlZElmdk5vMTZyVUtpRzlWTTNZWVhta1FzczE5SjNqbFV3d3BDanBDb01JRldNOXRwTWlPV3NGbGpiVTg1QnJOWDdqRXBrcVZN0gHwAUFVX3lxTE5hTHRjVm5tU255aFJoLTAtQUVRa3l4WXljSHBIRlNqeFdhSHljYmE0WjczX2pWbnRGQWVlYmk4NFlZRm5iTDZMamJYRmtiTURsWWVVSmFObXM0SXJ2ZXZyd2VDajdjWnNIaEEzQmhVXzQ0d0QzOEN5LU1kZWQyY3kxMnQ0MEFoeU9BYnlFRkxyQWlnRUdKbnBVazVaSFJiMk9nTFZxamxZcHhiUjgyeDlpLWNsN21wdFFQY2NSZjZXcThmQUM0bFBRUVpIMEZoZUxxbFVhM0J5MGNSVWdtbkNiOUJicU1LTl9qYl9rZFpkMg?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill several Afghan Taliban fighters in retaliatory action along Balochistan border: sources",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11RWpxNldFYkNaYmZHMi1zNHhxT2RTamdrYmRsUFJRNkdGY3psaG9FUUllaDc1cVY0ZDVDelNpVG5PQWJqMVFjMg?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "33 India-sponsored terrorists killed by security forces in Balochistan since Sept 21: ISPR - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmQXQ3QVM3LUxPUy1maDVrelkycTN3dF82YTBBSHE2N205TmJkeEFoU3RCdTNpMzhwRGJ4aGxqZkRYSEo2cjFOMA?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Border Attack Repelled, Several Afghan Taliban Killed, Say Pakistani Security Sources",
+   "publisher": "Afghanistan International",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PZmh1TkR3TGhuaV91Q2FfaFl6bXhRaUZXaWNnTlc3LVFLS0RIdGRwWHNha2NyMTJub1haLS1DM1RiRHpfRlNFb1FuQkF1enM?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Death toll from Kazakhstan’s naval drills rises to 14 after missing troops found dead in Caspian",
+   "publisher": "Kursiv Media Узбекистан",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObDM1WFY4QTZmMk0wUHVFcTRmSVp6amhEd3lmY2pGMjNlZ1ljWEZIcUtaNTdHNlVVM0plV1J1OEEtRFF6VWhWX0RTa0NwUVplRnBEaC1JZjJIYU5ISXJqSzVtVWpXQk5rbGVCbGthdkRnZ2dUTGx5dlo3S1U1QXN1ZUF2NA?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Female constable killed in police car crash",
+   "publisher": "The New Daily",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdV9GSGRYS3lNU0I5YkRPMktRMGtIMXE3UF91TmRJZHRLZzR3aHM0MVY0SUttQzh5SlZaWHVqaTU0UnFTSVpqMk1LYjZiS096TDRVMTlXN3l6bVc1WTRma21PeHJ4VGNBUFBrLTVIY19lVzY5MGpnZlRBZWxJSDhsbTBvSWo?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "‘Very sad and dark day’: Police mourn officer killed in Sydney crash",
+   "publisher": "SMH.com.au",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzRtb1lLdFd0NHRpcUFRTzdyaFItYi0xY0lablBRRy1rTllfelhUX1NjTHJjcHhVUko0c0RVb3gxN0N6T1pyMndJS3FFZUIxNklFTFlyNUdLZjVtSGJSYjNSbmdjX01JYWFBNkRKelJzTk1lcFhmNVMtSE1YZURQUXVPd0Z4aUdOeEtxTmVBczJPV01UUWlfNldXSQ?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Ex-Stamford cop not guilty in 2023 crash that killed the Rev. Tommie Jackson",
+   "publisher": "Stamford Advocate",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2dLQlB3OEZNeEpxNjRiVnF5ZmZveGM5ODdjblIyNEFkTzdQU0dyYWNrWi02TC1FVHFuVHViaUktQk5wd0FVUDNyRG41ZEN5RmhFcldPUG96RkRqWVJZS0paNkVKMW1STnZVbGJIM1F3eFc3a2s4am1jc1BvNG5Ja1Qwblg2WU9yZWRjTWhZVnpoNk8yZmU3MDduVTNEclFUR3RpRkpRRQ?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani forces kill Afghan Taliban fighters in border escalation",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSTc0ZVdVTTVMY3JEMmJDZW5zbkhYYmU4R2x0SFRlb01qd0ZNR3VDdEJfZDlYQnBJR0ZxX3RNUVRUd1M3T1Q5M2hkMVpLX1NSTnR5LTJpUmNXOHhZdERFOERDRTFwVnBiZkJNT2xSWmV6aFdKLXdKS2doalR5MUcwU3RfdjJVb3hXR0pSZl8xX1YtRFpqMW56WExTUmlRRXZZNFBUaFdMN1plNzjSAbABQVVfeXFMTTZSTjdqMDYzNUdnMllnd3hjeWp6RFFCWXB5V1dTeHBMRndpN2U3LWxmNEJLUjBnRE9idjByVW9XcHFoSldQQWRLalVFS3RHa3VDTWdMMXRVaF9Hd1VUZ0dNMHJ5VHBuMGJRSEllbmpBQ3F6TkZKVnJQb1hiNEczQ01GTVFUT0VNMG5HeGpNeXBYc2RIcXJVM185ZjFJR2hXbW1mSFNVX1VvSVRDMFh2V1U?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Chandigarh head constable shot dead inside house, 19-year-old son arrested",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHhvOE90b2FoaE45X0hjUVJKUVZhMW12ekkwMWxvSzA4S2tsOHc5UDE2akJhQlhqOVlld05mSjBsbGNNMmVlUENlV0hXaEhDTVpldDBRUWxEM3VXclAwWTl0eV84X21KY3g5bHVZREdvelpGVUFFd0RLUi00OVc5c0NDbjFXVHlpQ05KbmZrYVYyWlJOMnpjV1hSVGhrN3J5cXNsT1BmTWRrc3VJcFFr0gG2AUFVX3lxTFBockc0M21FWmZjQnFUYk5OS0VJekFsVHBUZTYyeldwbjdIUTBsUkF6QTNxVlFNMXQ5Nkl5X3gyX3lhTnAxb0ZfMWljalhzXzAxaW56THJvSXdPcjYyLWMxb2tLRFhRaXJTWXdHNlNjQ1ExZzJhM28wSUdBdzNkVlNyREtjRjdmLVpYMjc2ZmFwa2FUNjhjUVVxdFVGUkItaFhwazA1NWhmeHRoN1RUNFNHNkx6VUtn?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Chandigarh police head constable shot dead at home, son detained",
+   "publisher": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRnh4VXhEQks0a1ZOdXEwOFB4clV0QkR4WFZ2UzhfNTJaV1NJYzh4Y1RuQl9OT3YtQWlvaktRVWprR05MaU1rQlBQUHlQZ0diSWFiNGpFUmw1TUpycWotVWhmX0dXQ2EtNy11Y2ZMVGdhUFlDREduSXJkbXhhbnNtVmFsWHdOb2NEd0RHbnpTVDVwTmNqemI3VHctSDJVSzJTMWo1TTZOU2s0TkVNQU1GVzBKa9IByAFBVV95cUxOSnJTRjBBa0FpXzV2NkxWcUpTcDVaV1ZleWFyaWtDUnp5U2JPbGdScWFFMFlYV1pNS1BKT2VyTW1Bcm9rMVpvT0Y2VXhyellIVWltUV9zM0Z6UmUtWW9IMER5Y2pqTjhqbTlEYXRFOUtnd0x5Yi1uMWhvaElpT2VzNFUyQXNkQThFUFlGbkRNeFpwTnBobVB5RjZlWlo2QjdJTFcwOWxaWDQtamc5MGFrY1ZZdjJDQ0RiMk5hdnpqdDZpeGdVMGFvRQ?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan, Taliban forces clash on border after 3 months of relative calm: 17 Afghans reported dead",
+   "publisher": "Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdkktX21CeFhpWTBGTmhmODU5cjM5bnZ1M1JiRm1HZ3Q4RWV5RjA3MlVhckdXU1pnVGttSGpqSU9DUlR1YURUQmhUbEV3VXM2Q3dtTjVMVzJ5d24yRjBtRUtIdm9ldm8yUk9ZNWQ2SWg0NkdUOHBpZWlHaGFWZzM0SHN0Mms0ejRjRlhGVlRMSWd2YUwzWFNVcV80U2poSXJERHRBaGpzYXhTZDhaUGpCLWdFZ9IBuAFBVV95cUxNbTdsOXAwTkFCSzlqZXUxWlBEbFpnbjNidmtPZmRnOW15MThiWHRmd0lMMk1oVi1aejh5R3dCQkE2X2lzM2RFc0pLUldPR00wSnFRcVlSZV90TW1Fa2FPdENEUk1oSEFvdUpzX0NuQk1uMS0tR3UyMFBhMnRMemhmQ05XQXlnYzlCc1QyNVVScDhYQ1R1UVVnWkl3SEZiNEtTYmhvNjM1bjYtSVhGYVY3WDhhVlhNbnQ0?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Chandigarh cop shot dead at Sector 22 home, son apprehended for questioning",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ256SXpWQ1BJSjFvR2xCa3lRejRYazg4OEFTd2RuU2xIWnFNZUxDZ29XWUpuc2RlMDhycEo2TEVHdlNWTkE1a0Z2NmxFUExZcFBfNkN6UU0tLWhaR2JlMmI2dkhHYXVBaV9heC1uazQtNmpuU1pCTEZmalVFaWFXQTM1X2luYmVXTW16aGV4SkZDaXNWTDB1TzJKRHFtWHZLb1FwMUFxeHRtQ18tVWFFZGJVRzfSAbgBQVVfeXFMT2hRS1RMaVk0TXd2QkxBYm1rTkpMVkdpVmN3cDM0eTJfTWM3WlNfRVhQVm9oMUQ0WFFTOFRzdnZEQkR5cmMxdW13NW1YLWZQc1Rvem42Y01ZTVlDY2ktOVFSemVkdWYxNzJpdDdmZkRucUJjYjZpaGdyQlVSMmo0UzlyMWRaUjloSEZfMV9QUUJTdmlUNTU3NHRqSjFGaTgtNnZIc1VvSHd6TTlFdGxSUmVzTHZjdXNzaQ?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan forces kill several Afghan Taliban fighters after border attack attempt",
+   "publisher": "The News Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0p5al83ZFJYWk5QNmpkWjVEVUpkd3NoTzRqTFJoa1RQdHVqUlpIRUNVSG5vWXVpWEVMUnFzbThCM1FEOXFsVTJ5aGtmeEs1d1VVWHFFWTQyQzVjcUVtQ2NBd3J6cDNUcERUNk03TVVqR3VvWXNNR3cxVGRHTHE2RTFIZGtJX3p2Wm9RWTdseXBDMnhjdXQ3M1FYRnF1U0ZibmdZWHlDX2ZjMGNGWmNadjJrNzlKVFZB?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "One terrorist killed in Balochistan’s Kech operation: security sources",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU1NmOTJFbTN1d01VRmpQbmpmZk84STk4cXdCNzhzSDhTSTJ2WXNua1ZuRmVLc3FtSDQ3aXptV2ZieE40NlRKSlI2OHc4TmdpSnoydGJMcFpDeFFxVFoxWFpDSnR1Z25QUDl0aGlhcnlSSDg2UWNOV2Q3NXVCajdEM2wtOXF5MmJZMUVHYmkxOFJBMy05aFFDMS1tbFM5TWRZOXVtY3ZNQWVlNEJ0QTd2QW1vZmtWSXlrRm53?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "‘Dark day’: Police officer killed in crash had only been on force for 16 months",
+   "publisher": "Nine.com.au",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeTY2V19aanNSWEQ1QjRNNUNjZVJWU3c0WnpmNGE1WmhVNXdUdmdJQjJHNzRQcFNLaURpM3B1WnhfNmo4N0p5TUhEMkZETWVtT1VZXzhkVk9tendPUFNVdzZ4SEJ5Q3k5TWVTSy1iU05IbHd2UmJ6TVpLN0lCMTlWc2FETWtHdDVOeEt5eU9WX2J2b293aFJQRlhhMXZLV2o3dXFnS3V1VUNfbFVpSWtxS3JDQ3ZINDJYNl9LNg?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan thwarts border attack, several Taliban dead, security sources say",
+   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRTZCdnBRNkRSbEtuLXVZSWlvRm9qSXdra0poNi1zXzhFWUJ5eER4RDIwLUItX3VrR284U1NLcXJ6Wm9SMTk4bFZZbl9aZENheEZyNjJxdHRVYmRtd3d5Y2JtQW5UaUU4LXN6STJuUGlCbEptNXNMNUIwYThrWkdBSkdrLXkwSHlUY0VBQVN0T2Y0NUFxY0hpbFFaWFVVclBXRlcwcXV2ZXpjZnlESW1pcHJRNW5RSjVEMVVPWG03a05zTUFXWVE?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan security forces kill Afghan Taliban fighters in retaliation along Balochistan border: sources",
+   "publisher": "Asia News Network",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVFdrYmkySm1SWGdJNGVvY0hEWHU5X1FYSVBGZ05qN3RzQVBHcVlyOXFrQmpPZXQtX1Jhdmw0TXE1QXhCdFB5UV9tSGtOSE82emlYcVpPYWUwX29aZ24wT1hVT2dlazdOLV9FcG90RlBJSGFDRjFtcW5SMWl0eGdlWUxxNkUwNFlOdmFyYVJqMkhBd01FcTBDTnBEeE1qMVUwdVlTcXBnZFdjYlY0eEhKYVVlZzJPd3hDdXVMU1hEVHFQWEF3aGc?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Head Constable Shot Dead Inside His Home In Chandigarh; Police Begin Probe",
+   "publisher": "ETV Bharat",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMGRaTjJmbGJJV2tlQ2xFZUhNdmVrUlE5Rl92UFVqQl81dkxGN090RGp2bHYyWTI5S1lWNHZKcERwN3pEZFZjU2IxNWVjWUV6YzJZdkRBX2dodDRYc3pVbHhTcDJrWW5pYmFTRHRONktNQ0dRTFVWWnU5WkVnZDJYSzZGNzNldVV5bHgzZXctRnJDcE9aWWY0M2NySFVxY3o2bmhnQ3BGdkUwUE5kX2NtSnpGUE9WYWlBcnlEZW1tWEpXVGRsVkhKMHp5VdIB0AFBVV95cUxNMkVMOVZaSFA3YUhpT0IwNHNoUVlDOTV4NEk4MU5zbTVZVU1ub3pneEFSdGo1VVV1Vnh1WFpyQnlZSEFVT01rbDh2b2RSYkxoTDMzaHozWGRoRWVNRW0xTkd1QktEZldIWVhhdkxSTkQyYmlOV2o3ajNJaXVjZFdKNnEyWnR2WkkzZW1lV29tMkdDZ091WUtBTU1RNEhaMHRoUGtJQ1FrME5oMDBBeEt1blNlRjctWTVqdVVaNXBwRFFiUXBPdlM1dDdMY0p1RlBi?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Afghanistan International": "icons/afghanistan-international.png",
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Dawn": "icons/dawn.png",
+  "ETV Bharat": "icons/etv-bharat.png",
+  "Firstpost": "icons/firstpost.png",
+  "Gulf News": "icons/gulf-news.png",
+  "Reuters": "icons/reuters.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "date": "2026-11-22",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-445d7e29d9",
+   "title": "BLA Launches Deadly Attack On Pakistan FC Personnel In Balochistan’s Noshki, Four Killed | News18",
+   "publisher": "News18",
+   "url": "https://www.news18.com/videos/breaking-news/bla-launches-deadly-attack-on-pakistan-fc-personnel-in-balochistan-s-noshki-four-killed-news18-10436260.html",
+   "via_google": false,
+   "published": "2026-11-22T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Haryana: Two Army soldiers killed after tank runs over them during training exercise in Hisar",
+   "publisher": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOamlXUk83RDY5bnBIdzAxZXlYOWRnT0oxeUdRSFJQclVUYnBhNnJkNWluLWE2SkV0cnVRb1E1Q1dFajJmcEoyQjVTNVhqcGItdzREWUtYTmlYRmdaMmdWQW9wanBDeXpHbUU2TXZMdFNpREs5aElkM3RYMGxCek0tc3lncDg2QnJGeVpvZGZaRXJhaUtzcHVxanQybnpOMS11Qk9oemd5V3JCQUxfNks4WmFmZkpnZG12dHZUVmktMmRfMTFCeXhja2hQVDZzb04zZDdhMUZrR3JBdnhWaXNrYkkzc0IxbVNGWURUdmx3?oc=5",
+   "published": "2026-11-22T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "3 TTP-linked terrorists killed in village on outskirts of Peshawar: CTD",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HYk1yY25QZG5NcWx6UHk2X1FRd3NDMW5xMTA5bzZjYk5yU3l2RHVOeTY5Y0FWSmJmdFBKRkNMRVRGeUhqd2NTTA?oc=5",
+   "published": "2026-11-22T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "2 Army soldiers killed after tank runs over them during training exercise in Haryana's Hisar",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQekd2bXZxTWZpVVBSRjVwN0tNRDU0Ym1MdEN3aU1abWU0TlRNcDZZdkZUN3RjQ0tPSEp0ZmdOZC1qTVF3OTN3RE1OZ1YtbnlPR2t3U1RUcUdpUjB6dk9qZjJZVGNvQ0IwbHhrRnZISXVkYWV0RVh6TzNSd3dkbUdrTDE3RE5GZUNuMjJ4dUREbWpaSmZvd1kwMFIxU0Y3Y0MzQktyclE2eFMwNE1UYk5YRXhYbHFsQkhnNFU0SEZ5bkNWYUZMVnJqT1JWR2VYQ09ESE5VbnhMWmpWMTkzYmt5aVNIVlZBdDhra3NENl9JeDd6TFh5TzhTeHVKZGNId9IBgwJBVV95cUxOaXJab2RfdTFtOEZiUEtkQ1Zmc3E4RUw1LVJqUzl6Z0hvM1Awbm9pMWw4TlMzMzRBSE5UZ29fc2tmdExUaTh0bmpCWEZFdzgzLUJRVjFGcndGZEw2V05YRndjQVFlb3E1Q2V6OWgtNTZzWmgzb0NveXVyaGFVZXFJYjM1bFIxcmxtZDdqaXFqeDVGRUFKdUJnc29sekNVeml4c3dSZW9NQzhBUnRZRm55SHhtYzdFXzA0RV9xb1F1V0Rsb0d0Z2J5cGdTc192YXpYazBLaklaektteVZvMkJwTlkwTmJuQVREWm1qQ3RQMmExTlA4c25sWnU2amJFMUJjWWdF?oc=5",
+   "published": "2026-11-22T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three Terrorists Killed In Joint CTD-Army Operation Near Peshawar",
+   "publisher": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa2U0cWg0SnZCTm82UUhZZDZYdmhQV2hqSG9mVjRFdWFhTzY0OFE2R3Q3ME94VU1sLTJIbXNMel9ZNGZ2ZFFpMzJvUWt0OWhjV0RRTjc1dkZPenJ3d0E0ZjkxaTVyZmQ4c2E0MGwwSW0yR0JjWkpKZ0g0anptS2NBYQ?oc=5",
+   "published": "2026-11-22T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Hyderabad police step up security after email threatens 26/11-style attack to avenge killing of terrorist",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPd2t2YjJxamcyMkZvRm1vRjAtYldveS1DTjhwRnhJZk1XT1FwMzBvMjhuZk84RnFYRmVuZTR2S180cGtRZDhWU2tMVW9aRkZXa2Q5Z2F4Y2NQclhlMFRsQVNKcFVaVFd0T1VTbnhSR2VKRER5UUZfdElkQnNGTHR4TEdadW4wOEN1QXdiUGFHWU0zQ3I3RVNLYjB3T21sQW1xNFBxVDltVVQwbVRMcVFBNkQ5VXlmbnNoelRwc1E0bi11ZFpGN1ZWTTlOSzJXdU54NDB4czJCcHhkTG5aVURjUUhzQmMxQ2E5MzZZX3p4ajZvbVBhVFhMNThXaDduWURCQVdpUXN0NkhBVXlsdC1QRdIBlgJBVV95cUxPWGhvSV9naXVGU0RtQ2U0LWlwMUpzdC13VmEzNTl2MlFPVHFybVdzaUlVNnpYV3BveUphU200YmgyNUdXVWdjUkV6eG9MREVOYjMwbk14clNLSnB5QTNQTFVOTWpsVEJ6ZXo1RWJOZC1STC1qRjJ5dVJlQzBKVmFMTzUtWXRTMmtVRmxUNkRyQkJ5M3B1dnMwc1pzSDd5Mkg0aW4zTlFtcVhxWHRHaWdJdGtmZU02RDdXT1dPMllXYzQtdmpBd04xNWlNX2F1S0RLeXdSeGRwemVtd3NoMFFhM3J6bTk5MmFpS0lmdVJqSHlOYWh2N0xqUjRCbWhCTmtjZEVtQ0RmcFcwN2RJVnE0WVBZWHFHUQ?oc=5",
+   "published": "2026-11-22T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three militants killed in joint CTD-Army operation in Peshawar",
+   "publisher": "Dunya News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXdROE1GZmZxRHF4dHgySHpHN0pXRHRhQnRIUDhIak03UlIxSEw5bnBMb0JSdkl5X2FLSjZ5ak5IcHlkSVJfc2hjTm5uUDBHUENYRGkyWXAwRV9MdWtZUjRqLWlDR1FQNXpRaXRSRVppazE0WWNfME1oZmMyb0RnUER4Wk56d2pMYjAtaGhWWXZWZ3JoRnZka1lFYjlVQ2JVOHY00gFWQVVfeXFMUDNEcGlENFc1SUhETHdCc3VMcUhUMnNYejlRSHNjeF9uZzB4dGZ3TzNpTkQxM1BsbTF5OUVNSjh5NkRGSFN6UUFQMm5HVEY5Y0x0SUdxZ3c?oc=5",
+   "published": "2026-11-22T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "News18": "icons/news18.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

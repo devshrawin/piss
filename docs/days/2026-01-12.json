@@ -1,0 +1,182 @@
+{
+ "date": "2026-01-12",
+ "counted": 7,
+ "incident_ids": [
+  "inc-20260112-e099"
+ ],
+ "articles": [
+  {
+   "id": "r-5548175e33",
+   "title": "Bomb blasts kill 6 policemen, injure 3 in northwestern Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/bomb-blasts-kill-6-policemen-injure-3-in-northwestern-pakistan/3796980",
+   "via_google": false,
+   "published": "2026-01-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Supports the incident on 12 Jan 2026 in Tank, but it reports 6 where the count is 7; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260112-e099",
+     "date": "2026-01-12"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-7c047d3e5b",
+   "title": "At least six policemen martyred in IED attack on police vehicle in KP's Tank",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/644621-at-lease-five-policemen-martyred-in-tank-remote-controlled-bomb-blast",
+   "via_google": false,
+   "published": "2026-01-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Supports the incident on 12 Jan 2026 in Tank, but it reports 6 where the count is 7; it is the article that opened the incident.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260112-e099",
+     "date": "2026-01-12"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-83b6d92eb4",
+   "title": "Six Pakistani Police Killed in Roadside Bomb Attack in Khyber Pakhtunkhwa",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/six-pakistani-police-killed-in-roadside-bomb-attack-in-khyber-pakhtunkhwa/",
+   "via_google": false,
+   "published": "2026-01-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Supports the incident on 12 Jan 2026 in Tank, but it reports 6 where the count is 7; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260112-e099",
+     "date": "2026-01-12"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-9e0ae8539b",
+   "title": "6 martyred as police come under attack in KP’s Tank, Lakki Marwat",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1966559",
+   "via_google": false,
+   "published": "2026-01-12T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-e126e42e54",
+   "title": "Six cops killed as IED explosion targets police vehicle in northwestern Pakistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/six-cops-killed-as-ied-explosion-targets-police-vehicle-in-northwestern-pakistan-2629050",
+   "via_google": false,
+   "published": "2026-01-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Supports the incident on 12 Jan 2026 in Tank, but it reports 6 where the count is 7; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260112-e099",
+     "date": "2026-01-12"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-f4bca13b69",
+   "title": "Seven policemen martyred in K-P IED blast as violence intensifies",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2586710/six-cops-martyred-in-ied-attack-in-k-p-as-violence-intensifies",
+   "via_google": false,
+   "published": "2026-01-12T08:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Used for the count: reports 7 deaths, matching the incident on 12 Jan 2026 in Tank; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260112-e099",
+     "date": "2026-01-12"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-01-12T08:00:00Z",
+   "incident_id": "inc-20260112-e099",
+   "type": "revised",
+   "text": "Count revised from 6 to 7: The Express Tribune reported 7."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Man shot by Las Vegas constable now facing murder charge after worker's death",
+   "publisher": "KSNV",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZEtjdXRpVl84QV9mTURFSFVqejJfc3FyWVJIMVY4T1RZU0FOeWMtQzVDSU14S2otLUttT1QtX1VzTG5FcFNJMy1fMGd6QllJNUd6czZ0TmlhQXFKNkhoQWFzSjhjM3pja2ZZLXFpZWpDUVEwVmdxZVJJczRVXzhvRjh2MjltdHNZd0o5WjBIVkFfWFNPQXpmMFdXRHFsQ0I5ekRrZURSVlNwRjhONlVyTnd1Y3FNNk55LXpLNnBEX0xOS3pZLXVkVkhZak42Y1VwalJNa2Jyc0V2aHNRR09v?oc=5",
+   "published": "2026-01-12T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Bannu CTD kills two terrorists in IBO",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90bE9uakNScHVKSnJ6VlZUUkF6YVFiNEt2c095ZUN1REY5cnZmV0s2MXRtNEh3aWp2eGx3cWN1S1o4WXZ3WXZfcg?oc=5",
+   "published": "2026-01-12T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Texas police officer shot, killed in line of duty was a NH native",
+   "publisher": "WMTW",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWU5Xd3otNHlKVGtlaVgyVzN1UUdqYm0wejNVZnVpZ0dIWnpzWlMxYk82TGV3THN3X3dJaURuTi1FSW5xUF90cXhjU2pNcjVvSGpqRXRMMVRubl9raDRWZURBOVpha3phSlRYcmFQZERmaFVlaEw0OVBjWGF4UGNVYmNOY19YT25kTG5PX0JJeElLa19TQ1B5ag?oc=5",
+   "published": "2026-01-12T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "CTD kills 8 terrorists, including two key commanders in KP operations",
+   "publisher": "Islamabad Post",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZlRCeHdrOEc0SWNyVGQ0N1I1MDRMeHRCUkhOdFkyQy1yNlhDSVZoenBKTDI3UnBib05YazdYdG5odWRCU1BTcEZMYUpGaEtVWnpYbjBBdXQ0SDVzM3U3cXJVY2pCYVo5U3lyaGhfY3FWQVZEVlpPeFkzT21JT1F1aHJtVGNubXhjX2ZmQWJEdzExN2hMVDRXSjFBbENMMDA?oc=5",
+   "published": "2026-01-12T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Israeli-backed group kills a senior Hamas police officer in Gaza, threatens more attacks",
+   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzJHc2dXRlZfd0NQS0QtYmgtSnRheUJSZmxxVEplXzJjNzRJVkpsTkNIeFV4VW1YMkI5NmcwbmxIZzFuQ0ZtekdLbzdZRFlFbENLLTZBUjlWSFVqV3NhZkctMTJ4Mm5JczNlVDNjTGZudjVvQkR2RXV0bTNKZC1mUjlDVk1rN0g5cjdFV1hkMjliaUpHTFZEQzhPY1pLOXVjYjQ3ZG13VmI0Zkt4Qm5XRTFKZGF2Qmh1MFd6ZVg5cVpnZ2lBM0RR?oc=5",
+   "published": "2026-01-12T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260112-e099": {
+   "title": "7 policemen martyred in KP’s Tank, D.I. Khan attacks",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1966697",
+   "via_google": false,
+   "published": "2026-01-13T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "Islamabad Post": "icons/islamabad-post.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "Reuters": "icons/reuters.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

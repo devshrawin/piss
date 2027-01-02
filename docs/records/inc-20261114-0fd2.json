@@ -1,0 +1,50 @@
+{
+"id":"inc-20261114-0fd2",
+"date":"2026-11-14",
+"date_basis":"published",
+"district":"North Waziristan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"military",
+"toll":2,
+"low":2,
+"high":2,
+"status":"confirmed",
+"independent_sources":5,
+"basis":"2 deaths: the highest figure carried by 5 separately worded articles.",
+"figures":[
+{"toll":2,"sources":5,"publishers":["24 News HD","Balochistan Pulse","Pakistan Observer","The Express Tribune","The New Indian Express","UrduPoint"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-11-14T08:00:00Z","from":null,"to":2,"report_id":"r-0d7c39f6e2","why":"UrduPoint reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-dd8ae8af09","title":"Major among four army soldiers martyred, 24 terrorists killed in Balochistan, KP IBOs","publisher":"Geo News","url":"https://www.geo.tv/latest/691071-two-army-soldiers-martyred-16-terrorists-killed-in-kp-operations-ispr","via_google":false,"published":"2026-11-14T08:00:00Z","toll":4,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-dd7e366578","title":"Two Pak Army troops Martyred, over dozen Terrorists eliminated in Waziristan operation: ISPR","publisher":"Pakistan Observer","url":"https://pakobserver.net/two-pak-army-troops-martyred-over-dozen-terrorists-eliminated-in-waziristan-operation-ispr/","via_google":false,"published":"2026-11-14T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-be084847e9","title":"24 terrorists, 4 Pakistani soldiers killed in Balochistan, Khyber Pakhtunkhwa","publisher":"India Today","url":"https://www.indiatoday.in/world/story/pakistan-anti-terror-operations-kill-24-terrorists-four-soldiers-balochistan-khyber-pakhtunkhwa-ptag-3039135-2026-11-14","via_google":false,"published":"2026-11-14T08:00:00Z","toll":4,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-b939293a49","title":"Two soldiers martyred, 16 terrorists slain in North Waziristan operations","publisher":"24 News HD","url":"https://www.24newshd.tv/14-Nov-2026/24-terrorists-killed-balochistan-north-waziristan-operations-ispr","via_google":false,"published":"2026-11-14T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":true,"group":1,"rule":"district"},
+{"id":"r-867d83daa9","title":"Major among 4 martyred, 24 terrorists killed in KP, Balochistan operations: ISPR","publisher":"Mashriq TV","url":"https://mashriqtv.pk/en/2026/11/14/major-among-4-martyred-24-terrorists-killed-in-kp-balochistan-operations-ispr/","via_google":false,"published":"2026-11-14T08:00:00Z","toll":4,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-80a0b49343","title":"Major among four soldiers martyred, 24 terrorists killed in Balochistan, KP operations: ISPR","publisher":"Business Recorder","url":"https://www.brecorder.com/news/40448908","via_google":false,"published":"2026-11-14T08:00:00Z","toll":4,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-72eec3f360","title":"Two soldiers martyred, 16 terrorists killed in K-P operations: ISPR","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2640285/16-terrorists-killed-two-soldiers-martyred-in-k-p-operations-ispr","via_google":false,"published":"2026-11-14T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-5e7710f50e","title":"24 Militants, 4 Pakistani Soldiers Killed In Separate Operations in Balochistan and Khyber Pakhtunkhwa","publisher":"thekabultribune.com","url":"https://thekabultribune.com/en/0011908","via_google":false,"published":"2026-11-14T08:00:00Z","toll":4,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-5c922718b4","title":"Maryam Nawaz Pays Tribute to Two Soldiers Killed in North Waziristan Operation","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/cm-lauds-security-forces-for-killing-12-terro-2289805.html","via_google":false,"published":"2026-11-14T08:00:00Z","toll":2,"kind":"incident","funeral":true,"syndicated":false,"group":5,"rule":"district"},
+{"id":"r-54f7029d65","title":"16 militants, two soldiers killed in Pakistan's Khyber Pakhtunkhwa","publisher":"The New Indian Express","url":"https://www.newindianexpress.com/world/2026/Nov/14/16-militants-two-soldiers-killed-in-pakistans-khyber-pakhtunkhwa","via_google":false,"published":"2026-11-14T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-3eccf01099","title":"Major among 4 troops martyred, 24 terrorists killed during operations in KP and Balochistan: ISPR","publisher":"Dawn","url":"https://www.dawn.com/news/2044488","via_google":false,"published":"2026-11-14T08:00:00Z","toll":4,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-2ee73b2083","title":"16 Terrorists Killed in North Waziristan Operations; Two Soldiers Martyred","publisher":"Balochistan Pulse","url":"https://balochistanpulse.com/16-terrorists-killed-in-north-waziristan-operations-two-soldiers-martyred/","via_google":false,"published":"2026-11-14T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-0d7c39f6e2","title":"ISPR: 16 militants killed in North Waziristan operations; two soldiers martyred","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/security-forces-kill-16-khwarij-in-kp-two-se-2289753.html","via_google":false,"published":"2026-11-14T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"seed"}
+],
+"publishers":{
+"24 News HD":"icons/24-news-hd.png",
+"Balochistan Pulse":"icons/balochistan-pulse.png",
+"Business Recorder":"icons/business-recorder.png",
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png",
+"India Today":"icons/india-today.png",
+"Pakistan Observer":"icons/pakistan-observer.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The New Indian Express":"icons/the-new-indian-express.png",
+"UrduPoint":"icons/urdupoint.png",
+"thekabultribune.com":"icons/thekabultribune-com.png"
+}
+}

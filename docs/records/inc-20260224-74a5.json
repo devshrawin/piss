@@ -1,0 +1,44 @@
+{
+"id":"inc-20260224-74a5",
+"date":"2026-02-24",
+"date_basis":"published",
+"district":"Kohat",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":6,
+"low":5,
+"high":7,
+"status":"confirmed",
+"independent_sources":6,
+"basis":"6 deaths: the highest figure carried by 2 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":7,"sources":1,"publishers":["امید رادیو"]},
+{"toll":6,"sources":2,"publishers":["Dawn","Pakistan Today"]},
+{"toll":5,"sources":3,"publishers":["Dunya News","The Express Tribune","The Times of India"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-02-24T08:00:00Z","from":null,"to":5,"report_id":"r-33757ac538","why":"Dunya News reported 5"},
+{"at":"2026-02-24T08:00:00Z","from":5,"to":6,"report_id":"r-6086af0142","why":"Dawn reported 6"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-8c308bb1b9","title":"DSP among five cops martyred in Kohat ambush","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2594434/dsp-among-five-cops-martyred-in-kohat-ambush","via_google":false,"published":"2026-02-25T08:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-f4058cd19a","title":"DSP, inspector among 6 policemen martyred in Kohat terrorist attack","publisher":"Pakistan Today","url":"https://news.google.com/rss/articles/CBMirwFBVV95cUxOWEU4dFNoZ0UxbGNlSVVCM0VsRDhMcm1rQ2d1YlRZd25lbURBV042NnB6T2pDZzEtVWFtSWpJb29tX2RzRDdUcTl0cjR4clNLeVBxZGVkYVVJSjl6SHFBT0F2ZFU5YjItNlNPd1pqN3V2YUhGWE5OUUdNOTRIUFI4bGRXT3YxMVhZbDBHUjJCSExkUi1kelhjQy01cnppcTRmdWhxM2hhbFo4VUM5SkZj?oc=5","via_google":true,"published":"2026-02-24T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-acd25e8524","title":"DSP among five policemen martyred in Kohat attack; two detainees also killed","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2594277/dsp-among-five-martyred-in-kohat-police-van-attack","via_google":false,"published":"2026-02-24T08:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":6,"rule":"district"},
+{"id":"r-9b3527e4b9","title":"5 Pakistani cops killed in coordinated militant attack in Khyber Pakhtunkhwa","publisher":"The Times of India","url":"https://timesofindia.indiatimes.com/world/pakistan/5-pakistani-cops-killed-in-coordinated-militant-attack-in-khyber-pakhtunkhwa/articleshow/128750596.cms","via_google":false,"published":"2026-02-24T08:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-627ea946f2","title":"Seven police officers, including senior officer, killed in armed attack in Northwest Pakistan","publisher":"امید رادیو","url":"https://omidradio.com/en/2026/02/24/seven-police-officers-including-senior-officer-killed-in-armed-attack-in-northwest-pakistan/","via_google":false,"published":"2026-02-24T08:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-6086af0142","title":"DSP among 6 police personnel martyred in Kohat terrorist attack","publisher":"Dawn","url":"https://www.dawn.com/news/1975409","via_google":false,"published":"2026-02-24T08:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"district"},
+{"id":"r-33757ac538","title":"DSP among five police officers martyred in Kohat attack","publisher":"Dunya News","url":"https://dunyanews.tv/en/Pakistan/937172-dsp-among-five-police-officers-martyred-in-kohat-attack","via_google":false,"published":"2026-02-24T08:00:00Z","toll":5,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"Dunya News":"icons/dunya-news.png",
+"Pakistan Today":"icons/pakistan-today.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"The Times of India":"icons/the-times-of-india.png",
+"امید رادیو":"icons/omidradio-com.png"
+}
+}

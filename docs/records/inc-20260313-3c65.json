@@ -1,0 +1,40 @@
+{
+"id":"inc-20260313-3c65",
+"date":"2026-03-13",
+"date_basis":"published",
+"district":"Lakki Marwat",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":7,
+"low":6,
+"high":7,
+"status":"confirmed",
+"independent_sources":6,
+"basis":"7 deaths: the highest figure carried by 4 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":7,"sources":4,"publishers":["Ariana News","Dawn","Geo News","Khaama Press"]},
+{"toll":6,"sources":2,"publishers":["Pakistan Today","Voicepk.net"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-03-13T07:00:00Z","from":null,"to":7,"report_id":"r-0c9009dfbe","why":"Dawn reported 7"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-12797fe8a6","title":"Six policemen killed in IED attack in Lakki Marwat","publisher":"Voicepk.net","url":"https://voicepk.net/2026/03/six-policemen-killed-in-ied-attack-in-lakki-marwat/","via_google":false,"published":"2026-03-15T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-8b5656eb2f","title":"7 Pakistani Security Personnel Killed in Bomb Attack in Khyber Pakhtunkhwa","publisher":"Khaama Press","url":"https://www.khaama.com/7-pakistani-security-personnel-killed-in-bomb-attack-in-khyber-pakhtunkhwa/","via_google":false,"published":"2026-03-13T07:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-5639eee2ed","title":"At least seven police personnel martyred in blast near police vehicle in Lakki Marwat","publisher":"Geo News","url":"https://www.geo.tv/latest/655468-at-least-six-police-personnel-martyred-in-blast-near-police-vehicle-in-lakki-marwat","via_google":false,"published":"2026-03-13T07:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-1365aa9bce","title":"Seven police personnel killed in IED blast in northwest Pakistan","publisher":"Ariana News","url":"https://www.ariananews.af/seven-police-personnel-killed-in-ied-blast-in-northwest-pakistan/","via_google":false,"published":"2026-03-13T07:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-0e87429e1a","title":"Six police personnel killed, one injured in Lakki Marwat blast near police vehicle","publisher":"Pakistan Today","url":"https://www.pakistantoday.com.pk/2026/03/13/six-police-personnel-killed-one-injured-in-lakki-marwat-blast-near-police-vehicle","via_google":false,"published":"2026-03-13T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"district"},
+{"id":"r-0c9009dfbe","title":"7 policemen, including SHO, martyred in attack on police vehicle in KP’s Lakki Marwat","publisher":"Dawn","url":"https://www.dawn.com/news/1981674","via_google":false,"published":"2026-03-13T07:00:00Z","toll":7,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"seed"}
+],
+"publishers":{
+"Ariana News":"icons/ariana-news.png",
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png",
+"Khaama Press":"icons/khaama-press.png",
+"Pakistan Today":"icons/pakistan-today.png"
+}
+}

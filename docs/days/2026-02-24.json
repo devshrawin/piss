@@ -1,0 +1,234 @@
+{
+ "date": "2026-02-24",
+ "counted": 7,
+ "incident_ids": [
+  "inc-20260224-2e9d",
+  "inc-20260224-74a5"
+ ],
+ "articles": [
+  {
+   "id": "r-33757ac538",
+   "title": "DSP among five police officers martyred in Kohat attack",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/937172-dsp-among-five-police-officers-martyred-in-kohat-attack",
+   "via_google": false,
+   "published": "2026-02-24T08:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Supports the incident on 24 Feb 2026 in Kohat, but it reports 5 where the count is 6; it is the article that opened the incident.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260224-74a5",
+     "date": "2026-02-24"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-6086af0142",
+   "title": "DSP among 6 police personnel martyred in Kohat terrorist attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1975409",
+   "via_google": false,
+   "published": "2026-02-24T08:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 24 Feb 2026 in Kohat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260224-74a5",
+     "date": "2026-02-24"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-627ea946f2",
+   "title": "Seven police officers, including senior officer, killed in armed attack in Northwest Pakistan",
+   "publisher": "امید رادیو",
+   "url": "https://omidradio.com/en/2026/02/24/seven-police-officers-including-senior-officer-killed-in-armed-attack-in-northwest-pakistan/",
+   "via_google": false,
+   "published": "2026-02-24T08:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Supports the incident on 24 Feb 2026 in Kohat, but it reports 7 where the count is 6; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260224-74a5",
+     "date": "2026-02-24"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-683153424a",
+   "title": "Police constable martyred as unidentified assailants open fire in Wana",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1975431",
+   "via_google": false,
+   "published": "2026-02-24T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 24 Feb 2026 in South Waziristan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260224-2e9d",
+     "date": "2026-02-24"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-921f77c145",
+   "title": "Seven Killed in Attack on Pakistani Police Vehicle Near Afghanistan Border",
+   "publisher": "KabulNow",
+   "url": "https://kabulnow.com/2026/02/seven-killed-in-attack-on-pakistani-police-vehicle-near-afghanistan-border/",
+   "via_google": false,
+   "published": "2026-02-24T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-9b3527e4b9",
+   "title": "5 Pakistani cops killed in coordinated militant attack in Khyber Pakhtunkhwa",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/5-pakistani-cops-killed-in-coordinated-militant-attack-in-khyber-pakhtunkhwa/articleshow/128750596.cms",
+   "via_google": false,
+   "published": "2026-02-24T08:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Supports the incident on 24 Feb 2026 in Kohat, but it reports 5 where the count is 6; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260224-74a5",
+     "date": "2026-02-24"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-acd25e8524",
+   "title": "DSP among five policemen martyred in Kohat attack; two detainees also killed",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2594277/dsp-among-five-martyred-in-kohat-police-van-attack",
+   "via_google": false,
+   "published": "2026-02-24T08:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Supports the incident on 24 Feb 2026 in Kohat, but it reports 5 where the count is 6; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260224-74a5",
+     "date": "2026-02-24"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-edda7ee1e2",
+   "title": "2 policemen martyred as suicide bomber targets checkpost in Bhakkar",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1975479",
+   "via_google": false,
+   "published": "2026-02-24T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 23 Feb 2026 in Bhakkar; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260223-9909",
+     "date": "2026-02-23"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-f4058cd19a",
+   "title": "DSP, inspector among 6 policemen martyred in Kohat terrorist attack",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWEU4dFNoZ0UxbGNlSVVCM0VsRDhMcm1rQ2d1YlRZd25lbURBV042NnB6T2pDZzEtVWFtSWpJb29tX2RzRDdUcTl0cjR4clNLeVBxZGVkYVVJSjl6SHFBT0F2ZFU5YjItNlNPd1pqN3V2YUhGWE5OUUdNOTRIUFI4bGRXT3YxMVhZbDBHUjJCSExkUi1kelhjQy01cnppcTRmdWhxM2hhbFo4VUM5SkZj?oc=5",
+   "via_google": true,
+   "published": "2026-02-24T08:00:00Z",
+   "kind": "incident",
+   "toll": 6,
+   "why": "Used for the count: reports 6 deaths, matching the incident on 24 Feb 2026 in Kohat; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260224-74a5",
+     "date": "2026-02-24"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-02-24T08:00:00Z",
+   "incident_id": "inc-20260224-74a5",
+   "type": "revised",
+   "text": "Count revised from 5 to 6: Dawn reported 6."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Lowndes County police officer killed in the line of duty",
+   "publisher": "FOX 5 Atlanta",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSGo4TWUzcXMweHdLRUV2YUFaT3hmTl9kcGQxRXB4LTduY1FCcDZka2hWSF9JZldxWVFCSTZuSnhrQUxqaFNZOGdlQlFqdHJtX2FmNnFXckFoNldreFZHdHUxbjdNdXAzeHBxZmhMLUlWRm9ESk9QN0ZVb1puNFA1aGJYbnRKd9IBiwFBVV95cUxQejdDVU82cmNXdmp6S1FsNkEtVnBZRlJkN21meGRYNWw3am1MaGVzRF9NSmVNTWZxQTVnLW9wR3c3bnRrVXJWN3hLRkFxRlNsQ2NGeENvU0NLa1ZTajZudDRfQ2lxelZzNFRfc2pkZ05wQnNoV2lMTzVEbGRpd3E4a2RDSHRRWlBneFJn?oc=5",
+   "published": "2026-02-24T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Militants in Pakistan kill nine in separate police attacks as tensions rise",
+   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWRRN09DQ1NvWWh0eXNBWWNuMGJ5QlN0MGNGWllubS1LelJ0U2Q4LXhLaHppVEdNRHRLTlNDOW5EbVZldUxHY3p5VXJ6LWNmV0UwdXJLQkN3NktYZU5ueEVybXF5cUJhY003bUpBUmNFVGFTTnc3QXlJZWtYZVJxanNhOUJEOVNWTjlQZXNYbEZNSWRsZWQzUnVZekpUNVRzZFVPenE3Z09WdzFoVm9abA?oc=5",
+   "published": "2026-02-24T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan: Police van ambush kills 7, including DSP, in Khyber Pakhtunkhwa's Kohat district",
+   "publisher": "Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSW43b0lYbUx0azJKWFl4dVlCMU9BN0pKQ3NzVzd0OHNBRTY0SUN5SE5LaVRCVFVMWGhqc1dTR1c1ZVZjNjM0cTFrN3VOVXhPNVZpRDl4UGxHS3RUQ0lZYjNfeENFdmZldTlIMWVTVTNSZVltR3dZSEkxamxkejVYZWJ2MlBGNGJ1Q2NoSndGSWJaLVFieTUyb3prcVlFNTlXQnFQLUpzUUJHNS1fd0xvTGp3NTBwanA0SndGZnVZbzFPeDg3VDZtVi04N3bSAdIBQVVfeXFMUHBFbGM0YWpuYVE3XzlDX3d4VHFwcWJ4djNuSUJtQU9NRWtEVkczeGdDaEEwYkg3N2FsN0ZsU1Q1dWE4Q0M3ZWg3bndjLTRvbm1FNFVVZG1OZFRsVkMyaTVfTmF0dldiUlIza0VfVENLazZwUmdrSVcyMU9BaVJhMWJpSWRkZWpFMnUyYUdHY0E0ME5uaHd1djQ5XzJ0Z1RGN1FrMVZBSGdEeGE1ZUs4bVJ5cmF0TGdGSEdvaWNHLU9pYXNzZ1c1SDBPbFFBZTlqMG1n?oc=5",
+   "published": "2026-02-24T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260224-2e9d": {
+   "title": "Police constable martyred as unidentified assailants open fire in Wana",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1975431",
+   "via_google": false,
+   "published": "2026-02-24T08:00:00Z"
+  },
+  "inc-20260224-74a5": {
+   "title": "DSP, inspector among 6 policemen martyred in Kohat terrorist attack",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWEU4dFNoZ0UxbGNlSVVCM0VsRDhMcm1rQ2d1YlRZd25lbURBV042NnB6T2pDZzEtVWFtSWpJb29tX2RzRDdUcTl0cjR4clNLeVBxZGVkYVVJSjl6SHFBT0F2ZFU5YjItNlNPd1pqN3V2YUhGWE5OUUdNOTRIUFI4bGRXT3YxMVhZbDBHUjJCSExkUi1kelhjQy01cnppcTRmdWhxM2hhbFo4VUM5SkZj?oc=5",
+   "via_google": true,
+   "published": "2026-02-24T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Firstpost": "icons/firstpost.png",
+  "KabulNow": "icons/kabulnow.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "Reuters": "icons/reuters.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "امید رادیو": "icons/omidradio-com.png"
+ }
+}

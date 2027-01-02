@@ -1,0 +1,32 @@
+{
+"id":"inc-20261117-ad78",
+"date":"2026-11-17",
+"date_basis":"published",
+"district":"Poonch",
+"province":"Azad Jammu and Kashmir",
+"branch":"paramilitary",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Daily Pakistan","Dunya News"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-11-17T08:00:00Z","from":null,"to":1,"report_id":"r-7bebde0f52","why":"Dunya News reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-e25fae87ea","title":"Ahsan Khan pays tribute to martyred Pak Army major, reflects on children left behind","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2640970/ahsan-khan-pays-tribute-to-martyred-pak-army-major-reflects-on-children-left-behind","via_google":false,"published":"2026-11-18T08:00:00Z","toll":1,"kind":"incident","funeral":true,"syndicated":false,"group":2,"rule":"figure_only"},
+{"id":"r-fff0ec0246","title":"Rangers Officer Martyred, four JAAC members killed in Rawalakot Attack","publisher":"Daily Pakistan","url":"https://en.dailypakistan.com.pk/17-Nov-2026/rangers-officer-martyred-four-jaac-members-killed-in-rawalakot-attack","via_google":false,"published":"2026-11-17T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-7bebde0f52","title":"Rangers official martyred in firing near Rawalakot bus terminal","publisher":"Dunya News","url":"https://dunyanews.tv/en/Pakistan/983418-rangers-official-martyred-in-firing-near-rawalakot-bus-terminal","via_google":false,"published":"2026-11-17T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Daily Pakistan":"icons/daily-pakistan.png",
+"Dunya News":"icons/dunya-news.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

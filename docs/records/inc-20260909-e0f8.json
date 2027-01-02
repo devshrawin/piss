@@ -1,0 +1,32 @@
+{
+"id":"inc-20260909-e0f8",
+"date":"2026-09-09",
+"date_basis":"published",
+"district":"Karak",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"1 death: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":1,"sources":3,"publishers":["Dawn","Free Press Kashmir","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-09-09T07:00:00Z","from":null,"to":1,"report_id":"r-0d38b3b80d","why":"The Express Tribune reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-ff04e5dcfe","title":"Police officer killed, another injured in attack in Pakistan’s Karak","publisher":"Free Press Kashmir","url":"https://freepresskashmir.news/2026/09/09/police-officer-killed-another-injured-in-attack-in-pakistans-karak/","via_google":false,"published":"2026-09-09T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-8a39cf7e4e","title":"Cop martyred, another injured in attack on police team in KP's Karak","publisher":"Dawn","url":"https://www.dawn.com/news/2028578","via_google":false,"published":"2026-09-09T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-0d38b3b80d","title":"Constable martyred, another injured in attack on police vehicle in K-P's Karak","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2628286/constable-martyred-another-injured-in-attack-on-police-vehicle-in-k-ps-karak","via_google":false,"published":"2026-09-09T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"Free Press Kashmir":"icons/free-press-kashmir.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

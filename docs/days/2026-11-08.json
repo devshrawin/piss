@@ -1,0 +1,209 @@
+{
+ "date": "2026-11-08",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261108-d1ea",
+  "inc-20261108-fea4"
+ ],
+ "articles": [
+  {
+   "id": "r-6aaae9a786",
+   "title": "Remote-Controlled Bomb Kills Police Officer In Pakistan's Khyber Pakhtunkhwa",
+   "publisher": "Rediff.com",
+   "url": "https://www.rediff.com/news/report/police-officer-killed-in-explosion-in-northwest-pakistan/20261108.htm",
+   "via_google": false,
+   "published": "2026-11-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 8 Nov 2026 in Shangla; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261108-fea4",
+     "date": "2026-11-08"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-6b0fd17606",
+   "title": "Police officer Javed Abro martyred in firing at Karachi home",
+   "publisher": "ARY News",
+   "url": "https://arynews.tv/police-officer-javed-abro-martyred-in-firing-at-karachi-home",
+   "via_google": false,
+   "published": "2026-11-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 8 Nov 2026 in Karachi, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20261108-d1ea",
+     "date": "2026-11-08"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-7a1daba378",
+   "title": "Policeman killed in militant attack in Pakistan's restive northwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/policeman-killed-in-militant-attack-in-pakistans-restive-northwest-3006435",
+   "via_google": false,
+   "published": "2026-11-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 8 Nov 2026 in Shangla; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261108-fea4",
+     "date": "2026-11-08"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-aaf97b4b85",
+   "title": "Policeman martyred as motorcycle bomb explodes in Shangla",
+   "publisher": "ARY News",
+   "url": "https://arynews.tv/policeman-martyred-as-motorcycle-bomb-explodes-in-shangla",
+   "via_google": false,
+   "published": "2026-11-08T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 8 Nov 2026 in Shangla; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261108-fea4",
+     "date": "2026-11-08"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-d24dc808e5",
+   "title": "826 policemen martyred in KP since 2023",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/print/1447543-826-policemen-martyred-in-kp-since-2023",
+   "via_google": false,
+   "published": "2026-11-08T08:00:00Z",
+   "kind": "recap",
+   "toll": 826,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Drone attack on Colombian Army base kills three soldiers, wounds eight",
+   "publisher": "TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UYkkxZEIweVZZWnd0NG1JYmdaM2o2SUMwUFh1SkIxa3BLVGZCdkFORW9kZ0E4eHFycDFOT0tZcGZVLTlqYVhFQm5PVmF1R0JUdzlKbFdSczk?oc=5",
+   "published": "2026-11-08T04:51:48Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Drone Strike Hits Military Base In Northern Colombia, Killing 3 Soldiers And Injuring 8",
+   "publisher": "Republic World",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeEpiN09iSTlJZTZlYllSbUUzZURXZExmclc4a2R2MUZuZHpiTDdGQTFyV2poM2cxdTA2RkU4ZWVIbUJNR08xV0lVVnlFSTc2VDNxVE5MeGJucGNtQTJKUU1tNmVJc0xwYTA1WFhuWkxOQzFBeTFrUHF1Q2RoLXFwUks0RlJZLVR2UWhmUVloeVU1dUpOQW5yX08yWXMydm5uejFfaWl4UDNYM0U3eUJlVWFPUzRGR1pRN3ROY2UxWlh5R2Fkak1QZmVuZjZGTUpJbHVWSW0tVGVlb1E10gHiAUFVX3lxTE1rNm0wQWZCNHpLcU4yc3BrbFBYdDRJakNhNFprYnFBN3VmXzJtZnV4NFNLZ0daQXZLelF5Nl9neVVPanBpNTB3ZUdSa3VQdlRubWJHUzBRQnZEWFJzcWxORzdRMEVsaHltdFVUOXMzT2QyZnlWNEUxNEY5dEdWaVd6TDZ5S0UxNzV2eUstMWxEUDI4c3FWRWs0Slk3V01BZktIWGdUZkxLSVBYU1pxamdSSGpfeUxZUThfTS1jU3hldXF5aW83cG9KTXBUY1NiaE5hQUJCMU1oQmJMU3MtNVZUeHc?oc=5",
+   "published": "2026-11-08T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Poland mourns 6 killed in Krakow shooting as police probe suspected far-right attack | World News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWEc1V3gwdFNxRkpqbnBjOE12LUpYelhNZlktWjVFaXlLVnFmVlkxcTBRWUNnRmozVWpaRTBESC12VFdPYkt6NHRYdG1rVWcyUHZtbFg1ZmRLMzh5aWJncXc5MHRVX2F0YU9oeXAtRVA5UDJzNldZbXU3ZUFoRndPNmFBbWpHMlNpbXhwWi1wbi1FYlhHVGhPXzBVbVowajBSQkFxQTkxSy1GUVF4WHpFbTlsSmpvMW5iekNsZk11LXlQMnFNeUhEUWtOaF9nR2FjbzJHUWhHRzRDaW9qcDFpUNIB5gFBVV95cUxOOER1TWNJdGlaUUlwRVBHWEZYV3pTUFBucHJOOUdCUHVjc1VhZ25LdEQtOERsaFVyMnlaM2dMNmFIR1FNeDB0Z1pFMVY2aGEyRDYwMkFIZlVaUHh1X2JQTEdUMHJIUVVsTjFWOXA5UEc4YTJlODlMVHZnSHM5bHB0TDBaZDdfMnNFZnpGekR3aXZwVEdNQUpCYjV4VjFFOVFiUDdaUDRJb0VobW8wN1Vmekg0T01fRGdBUlF6MGFGRFZKY01iNHJxTGxxVHJSeGZIX3k3R0NncHcwVVhNd0dtQktMVzhzdw?oc=5",
+   "published": "2026-11-08T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "B.C. soldier killed in base fire remembered as fearless globe-trotter",
+   "publisher": "thecanadianpressnews.ca",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVUg0NEROS2ZYcEFhSm9rNzNhSU9xaHY4Sm43bFhoMC1pWEpaVnM4dGRmcnVrd0dadEtvd2ZubHVCSTZwRmdGdkVjdGpsZ2FKX2lBdU0yY0FGVEYyMVZmX0QzQlFwb21SVEdhTUxUbEdkci1ETmx3VW9yQ3dhZmVMRVM0Ym1ab2tlYllYUFRYZlBmSWs1Rm85X0VRVHZuZW00SWhma1ktYmlsdFBDVV9ORzBzS0NPU1JOOXV1TXVkdDdmbEh0Mzh4SUFUeVBzZFZ5enEwdm4xclRPUEQyRlVWdlpycnQxRGF0LUhqeWtLY2M0aWRrN1E?oc=5",
+   "published": "2026-11-08T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Will not leave you alive tonight: Former Tech Mahindra Asia head was threatened in front of cops before being shot dead",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdFVKVUtLVFh2ZlhSR25nUGoxcTZyMzJ3S19RUGROV0J0RjBtZUl0Uk9DN1VDUG5HNnA5Yk43R1VmZXEySXdkWmR6T29ndHdzVFd6ZGZzazJEdGs0QXdYLWJnVk5ucGRHLUVBU3BDMUtWWmNkQkFJYTE0aVZvWE9YNVhvU0NHRjhRYmM3SkNCSEhBOUZhQ1NGaDlUMjFwZ1F6V3BoWEFiVkl6N2xmbTF0SkRXUFkwQVduVXpOWTNtU2pOYjBWeVMxdDhlY1dyQ1BJTy1tRmdBOW1Pd095VjhDUlZHZWpZbldPZ2w2MDNHV2FUZnlMR0HSAfoBQVVfeXFMTk5JaTNrNHNZSU5JWXpXbXdZcnJqeVZZRm5wU2ZWYUR1bm1haWJvVjBFWjJzdDU3Y3prX3ByWFIxbGFMMUtfS0pTRm9oQmsxcGFjc18tdlhiZTdkeWRLb2JLNkpqN2phUWpLSWs2eDVidVRhd1kwVm9qcmFXTXVQS21IZ0NHR29EbDA5QVhKa1lKNVFHNVE0R2VMd2t1ZWw0ak1rYnFYSTVKWXk4U2N0YVhDaExDRThudnFka29hV2hROXdxMkctclREQjZWVEJuVHgzdGJIYkdwTU1FdWhxUDlWQmRsZHVPOVNYcnJrd1hUc2xCWU8yVHg4UQ?oc=5",
+   "published": "2026-11-08T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan: HRCP raises alarm over Karachi police’s 200 encounters in 10 months as extrajudicial killing concerns mount",
+   "publisher": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNT3JBVDlvdzhWdXdaQ3hieWFoZUV5WDB0QndrWmwyc2FOMzlHelQwSkpURXo1emMtcU5COHZvTFRBS3Fxakp1eWczWFI4cjdwM0otMHlKZ3BsU3ZTRXExeXo5RGdraTh5MnJlems3V0FsQlZnbDhxaDVENmlHamVOWnQ4bXc3QjUxZDZ3Q1ZrWFEza0FtalQ3cUJqWl90bDdKOTRDZ2djSXJTbmk2YTFNTTdJN0FxNXZfM3JSN3RtaFY2NjR2d0NmaGVESFNKem04Skl1LUwwYm9FT05tZmxCM1lpUzZ0TGhRTm8zbFR1Zm9JTVhNWFlhbW9MaGdSb1p1MUpV?oc=5",
+   "published": "2026-11-08T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Drone attack on Colombian military base kills 3 soldiers, injures 16",
+   "publisher": "Pajhwok Afghan News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVpHX2ZiZ3FxR0VNSGN1QV9ORmxtbDR6Z2Y1U2k4QlVvcGRpMzU5aV9xVGQza2xLdllINDl1d2RjNzVCTjUzaWcwRU5iSmZVNVNFcUpfRFpqTDd5VXhicXNXRDFTX2dxczRmR0RhYnltbGlyNk1OMWZVNzYxOWFhQnhaY0xfekRES216VFNVVHFmWUU3Z1R6MDR5UzdmNzNm?oc=5",
+   "published": "2026-11-08T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Memorial site for senior cop killed on Oct. 7 vandalized in Beersheba",
+   "publisher": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaEZzTnd0ejJJbGVFbUR4Sm04MlpqTlg1MDl5bWdqM25VZlFwWmJvOUNzQUw0bnBld2hOUTdEdjJkRzVyRHVGaU1zVTMydC1qMElrME1jeFNqTk5zOE1zbUVld2VNNXZKS2Y3ZEV0ekVvRzA3Y2NOeFBEbDlUcXhfcV9vQzRVY2VZNFNrYVQ5UlQ2aV83aGR5Rk5DOVpEUmlFbklRWldIY01QMGxXeDNSWTlMQmg?oc=5",
+   "published": "2026-11-08T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Ex-NYPD cop charged with murdering jogger Katie Suarez made deranged claims about the killing: docs",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0Q0ZTZPU1o1SjZSMjRMOGVGNWZ5WkVNcklENnNaS0h6ZW9pU2lBa1pGLTNBNUM2c1lHbm5Za29zNkdrcE9wVkRycU1IV3pxY2lvSmotZEY0c2lFOVhHZmVsTjZWUU9WUDFnQ1Jlenp3bFJrVFBza0xhS2JlZkRXWG9PT0thSjZDNzVyR2h0b1lGTERlM2I0bzNmai01Sy1HcTkxNWsyYnhVS2pTTUFHSDhaLWFTSTFf?oc=5",
+   "published": "2026-11-08T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan police bomb disposal officer killed in IED blast",
+   "publisher": "The Star",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc3Y2Nm1ONEpVUjJETzN1aUVwTE02QU5RRi03WDJ4c0tZMDVwVjBjc2xTTGFVS3hhQW5HekJGREh2YVlIek9iZWd0WEhNbTBBcng0NXk4V3hoNl9jOUxGbmZwdlY4SXhHZ0QyWU9KRUdrczRqYWhmSWpXQVotMkJyeHJlRzZuWDFuNWs2VXE5NXZ1YWhPMjZsVzhWQVpOQzlYU2hFT0tUc3RsR2dlS2dqWjBwRHJwQTdnbzVSNA?oc=5",
+   "published": "2026-11-08T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan police launch murder probe after journalist Rabia Ahsan found shot dead",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbU9GV2hJV19hZVl3SHRjNTNwV2d1dUx2djdoVnFfdENZNkttc1VKZXlXVVhLVlZubURhX2ZsOV9QTEJPRkx2azlKaWkxV3NUUE1hQ2p0ck1MX0tINU1fQ1ZZb3ViSjloMGZQUkJ6UE94dFVvY29sZ1FWTFY0cTBYNEpJSE9uN1VEQkNpN2JPcXNzcHRvaFJIUDhuXzV5Y2Z0aWhSbHZrXzdGamZ6TEhCRVVwLTVjX3oydmluYnlB?oc=5",
+   "published": "2026-11-08T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20261108-d1ea": {
+   "title": "Police officer Javed Abro martyred in firing at Karachi home",
+   "publisher": "ARY News",
+   "url": "https://arynews.tv/police-officer-javed-abro-martyred-in-firing-at-karachi-home",
+   "via_google": false,
+   "published": "2026-11-08T08:00:00Z"
+  },
+  "inc-20261108-fea4": {
+   "title": "Policeman martyred in Shangla blast",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2043352",
+   "via_google": false,
+   "published": "2026-11-10T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "ARY News": "icons/ary-news.png",
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "Republic World": "icons/republic-world.png",
+  "TRT World": "icons/trt-world.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

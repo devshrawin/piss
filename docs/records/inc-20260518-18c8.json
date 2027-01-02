@@ -1,0 +1,33 @@
+{
+"id":"inc-20260518-18c8",
+"date":"2026-05-18",
+"date_basis":"published",
+"district":"Bajaur",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":2,
+"low":2,
+"high":2,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"2 deaths: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":2,"sources":2,"publishers":["Arab News","Dawn"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-05-18T07:00:00Z","from":null,"to":2,"report_id":"r-263bcb4fd4","why":"Arab News reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-3eca5c731b","title":"Policeman, FC official martyred in DI Khan, Tank attacks","publisher":"Dawn","url":"https://www.dawn.com/news/2001339","via_google":false,"published":"2026-05-19T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-6b39666ac2","title":"Two policemen deployed with polio teams martyred in KP's Bajaur","publisher":"Dawn","url":"https://www.dawn.com/news/2001234","via_google":false,"published":"2026-05-18T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"},
+{"id":"r-263bcb4fd4","title":"Gunmen in Pakistan kill two police officers guarding polio workers","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/gunmen-in-pakistan-kill-two-police-officers-guarding-polio-workers-2644039","via_google":false,"published":"2026-05-18T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"figure_only"},
+{"id":"r-1121dc45b6","title":"Two cops guarding polio teams martyred in separate attacks in KP's Bajaur","publisher":"Geo News","url":"https://www.geo.tv/latest/664995-two-cops-guarding-polio-teams-martyred-in-separate-attacks-in-kps-bajaur","via_google":false,"published":"2026-05-18T07:00:00Z","toll":2,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png"
+}
+}

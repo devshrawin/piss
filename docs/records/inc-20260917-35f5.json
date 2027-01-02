@@ -1,0 +1,30 @@
+{
+"id":"inc-20260917-35f5",
+"date":"2026-09-17",
+"date_basis":"published",
+"district":"Swabi",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Dawn"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-09-17T07:00:00Z","from":null,"to":1,"report_id":"r-4b35515696","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-4b35515696","title":"Police officer martyred in Swabi attack","publisher":"Dawn","url":"https://www.dawn.com/news/2030447","via_google":false,"published":"2026-09-17T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png"
+}
+}

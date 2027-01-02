@@ -1,0 +1,31 @@
+{
+"id":"inc-20260415-a694",
+"date":"2026-04-15",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"1 death: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Dawn"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-04-15T07:00:00Z","from":null,"to":1,"report_id":"r-fa9eee93d7","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-ea34065311","title":"Policeman martyred, another wounded in Manghopir attack","publisher":"Dawn","url":"https://www.dawn.com/news/1992418","via_google":false,"published":"2026-04-17T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"figure_only"},
+{"id":"r-fa9eee93d7","title":"Constable martyred after unknown assailants open fire on polio team in Balochistan’s Dera Murad Jamali","publisher":"Dawn","url":"https://www.dawn.com/news/1991960","via_google":false,"published":"2026-04-15T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png"
+}
+}

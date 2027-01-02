@@ -1,0 +1,154 @@
+{
+ "date": "2026-10-17",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20261017-6b9a"
+ ],
+ "articles": [
+  {
+   "id": "r-150e70f3d2",
+   "title": "Pakistan Security Agencies Claim to Have Killed Suspect Behind Kohat Police Center Attack",
+   "publisher": "8AM Media",
+   "url": "https://8am.media/eng/pakistan-security-agencies-claim-to-have-killed-suspect-behind-kohat-police-center-attack/",
+   "via_google": false,
+   "published": "2026-10-17T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-3e381b1db0",
+   "title": "Two police head constables martyred in attack in Balochistan’s Nasirabad",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2635383/two-police-head-constables-martyred-in-attack-in-balochistans-nasirabad",
+   "via_google": false,
+   "published": "2026-10-17T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 17 Oct 2026 in Nasirabad; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261017-6b9a",
+     "date": "2026-10-17"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-8d4518dfe3",
+   "title": "CTD claims killing mastermind of Kohat Police Lines attack",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1568512/ctd-claims-killing-mastermind-of-kohat-police-lines-attack/",
+   "via_google": false,
+   "published": "2026-10-17T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-aebf7141e2",
+   "title": "7 Pakistani soldiers killed in border clashes with Afghanistan: Cross-border violence claims 1,100 civilian..",
+   "publisher": "Bhaskar English",
+   "url": "https://www.bhaskarenglish.in/international/news/pakistan-afghanistan-border-clash-durand-line-firing-139404225.html",
+   "via_google": false,
+   "published": "2026-10-17T07:00:00Z",
+   "kind": "incident",
+   "toll": 7,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Police shot at dacoity gang mastermind during escape bid at Rangia",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdktPTG9HbWgtVnNJTDdFUjNzbFZTcTJUV2o0R2doTTBpSHhOb0dVdHo3UGRXcXJya3dIZkpCLXBNMnlrdVhPbFJJMmdER1V3ckxyb05qTkZGRFdUNDFOQ0EzSWdTUDFtcGpwV1JXSnRPOXdPRnVzN1l6dFQ0REk5RXltcUVKNFlwdVk2by1lUExnSXVVX19xNnc1V1BPZlpycmZxUGo3MWphcGtLaVRmVTdMRE5LeTViZks4VGtlclJVbDlrMWdYU0FSNEtWZGtwTGs2UVdkLW9wQdIB3wFBVV95cUxQd1BOQ2ZLOVBkMTRhWXZuVVBaZ3AwYjVJT09abXFVOEp0dl95TVVDYjctX2dJUXhLcEUydGZ4WklkXzZZMFlxaHBRNFdfcFdFbjFXSHRPOVVVZEJRRVAwSFlybFlVYlFFdTBlcWwzZGNTMlE5ckV4U1hGdG96bjV2cWNRZkUtbVVFRG9OYks5TG9FOXZJdnZrRnVSNGZ1M3NacUhCOU1MNHJoRHV4S3EwUER3eDRTbjZ1MXNLNFJfSm01SThYRmVGYTZmdVFzQ3JLal9VVXhqaGFaRHNoUmVR?oc=5",
+   "published": "2026-10-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Several Afghan Taliban personnel killed in alleged retaliatory action along border, Pakistan says",
+   "publisher": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlpqUXVuQUxrR2pYWldONEF2bm45VEJRcEVRUE5UVlYzMU5QX3F5WHhlWTROcGdIeGxDUC1RdXM3b051UFFSLS1hVmFlcFJtcE9tVzRubDh3ZG9Jam5uNjByZVhrM3ZWakV6S2FiWWgxbmE5RktzME9iQ3MtcHZUQUY0UWZEdndaelpmUmhfODVMaDlwNGE5b2l4bmtueTJBd0tLUmtFSGUxX3lSVWlhZUhhWVVmeVVpbWJweEdBZGswLUJOV0pNeU0xUmVnNVhZdXRpVHJoZkFuVUs5S3V0Z9IB7gFBVV95cUxOUWxFZTM2TEQ5QWpXdGVFQ0JSa0RweG1WOFFHeDJEWjJrU0dqVkQ1Y25TX1JUTk1Benppb3l3cGRkY0ZWNW91TlVPNEhhNTBkZ0wwbjZPWTFJWTcxZjNuMjZKVFVRR1pHSmhVSFZHNHhGNVczemlqU0x0TExwZV9jeVMyVkhLTTZOXzBCRmZ2Mi1IQXozWndvaFc3VF96NFFWbVFqZUVuZlBWN2V2RGNDdzdjRWdnU0xXSjFsdk1ONng0MnF6Q0dZZDNOc29aTTJpUVBvX2FMemUtcXFnTEFMZTRyWW9zb2RDLTBTTllB?oc=5",
+   "published": "2026-10-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "GVSU security officer killed, student arrested following hit-and-run",
+   "publisher": "WZZM13.com",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdXZGU3E3VTdEWElORFZock5VYm8wdlJaQkhnbXJTbHhHY1VPWjNqLVlCOFg4OEplUXFuc2ota3NDbXFkY3JNVWUzMmRsRmJqNFV6akVxcFhqQ1VUUFJ4RkNSZFZ4WmVxQnc4ZExhR2pHbWVuTE1MX2IyZEg0NHJXSkRCN0V2T3BDRG01Qk56bzZQOE9PS3Jkc0tENlllc09SZzJvczBzNmtYb0FjR3FSaGpnYVVxMklnRGZGLUM4NWU2a2RBNDJ6OEtQczJIYUNreXY0czVoemhMRXg3ODg1a2lrdw?oc=5",
+   "published": "2026-10-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 RCMP officers charged after N.W.T. man died in police custody in 2025",
+   "publisher": "thecanadianpressnews.ca",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTUZHS2RCMDg0MUE2R1VzRXpKVU50UU1GeWZzYlhjNDZ3VVEycm1HM01JZW5GRWhjNVlYdVNiQVlfRkc0WTlxeVlrVy14NWVNOXRpOVhOeS1iY1VmQmV3Z2Y5cU5yRmlwbDVoV0JRT3ctd2Jub2MxWUxEQjZWWVBFYUxZMkIyOW1WbVBRSXo4dWNPaEQ2X3JMQTRXTlZGOVdtYTFqa3gxSmQ1bVBtYjRCaF9fdlZkOTJRTlY4S0R5aTZsdmhhRmZYYTh0WjhlZHl4RXpPamFSQ0taSWQtazVibTZ5ZHRoLVBORGttTzZxRG05clVL?oc=5",
+   "published": "2026-10-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani forces kill several Afghan Taliban in border clash",
+   "publisher": "Roya News English",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1NFTmJCeDY0Z2xWYkR1c2R1bHZBRlp6T2ZBbkhVNm1xZTlreDdSc2pGTXFrX24xZC1sN2tsOERTeVVtVVljVjhpQV84eldqdTFzRzlIN1d4N1pER29MajZIUlQ3NE03dmJ4Ukw0Tldjd1VyTlAwem1RZTVucEFpMGtWZkx2VHRBZjVKMHdsR195aHcyY0JPdFFR?oc=5",
+   "published": "2026-10-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security officer killed in GVSU campus hit-and-run; student arrested",
+   "publisher": "WOODTV.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVkJrd1hEQXlqV0pib1ZXVWtsQzlhSXc0NG1MZ3ZiWWtSYnhpblZwZm90eFNYdGJ3eGRkQlZidGUxRlBZQl9nWmVUOFFYc3BIZUVfQ2JGbXdBMUx3Q2cwQzhCRTdtRlFLa2Zwa3RWdGZ5N3V3UHpRTXBRWk5hV081VEVzSzlUS3AtRHZyRWJ5TjNWTFZTZElNeUhLR0lNY2IyMjB3NlduZEx6TjVlckdB0gG0AUFVX3lxTE1nOEhKZWwxQ0hsbEtGbDBxdkR2WVlOUHhuV2p1aW9IRmZIUFFoUFlHTG5MeFdNUnB0VmhrS1JMb3M2TzNXYTBoaDlJT0FMckxVNFJ2d1duYjdVSG1hQkx6bmZzaDhtNGlHUEdweHlQa0ZHR1M4QnNlYWZrZnNFR2ZMZkRUNENNaEN5emxZZEhJWFRHXzQ3eXFkMVhIeVFQc3BhYndQd05ib1A5bWgtOFVXWDdrNA?oc=5",
+   "published": "2026-10-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan police say mastermind of deadly September Kohat attack killed",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0NJbmtyUHRpeDNUOTZHTWtaazR6bEU0T3JUSGZQeUVPcUFvS2ZlYWs4STh0aG9waGFSMUptV2hqeDdLVWd1SmJuR2pZQjB3SDJMc1kwWUtEWWp5VTExSFM4Y2lMTVJzYzBGLVR4ZVRxU3VlXy11LWVOMnpnN1BmLWtDUXNUcEwydTR5WlNoU1dvbUYzZHFHcF8wVU14aloxTjI0YjEzclhmLWcwTEVnbw?oc=5",
+   "published": "2026-10-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Several Taliban personnel killed during infiltration attempt in KP's Kurram: sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1pGYlZzZXlaRFpDanMxal9sTDJMY3VselhhX0IyZGZTb2pSMnJLeTlWUFN1VG41Z2pzQ1lyZ1NNNDdVSlZ0QmVxX2hiRE1pcGUwM1Q2Z1pLZXlkanFSQXFRbHRQdGtKZUxKdUtRM1VaVUVrQVZMSXN5cXBrSWcyYWRDQjcyOWRCaGZsS1FnVk9UT3h0Nzh5cFBqVU5Mc0Z1Yy1HdUF6MjllTGM2N0dBRklDMXFYdw?oc=5",
+   "published": "2026-10-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Family of slain Pakistani woman demands judicial commission, rejects police findings",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSXF3eDM3Tnk1bm12TEtjVE04ZXV2cExkcUZfY2xnYmYxQ21ia2dPbXlHX2plWWtLU3dJbXhoNkprNVRkeHJ4VnRzTjgwR3dGczJOVVYtWk5KLXU2UGpGY1VMYS1yaUdDRkhVVmtBT1oxUVY3TXZRTGxTNUhuQVFtVHNzR2l3TTFPSVNFTTJKQ3VsamFEVEp5d1VXR1p2T1FYaTcyVmVJQ1FWVTlXWThGYUxyLWFLT0kzZjM0R2NEdk15UQ?oc=5",
+   "published": "2026-10-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20261017-6b9a": {
+   "title": "Two police head constables martyred in attack in Balochistan’s Nasirabad",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2635383/two-police-head-constables-martyred-in-attack-in-balochistans-nasirabad",
+   "via_google": false,
+   "published": "2026-10-17T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Bhaskar English": "icons/bhaskar-english.png",
+  "Daily Times": "icons/daily-times.png",
+  "Geo News": "icons/geo-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The New Indian Express": "icons/the-new-indian-express.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

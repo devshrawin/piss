@@ -1,0 +1,46 @@
+{
+"id":"inc-20260813-5f2a",
+"date":"2026-08-13",
+"date_basis":"published",
+"district":"Lahore",
+"province":"Punjab",
+"branch":"police",
+"toll":3,
+"low":2,
+"high":3,
+"status":"confirmed",
+"independent_sources":6,
+"basis":"3 deaths: the highest figure carried by 3 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":3,"sources":3,"publishers":["Dawn","Pakistan Today","SAMAA TV"]},
+{"toll":2,"sources":3,"publishers":["Anadolu","Dunya News","The Express Tribune"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-08-13T07:00:00Z","from":null,"to":2,"report_id":"r-0112232ab0","why":"The Express Tribune reported 2"},
+{"at":"2026-08-14T07:00:00Z","from":2,"to":3,"report_id":"r-4f5f1e05fb","why":"Pakistan Today reported 3"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-06d8937fc0","title":"Two Lahore police personnel martyred in Badami Bagh firing","publisher":"Dunya News","url":"https://dunyanews.tv/en/Crime/967814-two-lahore-police-personnel-martyred-in-badami-bagh-firing","via_google":false,"published":"2026-08-16T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-fd423fc935","title":"Three cops martyred in Lahore attacks laid to rest","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2623929/three-cops-martyred-in-lahore-attacks-laid-to-rest","via_google":false,"published":"2026-08-15T07:00:00Z","toll":3,"kind":"incident","funeral":true,"syndicated":false,"group":6,"rule":"district"},
+{"id":"r-c77e9472cb","title":"Three Punjab policemen martyred, two injured in targeted attacks","publisher":"Dawn","url":"https://www.dawn.com/news/2022696","via_google":false,"published":"2026-08-14T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-7897e9af17","title":"Two cops shot dead in Badami Bagh","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2623816/two-cops-shot-dead-in-badami-bagh","via_google":false,"published":"2026-08-14T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
+{"id":"r-4f5f1e05fb","title":"Three Lahore cops embrace martyrdom in separate criminal firing incidents","publisher":"Pakistan Today","url":"https://www.pakistantoday.com.pk/2026/08/14/three-lahore-cops-embrace-martyrdom-in-separate-criminal-firing-incidents","via_google":false,"published":"2026-08-14T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"district"},
+{"id":"r-47ba23e71c","title":"Funeral prayers held for three Lahore policemen killed in firing","publisher":"Aaj English TV","url":"https://english.aaj.tv/news/330467872","via_google":false,"published":"2026-08-14T07:00:00Z","toll":3,"kind":"incident","funeral":true,"syndicated":false,"group":7,"rule":"district"},
+{"id":"r-440a7857d5","title":"Two police officers killed in gun attack in Pakistan’s Lahore","publisher":"Anadolu","url":"https://www.aa.com.tr/en/asia-pacific/two-police-officers-killed-in-gun-attack-in-pakistan-s-lahore/4027016","via_google":false,"published":"2026-08-14T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"district"},
+{"id":"r-1aaf5d4090","title":"3 policemen martyred, 2 injured in targeted Lahore attacks","publisher":"SAMAA TV","url":"https://www.samaa.tv/2087355165-two-policemen-martyred-in-lahore-badami-bagh-firing","via_google":false,"published":"2026-08-13T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":5,"rule":"district"},
+{"id":"r-0112232ab0","title":"Two police personnel martyred in firing in Lahore’s Badami Bagh","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2623737/two-police-personnel-martyred-in-firing-in-lahores-badami-bagh","via_google":false,"published":"2026-08-13T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":true,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Aaj English TV":"icons/aaj-english-tv.png",
+"Anadolu":"icons/anadolu.png",
+"Dawn":"icons/dawn.png",
+"Dunya News":"icons/dunya-news.png",
+"Pakistan Today":"icons/pakistan-today.png",
+"SAMAA TV":"icons/samaa-tv.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

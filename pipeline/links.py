@@ -104,8 +104,9 @@ def decode(url):
     return _answer(_check(_session().post(EXECUTE, data=body, timeout=(10, 15))))
 
 
-def resolve_links(reports, budget=BUDGET, lookup=None):
-    """Fill `direct_url` and `link_tries` in place; returns (attempted, resolved)."""
+def resolve_links(reports, budget=BUDGET, lookup=None, priority=()):
+    """Fill `direct_url` and `link_tries` in place; returns (attempted, resolved). Report ids in `priority` (those
+    the counted incidents rest on) are looked up first."""
     lookup = lookup or decode
     for r in reports:
         r.setdefault("direct_url", None)
@@ -115,6 +116,7 @@ def resolve_links(reports, budget=BUDGET, lookup=None):
     todo = [r for r in reports if not r["direct_url"] and is_google_news(r["url"]) and r["link_tries"] < MAX_TRIES]
     todo.sort(key=lambda r: r["published"], reverse=True)
     todo.sort(key=lambda r: r["link_tries"])
+    todo.sort(key=lambda r: r["id"] not in priority)
     stop, lock = threading.Event(), threading.Lock()
     count = {"tried": 0, "found": 0, "failures": 0}
 

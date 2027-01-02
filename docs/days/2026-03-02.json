@@ -1,0 +1,94 @@
+{
+ "date": "2026-03-02",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-6067420c83",
+   "title": "The Taliban have claimed that during an attack on Pakistani forces in Spin Boldak, Kandahar, they killed three personnel and captured one. Enayatullah Khwarizmi, spokesperson for the Taliban’s Ministry of Defense, said early Tuesday, March 3, that the attack was carried out in the “Sar-i-Chahan” area of Spin Boldak district in Kandahar. The Taliban also claimed that a Pakistani security outpost was seized in the attack. Meanwhile, Pakistani security officials have claimed that more than 400 Taliban fighters have been killed so far. It has been nearly a week since fighting between the Taliban and Pakistan began, and Pakistan has bombed various cities in Afghanistan. #8am_media",
+   "publisher": "Facebook",
+   "url": "https://www.facebook.com/8am.media/posts/the-taliban-have-claimed-that-during-an-attack-on-pakistani-forces-in-spin-bolda/1393520249484354/",
+   "via_google": false,
+   "published": "2026-03-02T08:00:00Z",
+   "kind": "claim",
+   "toll": 3,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-85e558b855",
+   "title": "Pakistan calls troops, orders 3-day curfew as 24 killed in pro-Iran rallies",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/3/2/pakistan-calls-troops-orders-3-day-curfew-as-24-killed-in-pro-iran-rallies",
+   "via_google": false,
+   "published": "2026-03-02T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "DW News. The death toll from violent protests in cities across Pakistan over the killing of Iran's Supreme Leader Ayatollah Ali Khamenei has reached at least 22, media reports say. Authorities imposed a late-night curfew in Gilgit and Skardu, where the army has also been deployed on the streets. #DWNews",
+   "publisher": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWE11UkhBd2hmWnE2MmJlZm9OaVBjbzYzYTF1ckY1T2Y2ODJNb2dfeTExTmFUSXdlUEJHX3BvX1RQNzE0ZkV5ODRPQnBic09KYWVDa0lYSHVFUEFDT2xxVnlRWDJDa2ZXdmhYNnI3R2R2d293VWRTb1ROUlQtR29RMDFFNHN3VkdTVTJySG90aGJ6WGJDekFDSkI5TnJKN0hrTjNGMmNlT1ZVSHJKVG50bFhMTXNud1Q1WXdqT1EyeENLUXhkRndRcmgxZ1ZSdzdEWUFTZGkzZWI3WkJOSGhGT0FR?oc=5",
+   "published": "2026-03-02T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan deploys army, imposes curfew in north after deadly clashes over killing of Iran's supreme leader",
+   "publisher": "Anadolu",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYVNvT0FGVGZJSzlwODZJQXRuY2dGSlFKVE5aMTBFT1lCOUliM1F3eHBGaGVUcE9tUjR6eUc3LXJYS2UwLWxOamxYNjhaenN3UUd1UDBua3p4VTVabHRUWG9HRmo5T3M3bXgySlY0TzRfOHBJdERjaXVJRmNjQ2tSY3VPNDFESVczOGZwLTZvMFI2b3FHQ1M5SktFcUU4RjJWT0pVUmM3dFI1VGtDOV9WYW5UNVlZLVNVdTFnZG9IbTJmRmxUWTR1cnB1bC1WcnFrTjJ0WkxoZXhHM19kbTI1ekxVWQ?oc=5",
+   "published": "2026-03-02T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Trooper Steve J. Perry killed in head-on collision on Durham Freeway",
+   "publisher": "ABC11 News",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUkJWRlJwZ3hFakwweG5hak5iY1Zya0R6aGpnSUk3MlJqcS1vYWQ1MnpvODBCbFBRMEQzWVJsdGhRc0xWd09PVThZTXNzM2tEZjF4NmFrTnZCN0F1SGxYVUhDYlBWVW96OVVHWXVVQmtnMWthUWNha3liX3RCX3hwVEhZQ0XSAYoBQVVfeXFMT2ZDRWp0UHF1aXRGSG9GWkI5TDdpVGQ1aDNrS09KS1JiRkFfYU81dUtoWFhSakVyTEl6aGNmY05xamNnNXBBV1JjZnBvTUl5U2pnRHFmMmY3QTZuTTYybHY5eVI5YXB5TS1fNlBuYTlWeXp6MzhCZVI5Z09VeE1sWVhsdklTR3JXZ01B?oc=5",
+   "published": "2026-03-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Trump says Iran operation could take \"four weeks or less,\" 3 U.S. troops killed",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlRWdS1HSGlJd3dKSkZBbWxwRGtTV1hIaDNydm1mbTlhc2VFN1dqTkRxdVRmdWZjbDZjQVlVZnFvZjVKUThJRHQwMDFja3B6RTJINlNCSGkwTEs4cFpycmhOREVmS2dkT0ctYWxCU2lwV004alg2UlZxcW5WMFFYS1NSR0hibzJEUjZrSjlaUmJ2M3dacFF3ZXFR?oc=5",
+   "published": "2026-03-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Three American military personnel killed in Iran operation, Pentagon says",
+   "publisher": "MS NOW",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFFBOXBBekNFelNuZXhhMXFGM214VE4zbmJyNFVPbEU3Sm1MaEQ0OTdIcGZMbzlFblVFQ2hNSHJTYmh4V1FkLUx3VWd3WHFGVnJoc2xfZGxvbkZUYTY1R0FQRV8tLXBaU2tyNi11QUg2d3BpSFU5TU44T0ZoWWFRbnYzdEIzeFJfRk1XTHhJSjlvSXdWV0JnS3BVYWt5X2c2b2haRU95MEdLQQ?oc=5",
+   "published": "2026-03-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan beefs up security in Karachi, Islamabad and Skardu as Khamenei protests kill 24",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU2VFZjJISVBEU3NRNGhxelh4dXBYMDQ3V04wSExsUDNPel9OTExLbVJCcGM5Z0xteWs3ZndZNVJxMzFmNUtKa3U1al9Cb0xyd1h4U01VYzZOdDlyYmZucUotbXhDS1VhWW44TmJ0OFo3bEY2MXpOdnYyZm4zNTI1T1pKeS03aGVKTkdPUE1WeUppdkVzaWwtVDhCcG1WRHZjYkpMS2NwUGl2QmVmVUFxNFBSUllrdWpzRFdpNmxtenF3cmhqVFp3?oc=5",
+   "published": "2026-03-02T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suspect in YouTuber Saleem Wastik stabbing killed in UP encounter; 2 cops injured",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV0JCLTFXWTNqN2VsMnI0M2stbVpWNHNwZFNwMW5qS2g2SndkZ0NiWEY2aFdfdDhKVGkxdDdZZ1FDQll5Wk5KMmphRGo5NE9kdmtqXzBxUS1JLWc0QnFmbXZrZnFJMHFFSmgzTGRaMUYwU3RsdlE1R2twUTM5ZkFzYVQzaXBQMDZQS2ZYTW1WeGwtTU5xTHZHWU41dDVrZWVzTy1CMjlVMUtZNFktd1gyMGwxVTZlb01TbUxGbUF5WVdyN2NBNk4tSlBvOGHSAdIBQVVfeXFMTkNpaEV5TTdIaEIyQXdXbnZUb0pLdjZXWTI1UkF2SldMQzgtY1V5S01PQVBZcTVReDhndW82WmtMS3FGY2UxdjN2SlJ3RzN4ZE90Q2dKekIya0RIcERDd3JOYU9oRWxfQVktcVI1cy1GcjhNamlXNDJsTmRqa3BTNjZCelJRUnFBU3ljaDdzRHVXZld2UEJiVWRsZkVDOHR5dDVlTmlrZlplVDVUQzhZbVJlY3MxVVVBLWZZQ1M3N2N4Z1lWcXF6bVBBWFRNb2U2b3V3?oc=5",
+   "published": "2026-03-02T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

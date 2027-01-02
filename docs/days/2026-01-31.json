@@ -1,0 +1,207 @@
+{
+ "date": "2026-01-31",
+ "counted": 17,
+ "incident_ids": [
+  "inc-20260131-1bad",
+  "inc-20260131-9764"
+ ],
+ "articles": [
+  {
+   "id": "r-03fe65a7a3",
+   "title": "Four Policemen Killed in Coordinated Baloch Separatist Attacks Across Pakistan",
+   "publisher": "Swarajya",
+   "url": "https://swarajyamag.com/news-brief/four-policemen-killed-in-coordinated-baloch-separatist-attacks-across-pakistan",
+   "via_google": false,
+   "published": "2026-01-31T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-0841db967b",
+   "title": "Two cops killed as separatist militants launch ‘coordinated’ attacks in Pakistan’s southwest — police",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/two-cops-killed-as-separatist-militants-launch-coordinated-attacks-in-pakistans-southwest-police-2631246",
+   "via_google": false,
+   "published": "2026-01-31T08:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 31 Jan 2026 in Balochistan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260131-9764",
+     "date": "2026-01-31"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-31d68eca4b",
+   "title": "Pakistan says 67 militants, 10 troops killed as security forces repel attacks in Balochistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-says-67-militants-10-troops-killed-as-security-forces-repel-attacks-in-balochistan-2631258",
+   "via_google": false,
+   "published": "2026-01-31T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-8c0b20deab",
+   "title": "DW News. Eleven civilians, 10 security personnel and 67 militants were killed in multiple attacks across Pakistan's Balochistan province, authorities say. The separatist group, Baloch Liberation Army, claimed responsibility; BLA videos show women fighters taking part in the attacks.",
+   "publisher": "Facebook",
+   "url": "https://www.facebook.com/deutschewellenews/videos/dozens-dead-in-coordinated-attacks-across-pakistans-balochistan-province/26507849798818285/",
+   "via_google": false,
+   "published": "2026-01-31T08:00:00Z",
+   "kind": "rollup",
+   "toll": 10,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d4d30cae45",
+   "title": "Balochistan on Edge: Coordinated attacks across 12 locations thwarted by security forces, leaving 67 militants, 10 security personnel dead",
+   "publisher": "Voicepk.net",
+   "url": "https://voicepk.net/2026/01/balochistanonedge/",
+   "via_google": false,
+   "published": "2026-01-31T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-f2d2991b8d",
+   "title": "Balochistan clearance operation kills 92 terrorists, 15 security personnel martyred: ISPR",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/648218-10-security-forces-martyred-37-terrorists-killed-in-india-backed-balochistan-attacks",
+   "via_google": false,
+   "published": "2026-01-31T08:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Used for the count: reports 15 deaths, matching the incident on 31 Jan 2026 in Balochistan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260131-1bad",
+     "date": "2026-01-31"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-f35666d77b",
+   "title": "Coordinated attacks by Baloch separatists kill 10 security personnel in Pakistan",
+   "publisher": "The Independent",
+   "url": "https://www.independent.co.uk/news/balochistan-quetta-united-states-india-new-delhi-b2911403.html",
+   "via_google": false,
+   "published": "2026-01-31T08:00:00Z",
+   "kind": "incident",
+   "toll": 10,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan forces repel coordinated Balochistan attacks, kill 133 terrorists",
+   "publisher": "TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xZDN5M2ZUVGdoY0VLQjg4Rl9oU3RVN0IyX0pHVF90bkpVVHFmUnZPOEZHUklTcWRmWHUtMHU3Zmw1X0RwcUtkVjRDQjZIWURRVXc0QkF1WEs?oc=5",
+   "published": "2026-01-31T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Retired Air Force officer shot by unidentified assailants at restaurant in Lucknow shopping complex",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdnNGTXV2cVVPbFpHVDN6aWVZN0FhZjY0V0RvN3B5V0xrQXBXSGd2M3pyRzVsREktU21SeGMxQWZ1dWV1WG5feXp5RFlQWk5sUlBZTXFFT3pfNmU3TVpZMzFISEdCdTdiMWtFNzZyYnQxTDNSakdpUDdrQXNJdVFBZGFuY2tpNnQ2V3MweGEwZHplSFpIc1pqLW9XMzd2ZDJpdXl5bHVuYjdaMDZWWVprZlhLRkxPVzd1b0hBMktZOFVpc3I2X3VzR0R2QnY4TGxoZGJ2OC1nOGxnT2JzcmR2TnhIaVFNVHN3ZG9rMjJXR0pkV1VoMi1kb0lsZFhrNHR0NDFnS9IBigJBVV95cUxORXQ4S2NsQ2Z5MHNLaXM2dVBMU2JNSEpSbXNvNVVBLWQ0UzQyck9YakFsTm5VSDl3LWhWVmswZGIxSkljRnFIcGprM0oyWWhwbTJaaWNfbm93cmJkbWx5QS1oNlZmajJlV1JYc01DamVUbGlCUHN5T21kdkQ4a1dzMFdzQUJOSVpFbFJQVHdvdmFWeUtyaEdRem5ncHJSNWp1OUNCVHQ3NmdQeG5fUGpZSjJtbkxLTGhhVkVwWXBMRVRSQ1cybE0tS01RcDZvMVpHUW1FRjYxcHJoeTdxY3h5Y1U0SlFOWEpBQXhCNFppMjhaWjVrQTRsNkNOMldLSXEwMFJvMWxacktFZw?oc=5",
+   "published": "2026-01-31T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Missing Bulacan cop found dead in septic tank",
+   "publisher": "Inquirer.net",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUEZzdVhrRUYzN1Q4RWVmUk5LN1VBd3dQeHdzT292aVVHcjZnX0YwclNOd2dBcTNwRXFJSmR0cHlaZ2Nrd01XZGtoZm5JWlRoUkFPMFcydkx6OWlVWERfbFhPVFBnRzFJTnVoOGxzQWo5RnpqNjFiVXo4RUlJNVZuSkx3cWxab1FObUVB0gGQAUFVX3lxTE1pN21pckdjWEsybHRBSzNxV21iZ1M0NG5HaU9jQzNFcXRJQzNtNHhuRnd2eUhUa0hhLXI3dllidjVLYmlvcDNvaklNajhyejF5MmNtajhVU0pVT19VOEZ2eWNKeThKbDdTTzVNdUdtMnczdkZFUDI1UGlpeURIOWQ2aWtqdjZzSUNYMnVkT0Q3cw?oc=5",
+   "published": "2026-01-31T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Nassau Co. off-duty police officer Patricia Espinosa killed by alleged DWI driver",
+   "publisher": "ABC7 New York",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTld6aGpONngybGZWVDRGSVJzQXFLVGExY2NZMzlqLWFoSUpfVE55MG9IZ2dyajFYdThKdkJkRi0zSnVycFdrYlNCR3VZRnIyeVRQYnRJQ3IyeDBoS2FpYWJLOV9tYVVOaUtQLUp1OHQ5cGhhZ0JncEZ1UG5uZy1OVUI0ckZ2MkZHTk9GTjcwdEt2Y01HUThaNHRQdjZxbnZZVWfSAacBQVVfeXFMTVBhTGNzeUpPT05zUXpSLURkX0JFbTlKSzc4ME0wWFdOUVNNRVRlZjd0ZTM3NkdPWjdOaW5mc1Vqc1RjMVd5akhDVUg4WEZUQWV2eDQ4ZGdhVUx4LVlkZWtRUkJUVDdpVkRnYlpSM0NDYzdiRk1ubnhYNlNiVHVvejlLVnFNdU9XM1FrN0RWbXNHRGRsc29yX1NjNVhYYi1IeFVmSUFYaDQ?oc=5",
+   "published": "2026-01-31T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Off-duty Nassau County cop killed in car crash; suspect charged with DWI",
+   "publisher": "New York Daily News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHRlaTU3clF6NU14Q0c1U3dxVU5uY1dhVjYxbHN0c1dTWk5iWlRtZGM2ak1qY1FrRWlLVGFVWUJHWWFpdzExUkItRjlfUWdzeGdnTmxxdk9GeGx1RFF3MGVBTlNJMlRtcGlqeGNoeW53NnVwOTdSOWlOdVVhbW5mNGxESTJTT1BOb005SXJlbUY4U0lmVnp3THRxTHhPa0FlWWJOdw?oc=5",
+   "published": "2026-01-31T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'Dedicated' Police Officer and Mom, 42, Killed in Crash Involving Suspected Drunk Driver: 'A Profound Loss'",
+   "publisher": "People.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQUlyYkZtRWtWWU0yc1JIOHdTcG5qckpqMlAtZHdlb21tVS16UGIyaTZrbWR5Zm5jNmVCUXoteHBRT19Cay12b1RZcDN2YkZlZW5NcnVuTjNEV0o0a2lZMHAwNjdlQXM3ZE5sZTF0UldTdDdBNkNyVkswbUhJYjJISGxaV2Q3cGlIMEFvN2ljc3gtTnJpVnBESlBsb1JXQW9ZMWtxWQ?oc=5",
+   "published": "2026-01-31T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Nassau County Police Officer Killed After Being Struck By A Drunk Driver In Suffolk: PD",
+   "publisher": "Patch",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOXRBaGFYc0RsSUJHRy01S2hqcTR2bERvTFNXRW1HVzZkS1BBSlFzTnVySHBheDFHNjdoWVB3ckZBUEdqOU5sT2h6TDhVZTVRU2NKUmdkWWc5ZFVWb2RVS3c1WGlWcW9QMkcyR0FjTFNlaHR5ZjRIa01MYU5nSzljbFpiRmZuRHhJWXByMjR4aXYtS0dZVnU0RVNvYTlHS25NelZCOERhSHJTLXhxNmtrR0ZHUU5HUQ?oc=5",
+   "published": "2026-01-31T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Beloved off-duty Nassau County cop killed in crash by suspected drunk driver on LI",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkE3N2xna0xHQk8zN0dTQmw4c3dTLXBrQnEwY0d3VTRqZXFTeXNCYnBfTlZRYmFITXdmRlNrQXVJdmdxLW96Wkt5V1NLZG5VMTRSd3dWajRXSEo2QnFjUnNUc3RfcUE4dm0zYmFNejZoVm50cmRYN25CRDJ3VDVoNEh6TU9yLUQxZTNKWi1SMXNnYVgtRkZTVHJRVWI5QlNOenYwN0VQbXFNZmMxLXloS25OOVVkZjlORG9hLUZR?oc=5",
+   "published": "2026-01-31T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "NYC doorman killed in wrong-way crash with NYPD sergeant had dreamed of becoming a cop",
+   "publisher": "New York Daily News",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN0pSbUNoeklUSkwwa29YTVJOY2tsYWtBOU0tcjNsWkNfdGlDcDRwX2liNUxyeVJUWU9KcVNHcDFxSUsyb2xQQjh1RVJfcmRmcUNnYXB2dkI0TXZRZkpIbHpyTHV4cFhRVWZCaDlSdl83aEtUZXlTUWNaUEo0emZuSEJhVGktVDNQYXlhaFRUQ1Izb0NCWHNJZkh3Y1otT3FvTU05eTk4QUt3akZwVHdZWkNLdUhjSWpOaDNuVVRSQnI3ZU8x?oc=5",
+   "published": "2026-01-31T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260131-1bad": {
+   "title": "Coordinated attacks in Balochistan kill 15 Pakistani soldiers and 18 civilians",
+   "publisher": "Ariana News",
+   "url": "https://www.ariananews.af/coordinated-attacks-in-balochistan-kill-15-pakistani-soldiers-and-18-civilians/",
+   "via_google": false,
+   "published": "2026-02-01T08:00:00Z"
+  },
+  "inc-20260131-9764": {
+   "title": "Two cops killed as separatist militants launch ‘coordinated’ attacks in Pakistan’s southwest — police",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/two-cops-killed-as-separatist-militants-launch-coordinated-attacks-in-pakistans-southwest-police-2631246",
+   "via_google": false,
+   "published": "2026-01-31T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Ariana News": "icons/ariana-news.png",
+  "Geo News": "icons/geo-news.png",
+  "TRT World": "icons/trt-world.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

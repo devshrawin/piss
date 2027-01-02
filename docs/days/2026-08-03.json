@@ -1,0 +1,210 @@
+{
+ "date": "2026-08-03",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-327ac1449a",
+   "title": "At least 14 people killed in suicide attack on Pakistan police station",
+   "publisher": "Asia News Network",
+   "url": "https://asianews.network/at-least-14-people-killed-in-suicide-attack-on-pakistan-police-station/",
+   "via_google": false,
+   "published": "2026-08-03T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-45eef2381c",
+   "title": "At least 14 killed in suicide bombing outside Pakistan police station",
+   "publisher": "ANI News",
+   "url": "https://www.aninews.in/news/world/asia/at-least-14-killed-in-suicide-bombing-outside-pakistan-police-station20260803015813/",
+   "via_google": false,
+   "published": "2026-08-03T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-94b3ce5629",
+   "title": "BLF claims 97 Pakistani military personnel killed in July operations across Balochistan",
+   "publisher": "ANI News",
+   "url": "https://www.aninews.in/news/world/asia/blf-claims-97-pakistani-military-personnel-killed-in-july-operations-across-balochistan20260803134427/",
+   "via_google": false,
+   "published": "2026-08-03T07:00:00Z",
+   "kind": "claim",
+   "toll": 97,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-98c3380963",
+   "title": "AJK information secretary says 7 law enforcement personnel martyred in recent unrest",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2020373",
+   "via_google": false,
+   "published": "2026-08-03T07:00:00Z",
+   "kind": "recap",
+   "toll": 7,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-adf375a5bc",
+   "title": "14 dead, 18 injured in suicide blast near Swat police station",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2020298",
+   "via_google": false,
+   "published": "2026-08-03T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c70a64c5c3",
+   "title": "17 Killed in Suicide Blast Outside Pakistan Police Station",
+   "publisher": "StratNews Global",
+   "url": "https://stratnewsglobal.com/world-news/17-killed-in-suicide-blast-outside-pakistan-police-station/",
+   "via_google": false,
+   "published": "2026-08-03T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Suspected suicide bombing at police station kills 17 in Pakistan, officials say",
+   "publisher": "Internazionale",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMy1aWFRaZ2VfRDJPTENpWWRhODRwQnpVWWZDbHlfa0EzRkZfRVZ3Zm9rZXhXc3MyUDJOVnlHUVJuR05abWJ5QzFNMkV4QUY2OWhWSEI2cFBSWWVwaUFDMG1wZEtOTDNIcUZSeEZTZE9XTF9ESDhMN0NRWmJtd014YUhHWEdSeWNjOW9kVWw1cEtYc0RMNUthYm1BcTAxMkF4YTVnTUo2R1NIcVY0Ul9pN1g5UGlaWEJvdFFvN1BfaXhlUXExOEc0V21xekdUN2VDV3JQOFl3dnpwR29jQVdlN3BqZFM3UQ?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Death toll from suicide bombing near police station in Swat rises to 17",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1FSkJjS0pkSUpnSTVDYS13ZFBxVkVFbmdsQWUxS3NMY1Izb2tJQk94RVZnMnJDWXlQdDdaQ2FicDJqSG0yeXZ0OA?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Soldier, policeman killed, many abducted in Zamfara",
+   "publisher": "Daily Trust",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VcnhvSzA0MVdkdHN3UW01bGo3TnRKX3gwYkRBZFBRM3JZNkxXUTI4TEFQMjFycWxRMVRGSlVxWGgtLTAyWURsN0V6OWwxZnhDWmVfN0xOZTZCNWw5cUdsbGxkMFphQmI0aHFZazdITENEQTVBS1A0andMYl9BQQ?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suspected suicide bombing outside police station kills 17 in northwest Pakistan",
+   "publisher": "EasternEye",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0FiZ25tZEFNZzB0cGl0c0FQeVlLbC1VS0hrODhZNURneXc4ZktUSlRhNERpeFUwY2hmdWF1RW5vdjRkSHQ3andHTjlwMjZ5YUFtRjJEcDA5dEFaWjdsaElOU3ZJbHluVkJaOEtiMU4xc1FpeTJRNFhpUF9ZU2dpM2Z2RQ?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suicide bombing kills 14 at Pakistan police station",
+   "publisher": "Borneo Bulletin",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMndvWVJEY2pOZXkzZG41WGExQko0enNObndaNkgyY0NUejQ2bEhBdlotWnBMVzh4V2RlelNvdWthWEJtY3FaMTlsNW4xVjJ2ME42Rm5ldkF4RllVTkVHcFpsNjhlQnRWdDh3OHl6QUJpdi1jNWwxUkVHbC1iaUFVenlLUEgxLWQ1MFE?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Swat: Death toll rises to 14 in Kabal police station suicide blast",
+   "publisher": "ARY News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWGpEaXNNMlF4WDFCOEtlZlhZS3otTHBEcEtSZTdUZkJMRmZlUTAyZ2lJbjQ2RExPVHZDM0E5VVNhblpUTG12TVMxbEdPRTg4cWd5MHpxQzZaRVZaR2ZOWW9QaVd4a2ZXV3FvSUVuaXViOHJhaVNJWVhRNUtzWU1tZm5KTV93bW5LYU54Uw?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Army officer, policeman killed as bandits kidnap Zamfara residents",
+   "publisher": "Punch Newspapers",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2tLRktraVE4VXo1VVoybGZrS2hab1oyTUJvR2tzYklVQlZNbkdJSFM4aVJOVFl6UEdDR3JQYTBicEdYeWlMdW1UN3poWURvVC1HS1lMNTlBVEUtUXVmWlpscUY4V3d3SlVNVHU2U21ERE1ndXg3WFlOV2ctejUyLWsxbTQ5TVpNaHVfTVhvSQ?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Death toll rise to 15 in suicide attack at police station in Pakistan",
+   "publisher": "IBTimes India",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUkxvMkhDRFlqLWMzYnpEZ0NxemJnRF9Ka2VkcjJDZVhSTGhJUVc3VHpKUDdYQ3o1dTdSZkc4QVUxQUpaanNQaTZIM2FGbVZTWkZBa0xkeV8yQzhKYlY1ZnA5Nnc5TFY3ell1dXNGU1BUUFRuM1NsQXFyMmd6TVdadE1fNEl4a2tOOFpQVE94U21Hckt0?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Trinidad: Off-duty cop killed in tragic Siparia road crash",
+   "publisher": "WIC News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVDFjcTZnUlBHUy1Fb2hQeG9ZVE40LUF2Z2pTMmt0dFlnY0VHTVoyay1GbmU5SUtxS1BBWWV2LU9WWlh3M2xFNU9JR1NEamJwUlFXdVhYbldXMlpVdGM0ZDRuQzQwWTVQNjV3VndTNVJBOFNIRVY3OWt0U3NMZE5mSEZDRVQ3c3lvYVpCXzBYMkp0ZHRjbllTYQ?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Greenland police: Ex-Fayetteville officer facing rape charge appears to have killed himself",
+   "publisher": "The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEQ1bXBROG9VdDZDUkJOUDVuNzVFS1htX1JZbmMybVBCMGNCQ1VYZ2xFVVpSbWcwUlU4Q1l2dGNmYjhaQl9vb2tQNzNyaGgzdjBDT0stWjJnWkp3UzFaQmFGaFhOZ19WVjhwVWpZZzlGRkxQVVU0M0QtRFlPUlMxVjF0WUdoR0VrNnBGdm8xaW9mWEFNSHFwNUpWUm8?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill several terrorists in North Waziristan operations",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb1g2RndEMDU1aXVxQU9hUFRvaDJiZkU0Vm83YnpQSk0tdXRRLUpFaWdtMjZfOE5PVW03X2hUQmQ4cXlGVm9NMlhrQVpOaEF5a1VDYUg1QlFCVWlSRjlmd0doMnhfVzg4cXdrTUVpYlVkN2pqS0QwZm93bzgzazJYdlhOX1prSjdZYk11SHJLS25Wa1JsM3RKaTRoMHIzYjJMMlB0R3ZmcFFUTUHSAbMBQVVfeXFMTy00SlBGR182T1NSOEI1cjI1VTg0WURJVjVUdnRNeUN4NFJ0Y2RwS1B0YU42MV9IYUh0OWhDcFNsRm12NHVPTVFuTTdQS3EydFZ4cFAtSUpxTDA0c0dLVVdobHF2eml5MGtfZWVCa09jRV9NNkdpMWF2TDdhcFFPUm1LTWp1dFpxdGJXY3RrTEkyeW9Mck1xQkNReHktcDJucUQxMk55X0F5UzlJODJMSVByZFk?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani cleric killed in targeted bomb blast in northwest, say police",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTG92by1DLU83NW1LNzBRSEFrZ2ZtelBPR3djVm5QbFZBTE00WTBFNVllTVF1VWlKaFlydXlxQUF1N25QWGtoWjBDRkd0NnlNSE0zNjVlMmh6aXJpNjJYd19IWjNWM1ZReUNTRzFpWFMwSEQ0eHpPeExZXzVhY1kyMWpZeG5velczdHp2UGg1d182azBGcG9abzRyWEtJYXdBWU9WNElMd2lUU0MzMW9iRw?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Madison mayor seeks to end 'autonomous zone' started after police killed armed man",
+   "publisher": "Washington Times",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVENxZTNIc293cDdtT2JWWTVXeDRUUHNaeFg0WkwzQ2l3MUVSOEhTNzRMRVpPbnNjcFRvdU81UW9mUDhWSmRPbnBOUXNRUmRZQUJxb3FkNlBZQms3anNKdGFwTDBramRfMnA0a0ItbTlPSmZQS0k0aTAtRDFqd0NIQlpITHRta2ZDSm5Xb1A4SWZJZVljREVucEJ5eVRDRmlLanRuWlhITjFqNlJKRXRhVTFtYzd0Ymc?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Aurora police officer indicted on murder charge in 2025 shooting that killed a 37-year-old Black man",
+   "publisher": "The Colorado Sun",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOE4yaDVTTkY0b1ozbjh6ZDFfQnNWWlowNjgzcUJWY1RncG9Ma1hvYjRrY05kSlV6M0U0VnBXTFljMlhZQTE5U19rYWt3ZS15R2hfaHNwT1loSWZEX2hFUFFBRGRwZXctSTBPNHFVT2lybVh1RDAwYUJ4eVFUeHg0RV9iX2JIYkJlRlVkcVBqNnRDYW1ndTNkZjZlSFZHTmxhaW1ySm9TcllIOVlNRERZVXJPU25tSTVCRzU4?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suspected suicide bombing at police station kills 17 in Pakistan, officials say",
+   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVTZuMDlfeGlmTG14UGlTZ2EtWHd6LVR1Nk9zSlE1ZDNwZ19PbTVnS1B2bktSZnMxRjFYaU9RX29Xa0djazNpRW0xVThaOHVtVW0xZTFiVURWd1dGNkd0cWV2OHNLcGI1OTVOY19JUTdTX3RiZmE0RzdHWjdTd29jLVlMNUFtM3R5cHBkNHYzbjVqYkh4eXlGNUtDYlduVkxOTG9jaWlZS1FHN2J6QjZTb00zWC1mblRzcFhsYjYwWUgxb0YxNTRYZXRPcjUxUQ?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "ARY News": "icons/ary-news.png",
+  "Arab News": "icons/arab-news.png",
+  "Borneo Bulletin": "icons/borneo-bulletin.png",
+  "Dawn": "icons/dawn.png",
+  "Internazionale": "icons/internazionale.png",
+  "Reuters": "icons/reuters.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

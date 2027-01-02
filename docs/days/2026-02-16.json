@@ -1,0 +1,93 @@
+{
+ "date": "2026-02-16",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-e8949fd152",
+   "title": "Pakistan: 2 dead, 17 injured in IED explosion near police station in Khyber Pakhtunkhwa",
+   "publisher": "Firstpost",
+   "url": "https://www.firstpost.com/world/pakistan-2-dead-17-injured-in-ied-explosion-near-police-station-in-khyber-pakhtunkhwa-13980451.html",
+   "via_google": false,
+   "published": "2026-02-16T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ff98f1bf1e",
+   "title": "At least 2 killed, 17 injured in explosion near police station in KP’s Bannu",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1973657",
+   "via_google": false,
+   "published": "2026-02-16T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Motorcycle bomb at police station kills at least 2 and wounds several in northwestern Pakistan",
+   "publisher": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTRwOWhucld5NWU3TENodWhpVVczMVVqV0ZpVDhzYmxxakJyNVJxb016Z2V3S0E5Zl9heVB5YjRua2hvNjBkazctWWktR0s5SVFpY1BHRi1fUF9zNEhnZkRDbkwxcVNmanlsSklDV3l6b2xpcGowZno5YkVSVzN5Qi1pSTRhOW12OXl0NXZGd29QZw?oc=5",
+   "published": "2026-02-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Video. North Korea opens homes for troops killed in Ukraine",
+   "publisher": "Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXF3Smw5d0JBTnoyc19SbUFGd2tJNjZsdVBEXzBFT0lZdGlPVHA1T2FxOUR5bDNvU3cwd05vckw5eTM0N1RHZzZiTGxpQ05QLVBnQmJTTWw2Q0Nxemc4bDB0ZlRPZDJTc2FLN1JjMHVkWks4WHI3TWk0T1ZhYjZycXFtdVBzX0NtMXF0bV9hbE5hWjhzQlMycmRR?oc=5",
+   "published": "2026-02-16T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police officer dies, another wounded in Indiana shooting; suspect in custody",
+   "publisher": "WNDU",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUx3LTBmQnBzREY2bXVrMHE1eGc3ZUpZUktYMnduOHNPSzB5MWpqZFM3UkQyTHFqZmZWd0pzbGY1cEc5WWZPcDh6cC1IYl9FY0xpSG1kekNTSm1BMEhGNXRaNEdJbGNSSjNDVXUxeGItamRBTlBGTjNWQWVPODBsWk82aE5rYjhoUEhCUGFHZ0V4bnNXUVd4Tmw0Um1JVnPSAbMBQVVfeXFMTWE3THNGMEZfdjBVQkpydnBWNk9McU9LQnd0V3REdm5hUDVkRlp0Z21TRFY0dUxqeUNMcTFwcFJhOUZHVVJOam5Xd090dnJOVElWWUlNckRTRXBTZmtxcnhUU1BueUc4UlRvTTFMYzB0OTJsdHc1Q2RqTXJvVTR6a2dWb1lCcmppQWdERTBHOHlfTVBEZkh6amR0a3hDb1VFUGxfdUtLbFBHdllGLWtLaVI1Tms?oc=5",
+   "published": "2026-02-16T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "1 soldier killed, another wounded in Negros clash with NPA rebels",
+   "publisher": "Inquirer.net",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZFJ4ck1oMmgyd285VjA1NDF6SnA3MzJFblhfT0FydndrUnYyTUNZbktPT2hNRU9NOGYzcjYycmt3RmxCLXVMcGlQcDl6ZUlFdHluUnJHVzlIYjdTa3UtT2ltbGhuT3VTTjAyY0NSaVNVR0N0UFd4dWQxb2dxbERxOXVNT1JFOG5fb1JQdHc2c0tCVXRjMjBPa2ZwdUN3V09uR1BCeNIBqgFBVV95cUxPaW5sc2ZMd05TM29zeFVKTklmVER3QS12NFpmUDVpMlVOVkZYVWdKQ09pNUN6ckZzUmJ3anAzeWp2ZDI4UUNQWDNDTlNCN3lSM0E1SzhhTGFDMGwyVzZLMkFmYk9mSDV2R09iaVd6MXkyaXNLbjB4RUZBdS1fWDBGNWt4b3VxSmIyN09YeFd1S1ZETzFVQVhyWEIwaEdRVlByR3ozYnJ3eGhvdw?oc=5",
+   "published": "2026-02-16T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "North Korea opens a housing district for families of its soldiers killed in Russia-Ukraine war",
+   "publisher": "巴士的報",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdElVb29yNEJGd0VyYlBHWFF0UkVDTmFVV1h4UnhQZEozWmN5VjZXOFU2UnNGXzEtaFA1bXFRLWJ3N2g1TTM3X1hMNk1lZTFQaFdCZVJfLVhCVFVqQnV1MVJBVlp2RlNBQjZsZS01MHRwX09TTTFHT0RDcE9wOFM0dkxmMWRsQWhUcEQtYVpSdnNTZTZRQUhDVTBPV1pXU01VeDBwak1Ga0V4T2JHQ0tWNTJUT1NEU2kyTVR0bkh5aWQ?oc=5",
+   "published": "2026-02-16T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Motorcycle bomb near police station kills two, injures 17 in Pakistan’s Bannu",
+   "publisher": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMUlPZjZvSzZRTnh0WU5aRU54TVpzMU8xbllSNUVwbDlScVRmRmIzWUhZRmpGUjl4cGRqdmU0TkU2MFZqalN1VHRiNDBFMU9JbTRjbzVJTzR1MlEtcnM5dnFUUTBBTG9uYXVKS2tPdzFlSFlwVGtUU3c4S2xWZ3RGS2lYb1JEcE5kSkxZREJDRXhycE96SlV0cUpveWR4bG9RNld4dGhQMWxZeC12NEF1YVM4TVNINkNrN2ozNmtQTkRyRERSeUlr0gHcAUFVX3lxTFA2ZWRWeXdZM21MTG1UZkpNWmUtQk9EbzVfYlp2U2dCU0JDRnA2YjFuRWVybWNQdldtU24ybWVkcENaN1JJd0VCWUtNbkE1MTFUMGd1dUQ3MU9zSnMxb1A2N2RaUUpCTW9xWUVIcktGeE9vVkp3YXNwR21Gc2Nfd0htV0FjR3RBbmEyNm9fTEtDNGVjV2VZV1JzbFhwcmF4ZWJrTGc0MHZYREhqbm5ma3Jxc2FqV2JUSG1aV3pBMEhVX2o2SUxwbjRlNU5rVnpWbDBnLVQzZldUVXVWSUU?oc=5",
+   "published": "2026-02-16T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Beech Grove police officer killed, another officer injured in shooting; suspect in custody",
+   "publisher": "WTHR",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1lVMFhhNDhUTTVFMzlIdlRBQ0YtUjJ3dG5fSVZvUF96VGU3Y0UzMWtRcGItMElDRG9aSVJCbHNaWUc5RVE3b1BOc1l5ckZjWkIzbDF4ejRoazh3WmZHS3VkeENzV1Z2NGJjNUozUTRRNWFkcWRyRWxpOFlhd2dqeUQ2ZF96UlJNamF5TWxEd014enh6Mlk1TXNVa1ZVSXBfcTRPVHFCdGxQM2tHYlo5c29PNUJMWGhjNHU1RUV0b0pERHR0LW9QblhOWUtCWEE?oc=5",
+   "published": "2026-02-16T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Firstpost": "icons/firstpost.png",
+  "Gulf News": "icons/gulf-news.png"
+ }
+}

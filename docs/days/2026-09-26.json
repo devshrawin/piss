@@ -1,0 +1,221 @@
+{
+ "date": "2026-09-26",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-0d35660966",
+   "title": "12 killed, dozens injured in suicide blast at police checkpoint in northwestern Pakistan",
+   "publisher": "Anadolu",
+   "url": "https://www.aa.com.tr/en/asia-pacific/-12-killed-dozens-injured-in-suicide-blast-at-police-checkpoint-in-northwestern-pakistan/4070173",
+   "via_google": false,
+   "published": "2026-09-26T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-50ff96821e",
+   "title": "11 dead after suicide bombing at police checkpoint in Pakistan",
+   "publisher": "AL.com",
+   "url": "https://www.al.com/news/2026/09/11-dead-after-suicide-bombing-at-police-checkpoint-in-pakistan.html",
+   "via_google": false,
+   "published": "2026-09-26T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a48520492c",
+   "title": "Cop martyred as CTD foils terror plot in Peshawar",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/print/1439508-cop-martyred-as-ctd-foils-terror-plot-in-peshawar",
+   "via_google": false,
+   "published": "2026-09-26T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 24 Sep 2026 in Peshawar; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260924-ebee",
+     "date": "2026-09-24"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-c59bbf078f",
+   "title": "11 Dead In Vehicle-Borne Suicide Attack At Police Checkpoint In Pakistan's Khyber Pakhtunkhwa | Exclusive D",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/6-dead-in-vehicle-borne-suicide-attack-at-police-checkpoint-in-pakistans-khyber-pakhtunkhwa-exclusive-details-ws-l-10354552.html",
+   "via_google": false,
+   "published": "2026-09-26T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-e666c1a512",
+   "title": "12 Killed, 35 Injured in Suicide Blast at Police Checkpost in Northwestern Pakistan",
+   "publisher": "KabulNow",
+   "url": "https://kabulnow.com/2026/09/12-killed-35-injured-in-suicide-blast-at-police-checkpost-in-northwestern-pakistan/",
+   "via_google": false,
+   "published": "2026-09-26T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan: Suicide bomber detonates explosives-laden vehicle at police checkpoint, killing at least 11",
+   "publisher": "vijesti.me",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbFRhZ1FuMC1xcGxVcGRMQS11b0h6SVpXbnRaeDVCZTZJOGhPRF8tMjhhaGZvY3hWSURRU3RDR0FVc05JVGFYODhBU01XUnRuQ2VkSU9oV1J1Q1NsTEZacWpDYzFVYW1RVWFGeWNpRnh5UXBzMzZvNGFsNnlHSHRUYU16c1VxWXVic3ljLVUtY0tBN0pvMnFnZmRXS0Q5RUZEU0VtMklEWF9vMVdRYW5FaW1fUUVSX2tHcnB5OC1pUHRjSUJidU1xM3B3d08xS2Q4NTVFTkhyWUJPMEVp0gHOAUFVX3lxTE9EZGJ4SjhLdmMyMFJsNHc5cXdxaUg3Q1ZuVDhXdUI5cE1kN0FqeE9Nclc5MmRpMzlsVjVjd3o5QkgzU1hsR3JKRVZqZmtMbWtlZy13WGJjQk9kSjRHUVdvbGE2Z3ZaYXJjY2IyaDl4R1FxYVk1NGs0aUlSUHpZSmN2RXFMRDRTSDNjcHhYZGRvR0hUSUlpVExhQmNDdmNhRjJFTHY0VFJPQ1ZtS2tRQWxUS3BUX2RwOWJ5a2VZUjVqMmxaZThza2pPYnJISFZR?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Delhi cop dies in celebratory firing at family event in Hansi village",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPR1Q2RWQxYjhSMU9VWl9oN1oxX0ZXSDlJLWJHZ0x3b09GYm9uTF9fV29qS2xtaTc0ckJvZEpwdlNRMm1VdmVUSjRLZHNyZUNaTEF5ZEU1V1VNbXpoTVJkUHNnZ0RsZndTbTJYaThTSnJPOEh0bU8wbU12VWdmX2VDRmZiT3lPT3YxR2cwT2lwQXlBX2lHNVUyNkdZdjRfZGJQdURKQmN1YWpuNFJpeDNzWVM3WElKTHRfWHV5SURUMk13aG5QM0tUYnl1amk5alpyUEtOdXYzVzNpeWNMY19tMtIB5gFBVV95cUxOMGRCbW5Ld1k2RXNtek1EZmxFdFk2Wklab3ZPYmdWOXRPNGpaX2hTUjBJemtQeEQyOUNFQVV4Ymo0SGtlRHl5eDVqQUJyVURpbEJ4X3d0X3ZJRGFHc0tEVGZhXzRBZk82V0N4N2tMNGVSOE04N2RDLURib3hrbTMtR2I3SVc3b3JCekoxSFhGN2hnWTV0UzVJM1NHTFNKR2lEdFJROGpSMmpTSTRVekFYQm83VkdwLU03bFhvbWZGNFQwVU0ycU8zRXZnbTE2U0MzYzJDc0x6VjlKOFlpb2ZOTmlSclhXZw?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "33 Terrorists Killed In Counter-Terrorism Operations In Balochistan This Week: Pak Army",
+   "publisher": "ETV Bharat",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeEtpS29ySHFteDNDaUxMY0F0RFAweENMOEZ5SEJma1VRSnNqaFA4RjVaWWZiLVlHNWliQ3JTeURjbmdfSzJtbkloUWtHQ2hUZEZ3Nkc3TXowa3MzNkxONHBIY2otanVBZmJRdWwwT0FTWXZ1Tm91VFNqLXNFOThYNzhsZFNIWi1jaFg2SDZMNmZMb1A4ek41aFJCemRzOFNsS2x1Rm5IZzR5SGw3OXh0SHk1WFd4TzlfNXVxUkNPS3YtWkJXM1pBb25HdElxVjRGcDJDa0JkNldUeEdhUzgzS3A5LUtuN2JpZl9zUEFfVVPSAfYBQVVfeXFMT1JvS0FhTXVWZ0toMmxzWV9oSnBFLXZ5bk1JSTFnYlNKN0xkMTAzSkJaRWV5UkhjbmJPd3lRN3E2SEJiZXlFSUs1NTREVWVKRXpCOU5hWWk4YXBad3MxRTdxZll0aldfTEhWTHc4NlJiUFRMamFQN2JHckJHWlFVOWdxLTBZQWt1M3d6WE5ld1lJZEFHTjc1Ni04enRLNWxDRU9rOWQxMFVMcFBOSXNCV3RpejJZOFN6QnRwZW96LW5BN1NkQlBYQlFKOGNXNkFxLXlzOEVzMmFpcXIxdTU3dk1IUnlaeGV1OEhnVjhNY3h4eC1ETzZB?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Attack On Security Checkpoint In Pakistan Kills 13, Injures Dozens More",
+   "publisher": "Radio Free Europe",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaMjQyS081Tzh5MmZXZXFsNVVHQWxWTjI0dklDcUpCMHZWLUxNNHZSOW13Q2prdXZDRHY4cHpfbFA3TTEyRTJGd2k5bno4Uy0zWlBuVmUwdFAwZ2pxM0wyR2wyV3c2NjJPVEFITTdTOWJ1dFNlWjBCUW5TRGHSAX9BVV95cUxNU2RWSWc1R2JPT0J6aGUxcEZXX3RYZ1lhLU1BYndReU83SlJPeHo4WmljeVoxNnZkeWZoMHoxM25zRUVmRm5xb3hRcVN2cHZFOVZoeTAxUFhfSWl4TEZKd05BWnZoTHlvenZtQzRDNXRpeW43WU5VMGxzUW9NMTJR?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Thane PSI killed after man fleeing police vehicle attacks him with cement brick; accused held",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQNXNGSHFNSkdJX3BleGVCNU92R1JETUVvNlROVXY4Sk5fLUgyZGNnekkwZGJpZDlBYkZHR3UwRGdpU1B1LWtsSldfMWlRaFB6NWxlYUlOeWVhLVJJcHRINWNLM1hsQi1NS2JvUHRyZjkxdkZ4Vll1QmN3amhsWmo4ZnhQRFhZUTd5N3ZCd0x5aFQ4TEVjUGZEUHp1LWJNTDhERVhDeThfUjhTNFgtZVdNZ2Y2OURXV3pUSXJnVm1XOXV2ZDRkd1V2NWk1a1RVbGFzZUE4anlfUWF3Q0xXQWlpSFVNVGRrRW1ya3NCbDdWTkZaYTVELTlVbjVtaXlObWIwRFozc3hadlRrQdIBkAJBVV95cUxPc29tM3BxVjB1VWM2ajVLMklYTFJQbUJtempQSWJoMnJzYnhVRm9LNWdQbld5N295YS1vdm9WWlRQa21NZ1ctMFJhQU5jMThMTURpOVJQVk9MZUFjZGVBeFZjVWlRTzVaQ3JDOXo1STY3V2NNd3RwenJkY1JiTW9IRmR6bG9UQlZ5aTJkZkdpWlF0X0VBTVZ6NXY4X2tMM0VmS2hvR0pqMTdCMkJPVFhfQjNrQ2hzd0VuWS12U2FyTGpmSWNpTFhUOG9TdmpGX2l6eDJmQjJPMENtQll3VjBlQkV2T094WnhPN3R6VVJlMU5Rb1RUTjRhYjNfbEhXUVhKNEwza211Z01KN294d1JRag?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Army Claims 33 Killed for Alleged Links to Militancy",
+   "publisher": "8AM Media",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQm9OZFJ6X3o4bVdKQ1psWE4zU2JjOXBIekRqTHRvYURUd20wbFVWZUdBTlE5ajZzVU1NMXFhWnlreUhkdFJLdUpJZVhnVTlCVGw4SktKWi1jRXM4LVlEeGlSY1l6Uzg3QVdqNUR6Xy1rcmxsVzktdUtWcllzQjRyeFluam1pMXhlVFQ5dw?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suicide attack at police checkpoint in northwestern Pakistan kills at least 11",
+   "publisher": "DW",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2ZNZEROc21WTFRRUUJRX3ZIb2JIdkMyQk5HNHNsWHBMVVcxYndVaG9KQXlEUC04X0N6NmQ3d1N1VVU4dndSZ3FuVUVnS253Ri1XelFraTRQSy14U3hEWHJKZkM3eHlPeWw1OXdJc2VBbHB2NV9fOHp6ckwyNWZzYUNLOVMtZnJrRXpfOWoyS0tXT0HSAZMBQVVfeXFMUEo5TXVHcTBkY3BoN0ZrYnA0ak5XWVZjdzBGODVFekRzX0owV1FvNWVHOWdOOEE5MFUxUFlVQWNfOUVqZzlOUm40NEJ6cjhnekk0c2F2SE5TN2JoaUtkbGctMjRybmxhWksyTVVsbXEwZnJ4TXUzbm1kandxT1FiXzczLXc3UlB3LWVwWXBYS21KRDJz?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security guard killed, 12 workers abducted in Duki construction camp attack",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHN3TE5wNW9LY1oyamlQYjlsTHItQndDamkxaGNaWjhxTnhSRkplYjJ0elZYbm50V2praVI3YlB6WFhjS1RxYTRYUGpIV0I5dDFYSmFybmFyM0Rua2VtbzRfMjhSa2tvQVhqVmNDblVxV3VYWlRSREttekRTRlZGTUZFR2lOMW9rS3hHTldWUlhBMlpBek5Z0gGXAUFVX3lxTE1Uc3dMTnA1b0tjWjJqaVBiOWxMci1Cd0NqaTFoY1paOHFOeFJGSmViMnR6VlhubnRXamtpUjdiUHpYWGNLVHFhNFhQakhXQjl0MVhKYXJuYXIzRG5rZW1vNF8yOFJra29BWGpWY0NuVXFXdVhaVFJES216RFNGVkZNRkVHaU4xb2tLeEdOV1ZSWEEyWkF6Tlk?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Read Following the killing of an ASI, a Head Constable has been shot dead in Chandigarh; a country-made pistol was recovered from the house, and an investigation is underway.",
+   "publisher": "Gallinews",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQWVJjTHpzclJneVBMU1JGdGUySllLSDRxTExXVGZkdzlHenhiZFNkcGV4bmZrbmFvUkFXV3RBeldoRTRDTk1IazVzR05DWXlOenliMXhFQTRwUjJnbnFlWkFmQ29NNjJySTgxR3VPTmtYVnYxUXdjcVQ3cUlhdmd3ZVpYYlB1WEdOZ21YOGNnTWlETndHbkNRM1NUSHA5S09rUEl2ZzJEeXR0Um9KeDlEQ2NIOTZmLTBZTzN3bTlPZkd4VWpIRzVZajdRMDVTWTJUbDI4NWJEd3BBTEpxMEFVVmdGQ1dqLS1IR1FVSGo1RXhhbGpycURMYzRfOGs3NDZZeDY2Q0hyR2ExVzkzTWpXSmVqbWFQaDQ?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suicide Attack on Dera Ismail Khan Check Post; 10 Police, Excise Officials Martyred, 32 Injured",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbHpYMlM5aTRJYkQ3MzBFSnduS1JNdkp3T0VRYmdDNFFNbW5DQjg4a0V0SUpRRDR3VWIyWnFwWjZRMU94RnU4R3hTU2dybGFUNDJlV3BpcldZUi1pTG9TelJiUnYxTmZHTl8zLUVmZ2xvR0hiMnJoSEhtQVoyQ21WX09GTjY1SE9BNzBGVWpzbDV3UUhDTjAyaQ?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "6 months, 4 slain Punjab police officers, and a supply chain police can’t crack",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWW5nUTFoREZjNTctWlJJTXdZTGl6b0ZQRHBSVW9OdVRMSjdvQ2VsMV9jUmFLNWZJbzdtWl9ocHFhbUlGWklOcEt5TUdFNVdhTjlGM1JCdURmZjR6UTU1cFl2V2NjM1NpV3d1c2dhYS1DaTJ6blp3ci1lZUxwSmtSWDJtdHgwWmU1c1BQQTNCZFdWbm4ybWJDektMSnNVU2pkT0FaenhR0gGsAUFVX3lxTE9EZDVjelV4NG5Ca2dlREpjUXBwbWFMWXJSMUdCU0IzeU5GSjdHZ3hwVTBjMFkyY2hRaFF4QVZCRHB6RTFHd2N1UUJlZjRTZnRKaTQ3QXJCZzlLNTlWTEdkSUZWNWx0VkFFTnZqaDRMb1pzZUZsaFdWUEYwODJLS3JNRjVnN0hDRWVIRE5STEs4LUpPelh5Sk1DYjZpUktSQWw1a19xeWxVWGJmNl8?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suicide bombing at police checkpoint in northwestern Pakistan kills at least 11",
+   "publisher": "Al Arabiya English",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNV9NbFZiMDA3SDNkeGROVzMzcm5nNmF2RXpFQjNrYTVVQndndVlmTDBqUGRjcEhycDlGUVZ3YlNvdmJKSGJEdkJNUld3bFJLTlpzVWF4dVRqaXRIWjZ2Z3RsdjBGdkMzX1Q2Y3JlQ1NiQndQVXJOek9zYnlSc1psT0dVTUk4YWtOeWh1NC1tNlhDanRuX3BwU01DMW53UElxZE84MmJDaDgwZnlM0gGyAUFVX3lxTE10UFBWOEJ6QjhKc1lHZ1FLd3NPTl9WTDRHZmVpdHZyelJRdE9sYXBuVWdfU2pFMFg3VUZURkZuWWp6TDZwWHpTdWtKenhNa1pwMFlhand4bVBzYkV3UERhUUFQMzk1blZmS0V4YkRGQ3pQMVhXY0prMlhINndpa3dscWlYYXJZRVk3RFU4a19jMjRubGVqUUJ4c2lkWmFhM3FMQ0JjQV9pMTVVRWVFaEhXUFE?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suicide bombing at police checkpoint in Pakistan kills at least 11",
+   "publisher": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONV9HYTNJVnJmZlNWZVFpN2RzTGw5M1h5WXFWTmhJTGgtcm90TWZ5RDZoSmxEWVB0ME1FNjUyOTNPT3lRbkY3SGROZnc1QXl0LUlsREE1d0lHeGNrODJNOThIV3prd3YwSk9oaHc5ZVZRQWRvNzFieXZORFhMaTRuUlJJUWNDRV9Ha2VqTDFRZ2xLNzZkT21WSktIOGpGSy1mZXJWaTNwMW41U2Nrdk9WOUU1UnRMd9IBtgFBVV95cUxQdWswdjhBWXdSZ0ItdTA5bWl6dnJXU3dCTmh3OG1MaEpnQzlwbGlJblBSMVRvNHpiajNXQW5rQzV2cnpiYmZMdEh1bElmQ0NHZlNWYnl4WjV5NUtyTVF6Sjk5QXJ5ZGVJdkUtMkljWnNia3JPWFBETk1femF3SG9ucFZCUEN6TWtNSnNBeVl2N1V1cDd0M2M2b21oOHFoXzhjVTk4cXpLZWYyNVFCQkRJTF9TenNlQQ?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan suicide bombing at police checkpoint kills 11, wounds around 30",
+   "publisher": "Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHNLYjRveU5jSHZ0Mk5SU3VLV3dkWGRYaWdrelhPOVJOdkNZeWd3OFVoeHhCVVhhR2JxWnNEODJwV0U2Q1JBSFAwQnFDNW1VUjJGV2YtVjNzOWhGWmwtejVNRUtJSEF2aGthYzVtTERWT1pFOS1BWnVnWVdDTDhLSlVGa1Rod0JyNEtzZVhFVDg3SFdBRWdkQVpRNW11WC1ZMEllb2xGV2pPXzV6VVRFQVRwa19LSm910gG-AUFVX3lxTFAydEdORDk1TTNNUGxwRDMtWUU2bm5DbFQzZDQxYmdOaF9vTFFXYnVCNlF3YWpabkZVOVpKUVNETW1xcE50bno3TE5XeU8zR196VzZBMFIzN1lpeXRYSjREaFBkTjg2c0d3VHJlQ05pa0w1WUJzeVhISWt2ajJCblFrcGgtQmxTbkJ6QVFMX2Y1N05tLS1XdU9Cak1ZbVItdk9xNkVBbFFpS2lvRG9HNkdIcHZ4cWljTVNsaHkyS2c?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Gunmen kill security guard, abduct 12 workers in Balochistan attack, police say",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWGp0TVlXdmlkUW1qbnM5T0pzUmcwRk9VLTJPYVBGTy1yTFg3Tnl1cmNDYUVWMUdlalRLR2hLaTNLTDJ5RGpOYkUzcGdzdDNHMGM3RHRwQk5ZVmF6a3d1YnJud21OVWJNSUZUdVNrVXRHTU1yaGRPRWJQam5lbTVhOVR5U3lYaXlsUmY1Sm5STzhxYzdGZ3BneTJKM1JkR3dndVhpQU5SQnIxN2VaT2c0VC1RR0ZMOVdHZ1E?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Mia Lay: Partner’s heartbreaking tribute to young cop killed in horror NSW crash",
+   "publisher": "7NEWS",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaDFMMWZ3eDlhYm9GZG9WU3JsOVZ1RUNWMVZERUd6ejRxcEh1N1ZyN2VQWThZRFJySWM1ZUZSWk5fN3JCcWJja2Y4S1BYUXJkai0wOVFlUXMtWWc1T0RJc19ZcDZ5ZDBVc3Q2dzVPa0ZieWhQWGdueTZ5ZGkzdldKWmVXNlZ1QllmaXBoZUNBSHZ0TFRzeG1lTWZmZllxbng4RjlkNGl6THVkWnczUHBDOGNPakJaN3pkNGpsOVFn0gHDAUFVX3lxTFBzLUx6UGtlazNuOVhMMEdQVGFUX3JTUDNfcU5PQWhlOE1FT3NmMllqMVEwOVZBT0RFZlV0R1hqSUtTVDlJSVFITFk5U1ZDTDZoYnRiYlhNejdkNWhUMXhVUm8tRnpaVVFycy1ReUJnejBWTE50QUx1WEhTWUQyRGN1Y01wX0s1aDBHZ3hubGZOaV9OTUZwenZ4bjVINlVFUzk0R1Y5dnlDWWI0WDZVbXVFZl9ELURPeUR4WFpwWExMeEtfYw?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suicide bombing at police checkpoint in northwestern Pakistan kills 12",
+   "publisher": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV0xSQXgxeHM5TEtaZUlGMjFuRkJSSE9YWlhRV0xFWUI4WkdEaGRXUTE3MnhMMlR6cVV0dEZvdmRqOF9fUU80aGJvODE5VUwzQTFTS1A1cWdZOV9RdnFLZG1pVHA0NDR2bHQzeHJfTURuODh1ODZJZTV6SE11bnctYk0ydmpCWVR2TVVNSk5wZE55cF9nNVNYd3c3dmxqa05aVURvZjhGamR0Wjdod3RGM2F4Mm85T2ZudUJSQ2J4WXd0OG54M2MySjNJcVPSAeIBQVVfeXFMTm41a25fVXA3aVRPRVJMLU16Tm9WOHlJM2hlOUc3Q1hqb2RLUlZ5bTBhejJHdFh2c1R4YV96WlFMRG1ZMUl4X0NqbDRVc1FzdGFrUFRWVEZKWEE4YTNDMUxvZE8tNHFlWldpSFdoT2JIanJMcUhOX3Z3eG1zOXRyd2ZLS1h1cEpkUmRFT0gtYXdqMktDWTlRc05HUk9nZk03ZGc2TUVFUjVicklCa0pIODBCRnNHQUpsRFhGZGI5WEdiaTBiV292c2tESG52YjY2cEh4VjBzd0RIcU1BUnZ2dXlMZw?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Al Arabiya English": "icons/al-arabiya-english.png",
+  "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "DW": "icons/dw.png",
+  "ETV Bharat": "icons/etv-bharat.png",
+  "Firstpost": "icons/firstpost.png",
+  "Gulf News": "icons/gulf-news.png",
+  "KabulNow": "icons/kabulnow.png",
+  "News18": "icons/news18.png",
+  "South China Morning Post": "icons/south-china-morning-post.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
+}

@@ -1,0 +1,30 @@
+{
+"id":"inc-20260309-4b42",
+"date":"2026-03-09",
+"date_basis":"published",
+"district":"Quetta",
+"province":"Balochistan",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"1 death: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":1,"sources":2,"publishers":["Pakistan Today","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-03-09T07:00:00Z","from":null,"to":1,"report_id":"r-747e224121","why":"The Express Tribune reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-925064fcfa","title":"CTD sub-inspector killed in targeted attack in Quetta","publisher":"Pakistan Today","url":"https://www.pakistantoday.com.pk/2026/03/09/ctd-sub-inspector-killed-in-targeted-attack-in-quetta","via_google":false,"published":"2026-03-09T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-747e224121","title":"CTD sub-inspector martyred in Quetta targeted attack","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2596511/ctd-sub-inspector-martyred-in-quetta-targeted-attack","via_google":false,"published":"2026-03-09T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Pakistan Today":"icons/pakistan-today.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

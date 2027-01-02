@@ -1,0 +1,127 @@
+{
+ "date": "2026-05-09",
+ "counted": 15,
+ "incident_ids": [
+  "inc-20260509-c50e"
+ ],
+ "articles": [
+  {
+   "id": "r-198ad7f029",
+   "title": "Car bomb attack and ambush in northwest Pakistan kill at least 21 police",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/5/9/three-police-officers-killed-in-car-bomb-attack-in-northwest-pakistan",
+   "via_google": false,
+   "published": "2026-05-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 21,
+   "why": "Supports the incident on 9 May 2026 in Bannu, but it reports 21 where the count is 15; same province and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260509-c50e",
+     "date": "2026-05-09"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-8f69842aa0",
+   "title": "Police foil suicide attack on Bannu post; at least 2 personnel martyred",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1998957",
+   "via_google": false,
+   "published": "2026-05-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Superseded: Dawn later reported 15 instead of 2 for the incident on 9 May 2026 in Bannu.",
+   "outcome": "superseded",
+   "incidents": [
+    {
+     "id": "inc-20260509-c50e",
+     "date": "2026-05-09"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-a846758828",
+   "title": "Twelve Pakistani policemen killed in car bombing",
+   "publisher": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/twelve-pakistani-policemen-killed-car-bombing-2026-05-10/",
+   "via_google": false,
+   "published": "2026-05-09T07:00:00Z",
+   "kind": "incident",
+   "toll": 12,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-05-10T07:00:00Z",
+   "incident_id": "inc-20260509-c50e",
+   "type": "revised",
+   "text": "Count revised from 15 to 21: Amu TV reported 21."
+  },
+  {
+   "at": "2026-05-10T07:00:00Z",
+   "incident_id": "inc-20260509-c50e",
+   "type": "revised",
+   "text": "Count revised from 21 to 15: The Express Tribune reported 15."
+  },
+  {
+   "at": "2027-01-02T04:57:01Z",
+   "incident_id": "inc-20260509-c50e",
+   "type": "manual",
+   "text": "Manual correction (set_toll 15): The Express Tribune, two days later, gives 15 police personnel killed in the Bannu checkpost attack; 21 was an early figure. https://tribune.com.pk/story/2607461/death-toll-from-bannu-police-attack-rises-to-15."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Pak forces kill 5 terrorists in Khyber Pakhtunkhwa",
+   "publisher": "News Arena India",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ21OX1hYWEVsTFJxT0RTeGlsNDVud2gxVFhnRmpXN3RoRVRrRWh0cjliZnlLTkgxZDlIOUdLVERzS2V1VzF4UjdBTkpVYXFDVUE2cjRxbTFHSEN5NlNXZ2F4ZnhBYjhCUVFQeUxJWVprY3NKM3hNMGRSRlJMQmxIVTBxeXJuaGZSXzhHd1hwN0UySXFBN01UZGc0TlNBQQ?oc=5",
+   "published": "2026-05-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suicide blast on police checkpoint kills at least 15 in northwest Pakistan",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUpWTTB6MlB6LUEyVkZoUjR3R0UweVVIcmpjbGljN2ltMkh4eWhrV3ZMRkRjcWJkTlc1eDh6bThib3BzSGp6R1dRQy1RQUNxemc0NW02SEdETGxhaV82TWY3ZmlQNEhiZTVveThONEo0djJaM0hCcS1uMmNIeF9KeHhLeHNUX1NNWldtcW9fNG9Dam56Zk9DZGUxTVQ4ZzVRa1NXWFhNa2lhYlU2Q29CdmRmVQ?oc=5",
+   "published": "2026-05-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan military says five militants killed in northwest intelligence-based operations",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONS1WLUs4T2J5bUdtY3YtYmhfSWRWWW5wdHJPamdhSl9rdmJVQXdIbXFzZ0xPUm5qZExZV0xkOWY5ZC1BSzYxZWg1UEExWDBhcmNfRVVKTzdxUDVWbnVDYlFpMUZfU1J4Tjk4MlJyMVN1Y0tHb3VESzVXQVByMWxDOVh1eVhleFlINFNTVE5UVVlWU01OUElMcmlEdHVEaEIwUS1xai1QbmRtd3pWYVBvNWV3RFBzRVZqdVY3TFpiMVRaN1FEZHlN?oc=5",
+   "published": "2026-05-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan security attack: Gunmen and suicide bomber target police post, killing 3",
+   "publisher": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMzIxYlRkZS1LVkdDSThCLXhMbzhSMVhHVmVJUkUtcEphd0JDSk1jUzJ2TTlEU2d6UVlnQmRvWkxUU0VsZDZ2czFPOC1nZTVpXzdBWEZpbC1Rc0hRNVZES3RaUzJ6bDBzbHZDUmI5eEZpNUlUOG1TSDRCU0tpWGN1dVBLc3ZpLTR1YWlOVmREemFhSVVjVmxWYnA0bExtS3RHck5qSWRsUEtzYkxncE5SRE9GSUt1M3ktQXZ5T1VxRElfNG5Ebjc2UFRVdkrSAeIBQVVfeXFMT2M3SmFaSnNFYnA0UEJsZzZiNkpNM3NLT3RUWGpGVDhnUEwtU21jNWtPOVBzZDVqMkFPUF9nQ055SlhNN1cwSUlWVFVPeDllNUJZNGgtUkxYU2FQSXVxa2FJOVRkWUp0Q2VTbkwzUzVDQ0o3a052SFNoTGxMbHpGV041elZSVTRDMUduMXU3NFF0RV85cjNrN3BWNDRHYjZvMTgwLVozM0dKTGwxVVJhRS1NSWd0Q0wwZUJrX1FpZjJUMTROWEtlVFJTdWljYzZUZ3ROOWk3Tmt3STFBZ1VSbERrZw?oc=5",
+   "published": "2026-05-09T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260509-c50e": {
+   "title": "Pakistan issues demarche to Afghanistan after 15 police personnel martyred in suicide attack",
+   "publisher": "Asia News Network",
+   "url": "https://asianews.network/pakistan-issues-demarche-to-afghanistan-after-15-police-personnel-martyred-in-suicide-attack/",
+   "via_google": false,
+   "published": "2026-05-12T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Gulf News": "icons/gulf-news.png",
+  "Reuters": "icons/reuters.png"
+ }
+}

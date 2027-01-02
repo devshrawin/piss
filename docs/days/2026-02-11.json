@@ -1,0 +1,149 @@
+{
+ "date": "2026-02-11",
+ "counted": 5,
+ "incident_ids": [
+  "inc-20260211-6b3a"
+ ],
+ "articles": [
+  {
+   "id": "r-0383150d28",
+   "title": "SHO among four police personnel martyred in DI Khan terrorist attack",
+   "publisher": "Geo News",
+   "url": "https://www.geo.tv/latest/650310-sho-among-four-police-personnel-martyred-in-di-khan-operation",
+   "via_google": false,
+   "published": "2026-02-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 11 Feb 2026 in Dera Ismail Khan, but it reports 4 where the count is 5; it is the article that opened the incident.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260211-6b3a",
+     "date": "2026-02-11"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-3dc3098393",
+   "title": "Five police officers martyred in Dera Ismail Khan terrorist attack",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Crime/934806-five-police-officers-martyred-in-dera-ismail-khan-terrorist-attack",
+   "via_google": false,
+   "published": "2026-02-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 11 Feb 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260211-6b3a",
+     "date": "2026-02-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-6dad49e81f",
+   "title": "SHO among five cops martyred in DI Khan",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2591972/three-terrorists-killed-nine-wounded-as-police-foil-bannu-post-assault",
+   "via_google": false,
+   "published": "2026-02-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 11 Feb 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260211-6b3a",
+     "date": "2026-02-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-a91f31c5da",
+   "title": "4 cops, including SHO, martyred as terrorists attack police party in KP’s Dera Ismail Khan",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1972544",
+   "via_google": false,
+   "published": "2026-02-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 11 Feb 2026 in Dera Ismail Khan, but it reports 4 where the count is 5; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260211-6b3a",
+     "date": "2026-02-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-f1da591afc",
+   "title": "SHO among five cops martyred in DI Khan terror ambush",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/02/11/four-policemen-including-sho-martyred-in-militant-attack-in-di-khan",
+   "via_google": false,
+   "published": "2026-02-11T08:00:00Z",
+   "kind": "incident",
+   "toll": 5,
+   "why": "Used for the count: reports 5 deaths, matching the incident on 11 Feb 2026 in Dera Ismail Khan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260211-6b3a",
+     "date": "2026-02-11"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-390fd111e3",
+   "title": "Terror attack in DI Khan claims lives of four policemen",
+   "publisher": "Tribal News Network",
+   "url": "https://tnnenglish.com/terror-attack-in-di-khan-claims-lives-of-four-policemen",
+   "via_google": false,
+   "published": "2026-02-11T14:05:48Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 11 Feb 2026 in Dera Ismail Khan, but it reports 4 where the count is 5; same district and matching dates.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20260211-6b3a",
+     "date": "2026-02-11"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-02-11T08:00:00Z",
+   "incident_id": "inc-20260211-6b3a",
+   "type": "revised",
+   "text": "Count revised from 4 to 5: The Express Tribune reported 5."
+  }
+ ],
+ "discarded": [],
+ "leads": {
+  "inc-20260211-6b3a": {
+   "title": "SHO among five cops martyred in DI Khan terror ambush",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/02/11/four-policemen-including-sho-martyred-in-militant-attack-in-di-khan",
+   "via_google": false,
+   "published": "2026-02-11T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Geo News": "icons/geo-news.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "Tribal News Network": "icons/tribal-news-network.png"
+ }
+}

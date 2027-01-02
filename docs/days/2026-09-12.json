@@ -1,0 +1,149 @@
+{
+ "date": "2026-09-12",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-3657aba474",
+   "title": "BLF claims over 12 Pakistani military personnel, police officer killed in 11 Balochistan attacks",
+   "publisher": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/world/blf-claims-over-12-pakistani-military-personnel-police-officer-killed-in-11-balochistan-attacks/",
+   "via_google": false,
+   "published": "2026-09-12T07:00:00Z",
+   "kind": "claim",
+   "toll": 13,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-a6dc615310",
+   "title": "BLF claims over 12 Pakistani military personnel, police officer killed in 11 Balochistan attacks",
+   "publisher": "ANI News",
+   "url": "https://www.aninews.in/news/world/asia/blf-claims-over-12-pakistani-military-personnel-police-officer-killed-in-11-balochistan-attacks20260912152811/",
+   "via_google": false,
+   "published": "2026-09-12T07:00:00Z",
+   "kind": "claim",
+   "toll": 13,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-daa9f73f22",
+   "title": "23 relatives of martyred cops inducted into police",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/print/1436926-23-relatives-of-martyred-cops-inducted-into-police",
+   "via_google": false,
+   "published": "2026-09-12T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistani forces accused of killing five civilians, including child in Balochistan",
+   "publisher": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWdFb01xd21ZNXJBZ3JmLW44VVpXY1lzUnFkNXF0eWt2ak51RUI0YlRIc1FOWUdvWHFOS0gtZ01iY3dDdUxCSTRFT014OHlvR1I0aGZadVc0T0c0QWk2Tm96d01pV0VnVXBzc2Z5ek5xOEhCT2pyZTg3XzlSNkVORmJyX0ppbm9VcEY0RkxHaVlVLXlsejZmM1YxdFJ5MjR4a21jNHA0djNOOFhndWZPNmQ5RWMwRldEOThkSGhqbDcyRENseElZcHh0YmJtanpD?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Civil-military leadership pays glowing tribute to Major Aziz Bhatti on martyrdom anniversary",
+   "publisher": "Daily Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa1FjaU9lek1jSTlyMWw2d3JJM2QwQnJMRzJISlBxaVVqUkpHWFFEUWMwNkltNVoxcmxqeUM0TjB3MFZCWl9QWDNIR1E4NnVvSGVva1JKTUliTTViMHNRMFNDNHQxX28xWUxGQ1VYMWh1TGZUVk02VXNpdDd1M1RvSDgwNm9lZGFhcEh3ZUlwMnczS1kwVFlRQVpacHFGNFpaQjBaRlo1dUxRb09XQ21oTnkyRVRuUWZEcnpkUGxtOHgtQVZVcFVrUGFZclQxV2pjeFE?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "J-K Police recover remains of Pakistani LeT terrorist killed in Op Ashdar",
+   "publisher": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV2dsclg5blFMWEZuby0yVmpKamhwMEUyVF9NNEhsTDE4SHpPY1Y5ejBBX1NMQ2tHSjV4SnRtbW1yYzFQM0V2UjRESkRfeUpnYkRIMk82Nk1zNVpLZDJTWXhvenBVZHVSM0U1eUQyQm5PaU40b0V2SzBETmJsQWlMUm9VTVJaMnhLNGpTMVdoaHc5UTZhLUZoNFRmLVZMU3ZqV1Bjc055R1ZZeGNuZlVnZVQzZUNRRlNwOHlvMk9LVVdMUk5nMFVLMVdVV3ZKWHQzZ3VDMQ?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Chinese imagery helped Iran target US base in Jordan, attack killed three soldiers: Report",
+   "publisher": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVTU3d0tkTml1NmRmZHVKZkk1QWJpajNFcTJsM0hkbzdwTEkzc3g4VGdfY2ltZHFoYW5XOHpiZ3BycWVHbFRUMWRXdVlBNlVKRTJFeUhPNi1SdUdQNHNiMzE2WE10VUlzM2F4bVdiRXd6MHZsRXRBSVdKSHpaOE9kSEc1SjN5MHgzN0lKbTB2SGo4VFhfMUFKV2ZIbGZCNGxYQi1UNzFNZmU2ZnVad196OHhrNVJZX2VGaWNwNjcyX0hfU0ZPQklFNHBrZDJWRmFSLXJXVzUxOXNKbmU5NEVoWmJuMDVOUXFzYWhv0gHwAUFVX3lxTE9BNnFCUEFFcnJfd1h5ZEppT2hHYzZaSy05Ql8xM3d5bFY5X0t4bExBcTg5MXdqUDdLd0ZRUGhUTjhydzl3TU93MmRLbnVqQ1JpOFpRWUNic0VXMXZRZE9xV1AxUEFYdHZId3d4Sy12QURqbF85Q0gyZHdPNC1kSnFNWjJlUzZldU9JTDNXTVhlcXY2RDFiSDhzNmU0NXFHekdIalhLbVRYODlUbVZab2wyMnZBbk1mSkhqQklEUWt3SnFUamtRbFN2US13d2sxM2poSE92eE15U1F4QnJXS3JpT1NZRGg3UUx3ZlZGR3R2Vg?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "4 militants killed by security forces in Paks KPK",
+   "publisher": "Daily Excelsior",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZEgyVDhDaVdvcGljNTNYZml2RmxLX3hwZzQ1b1I2UzVKdU1BeXdVaVBIYk5mVms0NzEwdkhFb3VmbkQ0X2ZHbzdWSldPZXp0NnRpWUVxaDZ5VHJhVzhaR3ZYU25yOUZLNUxJVm1LaW0xZ3BaSkJQYlNKM09UZlNLTFhwSzNyRXVq0gGMAUFVX3lxTE1QaEFBMmgxTm55QklaMTR0R3gzOVdTSHRacjhvb3FidUxpZDhLTm5CUTJobW14WlNvMGZPRmg0WUxFaXhlRlFFU3o4S2pGNGxhYWFhMUQwRTg4N1ppaC1OOHktbFVCTGRzaWw0dVdnVjV3RXI4MmFoZ0Jsb2xOZWd2My1PLXRxNUtmQ2xz?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Police investigate journalist's death inside newsroom",
+   "publisher": "Journalism Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQmVrOGhKSkloWlFseklJLUFGTmEta25RWUxWNGM0LUF2ODdOc015RW9VdTVFQmVpNEV3eXNGRnE5dUhaaml3YTFPMHFYV19SX2VRdFZHZV96RmZDYktDcGlaal9FZ1BtY1dmQnBjaUdmdE5OZWVFX2ZuMkpzalFaaVJqUVpDc0ZidmdYUWhTN3RyakU?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "More than 500,000 Russian troops killed in Ukraine, UK defence chief says",
+   "publisher": "Daily Excelsior",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnNBcFB4SHFXYjA5LWZZYWJxbVhWVFBmSTA0eU90RzZwaFQ3LVhyMkJqblAxTVpxZDB4STlmb1FyRUpBRVhnMHgyZ2hZcGlIR2FIU1k1N1BiYWlzWTRqWnZkSWVnU0VCRC1icUUwbml2MTN1OUJFS3ZqaGpCMnV4N3BMQTR1R1dpS05mblNLSUh0YXRnamVucllrcHRuNzV3czZfdmdR0gGqAUFVX3lxTFBTTGZ2RDcyT3lvd3BTaU12dEJtQjk0eENkVmZHczN0NDd5TTVIS0VTVDhjbVJ6dEthODd0b1haMjNLT2RMTHZJSTN4eFR6dVY1TFVVUEItYUVjZVVIUEZuZFV2cFhkbm5PUTZKRXp4RXFDUXFpempXcktMVkpndmRmTVJYdTE3QzFiZU5yY1hvTEh6OEwxaGFRNVZtTGxKSG9lX0paNWE0ZFd3?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Major Aziz Bhatti's 61st martyrdom anniversary being observed today",
+   "publisher": "Dunya News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdWJYMERpME90VWI4aTNRbl9DQzhMQXZjd3dnVnFfaEpmWmVha0hLWDQwdkpNY1pUdXhpNXBlVHlpQ09Mc09XaGNxRmw3QU5jY3JzX08xVkRTYWlUeGEtb1JFN1hkYS1pR3QtMXpTQml4Y01zckphM2lFX05sQ3I4aGZEYVNzX3VfNUF1eE1LcS03ZlBSYXc0UngxaU13TVlNVzRjUXNrNWUyQdIBVkFVX3lxTFBwMGhjVEdaUnNZYmRTTERVRG1MRGhKWHR1Mk54NVpnSXFxbDB4OTYzWUZJclNlUkIzbnBVaTNsS2gxMnoyNExVY0JXQVR4ZEhBRDNhZGlB?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Martyrdom anniversary of Major Raja Aziz Bhatti Shaheed, Nishan-e-Haider, observed",
+   "publisher": "RADIO PAKISTAN",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTmVfSlQ4THE3eTJXN3NMeDhlS1AyVVoteU8tNFY4RE5vYVU5dWt0Q1FIMmVCanM4VW5XWHN2RDJsakZPWURVWXdtVGhic1JGT1ZENUpUVEk0T252SjZnLWVhZ3E5ZTdvMWxQTjgzSThZMjBKQnBXeU1NRGdsbUFXYjNPTHpFdFMwbmVDSHhDb3EzcDhrTkJ1Nl9zS3ZMNHpQSGVkSnRlQW5ONXVrZTBpeUItTQ?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "At least three Iranian soldiers killed in clashes with militants in Saravan",
+   "publisher": "Free Press Kashmir",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGJaSHVQelM4RkczVGwta2poRTlKQW9YUGN1SVZiZ19DQk5IT0Y5a2hZejVkc3B2d1R0bno4cER4OTlwTmpNaV9XYlExQjNJSFhPc2FiQVRPekY3RFVrQlRkcklsNlVpaktyRzBVWVFJNTltMHhoeWJGZXVPd0JTMU16ak5TSkZDUHdNeklLeXNCSll6dDYxakpjcmhPWE85ZUExLTNQa2dfNzlQOGdSbjlaN1FYblcx0gG-AUFVX3lxTFBkSVFyNkk0ZVoyVWVuVXh2QURRNWRocjY3Z1oxQXo0OXpMRnR3a1ZLUVRoOHN1eEtOakpIVjNaZ2dhT3dyNVNZV2pFNFpCODVaMV91SXItSFJzMWE5WGRGUEFXMGFxQ3FNQmVsR0ZiYTk3d2lTU1FaWW9Oal9GdndXMFNvbEotRFhpX3dfTS01VWk0OFNCb0tBQU84T3N0eFZyZFVseENXQ1RvSHpwdnBpNk1jVE1xd1U2ay15M2c?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "3 killed in Russian strikes on Ukraine as Putin warns Europe against sending troops",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOThEWERTMk5oWGw2MVd2a3E2azEtdjl3cWhRc1VJQS0xdkZpMy1MaVFHOXQtdURsRGNJY1hJZ0cxTDMtN2RMdzVrYmYtU2lFRkpsUExVa0dmYXBaY3hJaHh3dWU5TnhlaUhPZjVBOE9kOHFTaEdFVHgxUUdNM2ZzZ29WdU1fd0ZOME5ZUlhIZ3FWbGdza2VHSGVFMlVNMlZLZ1hJX0IzcXdUTU1nYUlJeGgtRVNULUp3bDRkalF3?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "UP constable found dead at Agra Police Lines, probe on",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOFdfWHlUMWJPNFN6a0xybEFFRFJLOU9IMGcxdDE3Wk55aFVabG5KckdEazd0S3Z4LWNpWTdjdG1Mb0ljOXV4cTRfZlRJY0tqRUo4dTRLSEp1YlJDZG1uVTlZa2g5Skk5Yi1DQVQzcjR2R01nVmVnN01lUjZydTY5REdhVnE1Q3RtLVZGNG02VzZGN05XNFU0blVYVTE1dnpNaU1Eb0lQN1NEMmpvcjY5bkE5eXRnRVFrNG9mU3Z6Y21pZkHSAcgBQVVfeXFMUEhDMWtaMGVTOHJ0NTJ2bXRIN3N0SWlid3VsV3AxY0ZvallNOWl6RjZxbUVZSGMyc2xLYnh3Ym5lUExVSGxwQnBwNjUwUEJxTl9zVWFqZHVsblFQSnZIVS0wa1IxSktQWWsydWdpeEtDZEJoM1ZfaDhDTGhRWXgxMVdNVk1ldkZoMmo5cnBGVUpqRkdyVjhNNkxsZVQxdHIwZE9UZzZpMlY3ZnhEU2ZjNzJkVUZIVlRGNTJsNEpQenE5eGJLNUw5WFY?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "Arab News": "icons/arab-news.png",
+  "Daily Excelsior": "icons/daily-excelsior.png",
+  "Daily Pakistan": "icons/daily-pakistan.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Free Press Kashmir": "icons/free-press-kashmir.png",
+  "The Economic Times": "icons/the-economic-times.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

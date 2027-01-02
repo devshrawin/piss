@@ -1,0 +1,55 @@
+{
+"id":"inc-20261114-6d66",
+"date":"2026-11-14",
+"date_basis":"published",
+"district":null,
+"province":"Balochistan",
+"branch":"military",
+"toll":2,
+"low":1,
+"high":2,
+"status":"confirmed",
+"independent_sources":5,
+"basis":"2 deaths: the highest figure carried by 4 separately worded articles; lower or uncorroborated figures are shown as the range.",
+"figures":[
+{"toll":2,"sources":4,"publishers":["ARY News","Balochistan Pulse","Daily Pakistan","The Express Tribune"]},
+{"toll":1,"sources":1,"publishers":["News18"]}
+],
+"flags":[
+"disputed"
+],
+"history":[
+{"at":"2026-11-14T08:00:00Z","from":null,"to":2,"report_id":"r-1c13fc7908","why":"The Express Tribune reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-75e8dbf159","title":"Security Forces Kill Eight Terrorists in Kalpur IBO in Balochistan; Two Soldiers Martyred : ISPR","publisher":"Balochistan Pulse","url":"https://balochistanpulse.com/security-forces-kill-eight-terrorists-in-kalpur-ibo-in-balochistan-two-soldiers-martyred-ispr/","via_google":false,"published":"2026-11-16T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
+{"id":"r-94201e6bb3","title":"Tariq Fazal Chaudhry Pays Tribute to Two Soldiers Killed in Balochistan Operation","publisher":"UrduPoint","url":"https://www.urdupoint.com/en/pakistan/tariq-fazal-chaudhry-pays-tribute-to-martyred-2290071.html","via_google":false,"published":"2026-11-15T08:00:00Z","toll":2,"kind":"incident","funeral":true,"syndicated":false,"group":5,"rule":"province"},
+{"id":"r-7c57094413","title":"Pakistan PM, Field Marshal Attend Funeral Prayers of Two Army Personnel Martyred in Balochistan","publisher":"WE News English","url":"https://wenewsenglish.com/pakistan-pm-field-marshal-attend-funeral-prayers-of-two-army-personnel-martyred-in-balochistan/","via_google":false,"published":"2026-11-15T08:00:00Z","toll":2,"kind":"incident","funeral":true,"syndicated":false,"group":6,"rule":"province"},
+{"id":"r-741e9bedf7","title":"Pakistan Army Major Killed In BLA Drone Strike; 8 Militants Neutralised In Balochistan Operations | Exclusi","publisher":"News18","url":"https://www.news18.com/world/pakistan-army-major-killed-in-bla-drone-strike-8-militants-neutralised-in-balochistan-operations-exclusive-details-ws-lrt-10426085.html","via_google":false,"published":"2026-11-15T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"late_match"},
+{"id":"r-0447070358","title":"Major Omar Nasir Minhas, Havildar Muhammad Adnan Martyred in Nushki; Funeral Prayers Offered in Rawalpindi","publisher":"https://quettavoice.com/","url":"https://quettavoice.com/2026/11/15/major-omar-nasir-minhas-havildar-muhammad-adnan-martyred-in-nushki-funeral-prayers-offered-in-rawalpindi/","via_google":false,"published":"2026-11-15T08:00:00Z","toll":2,"kind":"incident","funeral":true,"syndicated":false,"group":7,"rule":"province"},
+{"id":"r-dd8ae8af09","title":"Major among four army soldiers martyred, 24 terrorists killed in Balochistan, KP IBOs","publisher":"Geo News","url":"https://www.geo.tv/latest/691071-two-army-soldiers-martyred-16-terrorists-killed-in-kp-operations-ispr","via_google":false,"published":"2026-11-14T08:00:00Z","toll":4,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-be084847e9","title":"24 terrorists, 4 Pakistani soldiers killed in Balochistan, Khyber Pakhtunkhwa","publisher":"India Today","url":"https://www.indiatoday.in/world/story/pakistan-anti-terror-operations-kill-24-terrorists-four-soldiers-balochistan-khyber-pakhtunkhwa-ptag-3039135-2026-11-14","via_google":false,"published":"2026-11-14T08:00:00Z","toll":4,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-a141b104d2","title":"Eight militants neutralized in security operation in Balochistan, 2 soldiers martyred: ISPR","publisher":"ARY News","url":"https://arynews.tv/eight-militants-neutralized-in-security-operation-in-balochistan-2-soldiers-martyred-ispr","via_google":false,"published":"2026-11-14T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"},
+{"id":"r-8f073d11cd","title":"8 Terrorists Killed in Kolpur Operation; Major, Havildar Martyred in Balochistan","publisher":"Balochistan Pulse","url":"https://balochistanpulse.com/8-terrorists-killed-in-kolpur-operation-major-havildar-martyred-in-balochistan/","via_google":false,"published":"2026-11-14T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":8,"rule":"province"},
+{"id":"r-8736409f70","title":"Pakistan Army Major among two Martyred in Balochistan Drone Attack: ISPR","publisher":"Daily Pakistan","url":"https://en.dailypakistan.com.pk/14-Nov-2026/pakistan-army-major-among-two-martyred-in-balochistan-drone-attack-ispr","via_google":false,"published":"2026-11-14T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-867d83daa9","title":"Major among 4 martyred, 24 terrorists killed in KP, Balochistan operations: ISPR","publisher":"Mashriq TV","url":"https://mashriqtv.pk/en/2026/11/14/major-among-4-martyred-24-terrorists-killed-in-kp-balochistan-operations-ispr/","via_google":false,"published":"2026-11-14T08:00:00Z","toll":4,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-80a0b49343","title":"Major among four soldiers martyred, 24 terrorists killed in Balochistan, KP operations: ISPR","publisher":"Business Recorder","url":"https://www.brecorder.com/news/40448908","via_google":false,"published":"2026-11-14T08:00:00Z","toll":4,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-5e7710f50e","title":"24 Militants, 4 Pakistani Soldiers Killed In Separate Operations in Balochistan and Khyber Pakhtunkhwa","publisher":"thekabultribune.com","url":"https://thekabultribune.com/en/0011908","via_google":false,"published":"2026-11-14T08:00:00Z","toll":4,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-3eccf01099","title":"Major among 4 troops martyred, 24 terrorists killed during operations in KP and Balochistan: ISPR","publisher":"Dawn","url":"https://www.dawn.com/news/2044488","via_google":false,"published":"2026-11-14T08:00:00Z","toll":4,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"},
+{"id":"r-1c13fc7908","title":"Army officer and soldier martyred, 8 terrorists killed in ongoing Balochistan IBOs: ISPR","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2640301/army-officer-and-soldier-martyred-8-terrorists-killed-in-ongoing-balochistan-ibos-ispr","via_google":false,"published":"2026-11-14T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"seed"}
+],
+"publishers":{
+"ARY News":"icons/ary-news.png",
+"Balochistan Pulse":"icons/balochistan-pulse.png",
+"Business Recorder":"icons/business-recorder.png",
+"Daily Pakistan":"icons/daily-pakistan.png",
+"Dawn":"icons/dawn.png",
+"Geo News":"icons/geo-news.png",
+"India Today":"icons/india-today.png",
+"News18":"icons/news18.png",
+"The Express Tribune":"icons/the-express-tribune.png",
+"UrduPoint":"icons/urdupoint.png",
+"thekabultribune.com":"icons/thekabultribune-com.png"
+}
+}

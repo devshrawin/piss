@@ -1,0 +1,167 @@
+{
+ "date": "2026-11-27",
+ "counted": 4,
+ "incident_ids": [
+  "inc-20261127-d6e4"
+ ],
+ "articles": [
+  {
+   "id": "r-3b84381f62",
+   "title": "SHO martyred in DI Khan firing; 12 terrorists killed in Balochistan",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1587623/sho-martyred-in-di-khan-firing-12-terrorists-killed-in-balochistan/",
+   "via_google": false,
+   "published": "2026-11-27T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 26 Nov 2026 in Dera Ismail Khan; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261126-6770",
+     "date": "2026-11-26"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-5a53a7c7e2",
+   "title": "Four Pakistani soldiers killed, seven injured in attack on military convoy in Balochistan",
+   "publisher": "IANS LIVE",
+   "url": "https://ianslive.in/four-pakistani-soldiers-killed-seven-injured-in-attack-on-military-convoy-in-balochistan--20261127172841",
+   "via_google": false,
+   "published": "2026-11-27T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 27 Nov 2026 in Kech; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261127-d6e4",
+     "date": "2026-11-27"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-9491782a16",
+   "title": "BLA Releases Video Of November 21 Balochistan Attack, Claims 13 Pakistan Military Personnel Killed",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/bla-releases-video-of-november-21-balochistan-attack-claims-13-pakistan-military-personnel-killed-ws-l-10443081.html",
+   "via_google": false,
+   "published": "2026-11-27T08:00:00Z",
+   "kind": "claim",
+   "toll": 13,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Woman killed in crash involving off-duty Vancouver police officer",
+   "publisher": "thecanadianpressnews.ca",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMmV2ZzJLRXhZbDdzLU56RmdKV2RLQXRFN3JWY3pNVF9sZWdnWE4xZHBXZ184TU03OG9nVGF1Mlp1SmlrbW5VdkZqM0J3aU5DeUg0X2wyMEtWcm5pNFNUQlJSTkgtVEdkbE02NmdvcFJ4Vk1QTEFoaTJrdU9rTnRVTE1nWHplRVdfUFdGZVpPQWUzM0daaE5jQV9EUVNybktmaGh0NzJnbUF2ZW90MFdnNE9KZ0kyczM2SmdsYXRnUnNQNjNheHhJeS1oVjdhUDNnQ0MtTzNqTFJHZlFRbk5XMmpERFItcEdjVUcxdk0yZ1BtUTdCWTFtYll3?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Thane MACT awards Rs 1.1 crore to family of cop killed in 2022 road accident",
+   "publisher": "Mid-Day",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOGtHYVB6X2hXNS1vRGFRbUw3dHh6NDdma3JieWxNb1dweEltdjlTMnFHQVVCRER4RmxSYS16Wk5SOXZEZTI1QkcwODJYeUZ6SUlucXlTUWU3akdpYUZFcTlxWEJBOFdUdjdhYnZlT0s3RWxsY0MxempnOGdpcTRWQ3BZWEJXS01KN0duRnN3YjUySmhQamZ1YzR3ZWtqb0NiVU5sSUtFSk42N3NMRzFRdGxlSU1lWktsTFl6NHZTN1FpNF9aSDZCcFRoZXU1V19mRDFCeTBTMVBSdWdQZ3JaNFVON0hYcXc?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Punjab: 19-Year-Old Hockey Player's Death After Police Detention Triggers Row, Family Alleges Custodial Torture",
+   "publisher": "The Daily Jagran",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOG5wRUFYaWoyR19heVhMQTNMaFdyUTY0SDZBQk5VTjB2QWc4aTdWTnlicjdYNk9wMGNmenZSM1B0QzIzTFFtWjE5LWV4QWw5dVhvSnMySWpDWFR5YVYyXzRMeDh6NEpzdE5MLS0yNjlZcXpmYTVyNlR2NTJ2cUFKcmFFRXd2Y3BFTWRKemhoTHVRczdkUkZZYlJmMjVvX20ydmlQRFN4QnZtdEZzMExQR2hTck1ITDMxT2dZN2w4QmlQdkROa0x0UV9OVTdYbHdfVVBySENzMXRMQWdmNVZvOVBxWWQzVGo0Ml9Kc0hMaTDSAfcBQVVfeXFMTzVlN083eWJtSXJRTzFra1ZoYnJpN1k2VVVSTkdTX3ZHc3d0RG42ckF3Y09hUEE4V3RXWXZxZEt2LUZfT09iRlBTX3RNUFBVcEVNV2Q3cmMyeW9jZTYtT2JKQ19aQWMzNXR6WUNub3BrcGtGWWh2bUNRVG45cVI2eS1ZcGk5bXRSbU1scG84dkdldHBoNUJ1WW9aaGN3eEVvX1hhQ3hqZHFoenktRmIyd3pRYjYyWTgtY2MzdVBsVU5WOFU3U21jeGFjdzhQaXBBc0F2NGg1QUNTcWhMZDNnUjFfMjJjeXItYm1hbGs3dkdPRXJ4aGMxaw?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "GVSU security officer killed, student arrested following hit-and-run",
+   "publisher": "Grand Haven Tribune",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPb3poSEFWbi1naFFBdDF5VnVJR2dRMzZBWXVHSENleW5DQVlScG1nZVRKTDN6bjJOeHBvQUNMWHlHNWgtcWJ6OXJkbUxnQ0dpUzhnZXl1UHU5WmVjUHA1UEJtdVJ3ZW9rNFlaOEVINnEtbVo3Znh6eC03WmNuRWxyTl9vbHdmeHI1djdkOEVjbjNvLWFEeWVpZUQwdmFGZTc5UUs0SFlwcHg3dEp1OHdZcVA1WHo3bmVuN01oOFUtSGdSUjRKb0g3Zjd2TUR4UUJ1d3R0RERrYXU2VVRwV2FhZnZRQ1NKN1NXRERuQmYyX1c5RUt3?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "MANDEL: ‘Heart never mends,’ mother of slain Toronto cop Todd Baylis says",
+   "publisher": "Toronto Sun",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaG4tR3U4VkVXa2s5YjNYMkx1OEJhVGZ1WFBDUVlyenBCNmF5LWVxeVJqOU9UZEI0V29GRHQ3cjFpLTNZWHpWS2NQSF84YV9ib3J3Z2xuWTh5NGhtc2dVbEJjM3pza2NOTGFqOTFIN3A3WW1FdHZOOHlleUpzdm1nNDBB?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Thirteen soldiers killed in southwest Niger in attack claimed by Islamic State",
+   "publisher": "SRN News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWRwX1JBQ3pBVXJmNHpoUUFHVG0zUXBKc3pySVhTUXBLQjJrRTY0eU9XZGVHa0xocWVqclBLMEtfUENhNG1LVjRwT0F1MkFESk1XVUZrQjNndHVDMmM0ZUVlUzFRMWdLZi1GR25ydlNtYnhtSEtxdzVBX19sNHd0b21DVXJSZjJaTDViRTRETkgtcDlk?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Over 18 Terrorists Reportedly Killed in Fresh Security Operations in Tank",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVl9Kb19qMDh3YVNLelRLeGxhLUhIWF81bjdCcHhKTnA0WEQybzhhYVhFT2NjQ24zSld0aGE5MlVLak43NEtYaGw4UFVSa0drZGt0dGF5Mjg1azIzeDVXNWNjWjJrdk9aSlFkREhDSUQwN2dhMU9OS2pwUDdRc0tGc1R1bzNsamhtRFFOdnFEVlpNeTAza1N1WWpRYm5OWFplN2ZzYkNn0gGmAUFVX3lxTE5WX0pvX2owOHdhU0t6VEt4bGEtSEhYXzVuN0JweEpOcDRYRDJvOGFhWEVPY2NDbjNKV3RoYTkyVUtqTjc0S1hobDhQVVJrR2tka3R0YXkyODVrMjN4NVc1Y2NaMmt2T1pKUWRESENJRDA3Z2ExT05LanBQN1FzS0ZzVHVvM2xqaG1EUU52cURWWk15MDNrU3VZalFibk5YWmU3ZnNiQ2c?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "12 Terrorists Killed in Security Operations in SW Pakistan: Military",
+   "publisher": "اسلام تايمز",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1JWRXVZc1dPQnNkYWc4SF9kRHVrOU5MVm9pU2FWNVBmdDdqeTNzMXZtZXpyc2d4N3VoQjlEUldxTzlSc3VyMTVuSFVKTGlzWFBxNVVqb0FEV2FaMGJVaHRRWjdmOGtsc0ZscU0wNjBqa0I1ckUzQnYzMHJSSFpDaTFCeXVWOHp3bm5UaW8zdFVxWTRyNGk1VVhTSDByYTRXM2xhR3d6Qy1JSUU?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Trump Pays Tribute to Florida Police Detective Killed on Thanksgiving",
+   "publisher": "Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcnpQQTREMnlHUEZqcjNnQlRkMGNhbE5XQkEyVW5WeDBMQ3Z5dzd5cmU4bTZOS3hBTGdzUDgyZHF4UUxWRTBSU1Z4YlBRU3dMZ1B2U0xqbUQ5dHhwSHpKRHo2NnRCS1pXdUFOei1jRFpWMDZMRkgtVGtYcmNTRXdiTXdoby1vdXRjTVJmbTdXNmJ6by0yZTZNS1NIVW1BMXkwbVF0TWxLeHdIcTRKb2dtelFjUjU?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Tribunal awards Rs 1.1 crore to kin of Thane cop killed in 2022 road accident",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMThkWjd3RDdvV3NLaXNxNjhPQUZFa1Q1UzE3bThvWXBEbWNhWU8wUVdqWGhUd1p2cEw2b0Q4eTBDbWtIYkxla001aVhFcklrdVJ2a3ZCRDdJRVcwdm8yVDllTGlTSU55N0hNUFNlclBhaWNNRW05ZWFHZG1NMjlTS2puaDY1RmxNSVRTUU9pZkZ3LXNJUngwbzVQTThfTFVKYURZUXptY1VRZXFZMWNNRVBVX3laQTRyRlHSAb4BQVVfeXFMUHQtalVNcmpXYnUzN3JGcUlDR1RJdlFvU1lZWWRabV9sUzN5NEFMZ0lFVTdoeFZuZDJxS0NpR1NDR2Q1MHAyaWQycVlZRmlQeE1qMWNjLVNZdWw2WFI0ZzVQM28tSHdGVnNsWVIxeVo3WjlmeWRDVXVGYi1SRjhiWFVNMFRVQnVDZGtjRm9od0FvaVZvOG02ajEwdHN1WUZ4NVJramdkSFZTMGhPUk52dF9kRkZuTkxpVXd4cE1IQQ?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Tribunal awards Rs 1.1 crore to family of cop killed in hit-and-run while on duty",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZzhyUTZPVXZjclBjTjZDcU5jS1N0TWg2dkowT1NiZ3g5RzZuQ3hrNnhBekYxaUd1UTNRajJpNEVFd2ZVRnpwMEpSRUNoR3RsbWJYVDJmek1kTjA5SEZxTEYwSU1DSUVaV3VreHE2cEtMM0tNU0V3RlY3dWtSbVFjUzRVM01lSXJ3ajZnejFpVnFjM0JkNkZJTEpza2pDVlg1X0xaWFNzcEx5QUZ3UmlELWlTWUpIN2xGR0RDUUk5SVUxZ9IBxwFBVV95cUxPcjhQN1NnVVhSelA5R3lmS2pNM09NbGRnUTVMbDRBZkgyRWdsaWtwNXU5dUhVcUtyOXFFVGxQVFBrdkpCb0VkMmJVaGZjY2U5OFZHbWJGTXZoS3lhVG9lZkFtd2hWNEVuZ0FLUjNneUpSYkVQYlVBMWt2b0VYakZ6SDNWMXhrLWU3UjhMMTdsSzhfOGhOek92MmtsNTBaWWVfNTR6N3dRSUxDWmdvc1d3bEdDRkd1UlhJMmR2dU1pczBUNUZUek1F?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Yemeni military reports 726 operations against Houthis, claims 121 fighters killed",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbnVaQmttbkdISG9pY3EyNHd5N0V0dmhvZDNZVER6UFBoX0c3Qm1fNl9PUkdVOEtnYW1uMV9zNlRWZ0xCMmt2UVNIS19yV3ROeTNaS0tRdjl3RDNWNmpWQl9hakN4QWxnb3lIOXA4OWF4Vks3TmlILXZ1bFZMSWY4ODdIZW03YzM1cGhCOWlaZEFRTFF5X3BwV0pmNkY5T2pmMFJLQTdsOWdDNldjRG5aNVh4MWk0c3padl9ndVE3SWN6ODQ?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261127-d6e4": {
+   "title": "Balochistan: Four Pakistani soldiers killed in Kech district, seven injured as Army bombs civilian areas",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/11/28/429460/world/balochistan-four-pakistani-soldiers-killed-in-kech-district-seven-injured-as-army-bombs-civilian-areas/",
+   "via_google": false,
+   "published": "2026-11-28T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Daily Times": "icons/daily-times.png",
+  "India Today": "icons/india-today.png",
+  "News18": "icons/news18.png",
+  "Organiser": "icons/organiser.png",
+  "The Daily Jagran": "icons/the-daily-jagran.png",
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

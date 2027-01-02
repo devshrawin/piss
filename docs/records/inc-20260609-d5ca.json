@@ -1,0 +1,30 @@
+{
+"id":"inc-20260609-d5ca",
+"date":"2026-06-09",
+"date_basis":"published",
+"district":"Peshawar",
+"province":"Khyber Pakhtunkhwa",
+"branch":"unspecified",
+"toll":6,
+"low":6,
+"high":6,
+"status":"confirmed",
+"independent_sources":1,
+"basis":"6 deaths: the highest figure reported by a major outlet.",
+"figures":[
+{"toll":6,"sources":1,"publishers":["Dawn"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-06-09T07:00:00Z","from":null,"to":6,"report_id":"r-19e8e6ac7c","why":"Dawn reported 6"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-19e8e6ac7c","title":"6 personnel martyred as terrorists' bid to capture Federal Constabulary post in Peshawar foiled: sources - Pakistan","publisher":"Dawn","url":"https://www.dawn.com/news/2006354","via_google":false,"published":"2026-06-09T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png"
+}
+}

@@ -1,0 +1,34 @@
+{
+ "date": "2026-01-26",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Decorated police officer killed himself after ‘witch hunt’, inquest hears",
+   "publisher": "The Telegraph",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObWVlQXZJX3VUTFd2bFJSU1RoSmtNLUZUUzlpMW1GR3VtSEdGQmt4b0Z5aGJ1U2dhVF9RUlVCVXB1Q1NnUGh1Y2syUWdCOEtXejV4c3BpS2ZDQXdEWlZZYXRrZXRsUzRobXFudmFlNmhJNmZXeWlLcENzbkFEekxlRmFlX3lKaHhycUJObWd2Qm9TLWYxbUlrUnkteHlnajg4Um9J?oc=5",
+   "published": "2026-01-26T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan police say two militants killed during gunbattle in northwest",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlZLRHZIemR6RnlvaDZFMkU3Wnhmc2Jmc0prMXhWMlNBbjhQOS02d3NnZFpVbkwtN0h3MWVHakNQQ1NKVTZMWDB5alhwX2t0dUhqa2V6bTNIcDZFU1VWMVhUc1c3WDJ3dzk2eDVGeXJUS0VIbWpIbTB3OUszLS1tYW5hekdyQ2QzTFRhdG04NFdRT3d3cWFYMWQ3eFNMWl9WSGlBeGxtODJvMGo5TW5KOA?oc=5",
+   "published": "2026-01-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Family files federal lawsuit against El Paso police over death of Xavier Hernandez",
+   "publisher": "KFOX",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT05DSUFQaWkwdXVHSE9BeHRnZDFvR1ZyX0MtTzlmWGRMWlYtU3cwN0Y1Q0ZubUhFYS1OU1dOclRxSl8ybmRzZ0ItTW50bTNmQjJhSVI0QlB4d0RvRmU0bDBuUGJtNW44MEM3bHg2UmhvdjdXRndRNWNub2lfVG1BMU5yb2Jvd0ttM3hFb1hqTFFoVDM2VGkyZERselBlYXZ5Vl9hSVE2MnNBcHp4eWJCbjF3?oc=5",
+   "published": "2026-01-26T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png"
+ }
+}

@@ -1,0 +1,30 @@
+{
+"id":"inc-20260420-179b",
+"date":"2026-04-20",
+"date_basis":"published",
+"district":null,
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":2,
+"low":2,
+"high":2,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":2,"sources":1,"publishers":["Khaama Press"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-04-20T07:00:00Z","from":null,"to":2,"report_id":"r-a75bc01a0c","why":"Khaama Press reported 2"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-a75bc01a0c","title":"Gunmen kill two police officers in northwest Pakistan, attackers flee","publisher":"Khaama Press","url":"https://www.khaama.com/gunmen-kill-two-police-officers-in-northwest-pakistan-attackers-flee/","via_google":false,"published":"2026-04-20T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Khaama Press":"icons/khaama-press.png"
+}
+}

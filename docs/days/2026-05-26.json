@@ -1,0 +1,130 @@
+{
+ "date": "2026-05-26",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20260526-5c79"
+ ],
+ "articles": [
+  {
+   "id": "r-4fbaf38fa9",
+   "title": "3 cops killed in 3 months: Punjab Police probing Pakistan ties to outfit they say ‘may not exist’",
+   "publisher": "ThePrint",
+   "url": "https://theprint.in/india/3-cops-killed-in-3-months-punjab-police-probing-pakistan-ties-to-outfit-they-say-may-not-exist/2941298/",
+   "via_google": false,
+   "published": "2026-05-26T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Not yet counted: it belongs to the incident on 26 May 2026 in Punjab, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260526-5c79",
+     "date": "2026-05-26"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-f07a12a54d",
+   "title": "BLA claims attack on Pakistan military train near Quetta killed 82 soldiers",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/world/story/baloch-liberation-army-claims-pakistan-military-train-attack-near-quetta-2917042-2026-05-26",
+   "via_google": false,
+   "published": "2026-05-26T07:00:00Z",
+   "kind": "claim",
+   "toll": 82,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Routine traffic stop near Illinois-Indiana border turns deadly as suspect killed, trooper shot",
+   "publisher": "NBC 5 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcW85cVlvcXFLZWdWWllEVHJPeDVuVDNiZzZxamplLW9hT2N6YThRd3p5Ui1DdENtaW1scnpvSjdYa2tqNFhaU0QzbzRkSWlTZ2JYMG9pb2pDbzJPUktkQzZJY1RoRlV4cGdSZHZaYzJGVU0wQnRVSXhWYndDNlI5eWUxdTA1Q3JNTk5vT1dtdFJCRGpRSGlWOEhYZHdYZWxVMzNNSG55M0lwa0FGUUhJT2NYYWVOaFZHR1A4SlRpUlRsQm8tRVM1bmEyT3lIZTNUQzRCM3FtQdIB3wFBVV95cUxNSEhzMXZQWnh6NzhrenpBYzVHS0h1ZFlER1d0YzA2eGtFS3BNbm1KSzUxckdJVEFUdlB6b19HUk1oQWNrWWgycjhyd1lMNjM1N3p1ck9pdmpaUXpHUUJMeFk3b3Y3RDlhQUxoNExkOFNURTQtdUZua0Fld3pabVVhUm9JT1AzRUxMa3BweFFVZmN3TzdRWDRvRHhfX1JmVGNBQmdsZ2VMRnNlampVVWJKYy1nWmJ0d29UQlJfcnpzYnBNUU5VT0lsd0Uxb3BnMEdHQ2pTWi1ka05UZmo0SGdj?oc=5",
+   "published": "2026-05-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "ME identifies man shot and killed by Spokane Police after domestic violence call, SPD releases name of officer involved",
+   "publisher": "KREM",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPT2tUd05WVWhCeGxUdk5FMEktc1p2U0xySzZaQnVmUmMxcDVGUFA1bkU2MW9feVo2eThldUZjZExORkhzSEZoVkVjdktlMWJOQUlDLWFtekxrNnFHYlk2a2FVcEg5NU5uN1I5MGl6YkZJWWt2QlpUcTdSeWJYeDNDaE54WHlYOGtUTFpOdWJHRlExX2k1eGZqMkRUZWJkMGw5RGd4eVNGXzdiRWw5VUthalR2TXhtUlVZU19JUnRBYm1KVFNGRER1TjVhUTRzYXVIQ1M0Uzc0OGlRNEpEWXc?oc=5",
+   "published": "2026-05-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police arrest suspect in killing of newly married couple in Karachi's Malir: spokesperson",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3ZVl0ZDNlWGFscmVrS0tCNU5UMGU1aFA0eGw4R0VhQXRscWM2Mk42NlRpXzg3ckZ1Q3VsSFRpRlBJWkdLakFEeg?oc=5",
+   "published": "2026-05-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Car crashes into deer leaving one person dead and another hurt, SC cops say",
+   "publisher": "The State",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqVDQ2ZXFvUlRubXFXbWpWMkVMbzc0aUF5clktWVJnVFQxUlpzS0EyN3dUc1ZKVlYtUVl5QzljQS1jM2hDb1FHUDdVbVZwaklUMXkyUWVaVnN4ejZMa3UteWwxNE9XRS1VbUhR0gFrQVVfeXFMTWdUUHpJajJCb3R4Qk5hZ0hOcEx4SnhieHB4eE8xdERXajB2SER4R0lIWUVDWHFCNnlDWjM2QkJ5NFFrb1VXNTEwREJvUnJBNkhJTElGT3dsdjYwU1FfZjBibDVtU3JJR2NtTlk?oc=5",
+   "published": "2026-05-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Procession held for Greenville police sergeant killed in crash",
+   "publisher": "WYFF",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0dSNW5uZWwtSm1uS3pycW5yOEFaRVhmbmZiY1pYZldvOWM0cHJzZ2lMTTRvWndFREEzVkFSTkN3ZlBiaHcyeXBHVFh0a1NrUHN4aVN0UXVjb2txNjhwaEZMS3FkUlhyVDQtZDZDMlJaMThGX19iVEJGaWhVMVVSV3FPTmZOM05iOExmV3djOA?oc=5",
+   "published": "2026-05-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Trooper shot, suspect killed in shootout during traffic stop in Hammond, Indiana",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQV9NOWc5Q2o0S2JoX1VtQzlpUXVQcDhFZGhXWF9CWFpBcDk4aHNPZ1VQRmlYRG40Nm90VGt4U0dSb01FcS1ENGZDYUlTRG1zRVo4YjU1cnFuTjRhLTZqb1owMnExZzZ2b0xkQkE1cER5eGNLTmdGbExGakdwUWdPWVBLRDFNd1JTX21ndmprUlRfc2M?oc=5",
+   "published": "2026-05-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man who sold gun used to kill Edmonton police officers found guilty of manslaughter",
+   "publisher": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON25HUzJyZGxlTzk2TEFDMm1jSE0zQXJtR2VvTjhiSlpUalZreXE3UVcxMW83cXhJdlBQZ1NzWk54UFhaajVGNDdxUXBmUzAtaGpVUzdDWW94RU5GeFJfc2doUmVyaEZGVFBXM0FfdDFqTHBpazg4Y2p2RThJaVRaVTVud1dxc29QRWJoaktnYU5CaTVuX1RVcnZwYklkQQ?oc=5",
+   "published": "2026-05-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cops kill men allegedly linked to St Catherine murder",
+   "publisher": "Jamaica Star",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX3ZZOG5aYnMtaVMtcVF0UzlFYnJvWFBKOXBaaHRBaXI2QmxOdXo0UEhIdkJMOUwtMTVhWC1YTVB3RktsTHc1bHdhM1htR3JUT00yN3ZSdkRMd3BqbWVxSzdNdEJXZFhleTRGaWpxNFV2TWdaRWhBWHJuVzNCcV9iQ1VOa2taN2RNUGVtWGNCYU9ScjAxWGdLQ0Rmbk5wZw?oc=5",
+   "published": "2026-05-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Gary man Aaron Barnes killed, Indiana State Police trooper injured in I-80/94 shooting in Hammond",
+   "publisher": "ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQblprU3ZmQTFMSXc1Z1dNOUhGQnF0a3VUa2FGSnpvazVaMmk4eHBRVWlOSENJLU43SHhuZVJkSkpzUDR5VWhKUDRFekxScTRGMTZmZUI0eE1YV1NOYTVIWXk3cURhRWE5VF9wSmFJMVdTdk94bTNiM1JBaXQ4V0dYN0RtaGFsaUZjanliUEZucTF3bmEtUVVaVmNuTzhfZ2_SAaQBQVVfeXFMT0FjdG15TDRyYmhyWHdhZkNCc1RiV1RSWHkzTWlLaEhrRmRMU3hQWFJ6X1lxaVRRUnduX0VEWmtyMHlPVG9FWFBvWWs1NEJNN0toRW1YM0RfQkx5dno1Z05Cck5VeDR1X3BXMm9yZ0FPWFFYNERXa3FDLURwS2dhM0x2VmdLdlBPdW5pcU1vclkzQ0d1WDRwVFI3RXp4MHdQcHZ5OXo?oc=5",
+   "published": "2026-05-26T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police arrest suspect in killing of newly married couple in Karachi's Malir",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMW1CcmhRWGtVcGZlUWlmS3BuZ0NhYlRTU1VEZFEtZFQ2bGJfVmdvQVVUbUhkbFdZaWFkbTVPN3ZQYjRobnBITjJwSjVvd085S3Z6amVyTk1zTnFvRWsyNWU4a3ZSY2p3NnZCMG9LU3VuWUFzUmx3d2R3aVFmNFhTckNUMU50eFFuWndfN21hdlJ6czJ3MFJKd192U1hPRDZzN1VnQkFTLTkyLURpaThUXy1lczAzRnBHR1E?oc=5",
+   "published": "2026-05-26T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260526-5c79": {
+   "title": "3 cops killed in 3 months: Punjab Police probing Pakistan ties to outfit they say ‘may not exist’",
+   "publisher": "ThePrint",
+   "url": "https://theprint.in/india/3-cops-killed-in-3-months-punjab-police-probing-pakistan-ties-to-outfit-they-say-may-not-exist/2941298/",
+   "via_google": false,
+   "published": "2026-05-26T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "India Today": "icons/india-today.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "ThePrint": "icons/theprint.png"
+ }
+}

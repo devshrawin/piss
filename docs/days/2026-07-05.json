@@ -1,0 +1,251 @@
+{
+ "date": "2026-07-05",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260705-7e49"
+ ],
+ "articles": [
+  {
+   "id": "r-291170e0a4",
+   "title": "Anti-Pakistan Protests Rock PoK: 1 Killed, Several Injured As Security Forces Open Fire | Exclusive",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/pakistan-occupied-kashmir-protests-intensify-1-killed-several-injured-as-security-forces-open-fire-exclusive-ws-l-10191743.html",
+   "via_google": false,
+   "published": "2026-07-05T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-603ff279a5",
+   "title": "PAF Group Captain martyred while helping woman on Islamabad road",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/960917-paf-group-captain-martyred-while-helping-woman-on-islamabad-road",
+   "via_google": false,
+   "published": "2026-07-05T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 5 Jul 2026 in Islamabad; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260705-7e49",
+     "date": "2026-07-05"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-6da1786fb1",
+   "title": "Group Captain of PAF Asim Tariq martyred during in an effort to save the woman from kidnapping in Islamabad",
+   "publisher": "sabahnews.net",
+   "url": "https://sabahnews.net/english/news/group-captain-of-paf-asim-tariq-martyred-during-in-an-effort-to-save-the-woman-from-kidnapping-in-islamabad/",
+   "via_google": false,
+   "published": "2026-07-05T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 5 Jul 2026 in Islamabad; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260705-7e49",
+     "date": "2026-07-05"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-86c7c9ac2a",
+   "title": "Lawlessness in the Capital Air Force hero Group Captain Asim martyred while rescuing woman",
+   "publisher": "Islamabad Post",
+   "url": "https://islamabadpost.com.pk/lawlessness-in-the-capital-air-force-hero-group-captain-asim-martyred-while-rescuing-woman/",
+   "via_google": false,
+   "published": "2026-07-05T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 5 Jul 2026 in Islamabad; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260705-7e49",
+     "date": "2026-07-05"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-b6054096b1",
+   "title": "Pakistan air force captain gunned down in broad daylight while rescuing woman",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-air-force-captain-gunned-down-in-broad-daylight-while-rescuing-woman/articleshow/132197321.cms",
+   "via_google": false,
+   "published": "2026-07-05T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 5 Jul 2026 in Islamabad; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260705-7e49",
+     "date": "2026-07-05"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-b60d24fbb7",
+   "title": "PoK erupts as police open fire on protesters amid massive anti-Pakistan rallies, one killed - key points",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/pok-erupts-as-police-open-fire-on-protesters-amid-massive-anti-pakistan-rallies-key-points/articleshow/132195657.cms",
+   "via_google": false,
+   "published": "2026-07-05T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "POK boils over: 1 killed, many injured after Pak Rangers open fire on protesters",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQVpZcWxZcFJfOWFyZGttWnFOZXJacG5DX0g3VVZPcTlLYmRrUlVXaHdQX0lRRjlEWG5CY1BtS01vNEhFYThFbWJZazVITHF1U1IxQ2NLbnk1SkJ0LWFKMUN5MlBTa1MwYkwyZ0ZXYWF0eTZEYWRfM0RXRFNPR3E5aUhMUmVwOVVaM3paeE5GQm1JdHlXaXppZ2ZnaUpWaVdUU19wLVFIbDR4cUJLOUxxSDNGa3JPanIxSEI2all5SGFIZlhyTG50ZkpxeW1DUm0tMlNn0gHYAUFVX3lxTFA1cXBScG5IWTlKc2Z4bV96SVNXY0RSN1VucVNPeFJEUURmN1JrRE9BMHZvZE8xNnpOVEU1ZWNRcFVteEdKckpLMHRQZVVuX0pIcnc0VkhNVGZKWWdwZ2o1MWlEOXp5ZF94UnV3Smp5cVNuM0lxaFB1ZllfRmxmUUhERmZHY28tbUFLeWZ4TXNwZU5sdWxrZ185d2swcm5YSjIxbTBPbFN1QkhvR1hTTFowRE9IWlJNNnNsdmVsNmN5c0tvd3RxZjEzR2VMVDg1VV9sdjJwbEMyTg?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pak air force officer shot dead while rescuing woman from kidnappers in Islamabad",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVVh3dl8wVlVfSnphckowcVhmdlFnTmlqREJaazhrWFNlRUlsQUtuQi1BLVBSbHNYUExTSlhLRlIzeEhQdU5WZnVIOUFibXdrVllsMTVxbW5sWXhBMTVlSEtSMWJmb1hMVFM2MFQ2OWxZU0V5OC13N3FoTGJkeVViVDdTRlFZMzNmN1hnMU5lQll1M244MzFVUmh6U3BYWE5rRmxCUzNNTjBkclZVSDJrMXBpdHNmNFhCX2Zjb3dwQl9rVGZ4c2tZX1lIcVRheGxRQTUxdWZn0gHbAUFVX3lxTFA5UVhidWJGcmxFaWlrWkFlUHpkOWpuQk1McW5jOHlJYmpaVVRhMnNDRnJxN2FhTk5DX0Y0UGw5aGJwbEtGbXF6T1dkaE95SWZMamY3NkhWNExBMFBNalNtc3BLaWVJZzZiRU9VNy0xR3J3VzI2akhsdDNySGI0NXlRVUxWZFVqeUJIb3VncnZjbWhSVUdWWGFyWDhDTzBhRUU2RXMxT1BMckg2Vi1OVGxwM0xCMkJiQ2FWOTVOVGZjWURUd3ZnS2N6ckhEa0RocVVWaXFhWU42WkZPUQ?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan civil-military leaders honor Captain Colonel Sher Khan Shaheed on Martyrdom Anniversary",
+   "publisher": "Daily Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNem84U0k4TV9GN2tBT0M2M21iZjBtcXZqYXVZXy1KMzN5aXVRdTNBZnZvVXRKZExaTmd2TVlmblp5NnZYcG16QW9na3hDdFAyVTB1Vm1yZnM4eUs5MUt2d3JaWWlJNHBLR3NaUkRoM2k1RXlpc3JmSWw4enNSMmpsdkpfcm5YOF90MnZNSVp0Y3RORm04NGhubTJXWFlITjc2Ykx3TWVnVFVudHBlcFgwaVFUZmtHNWlkWXdkOTF6SVpRS2hZNU9yaUw0YkJxSW03SmtjYXItMA?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "'Hero of Kargil': Military top brass pays tribute to Karnal Sher Khan on 27th martyrdom anniversary",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5rdXdDM0ZfVFN2Yk9WOGdMZUZYTVg5N0xHbmZMLXhRRWxydHdUU0ZMdEtvTHljQTBiTC1vN3dQQ081WDYwZkU2WQ?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Three police officers killed, three injured in Baton Rouge shooting",
+   "publisher": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zQldoWXpFRUc5ZFo4UlRYMGtHemVtRkZyX29PdHBQNHQ5RnRDTkJRRGJOYUVjNkpYN3pFY0JXZFBfQ3lPZFRCSTNjR29HNEhfZldSUFA1UWdpY21jc2NVVVEzaEdRcDhXa0xHR1dR0gFzQVVfeXFMTU8teXNOQm94d3UyQjdvaUxCT2RCTGppQlhUb0dHZl9DbXhCWm1jdFduV2hzMUMtM2FVZzU5VGN3M1RmZ1VQbGtwOTgzVEZUd0lMTE9pLUpmMkROZGE2ME5UT2I2bzY4MVRfeTZhX3FFVGJnTQ?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 suspects in gym trainer’s murder shot dead in Hry; Lawrence gang says encounter staged, police deny",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZFZnajcySm9GNFhDYjc1YXZqb2JqRGpMUUplU3JXQ3BTcUxhbUxkYUFweUc0dEUzN05nM3J5S3I1NHFuZFk2TGZSaS16dmpGVFo5SXRfM3RIZjhuU096SlBhNE1GV3g5b19Hd1E3RG9lRDdIRjdrNzlkYzVmYVd1ZFRHSjVYR1lVdm82UElab3MybnVURnBnLXNaelVRcF8yLTBFSFlsWGo2ajdXWFZIeUpfeEtRV01zZ1RESVZrLWdpRVhFVlFhVkhxY1RaczNZdnJRZ3kwbzlJMTdzdFJxaXFBb01TRW9FS0VFRXBOVlJHXzZ0OENyaHlMbWxyNkJO0gGGAkFVX3lxTE9MRHhrZ0ZEV21XOUFlVXVHWkRZTHU3SmxlSUQ4dXdtY3ZRWjJlenI5SHlCTy1KSHFKTmtoODlDT0VmbXZFWEVUUWttM3FfemljeWlfbE5sOVV2Sms5NTdPMDg1YWxEQWkyZ0ZSOUk4Tl9wYmNDaDBXY0RwMEJuLXk5ajgxLVhaQUE5SDRQUFc3Sld3QXU2VXBaUjB6aWR3QWFYZWh3UUphNzhxSi1uLXVjOHdyVVhja2xMZ1M3VGNqQXdjSjlTZ1lqdVJ2cktRWVlVdi1RR1loU0ItQWN3d01rYkRXTWxUV1lhdUFkdU15SV9FZWN1UEJSdkZET0puX3RveUNwaEE?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "KSP: Off-duty police officer killed in officer-involved shooting near Florence",
+   "publisher": "WLKY",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdEJRVklDaGtCbUVybXdQZFRONVJ1OGZleW85blZaSDM0OWljNzRNR25GSy16NHVXcVBGRHJZcWlVWVM0OVJJcWdIM1BuNWpnUE5ZSkhBY3dFQXhRV1NqN011WUREWjcwSFhUa2RTdFZ2LTNYYUdHNVJCU091VUhRVUFJWmJGamxJUmV4VkxB?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Iraqi army officer killed in clashes with ISIS terrorists in Kirkuk",
+   "publisher": "ANHA",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWTAxc05wZ0F5S2hzU0RoZ2E5OFBNbGI1czRLMy1fbTUtUHZqN0plSkZXSUVqWW9EN0FtWGwzZnQ4eUlxWjczalhaNmQ2U2hPT2NrNmg5Slpkb2JaRl9aQy1RQ1lab1FWcDFNUzkxSG0yTjVBWWt5elU5WW9lSVBfVHlXMkViaTl0Q1lVWTVVVlFsOGVBanpF?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "PAF officer martyred while saving woman in Islamabad: police",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYV9XR1VBT3FSN0tYa3dITVZKc0xvNVU5U3ZaaTlYTkFxa1BPeGFqXzBNT041MllRWk5xMkpEcEdXVkwzcmRTMnNGd3IwRVNBaXROM0pjcWJORUtBZUJJS3pZN3RPUTNnUWdLVVJpMG5pNkExcTc3cFRiY1BKY2FGdWM5VW5Hb0trUVRLNFY5eHJ6anFmU2Vr?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Attack by Yemen’s Houthis kills 16 government troops: medics",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOXhNODlEM25ydEZmRGUxYTZJU0xsM0xWOFZZYWZQU3QyRVZ3bjFkWWU3dk9YcnVNbFlpSFRla0FGU1Z6UmdQM3EtUXpiYjUwYTlwbEszcWdnYVhOSUpSQXJvYmgyZ1lGVGZuNEhDbm1UVWlwTTJuQ3RTc1FId1lISVplcndnMVd4TWoxLUF6U2p6SWRRWW54R3VXMEdmWVVOWS03cg?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Attack by Yemen’s Houthis kills 14 government troops: official",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ09kN0NlT29XekJSMUlrbUNQVEhNMEhSZEIwTXlWTlVXeGhWZ2xKT01GbENkTGcxRnYtRUxJMlRXbVJHeDVGMnk3NkwycWFlWWlKc0laN2M4Z2Vxc1UyLTRCNHpUQ0lTazF4bTdZRG8xQ2N4QnFMWE9QdGpHQlF3NDRlLXRBVGItYXVWZFI4RHJieTZ1clE1X3pjcnRvemd0M1NnVjFpQQ?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Military commemorates Kargil hero Captain Karnal Sher Khan's 27th martyrdom anniversary",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSG1IOWFyOVF5X2syQ0xrZzdsbHhwb3YxM1FQc1R4bFdwNDVKSHZnSks0UWF0V29RSWV4ZW4xbHJrUXZiMHN0U2oxQmVvM1RGd0JKQThVNTJFSG1WQjViakpIRWkwTnphWXFia2wwWEhfMmltMm02bl9UUWRNa3JUd1dZRGVGRFBPLW9iN1dObE9ILUs3ZkZlMkxUOVozWms3UGpkZzEyejA5anRyWENjeXFtUzl4UENYbzB1bi13THHSAcgBQVVfeXFMTXN2U1JmM3hKZDFRakxvT1FSQThuQnpZNVhRMV9hX2VaZjh3Z2RuMXBBVWdjbzREZlpiRGdlbC1yWU5Ca0ZxWF9YRmVVcDc2ZENDdXluWEZHckZHSkxVc3VvZ1lRazFBQWh4cmUxQW1PeTZodkJSYldMOTZmSl9BY1Z1dmdyRkFISklrQ1R0QTgtSy1nWWpYU25HVUVRSUxrNHc4aGlBQTJrVXVyaEozWXpvbXJXMFZhQl9KOUkzY1E3U05LUjFzZXE?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Armed Forces Pay Tribute to Captain Karnal Sher Khan Shaheed on his Martyrdom Anniversary",
+   "publisher": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORnJYTmxkZzgxVm80ZXpkTFNsb3RqNVBCMjRmYmpoY3pIOWk3Ql9YckZ4OXQyZDEtX2hRSkE2bUhTX1ZGYjNwWEZmQXhLVHo1WWFLR3ZZc1pTS2ZPTkRvMVlPMnRvSF9rMmFwSzQ2Ym1USWhHZkN2WVA2YWY2akVGM2NPWTVwRjlxMXQ5UkpGTWtJTXpFRDM0OXFsX09keVRxYzZRYXFCY3ZUYm5kREc1N0xuUEZveUFUSmk5NjU4T21IQ0k?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan armed forces honour Captain Karnal Sher Khan on 27th martyrdom anniversary",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbm1sS3FIeDNjYUtJSVZVbjRBcEFwSFgzczdlVFotMXZ2VmhyTUo5aWNsOEJvdkswdEVqMG8zMG14UHZJZzlfSkVac245WHZjSHp1M1B1LXdIMzFNbFN2MzZqR3JxUFdOa004OGMzM3Z2bmF2UkJUbTJKSWJxMEZUNlpFX2hqRE1MLUtaUlhOZURhbTlyUnVnUkNiZnRWZW9lSWNpZ3dqNDFEbkg2SE5jMkwxWmx5OUp3aXZSSVR0NE1nTjNlNFE?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Air Force officer shot dead while ‘trying to protect woman’ in Islamabad, officials say",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZDM5TUhESU1sLUN3R0RCWFNpOENaLWVQbERDN1R3dVZUMDhwOW5ocHIyQnlBLXFEYUtNX3dTalBWcGhsbWNqeFdhdTVuQzhTcGJLYVgtOGhGb2g1V0IxUVNKWENUc0JfQXdzQk1BQ2Rna3ZEX0dKZFUtZ2FDQ1lXaDNaajkxdTcxVHdtYkJlMS1EaWJyU1FKcU4wbGltTGlKZGcwQ1B4VVJXZ3dodkt0ckFkWFRUYWdrNUNxcVpIUTlYMWgtQ01xTVhuczlHU0U?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Rittman police officer among 4 dead in Wayne County",
+   "publisher": "News 5 Cleveland WEWS",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM0R4Q0tUZ205TWI0V1BVdlhkcTBjeEJPM3pfY09DNHh3THVZTHJlb1I0dWhjZTJYQnRMZDFOemJwLUlWaVhCeEpVaEZhSGxFTExKSnJINVpsak5JNlhtWVNEZlFBSGJ2MjV1aVdlN3ZMNzhhbHJWQi1NVF9CbzZ6V2hyMjZ5NnFKQWZMVUs4ZzRNTHU3c21MTmh3ZEhCNkM5VFRGS2dvN1g4TklUeWpVMFN3bm5tWTdQSFBOeWxocTVhMmUtemFTc2l1Y3ZxalE?oc=5",
+   "published": "2026-07-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260705-7e49": {
+   "title": "Pakistan air force captain gunned down in broad daylight while rescuing woman",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-air-force-captain-gunned-down-in-broad-daylight-while-rescuing-woman/articleshow/132197321.cms",
+   "via_google": false,
+   "published": "2026-07-05T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Daily Pakistan": "icons/daily-pakistan.png",
+  "Dawn": "icons/dawn.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Geo News": "icons/geo-news.png",
+  "India Today": "icons/india-today.png",
+  "Islamabad Post": "icons/islamabad-post.png",
+  "News18": "icons/news18.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "sabahnews.net": "icons/sabahnews-net.png"
+ }
+}

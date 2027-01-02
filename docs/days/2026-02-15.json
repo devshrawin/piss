@@ -1,0 +1,98 @@
+{
+ "date": "2026-02-15",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260215-e69a"
+ ],
+ "articles": [
+  {
+   "id": "r-4682998050",
+   "title": "Pakistani police officer killed in TTP attack in KP",
+   "publisher": "Amu TV",
+   "url": "https://amu.tv/226397/",
+   "via_google": false,
+   "published": "2026-02-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Feb 2026 in Bajaur; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260215-e69a",
+     "date": "2026-02-15"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-64bd21486c",
+   "title": "Additional SHO martyred as terrorists attack police station in KP’s Bajaur: officials",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1973387",
+   "via_google": false,
+   "published": "2026-02-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Feb 2026 in Bajaur; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260215-e69a",
+     "date": "2026-02-15"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-a471d115a5",
+   "title": "Additional SHO martyred in attack on Bajaur police station",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2592734/additional-sho-martyred-in-attack-on-bajaur-police-station",
+   "via_google": false,
+   "published": "2026-02-15T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 15 Feb 2026 in Bajaur; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260215-e69a",
+     "date": "2026-02-15"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Med student’s death: GMC tense as cops enter girls’ hostel late at night",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMjRMVi0teFNKZndZUzc1aHlkbHY2MWJObmlTQjVTN3ZwUEkzWHpONjFZTjh0QVA5dEZkN3VXVXZDalE5TW90cW9IUkYwaEZjMW9RR3dFUVpwbjNLUVNCZ1dpcklQUHBfNXItYk80cE9taXZYRndlNTBuVjNRX0E4cEJjb2RRZXRWTU1QU3FHRzJFUjFZTjkxcG1FTzZPNmxOOHI1cXJPSmxiSUF6NzZjZnk4cGZpNXpnOVZpenpTRjgxd0U2OFo2S3FYSWUzaUoyZVFyTUE2NnNhVUXSAeABQVVfeXFMT0M4OGFZb2xZdXRIRWp3Vnh6NzhCYXFtLTNyZ1M0c0pEVkZGQ1A2cFBDSjEwZ0hYNVptTEt4Nk04QkpMUVdWX194MnFWdzcybkFsa2toV0R6emEwcVgyWXd5YXF0bnZGWk16OFR4SjRQeFZnNXRCTTZEY3VxRFBVUWJsSE0wWmU1YWVpdldWS09KUWZhdDZEOUVOVmh4NXVKVFhOTE9iSkkzTUVqdXh5dWFHcFJwcEpBMUY3YW5KaWJ0SFBfYnI0LWI4aEJ0Z0JkQXEzQjJ4THFZRHc0RGdTaUs?oc=5",
+   "published": "2026-02-15T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Buffalo Police officer charged with murder after woman found dead in Sanborn home",
+   "publisher": "Buffalo News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWmVmdHRYaUVzNUtiVEhrQWxsSEdhZzdJMWNIR3B4b1V2RUJfVlBoRWszSG00ODFuZlRXb0lGZUpHRTJwWjFYTTN2WVNWU2xOcUFWV24yVV9hUEFkTWd5R0lyaTdKeUVUdWpKOWNST1ZJb004dzlUYWFXbmZBM1Fmb2xHRmVxU2VaLThPWnJOR2NoeFNLTjVzWjlDRjlXZw?oc=5",
+   "published": "2026-02-15T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260215-e69a": {
+   "title": "Additional SHO martyred in attack on Bajaur police station",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2592734/additional-sho-martyred-in-attack-on-bajaur-police-station",
+   "via_google": false,
+   "published": "2026-02-15T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Amu TV": "icons/amu-tv.png",
+  "Dawn": "icons/dawn.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

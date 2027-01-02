@@ -1,0 +1,51 @@
+{
+ "date": "2026-04-12",
+ "counted": 3,
+ "incident_ids": [
+  "inc-20260412-edd2"
+ ],
+ "articles": [
+  {
+   "id": "r-634b12dbbc",
+   "title": "Three Coast Guards personnel killed in separatist attack in Pakistan’s Balochistan",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/three-coast-guards-personnel-killed-in-separatist-attack-in-pakistans-balochistan-2639662",
+   "via_google": false,
+   "published": "2026-04-12T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 12 Apr 2026 in Balochistan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260412-edd2",
+     "date": "2026-04-12"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "After BSF constable shot dead, security forces destroy 21 illegal bunkers, seize 13 IEDs in Manipur",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONzktUVc2aHVSSEtoNkg3d1NuRVZJYnQ3NjVJaVUwVGw2UzdIX1gyUm04eElNS2xUOGVOOUo5RTlZX2VRdkQzbU9uSkdKdGpCU2xtQi1hMy1YWVkwdHRUOVFnVmZGa1JFUTBlekZGZW1YcF9TNm1zTFZsX2xTbDFWM0xONXc0REZ1NVZIc19SajhxRUNTc2JlUTlVZ0t6NHRkTjRQRGFQZlZfd0NZMnZQNUVWLVFLajRkOW83a082WERkRDB6Q2ZnUElCM1pTMk9hNF9zSThUOFRNS19NbHVNNGhRdGNOcHQwVWFEeGZ2d3BnaFBWTFJVRzdRWmlOV2tQ0gGGAkFVX3lxTE9TRDRXb3BiSEhNekVoenppeGY1WG1CY3FZM0R2YlAzLUROWnpOd1U5Zmt2dGVYVXFYY1VjaUNoYnltT09MSnRDV1FUUjhNRUVPYm9XZGJIWEJUTThmRVE4ME5tVzllRTVoMEZJYTFNLUVVWTFLRXpiekp1azRSWW9BQWowOGNnTWN2NGx1dkJsX1BqcEJ1Qnp5SnM5X1pwQWpGSmhoNEpfWkVkanRFZEtpMzdJTWEzOFpRdDM2NkkxVjZCNnRlWkNkNnBqdzloc3oyQmNpYVFpNU50aUplSWY1MFJKR2wwcl9lOXNCRlRFcnMxeGtkT1BFalh1T3Vlc3RFeXc1N1E?oc=5",
+   "published": "2026-04-12T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260412-edd2": {
+   "title": "3 Pakistan Coast Guard Personnel Killed After Militants Open Fire On Patrol Boat In Arabian Sea",
+   "publisher": "Marine Insight",
+   "url": "https://www.marineinsight.com/3-pakistan-coast-guard-personnel-killed-after-militants-open-fire-on-patrol-boat-in-arabian-sea/",
+   "via_google": false,
+   "published": "2026-04-14T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

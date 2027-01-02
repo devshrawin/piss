@@ -1,0 +1,72 @@
+{
+ "date": "2026-10-14",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-da4fad12bb",
+   "title": "PM, Field Marshal attend funeral of Army pilots martyred in Quetta plane crash",
+   "publisher": "Dunya News",
+   "url": "https://dunyanews.tv/en/Pakistan/977618-pm-field-marshal-attend-funeral-of-army-pilots-martyred-in-quetta-pla",
+   "via_google": false,
+   "published": "2026-10-14T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Hama Road Security chief denies further attacks or clashes after four personnel killed",
+   "publisher": "سانا",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10M241eWluV2pwemJBc0pTMXhQX085V0NWaTRFVC1ZRkNPb3VZSXdCWXktLUx5RHRqc0dyZFVMXzltbjVObUFPZA?oc=5",
+   "published": "2026-10-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Women’s Basij commander, police officer killed in southeast Iran",
+   "publisher": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xVm5pU0lvY0JPTTluaG1oYlp3Z0xfUTg5ZWotZWZaUk1NeURYeWtHZzRVZG1Gam1XckNDc09GRnQwUm41dTRqZUJibmx1RTEzTXc?oc=5",
+   "published": "2026-10-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Fugitive parolee killed by police after pursuit, rollover crash in Tooele County",
+   "publisher": "KUTV",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlpsOVpMUHhMZno3NlhMZm1JVVRpcWcxeHpWZjV4c25ua3VGZnkzTTlDTjVsb1l1c3N4WV8wRjN0cGZWa0RtZlNSaUxhZDFVbkxlbHJuWktHSHBqaHFvM3dHY3dCMURvQjRmbllXWlZMMEdmMFhIUkJNUHZUQXMtdDE2bjF1Q0swUmVoNVh6T241dnNuelZWQVlzZVF0N0E?oc=5",
+   "published": "2026-10-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill five terrorists in Balochistan's Washuk",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLXR0ckFaTUxnUUtWSDRhbjByMy1MSk4zZldHTGNPQWl3LXhWbkRIczRXNHlhMDhqUHk1WEszeXdqSGhhT2l4clJpTGtfTVNsWTJ6VnF4M0F4RFM3aFBkUHhBSl9zMmpCbnYtMUhiaUYzTzZTc1FzVVR4a1hTeC1HTUJMRUxOQlR6NFZRdGFKc1VlNzNyTVVGSUVxeHJ5anR4TXZHaUd3?oc=5",
+   "published": "2026-10-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill five militants in Pakistan’s restive southwest",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUM3RndMdmFNVFoyVG9XcFFCRS01YzRETFpBeFQ5bU03MWxubk5BelRRMmJKRlJINkdwLU5qYi1WZlQ5VnR6MWxHdUJJLTdnUkltQzRnUzlzVXhIdE9CWEFjV1BwcnNGVVBRekFqX3JkN0tRSF9qVGdISVFOWVpxRXkxcG93dzVPOGVqQkhISUllOEhaTUI2YVFISmg2VDcxS0hDWW5RMUlIV0k?oc=5",
+   "published": "2026-10-14T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pensacola Police Detective killed in motorcycle crash on Bayou Chico Bridge",
+   "publisher": "WEAR-TV",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNck1NbHVDT1pINkIwdU95RlNud1Y2ek1hNjRDMUR6NzZQQmZPOHhrejFpazFyUTYzYzNzb2VmZkFOZHdaVEpLOGJjYVYtTVlKZlZ3c0oxSER0b2REQkgycnB1eUFMaFRnR284M0Q3T3FiUjE5UWRWbFdyaDRmRjRuRVhwNWtVUHBaTmRDZ1RheUhydTgwOUIwS2NJZC1laDRvRUVEcGdwb0dJVVJW?oc=5",
+   "published": "2026-10-14T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Pakistan Today": "icons/pakistan-today.png"
+ }
+}

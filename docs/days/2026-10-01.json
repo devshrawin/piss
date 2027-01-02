@@ -1,0 +1,131 @@
+{
+ "date": "2026-10-01",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-5f560701fb",
+   "title": "BLA Fighters Overrun Police Station In Balochistan, 2 Security Personnel Killed: Sources",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/bla-fighters-overrun-police-station-in-balochistan-2-security-personnel-killed-sources-ws-l-10362761.html",
+   "via_google": false,
+   "published": "2026-10-01T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-652cd7620d",
+   "title": "'Killed' in Kashmir, alive in Rawalpindi — Pakistan shows ex-soldier India claims it killed as rebel",
+   "publisher": "TRT World",
+   "url": "https://www.trtworld.com/article/8c5a8320a06e",
+   "via_google": false,
+   "published": "2026-10-01T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-725817427a",
+   "title": "Pakistan Army Presents SSG Commando Before Media Who India Claimed To Have Killed",
+   "publisher": "WE News English",
+   "url": "https://wenewsenglish.com/pakistan-army-presents-ssg-commando-before-media-who-india-claimed-to-have-killed/",
+   "via_google": false,
+   "published": "2026-10-01T07:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan’s Military Regime Martyred Six Civilians in Kunar",
+   "publisher": "TOLOnews",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EOWhnQ0dPQ20tNm5IbHZzQVczY2hWYXU2Y2F6QWt4cF9LbURZS2Nfc3c2dVROU0hLdW1UdE8wMGdSUUNSZ2FZdWphSHJLVzRMZG4taVln?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "UNAMA Confirms 10 Civilians Martyred in Pakistan Military Regime’s Attacks",
+   "publisher": "TOLOnews",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oVW9SSUc0Zy11MTdBb3B5dnFucFNBblc0eVdmZktBRWpWRUV0d295MDZkclB6bEhGd3k1TnlhNHhJREJLcDRzanFmRjRNalY1SzEwaTEwQlZnd0VEaFZwcUY2NA?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 6 terrorists in IBO in Balochistan’s Kachhi: security sources",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtcnlhSXpyVUdqQ0p0VmZwQUxLdk9lVmhSM1QyWDNob1ZGX28xRElPQXpDMzhMenpUSUFvVlhEdm0zZk9mYmZEc2xWMTJxTnhLMEJfRGdYdGFaQi1Sc18zX0ZoWmlZY1FWR3RfTjBNU1EyaXlfRlp2WUFSYjbSAXxBVV95cUxQbXJ5YUl6clVHakNKdFZmcEFMS3ZPZVZoUjNUMlgzaG9WRl9vMURJT0F6QzM4THp6VElBb1ZYRHZtM2ZPZmJmRHNsVjEycU54SzBCX0RnWHRhWkItUnNfM19GaFppWWNRVkd0X04wTVNRMml5X0ZadllBUmI2?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "'Killed' by India, alive in Pakistan: Army debunks Delhi's claim about ex-SSG soldier",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSEt4T015Q1I5ZGxIaXRFTkJjZXV1REFrS2EyUThHcTlUYzdzbEdvazBlMnRtVXBRV05oa0ZkUjVSdFdRenVJbnYxXzlhbWRyaW9jaGdQRWFvMU5XMGpDRlJabUNOZ01uNTZUN0V0VDk4QUVEdE8zYVlyWmhpY2tiZkpR?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "DG ISPR challenges Indian media’s ‘slain’ soldier claim, presents Asif alive",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVENkejdWd3N5Tk1yOHh3VjZmRTkxb0hkTG9pdWJNZThBQ3o1VTZva2IxNW9Od2gzWTdQRnFOV1BEdFotT2ZacnhXZ1JiOHo5djdhbmd3NDNUUmpQNGZLNzktV2FjbGhNSUQyMWgxS0ZWN3NIV1NCYWJZYWVfZnBzUnh30gGCAUFVX3lxTFBUQ2R6N1Z3c3lOTXI4eHdWNmZFOTFvSGRMb2l1Yk1lOEFDejVVNm9rYjE1b053aDNZN1BGcU5XUER0Wi1PZlpyeFdnUmI4ejl2N2FuZ3c0M1RSalA0Zks3OS1XYWNsaE1JRDIxaDFLRlY3c0hXU0JhYllhZV9mcHNSeHc?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan army presents man it says India wrongly identified as militant killed in Kashmir",
+   "publisher": "KVUE",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcU9aOEZGQlZNMEN2THpVdVZsYXRHWUFWQm9lanljbWpJMGU3Y3dVYmxEU0Y0REhJTm81d3d5OWxYNkpqQmlkeDh1SFl2MmZmU2Y1akh0UG12V1paM3Y5VUgzdHRPS1ZCWmZxMXBUbXhHaWo0cWhBcW1RaTdjU3VZTmNQbXpaR2tHTWhkeVRzNzVDeG9sS19HekVCV2g2Vi14VnRBelJ1Vmc0bUtOSG81UGFMeFZJcV9qMGpVb2gxOFhlckNIdEF4d1gwa1ZaZEhJRjAtQUJ1RUxhRlU1VnlTc1M3bkRpRHk5elNkR29sSDJGWmpTTURVVEprQnN0QTJERmo0OF9ySDJ3SEtEX1JLU3cyT2pBdw?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Former Dallas cop who killed St Lucian Botham Jean granted parole",
+   "publisher": "Jamaica Observer",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWxmYTFGZUtkSVlwYUlrT0prSU0xUHlTbHZEaWpycjRpdENuMGsteUJxLVVnZXpITW52aVA3Q0xXSDF6eTNMUFo3clY2eEo1SlFsZXhvTWtjS1dBNkpRZi1zWnhsSUhQM3Z1U0Yyd3ZnMW1uRVA5bENEVzVZV2w1T1hMNXZmeWZNYWhoUEt3TTRWeHhBRElVYzRlYkljV1A4NW5yLXROZTM?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "‘False flag’: Pakistan presents soldier India identified as slain Kashmir militant",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ3lUZ3ZVVm80cWRRYUN6UzlmMmdFYk0xQk9QUUJmeXdaMXNRR2JIMkdxZE9qdzM5WjRUZS10MmJqY1dUeVVibEQwV0hZVzNtc1pqbEVRcFd6WEliV080ejNQVm1xUHRtMEVhNVIyZzRPemNNVHJYeGF6RFRhM216LXNOblJhbko4Q0xFWks0NFo0aHY0LTc4b2ZjOHAyc1V2ZW40X3RmdUJQV2hHdmwzS0VtWTllU0x3bDNZNw?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "26-year-old man found dead on scooter in Meerut, cops suspect drug overdose",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOGpkaTlrT3VqT280VmdFWEFBclRxR0paay01cEJEd0p5YThFUzVWYWJJWnFYUFJ2X1lDRm03R3dZYmtvWHlPVlRVSWx3Q1hoMGdJeF81QlB5UnE2Zm9ISEhsZzU0X0h3QWRucE9pYUxBYzR2Z29hQ3VEbFZuZmRrNmhmVmpnV05lZ0UyX2drTkNSUE5VUnlzU3U4MmpOUkhBbU15SFlnMEdyOHpuanNyZEVmUTZiQjJMYi1oSkZ5c9IBxAFBVV95cUxPOC1OVWJtWXdFSkFSTXlyR1d2dkx0TkRYV25OWlBIM0NmNFdZLWhEc2t1U1Y5OXMyMkliX1ZJOWphd2ExR0IwS0NwdzJtUjdHYTVCTGZYeHYzbnFMYVcyLWNuc01vby1iNENJTEJrWEZibHJsakRjeW5GYld0UUE0bUx0U1I0U1BYVGpmZFdVM29Ec3pNaC1sSlkwTjladmR1Nl9jVkJUX1hvdFV3aU81NHJBYVNNaFUxZkZJZWJSZ1daTjhZ?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "HPD officer injured after police vehicle hit on 610 Loop; pickup driver killed",
+   "publisher": "Click2Houston",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM21xaVVSNVAweGN3enc4RmZwWlZvdko3Z0RTeVpSSjhXUVdnQ0FScHZTc2p5OTdPOUtUS2RIeVQ4aGdneWs4TVVLczN0NkNoUFU5TXd3QTJWcWx4T240NGdxc0k2aGhPVTVMY0FESThhWm9ucE82T3NlQUQtcEYzZk9MaGxDMzdHR0F1SEJNRzh6Q0l1cmJLaTZQTzN1X2RfWjgzcTktSEJOaUw1TWQtSGNHV2V0anRIQ0hJTFoxN1pGNVlkeEhtSHBB?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Geo News": "icons/geo-news.png",
+  "India Today": "icons/india-today.png",
+  "News18": "icons/news18.png",
+  "TRT World": "icons/trt-world.png"
+ }
+}

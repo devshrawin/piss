@@ -1,0 +1,102 @@
+{
+ "date": "2026-05-24",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-2b8ef71ac4",
+   "title": "Pakistan bomb blast on army train in Quetta kills at least 24 soldiers and civilians",
+   "publisher": "The Economic Times",
+   "url": "https://m.economictimes.com/news/defence/pakistan-blast-on-army-train-in-quetta-kills-at-least-24-soldiers-and-civilians/articleshow/131289469.cms",
+   "via_google": false,
+   "published": "2026-05-24T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": 24,
+   "why": "Held for review, not counted: Figure mixes security personnel and civilians.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-dc5749f3ac",
+   "title": "24 Killed As Car With Explosives Rams Train Carrying Pak Soldiers In Balochistan",
+   "publisher": "NDTV",
+   "url": "https://www.ndtv.com/world-news/24-killed-in-blast-near-railway-track-in-pakistan-baloch-group-claims-attack-11539958",
+   "via_google": false,
+   "published": "2026-05-24T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Cop shot dead near Amritsar, Akali Dal slams Bhagwant Mann govt",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQUstZlBhcWk0aGNBSV9KWk94bF9JLTlWSnhuTjBuSE5jZkw2ZjQ3UjFaN2JGYnhsUldCNTRiVGMzU0g2dldHdFZvMWh2clAxUGxMNV9peFgyWnNwVzZSaktORE84UE1XUkFxcHd3djhZblpHRGtJUkJqcnBhczU1T3F0WDFTeEpObkxJSTQxYlZoWmJ6c1Q4Q0V5WEhkcXVuOFk2LUttYUtRb3U0SWlvS1BmUEpfc1hPRVVIMlZ5YjJaNE5YN3kxX3pZMlNTZzNBdEJv0gHYAUFVX3lxTE16cW1iaWNwcTljLWJkUmtGT2JQQUx2aktIQlJxOEdfcjhQVmUyNVdJc3BhY0NoLVJJcXo4dUdZaVVDZFdrZG53ME5GMHJtMkRUQUk1ajFnUDdFOE9tR3czV1pCNUJHWVVnRzA1TUIyelFSNHVjOXV6dmtwLTBzbkFsY3M1M2drTy1wMjRENVpLaUMxZVZJa0RFUUFOWHV6bHNmTjFXaWlJVGhNbTJGZDJBRTNnTlNQQ25DQlAwMllTc2JRRXFILUpCOXpCaDBoM091S0pGZEJlTQ?oc=5",
+   "published": "2026-05-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Punjab cop on way to duty shot dead by bike-borne assailants",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSUEtYVNoXzBQUmZRWTR6c25CczJlSHkzaV9GeDNUcVMxRjZYakJqQjBNNDVJZ195SnVoN0lGQm1LZDhwZ3dLenRxQ0VWU0g5UTRhUG95ZE9WUnZZYUlwZVJRWUFuVFNmTHZodHN5SWNHWUp5RmdpSkF0LXVNMXgydTJjTVpaTmhiWDIySlRZZGZya00tN1FvRFRBdlVjNURTN0VOd3BPandHcVVOQzJLdFRjWjVkWWF2TXBTOEdqM0JVTXBWNENLWEUyT1VLNzVUc2FIdDh5NjZjYWJMTVV6LXB1OHfSAeoBQVVfeXFMTk8zT21MNTZ0S1JOeE5abXRXRm13MEZiMHB5YUNseV9xelA3dzBlckZ1YkU4aHJLa09aLUE1NUlZd1c3R3gyWjJHck43UkVzTDhiRnJEcjlMbWc5SnlmY1ZqeHFhRnZWN0tua29kNTZOeEJjdzNZd3VTY3RTbVU0dlM4SzZRTFBJWEs3NFo2UUh5dllzTWIxX2o3NWRnN0F4a2tuTThKaE5MTGpiVi1zOVhnNHdJR0pfY3dqclFIcFZobUdhM1hMVERPX1hEakJrbk53WXZPNDczc2FuUHRidnlOZFpFNGFZaUF3?oc=5",
+   "published": "2026-05-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Four CTD men martyred in operation near Quetta",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wU2IyTVJoWDBwYUQ5VWNnRVpodThsLVNDdVoyYUtObFE0eWdFTmZnNmZHSUhmNG5MQ0s3bV9JMDZ3ZmFhN3g1TA?oc=5",
+   "published": "2026-05-24T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 11 terrorists in KP's North Waziristan: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0dXFyZkxPMDVmbDN1eDJrXzF4REVPZkNKRk1YVVhPQ2FxVUpacEhqYzJxTkxQUEdUVVg0emNoQlNqNXpYX0FadQ?oc=5",
+   "published": "2026-05-24T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Cop killed in Negros Occidental drug bust laid to rest",
+   "publisher": "Manila Bulletin",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ2Z1Qm80TkdvYktxdHA4bThZaEgyYUtEQWIxVlRuSnBuZElOWFI5anA2di1vVjdJUWlvQ2VrX3NtaWlYTUR6bFBtdDV0MDZlZEY5TTd6MThrU1d6NXFxUlFPSDdXQmdPck9TMjd2eU9JakhDMEx1WTBUSlNnUEZ1cm80djBsbFBlQVFj?oc=5",
+   "published": "2026-05-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Fidayeen attack on Pakistan train kills 24, Baloch Army claims responsibility",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3hoc2NvU0JaR2xyai00WF9zN2JxWUwtSEJ1YUpqZDVLS1BfV25rUUR4dGg2OVZ1NUFMcHViSk9IS2hPRUVOQ3FTMVVuek5hYW5lWkdmMHVTWERKaEdwdU41bWJMdm5RWDV6MzlldFJvOWZDN3hjV1BMYWdtZk5LOTJFbC0tc1FCcU5VdWxlN29wdms5b3hZYzdJMllaNDVHdFFaSk5GQTBXQnEzMDNjdEV4b9IBuAFBVV95cUxQUnpMcFlMWnlTdU9fOUYtWUQtX0pBNndrOHd0emhFNFhSWVBuSXJ1US0ySjFMVGhtRE1ZV2RYV0VPVzhRSzdldUE2TXczT29FUy1QT3NLd2VGa3lMZTU2akFvWWRYMk5WM2tmM2VXZHZydHdLeE1KN0JUT2djRUlZUUpEZG5jbXZHYUZuQXVxbzRDaDlYcFRacy1ZcF9INkVPamZETXFaTDUtQVZSdVhnbFZHQTJFVmZy?oc=5",
+   "published": "2026-05-24T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 11 militants of Tehreek-e-Taliban Pakistan in Khyber Pakhtunkhwa",
+   "publisher": "Telegraph India",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ0NneDhncWgxQ2ZUODhSVVZwcUVzN29VUTRZUXhlZlMwaXk1OTd4NHRzNE91WlpwZTNXc3U5YzB5c20xS0RQRXJ0d0ZqT3JLdFVLT3I2ajdlWUlORFFYN21mOHZaUEowaGdrTTVhZjNuS21wdXd5TjEwMjlvajgwWl9CeHFTZHVsV1dCbzVLZ1RLODJieGxyS2tPQk9aVW9hQ09hZWFkN1RnbGllR3k3WUROUkh1cWs0TV9qS0d0RVdWS0xJbFY1WVlGaFluOFXSAdQBQVVfeXFMTmJmdHVzSE1KbDA0Z3JQY0l0VlV4U1RoR04tVHJTZFR4eEx2eVhaakNNVEplcmQ5cThwV2FUb3RpTVd3ZmtmNHBXbDN0TTF6VU11dlFiOXpPRGE1bzJ0bmk0dEgzSk9jcDNiLTRsYTZoMHpaWE1PR3Q0VW1ZcGFRNUlxQWN5UWpnQXl3VzVtTkQzSEZuY2tiSWxRblFXZjdSZHNrcWxCajRDeFF5b2pTSjc5dG9vVkprN0ZwUjN5d3doRG1oMmZObWpidHdvZjgxc05NZ2U?oc=5",
+   "published": "2026-05-24T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Cop shot dead on way to work in Amritsar, assailants yet to be identified",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVDlsaWhTRHN3Ml9wTUJLWU41MEVuOURleVR0WWJBLWVyc2ZrbVJkZDJfX2ZQb2t4N1JWVU1oM21HU3VMZ3JsVkJlOEtTblJnOHMtck9MTkNUUC05cXE3djBSQzNFUmthMl9TZXEyQTAxLVlsQTNoN3pYNDdWb1FkeUF6MlJSQzFucVhMLTljUHZySVRmWjRiZS1qRFRrUEc4bVpUX2swM0dhakpaWF9WZVZWZS0ybHIzckJIWWhnX2x2bHRLOEI0S0RoS0VBdFnSAdYBQVVfeXFMTkhVZEpyM3JaSjBLcURPWFJnYVB1WkJxOTRjcjh4RjVCMVJrOGZURW5EdFEyRXdsMFdjZ3gzVXVJa2piRVI3QTJleGlLMklaU1hIMnlyS2tFMXVBQm1zYTQ5RHIwSzJJTVZ1ODVoQVZtMHg4MHl0U2xIaF9kd3VUcEhKdXdnRGlzWHBiYTAzSHV2bDJaMG9nY2ZxQ1RxNHZfRWZUTDNGS25NeGRpZFlpTFFpa1NqeHl1QVdaU2pXeVBuZUU1SDVBMFNuX1lRbXZUZVNYRzlHUQ?oc=5",
+   "published": "2026-05-24T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "India Today": "icons/india-today.png",
+  "NDTV": "icons/ndtv.png",
+  "The Economic Times": "icons/the-economic-times.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

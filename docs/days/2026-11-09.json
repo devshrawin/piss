@@ -1,0 +1,280 @@
+{
+ "date": "2026-11-09",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20261109-a4b2",
+  "inc-20261109-f73b"
+ ],
+ "articles": [
+  {
+   "id": "r-07b40ec81c",
+   "title": "Faisalabad Police Honour Martyred SI Rana Atif Mahmood on Death Anniversary",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/martyred-si-paid-tribute-on-death-anniversary-2286518.html",
+   "via_google": false,
+   "published": "2026-11-09T08:00:00Z",
+   "kind": "recap",
+   "toll": 1,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-334b4c3cb0",
+   "title": "1 policeman killed, 3 abducted in attack on KP checkpoint",
+   "publisher": "Pajhwok Afghan News",
+   "url": "https://pajhwok.com/2026/11/09/1-policeman-killed-3-abducted-in-attack-on-kp-checkpoint/",
+   "via_google": false,
+   "published": "2026-11-09T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Matches more than one incident in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-64f5edf080",
+   "title": "Police officer, son martyred in Tank firing",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2043102",
+   "via_google": false,
+   "published": "2026-11-09T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Nov 2026 in Tank; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261109-a4b2",
+     "date": "2026-11-09"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-afe5a65ce1",
+   "title": "Constable martyred in Shangla blast",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2639404/constable-martyred-in-shangla-blast",
+   "via_google": false,
+   "published": "2026-11-09T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 8 Nov 2026 in Shangla; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261108-fea4",
+     "date": "2026-11-08"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-b1285b8465",
+   "title": "Police Constable Killed, Three Officers Abducted in Attack on Checkpost in Pakistan’s Hangu",
+   "publisher": "thekabultribune.com",
+   "url": "https://thekabultribune.com/en/0011853",
+   "via_google": false,
+   "published": "2026-11-09T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Nov 2026 in Hangu; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261109-f73b",
+     "date": "2026-11-09"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-c134902f84",
+   "title": "Police officer killed in terror attack in Northwest Pakistan",
+   "publisher": "The Pioneer",
+   "url": "https://dailypioneer.com/world/police-officer-killed-in-terror-attack-in-northwest-pakistan",
+   "via_google": false,
+   "published": "2026-11-09T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: Matches more than one incident in this province.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d24a021c8f",
+   "title": "Constable martyred, three abducted in attack on Hangu police post",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2639408/constable-martyred-three-abducted-in-attack-on-hangu-police-post",
+   "via_google": false,
+   "published": "2026-11-09T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 9 Nov 2026 in Hangu; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261109-f73b",
+     "date": "2026-11-09"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-fe9a5f1426",
+   "title": "Pakistan: Baloch Army executes 7 people identified as Pakistani agents; TTP kills police in Khyber Pakhtunkhwa",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/11/09/425308/world/asia/south-asia/pakistan-baloch-army-executes-7-people-identified-as-pakistani-agents-ttp-kills-police-in-khyber-pakhtunkhwa/",
+   "via_google": false,
+   "published": "2026-11-09T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Goldsmith shot dead, cop hurt in Diwali clash over monetary dispute | Hindustan Times",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUdXb1MyS1B4NnFhMC0wMThZb3BFOWdSR3NNRE5KeldBSG1sN1BMdDc5bTZsekVvZUQ3QUJ0dF9jZTVWMXh3MVA4X1Zfd3pnMjVyV09FYm5GWUY5UW5hT2huM3hWX3YtazRRX3l4NmVNeUdnZHJGNFZtUXI3MkNhTDc4RDdIT1Y4MDZTRmFKN0lmUDJndU9FRkJ5UHg1QVlaZFJnWEs1MXVqVThBZl9ST3JsZ1phNElpejV6NUxQQkxrNXRvTGNUYXZZX0dvaTVtNFdTMUE0X0fSAd4BQVVfeXFMUElDMEM5eHNpdjN2SXJZMEFKUjl5aTB6SW9ydnV4R1ZEd1NsTHJYS1JyaTZBVHJES2hUZjd5YU0zZnA2OWlYNjRKM3l4U0tnbnVES3FFMnZoYV84OEtqdURxT1dWTHVSd3JRa3RMMDlQSTV0VDU2T1J2OURXM3ltY0VacEUzNlB2TENrb01BemhYNExhTC1SdnpoSWZQRnBnSXN0NTlPMjhJNWd0azFnZnZ5aVpNSXE5cWtueW1VVm9YTllnWmxaQ2lid19QQzA3dURCcnRiZDdFU0lEZGVR?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Funeral scheduled for Lakewood Police agent killed in RTD shooting",
+   "publisher": "9News",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbjFPcWEtbnVQSW1FZW5qM1A1SndpR3pCYlNhT0RtUWlOeWpxeTBTeXNRUWJ2LWV2LUdBN01mVFFORmlCQl9HeXJlVEQ0MWZoUTJZZmRmMnlfMmU1ZmhobnNZUFpLdXZaMy1MNk1jRE9nRUkzS01sdUFuU01PcEFpM0hJRHJlWVhsT2lvYV8xbzNKMWVwOFhqemthWjNYMFMtRXBBVmI0Q2pLYXJiTkhGN1RQYno2cEY5VjBTcWdyUl93My1sVm1rdU1sVm1HZ0oyWFFLdWZ5XzJwRGE5?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Ex-cop accused of killing jogger went to work with kids at NYC school after slaying — and previously killed family pet: sources",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRm5ZMGtOWnZoYndIOERUUm1yZm9yNkFwUXhobVliZmM5ekVzUmlkQmpPa3JQeWxIRHpFS2ZuNGo0UFEzaGVNZ0JOTzg3RldGX2d2ZS11Vlk4X1F3bFhFd2pnOWd0c1dWc3JfdklxTUk3YmZZd0tnNWFJUW1UN3VnZmhzUVhoaUd0T1NISURuYlAxcmMzRTB4R0NPU2NnbFEtVWNSNFNyS3ZtRDZuRVp5QXVWa3VDZmtRQVVqUlREYmNGZlhLWlp6ai1oUm5YREtfTzNIcDhJS0QzM3FjSURpZGZTWHJQNzg1QWFfLVJaVDZnTnZWenc?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police inspector shot dead, wife hurt in ‘targeted attack’",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hN0E0SmluN2EzZWpUZkZDdDdQb2UyQ1NxNHB1eE1iWmhqMV96My15TjhsVWhUbHExams1UUJyY1JmeEw2QWYxQQ?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Russia claims 535 Ukraine soldiers killed in a day",
+   "publisher": "AzerNews",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16aGpJR2Raai03WVExNVc5LXB4Q1RGb3hJUk5oMklPbXNwa1dNT1lhQ2N4RmRodEU5a0loUHVmZDJEbElCZS1EYWJZQncyMnVycWFWbw?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop shot dead outside home; wife injured",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORkVPSkhLcXNRaFUzV2xWSjNVNXF4UmxXVkpjOG9FMGtjMzZJc01nQkhRS3E2bXlrRm9kNjV1Nk9PaFhCLUJkek43aFY5OE5lb2VrSGJ0aFdzWXFQU1FuSF90RktGZUJlVjFmNy1UNlNYUlA3NF81aElfVi16U1h3eHVB0gGKAUFVX3lxTE9ZVEVpWHRXMGF2aWZBUk1PVHltN2tPM2VVNUNaODRZUHhaMWxxVHB0UEJQNmVDeWlGRzdsdEgybHlpakpoS0NBUHIteVpJRmV4bDAxdFgwblhCeWtfelcxVUpaMWZRY0h2cWFmdVRxRnpuWl9IeENXVDZIRENlU1NvQXhZaHk2Uk4ydw?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "PoK crackdown puts Asim Munir on the spot: Protesters claim 150 deaths, accuse forces of using drones and..",
+   "publisher": "Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTFFxbXg2TG1sVm9KcWNmN25ubUN5TUpWbjR3YVg5QlVZdjV4a2YxczlMeC16a2JUczdnM25Nb0hpQ29tV3hFS2ZON2RMX2pNb3NjVkxZTnk0MFRBY1dURkwySERzLVVzUy1xblZBbWJIR2c1dHQ2YzZudXJuc2loNmN5YTJVdVF2cnFoQ1ZKNU54bjVOd1VaTXM3RVJQX1YwN0cySDR0SFZOUkx2aVU3T3NQMFRrSWVYYThQNzhNbWdXMXRIQjE0aTRIRHFveXV2TTQwZkZPUHlSTzRzOHRRSEZBX0VTTVF4WDdXcXA5LWk3MWZuQTVONjNMOVpJeURacXMtcdIBigJBVV95cUxNZFhXV2luQ1RUWllQcmtxTFo2ZjVDQ0ptUVBqQ3NKMjgzYktmZEFobGFMWWtvVHRJNVczd1FZUGluRzlhN0dyNjVjZVhaRjR1VUdwLU1XbkFEVTJpSzFFRTRnSm9iU1FhMHBHaTBPM2VVcWM0aXdCTEFzU1paMU8zVy05ZFNDcUR2OFJWUEtuaGVTX0xuMllZWnN6Z0FlTXZlVUw0a2x2WUgxVWhFUDdiR01HYUdkUDlxTk5tUVhRMERRZDBCcXRNNndIZ0RoTnEwckpRX05va3BwWW9ub0pQVGtHMTFuamFHZUluX2U0WWxyS3N4UTk2cmxnV0ZDU2Y2andPRGh4Z01Vdw?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Violence on Diwali: 10, including cop, killed in Tamil Nadu",
+   "publisher": "Madhyamam",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUpfY195V01iaV9Yc3ZQd0d2TllwWWtIaFdPYi1xbU9SWllxdzZzMGVmX29TM3h2QXpfd0UyVVhZcl94V3E0b1JMYnZNREQ1TEowVERqVlgtcEJwekFMd3RXWVAzOWtDVEw0T2dLbFg4MWRpZHExVEw4bkFOUmxYajBDU3F4NG1ocDVKNWxINWhOQmZ0ZmJQQTdkM1B0SDTSAaQBQVVfeXFMT3VXTnh6cDNpM1MzUDNzbnFhemZ5NHpQR216dkpib2g4OE9zWkdiU042dEVSTmJIek1xV0QwZXRlNUlWMlM4V3VNNE1mTHpFQllVNWJIb05FczA2WVQycG5yOFU4UkRyMnRZZzFDWGVRUkRYNjVpUDYtbnB6Ymg3RTY4UHZSMS1QUEhJMER3UnlXQVpTN0RzXzAyU2ZCejgzcG55QnU?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suspect in Killing of Six in Poland Dies in Hospital: Police",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaGxWODVKNFBRQktLQlZGRS1MYTJKYXFpODBpMlRPRkpieEdqUnJCVktWXzhzWS1ReXVCeXdTZm9wRUxaVmx1UTd4M3FBY2lLM19LV0VOUkYzd3JLN3ExSGswdTVyOGszM1o5Yi0zdVNKTjJtSGJ5bGZPZmszOER5b2NwWUJmajU3UkxXc3M5MVZGVDFvR2NRQWpwZC1nRkJC?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Lakewood police agent killed in shootout with suspect on RTD bus identified as Nick Graham",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONW9IMl9ncVJ6ZmI0QlJnVWZxQUJDUDNFVDRpSnJXclhBQl9yZEF6dEtRVVRpenRETE0zN2c4NDVubEo2cmJLYlVVV29vYlZWOUJPY3c4di1sYVN6Ym1rRlc3QXFiYkFlQ0t6dXRzVWN2aVFHRC1EeFY0dXZuSlhhVGctRnFJNURreFRtNEFHeFRLeGZ3aXRnU2o2YnpSXzlLd090MERFSUtxZw?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "27 militants killed in Pakistani security operation in Balochistan",
+   "publisher": "The Report",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOTdQQV9ra0pMdWtMWFdKdzRVbkdkdHlKTDFhYUdpRmVEZGhMVHNiaS11bDRGMEVnMm9vdVh1TF9UdDlCRkxvVzFXSm4tTWdTOW0yRjIzWjVxZEFTMzJYMHJBODBGanZ5aVZPbWZuM3I1R053a0h0UzJQYnlMdllMRWZDcl9Cbm15OWRCSDNfWjBRRTdJY3E5bDhRREVTMXBWSVNDTEstTE1xTTJZT3c?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Tami Nadu: Cop among 10 killed in Diwali violence, Oppn slams govt",
+   "publisher": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUURwLW1BUG96NF9UYS1VdTIyenBMY3VjUk1VV0ZfajlNLWJISHpEeGx4TkQ5Y3F5dzU2QURESGpxZi1MRDhxMkpPVFFUOEZVWl9vQ0NKLTBKcERTWGhsS1l2LWdFV3k5Znl5WUpoS3BXakRUdnlLS1hPaHJDeWxZTWRmRnZXcW9ZUUhocklBTk5HVHJBRkUya2FRMDcwaEtzeHhBT2l4M19ZQk85eGpxcUxR0gG0AUFVX3lxTFBteGVvdERmZWRqUFl4WW93WlRyMU83NFpwRnktdFNBT1ZLdVJhTXdOeGtyMHIzRzQ1djZZVElJU1M3NlpjMllHWFZ2c0tnVExnMmRMVXIxSFFGOXhnVE5HcmtSMUNGa3phSThJd2lLRjBGNWNWeGJrS0Nfc09rdU5lVDFfekpGWVkzTS1sdWtTTkwzN1phMFZBcVh6MXROWXowelRUa2FQOFFtM0lma3NTUG52Zg?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Since 7 October 2023, Israeli military violence has soared: 24 times as many journalists killed, three times as many detained",
+   "publisher": "RSF",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekwyZHRUQzlHVW0wd1dibmdyYUhHcHg5ODA0dFltNUd1NUpPdldBOXpPUmVleW5Uek5jUmUzLXBiVmIyR2pMOHF0dVJoNEwzTlhFZ21wcmttdWVWc0U1R2pRbFZtMUxtWnpEMjFJYXAxTVdycDdaS0o3WDF2Vk52UnA5SHNMbDU2Z2lEVDVveVNYY0Rrdy1PdFZWUWtvSk5uVjlnaTBHYXBjd1luLUdmNGJtanR1QQ?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Anchorperson Rabia Ahsan is shot dead in Rawalpindi; police",
+   "publisher": "Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa0VvcFdMSEtsLUNCSmNxeXpVQnhlUk4wbGp3QU5vSHFFQ2pXMXRaaHZaYjJjSlNvSVF5eC1abGJZRnhRS2dFc1dOZDFsZkU4eHI2RFJSM1Uyc1NxMDA5NkpMd1UyQ2MtWi1aRy1YUmNrMmxnb3dOUk81QUVqY1dMQWhtN25XSDIxVk1MRGNzT3o2MFFyTVZnblpPYWVHYXdzY0k1MmMwSjJnZUlwN2RyU0V3X2locnhRbERsOUtR?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Beloved TV anchor shot dead by husband — just hours after posting final video: cops",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaGltMjdidmRkUVJYNkE2akZsd2VlVjFKc2FhQmlLeF9XQ1FYaEhvNHMtSExYeEZzdDk3cC11SkJ3dVRJSW5EYi1tRWpueWwxTC1jb2VHcnNhRHdOdDNZSGZHWUoxVjcxSjNsZnc1cXdXUTRHSXFjSTE4eUt3RVdRcTdwd2J6eXVlZ3ZuRHp6cVlUcUdJNHc3NVJLOU1WWHgySFJVYUl1MFNuR1pHQlNReTFuTThtTFp0RkV6TEh4Y2VDc0RJ?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261109-a4b2": {
+   "title": "Police officer, son martyred in Tank firing",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2043102",
+   "via_google": false,
+   "published": "2026-11-09T08:00:00Z"
+  },
+  "inc-20261109-f73b": {
+   "title": "Hangu checkpost raided; one cop martyred",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2639553/hangu-checkpost-raided-one-cop-martyred",
+   "via_google": false,
+   "published": "2026-11-10T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "AzerNews": "icons/azernews.png",
+  "Dawn": "icons/dawn.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "Moneycontrol.com": "icons/moneycontrol-com.png",
+  "Organiser": "icons/organiser.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Pioneer": "icons/the-pioneer.png",
+  "UrduPoint": "icons/urdupoint.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png"
+ }
+}

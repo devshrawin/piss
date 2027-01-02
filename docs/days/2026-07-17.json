@@ -1,0 +1,208 @@
+{
+ "date": "2026-07-17",
+ "counted": 0,
+ "incident_ids": [
+  "inc-20260717-7a1f"
+ ],
+ "articles": [
+  {
+   "id": "r-172e083965",
+   "title": "Video | Pakistan: 45 Soldiers Killed In Balochistan Ambush; BLA Claims Responsibility | Mastung",
+   "publisher": "NDTV",
+   "url": "https://www.ndtv.com/video/pakistan-45-soldiers-killed-in-balochistan-ambush-bla-claims-responsibility-mastung-1129199",
+   "via_google": false,
+   "published": "2026-07-17T07:00:00Z",
+   "kind": "claim",
+   "toll": 45,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-623fd69ad6",
+   "title": "BLA Claims Over 45 Pakistani Soldiers Killed In Balochistan Convoy Attack In Mastung",
+   "publisher": "ABP Live English",
+   "url": "https://news.abplive.com/news/world/bla-claims-responsibility-45-pakistani-soldiers-killed-balochistan-convoy-attack-mastung-48-strikes-15-days-1856910",
+   "via_google": false,
+   "published": "2026-07-17T07:00:00Z",
+   "kind": "claim",
+   "toll": 45,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-706f7afb2a",
+   "title": "Pakistan Military Convoy Attacked in Balochistan; BLA Claims Over 45 Troops Killed",
+   "publisher": "Punjab Newsline",
+   "url": "https://punjabnewsline.com/news/pakistan-military-convoy-attacked-in-balochistan-bla-claims-over-45-troops-killed",
+   "via_google": false,
+   "published": "2026-07-17T07:00:00Z",
+   "kind": "claim",
+   "toll": 45,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-71e5b910eb",
+   "title": "Pakistan Army Convoy Ambushed In Mastung: BLA's Fatah Squad Claims 45 Troops Killed",
+   "publisher": "Times Now",
+   "url": "https://www.timesnownews.com/world/asia/khad-koocha-attack-blas-fatah-squad-claims-45-pakistani-troops-killed-in-convoy-ambush-article-155114450",
+   "via_google": false,
+   "published": "2026-07-17T07:00:00Z",
+   "kind": "claim",
+   "toll": 45,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-99f65a4c1a",
+   "title": "Policeman Martyred, Another Injured In Sujawal Encounter",
+   "publisher": "The Friday Times",
+   "url": "https://www.thefridaytimes.com/17-Jul-2026/policeman-martyred-another-injured-sujawal-encounter",
+   "via_google": false,
+   "published": "2026-07-17T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Not yet counted: it belongs to the incident on 17 Jul 2026 in Sujawal, which is pending. Awaiting a second separately worded article or a report from a major outlet.",
+   "outcome": "pending",
+   "incidents": [
+    {
+     "id": "inc-20260717-7a1f",
+     "date": "2026-07-17"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-cd549af467",
+   "title": "The Mastung Ambush: BLA’s Deadly Strike Killing 45 Soldiers Exposes Pakistan’s Tactical Frailties | Exclusive Details",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/the-mastung-ambush-blas-deadly-strike-killing-45-soldiers-exposes-pakistans-tactical-frailities-exclusive-details-10216958.html",
+   "via_google": false,
+   "published": "2026-07-17T07:00:00Z",
+   "kind": "claim",
+   "toll": 45,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-d7ce53aa26",
+   "title": "45 Pakistani soldiers killed in Balochistan in 4th attack this month; BLA claims responsibility",
+   "publisher": "ThePrint",
+   "url": "https://theprint.in/world/45-pakistani-soldiers-killed-in-balochistan-in-4th-attack-this-month-bla-claims-responsibility/2989013/",
+   "via_google": false,
+   "published": "2026-07-17T07:00:00Z",
+   "kind": "claim",
+   "toll": 45,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-fa1d091b60",
+   "title": "BLA Claims Major Attack on Pakistani Military Convoy in Mastung, Says Over 45 Soldiers Killed",
+   "publisher": "Republic World",
+   "url": "https://www.republicworld.com/world-news/bla-claims-major-attack-on-pakistani-military-convoy-in-mastung-claims-over-45-soldiers-killed-2026-07-17-132588",
+   "via_google": false,
+   "published": "2026-07-17T07:00:00Z",
+   "kind": "claim",
+   "toll": 45,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "2 wanted criminals killed, 2 cops injured in Shikohabad encounter | Hindustan Times",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSXlhNTItXy1fRi1GdWhyUEhDNkRaVFlUNW1kLVA4RTRTME5RejB6QVJEb3d3eGtOajJZNl9MOEh3Nm5GRGlpYXd1V3BDa0RoMUJWcVBWVFBNajlYRVVGQkNscWpuOGJrbDdDN1JWdnRkR0tiLUtUWXEyWmJ5LVJOSnFiNS1TamVvNXNPVmh0bEFOMVdOQXVzTUhsZG04bTBSbUVoNTh5cGhoZEJKVlowZHZYTHFyZ3V2VFhEQ2VMTFZWVXg5TVNUSTZ6STk2Z1N1NGfSAdcBQVVfeXFMTU9lRnNlWGY4OXNpT1hBQTBSUkFhdDkzR0pFakhQVDdEck1FUVV1Y1RXOG9KTkxxcmU3UHdrY2VIRUpLU0o2V1Z2eUNvOHpndllMaXJGVGUybmxqQk1NbUI5LTNjeDNraDRkeC1SbkNzR0l4Rm81RGNGcF9nLVIwU3NQUFhlQWkzVGMxWTJFd2RuRF90VW9STjRxVUJ1ckdKZDRiOHl6V0NDU1N0S0RJUEc2bGFyblJ2cldrOUliZ2Q4emhhc3ItU0ZRWkdEVUp0OHpuUGNPUGM?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 24 terrorists in KP's Bannu, adjoining areas: ISPR - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52c2VjcGlNdy1MYmZHeFhaTEpiX3BBRUZMY1dEWmFMWW1rcjUyVFdOak1nM3ItczZTaHZwcEQzaHNaNVJpeEVBdw?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Twin attacks by militants kill 3 police officers",
+   "publisher": "Borneo Bulletin",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa3VNU1YySGJydDhpWkVySWl0VWtBdC1ZcHM1VnlWOGFrZEs2UWlhR082bEJ0RmtRRjdyRzRxOHNSZkVTdVNfSk1VT3ZBeUFpRzNrSlltbWxHWjBrS3A1RUcwS1BTZHdZYUphM05BWjlPSzN0NWRUMk51dTBqT3pJZm51UUd2QQ?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "One security guard killed, several injured as Ex AJK PM Sardar Tanveer Ilyas’ convoy attacked in AJK",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSlQ4TVlWSU56VUUyUk1VcmM0V2ZiYS1mOThUVExsUkI2UlZ6ODRUMU9TSGtVTlY1LWJ2YnFjdTVTeDdORDZySUxGQ3dwZlVldFJpY1VuZ2V1enRGY1pxaExjUGJIZFBVTndmd2tWN1VFQ0ZrVjJUdTBKaERXYzUteUJkOVBlMEZ1Nnd6eGFKblduWVBuSV9GSUY1WQ?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistani forces kill 24 militants in border raids near Afghanistan",
+   "publisher": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV25DVmhGNU5UdWpxTElBZFc0ZFVJNkl1dzViRDFKbkNKZmhKQmM1WFNVbnJFcDB4TkNib0hMMWI5RHJ6cTV5UDg4NEZvUXhlY2tqaWxfTXoyakYydXgwbkJ2aUxaS1BJTVNEVHRlSEl2MGNkU3pHRmkxR1REcWNSVl9nd01UdHdJVENmMkFPWjhiYmhMYmN4RVJVUG9tSzhDVWdWVmQ2aWRpU0NhVTBV?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Army Kills 24 Taliban, Baloch Militants During Raids, Weapons Seized",
+   "publisher": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb2tSLWY0MXN2TzgwaWRCREE0ZkNOaU1UemVPdzBjLWFoM01mWjIyYlJoYzJlV0taVlN6U2VhN2Z0Zjd2TkVndEhaTEZMOTJDWHhoeWNuUW5WTnJLOEdqTzdQVGlmZFFsU2J3eEhrbTdZaUs4OTdTcXB1UU9jUlR6QklkdnNiWFZQOXJuWjNtZGJjejMycWpaSEFTdXZjbWFkcFJxWl9KczI4TWVGMncxczJ2NXFtajjSAb8BQVVfeXFMT1huZ3pPN3U2TjB6OF9Hc3ZSZkVSUXh5eTJPc3RnVzhabGhlSFN3R0p5VXFKMFU5OGppUDNWd3JzQi1zb2UzRjN2T1oyeXRhTklKYVlwaS1DNFp3ZlZUaWI1ZDVoaTM0OXJQNURNVTlxcHFlQmZKOUVTcGxTdWRZdjJHYU5Ob1l4RFJwMUtqc2I0eDZnaWctYWpFTEYtbU5PSnFjd3pITkhtaXVaUmhxS0FfdVR0MVh2V3l6czMwOHM?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "One dead, three SOG personnel injured after rifle-snatching bid in J-K's Doda",
+   "publisher": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZHJ3Q1JGdHU2SHNLeWhqekVmczRCcGh1VXJJa0lyVkxQTjh1UmZXbGVzb3RxMXZoaXh6TGtRMDBKUzZWRjBkeGF0REJJNTk2VHhDZmNuNVlqR2dyQWlDRHRKd1Q1eXNLSGV3azAtbGloUGJmcl9EZzd1aWREY1EwYlU4LUJiNnE1U1IxeHQzb2V0NzNObmdnMEd3UVFBeW1WdnlCU25iRnNjdzNSMkVVRWZsZW9lUFl2dkxZd3d0aVpJTzZa0gHSAUFVX3lxTE9JSmNnNEMxNE5YbUVnUWdscTZkUmF0b1pDVnNvNlJTSHEweXNndVJ1UmdxRGYxREVFV2RsZkFBSks5ZC1YdjhiQzhIc0tpNS1pU1BfVUdscDVrQ2hTdHBFYTY3QmtTLUt0MFdIR1hzOG81V0ZoMnlSQjlfSXRseDRPYUl1TnJJbUR0azkzVFlSVW9ITXN4cE8zRkhoUzIxSmpKS0Z0YmxVU0J6OElOSFNyVnA5Sngzc2V2dWswNWhXOF9Md0kydzJDWndrT09RaFRXUQ?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five civilians killed in ambush on security forces convoy in Pakistan’s Balochistan — official",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPclB4SlJzOFlhOHlrZGJRSmw3bmJEQ0F0Q1dfUWJSYzVNMnFndzJTQnExQkdNZTFxeTRqYkw0N1lSTkJJQkFIX3dsVldBQU5xQ2pYdWo1SVZERmFBZUxIX2hmSk5hMDdhaHdzQnRvQ2YzN2FiVzgwMV9lellNTEhDZWEtVFNod0ZYamNJd0FrazNiT1ZVZkV2emtETVFWRk1XQVdDU1RaTlI0Y1FHZ3BhN3owOTI1TUpGR3N4UzBKTzh1WkM1RlNabllBRF8?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260717-7a1f": {
+   "title": "Policeman Martyred, Another Injured In Sujawal Encounter",
+   "publisher": "The Friday Times",
+   "url": "https://www.thefridaytimes.com/17-Jul-2026/policeman-martyred-another-injured-sujawal-encounter",
+   "via_google": false,
+   "published": "2026-07-17T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "ABP Live English": "icons/abp-live-english.png",
+  "Arab News": "icons/arab-news.png",
+  "Borneo Bulletin": "icons/borneo-bulletin.png",
+  "Dawn": "icons/dawn.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "NDTV": "icons/ndtv.png",
+  "News18": "icons/news18.png",
+  "Republic World": "icons/republic-world.png",
+  "The New Indian Express": "icons/the-new-indian-express.png",
+  "ThePrint": "icons/theprint.png",
+  "Times Now": "icons/times-now.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "date": "2026-02-27",
+ "counted": 12,
+ "incident_ids": [
+  "inc-20260227-0586"
+ ],
+ "articles": [
+  {
+   "id": "r-1b740f11f9",
+   "title": "'15 outposts captured, 40 Pak soldiers killed': Afghan Taliban launches big offensive",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/south-asia/heavy-clashes-afghanistan-says-it-has-launched-retaliatory-strikes-after-pakistani-air-raids/articleshow/128820625.cms",
+   "via_google": false,
+   "published": "2026-02-27T08:00:00Z",
+   "kind": "claim",
+   "toll": 40,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-97012aff18",
+   "title": "Pakistan military says 12 soldiers killed in border fighting as Kabul calls for dialogue",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-military-says-12-soldiers-killed-in-border-fighting-as-kabul-calls-for-dialogue-2634685",
+   "via_google": false,
+   "published": "2026-02-27T08:00:00Z",
+   "kind": "incident",
+   "toll": 12,
+   "why": "Used for the count: reports 12 deaths, matching the incident on 27 Feb 2026; placed by manual correction.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260227-0586",
+     "date": "2026-02-27"
+    }
+   ],
+   "rule": "manual"
+  },
+  {
+   "id": "r-cb7c8b02c5",
+   "title": "Taliban claim 55 Pakistani troops killed in border fighting",
+   "publisher": "Amu TV",
+   "url": "https://amu.tv/228407/",
+   "via_google": false,
+   "published": "2026-02-27T08:00:00Z",
+   "kind": "claim",
+   "toll": null,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-e8de47e4ba",
+   "title": "270 Taliban, 12 Pak soldiers killed as Islamabad declares open war on Kabul",
+   "publisher": "Rediff.com",
+   "url": "https://www.rediff.com/news/report/pakistan-bombs-kabul-kandahar-over-130-killed/20260227.htm",
+   "via_google": false,
+   "published": "2026-02-27T08:00:00Z",
+   "kind": "incident",
+   "toll": 12,
+   "why": "Used for the count: reports 12 deaths, matching the incident on 27 Feb 2026; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260227-0586",
+     "date": "2026-02-27"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-f95aa7bfd0",
+   "title": "Mujahid Claims 40 Pakistani Soldiers Killed, 15 Posts Seized Along Durand Line",
+   "publisher": "Khaama Press",
+   "url": "https://www.khaama.com/mujahid-claims-40-pakistani-soldiers-killed-15-posts-seized-along-durand-line/",
+   "via_google": false,
+   "published": "2026-02-27T08:00:00Z",
+   "kind": "claim",
+   "toll": 40,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [
+  {
+   "at": "2027-01-02T04:57:40Z",
+   "incident_id": "inc-20260227-0586",
+   "type": "manual",
+   "text": "Manual correction (create 12): Arab News reports the military spokesman stating on 27 February that 12 soldiers were killed in fighting along the Afghan border; no district or province is given. https://www.arabnews.pk/pakistan/pakistan-military-says-12-soldiers-killed-in-border-fighting-as-kabul-calls-for-dialogue-2634685."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Police murder case: Slain teen’s kin seek autopsy by special board",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMnFxTktxNlA5ekhOeldTWmIzNlZ6QnEzSG5HLVBTRFZNdm9qMHQ4RlZ1SmdsR0w5bW5GWWdrZXU2dGMxNS1BTzZUMGhMZlVVdXBHY0lRX0RFdzJZemJCamg0R2lNdGl5NlZ2V0M5MHJVU3gzSk5nLXBPeFZEVXB3Q2hBZ3duQlFEM3hOTE9iMVlrN1R1SkdaMWtqWEZ6UGFFb1dRRUxzLXFiVEZqUF94Y3BPZmREYllZWlBnZFY0ZkR2aW1RS0FvLU94em1UMm1rTGVOT0ZIYzNIUdIB3wFBVV95cUxOaHBCRVlHa0dZRFllOE5JMkRGekpwc0tqWVBoQU9ZYzJRb1JYYjZlX2NuYlkzTWk3NmZnZTM4ZUFzOGM4UExoV25WR3I4Si03dktBcHk1RGUyNzVVLWEydjhNOVE1bndJajhSMXNBWnAwU0EyMmF1OUVRdlNHSVFCNzBvdWdFN25jaEl3eEtTaVpCZTBGYUQ0NGJNaVVaRF9IUHg0MXBpakFHYy1la1ZxVkhCaUtxSkRQcFhneWJPTXgzenRIYS1aZGZZV1JPRDlzMWNtdTlidlVRNFMzTkFr?oc=5",
+   "published": "2026-02-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man with schizophrenia killed by Walnut Creek police was failed by many, experts say",
+   "publisher": "ABC7 Bay Area",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRGVjZm0zV1VENnhZNzAtdnJwSXY0ZEU1Q2UzWHc4TWFacVVOdEpjUk1Ob25KcmN6SDNtekhJeXpZWk9kdzN6UWtUZElhdlI2RVpjeGJXb3lMQkxJOV9pd09PWjF5Uk1PX1B2bzFiNThsYU9HY29FQ3RhVXdhREthTGNILWtEMEh1NjF1VzBmdTRDckNaV0dQNVRLNU3SAaIBQVVfeXFMTVoxWGY0YllqcnhrMXJSeDVPbzNHdnB5OXk1TktvaFZtcloxVURlMk0xZ2VFMjY2MjB5bUIyYXIzUHlPTDBrdmloYmpNOEYyWkUzc3p5d3NEVktYeFBFdEtYVjZwMHYxSnU1aFVwSGZPay02Mml4eDZ5UGcwVzFvV2lCSFVtZGN4ekoyelAtdy1TWTJuVVVwRDhoZ29yam5BVjZB?oc=5",
+   "published": "2026-02-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Majithia, Khaira question police encounter of Ranjit, accused of killing 2 cops",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVmJmelV0V1ZrOVpaa2tVYmlYeWVEaWNjOHlwVlJHZ0NQQ3l2Qnl4bGJMaTlwTTdXUkVjd0Z2dEZPcE11RFV5N3hNQ3dFVHBkZzNMLTVkN2dNYWRZTUJjVThNVmV1SE1DTnlRc0VGVUJOV1ZqU1htamRrbndkNTMwSE94UEE2LWVhdmJhcE1mRlB6REJoQUtHZ1owZlNzSGtPaFMtSkQySGJYd0Vqdkp4ekZCZDFhYTkwNmhINjRTQdIBxgFBVV95cUxPc1JmQ05TNVpuOElGSW9xYzRhMEE1M1gyNGVSWXBYR1VHTDRIdU15OTl0dXFtSzNxdVBnX3NHY2lKRmNhQ1l1UWNFTVFUUjJFaDhaNFRaTnZkbVZtYmdqX2YzY0dsOU9UcWM5cXpkQk9qQnoyYnJkRUZUcGlwTWFRWm1tSnI1OFRYZU1TTWdpZmJpVXNlZjFsRjNhWkRtWWM2eFBmdnYzWjJ1d0FaNUNNWVlFTHFUWDAxRG1ldm5kQmtJb0llZHc?oc=5",
+   "published": "2026-02-27T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260227-0586": {
+   "title": "270 Taliban, 12 Pak soldiers killed as Islamabad declares open war on Kabul",
+   "publisher": "Rediff.com",
+   "url": "https://www.rediff.com/news/report/pakistan-bombs-kabul-kandahar-over-130-killed/20260227.htm",
+   "via_google": false,
+   "published": "2026-02-27T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Amu TV": "icons/amu-tv.png",
+  "Arab News": "icons/arab-news.png",
+  "Khaama Press": "icons/khaama-press.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

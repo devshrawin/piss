@@ -1,0 +1,151 @@
+{
+ "date": "2026-07-06",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-9aae728d4d",
+   "title": "Anti-Pakistan protests rock PoK: 1 killed, several injured as security forces open fire",
+   "publisher": "Nagaland Post",
+   "url": "https://nagalandpost.com/anti-pakistan-protests-rock-pok-1-killed-several-injured-as-security-forces-open-fire/",
+   "via_google": false,
+   "published": "2026-07-06T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-e9a396e874",
+   "title": "PAF Intelligence Officer Shot Dead In Islamabad; TTP Says Its 'Target Killers' Carried Out Attack",
+   "publisher": "Times Now",
+   "url": "https://www.timesnownews.com/world/asia/paf-intelligence-officer-shot-dead-in-islamabad-ttp-says-its-target-killers-carried-out-attack-article-154949847",
+   "via_google": false,
+   "published": "2026-07-06T07:00:00Z",
+   "kind": "claim",
+   "toll": 1,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Pakistan Air Force officer shot dead while trying to stop woman's abduction | World News",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS0xlUmFuSWNxSkhOV0ptcHUtRDZ6Y2JCaGdEV2VwSDJnU0ZqZHFTQ2tzS0c5VHNQekJHUFpwVHUydnNJdTlrdFpXTzBLX2FDaXlfU0xNM0FDWXctb3VBZHVnb19WTDVkOHctaDVMZGtpX21FbzA0a1Rlb1FQV21FX2xoVENFalhqVkFPSzFDRHNqTGxPRjBpUEZVZ1h1OU5Zb2dZNUVTWTAtRWQ4OURkQ0pTN3o0aVRMWVJKZlJKMDdWN0JXTW5oal81WkVpanlrWE9z0gHYAUFVX3lxTE0tT1hfMl9Ua1dwdXhpVWY0MGhKYTRhcEFHeEZaRlRVaU5ZUlZ5RW9EQUFRb0ZtOXZNeUY0c3JjX1VqQ2xMdjB2MnBQNlMybjJwczBsZWJ5WUs5UnhXOGQ0VXByMGZad3lNWHJOeFBYUzg1Y3R4ZGJCTWRVMVdIakZ1dlpzOFZ6WEpXajhlbHBCNEt2YXZ1ejZjNk9Rclluekp4MjFEc25McEZwZEI0UnZyTF9qOWVoVWJlWHgtZVZmNUVTVDVlNHl1MmN0MFFoZHVDVndsRVZmcw?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Ohio police departments offer support after Rittman officer killed in shooting",
+   "publisher": "Akron Beacon Journal",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbkNGUFhhYjVkWVdjLXVyb2hfREREa0hyRm5PZzNLZjBTb3NvN1E0MHVFY3FMaGd5cjRJcVkzN1l4cmdxeWhlTFZXTDVxbmZvM1RXUi1EZG83RFF6ZjFibFhSa0VlMlF1eUpKc2xHZUp1Z3FjWW8tU0lvNmNpWEs1UHcyNTBPYmZWbWRrSHpEeVdCa3Jkc1pEM3BGUDl5ZkxDdHpwVVFHOUZ4WUotV2R3QTlHeGlOMVNGOE5QVnVkdl9FSS1RQmN5amJ0S1l6NkRONl8ybGRPMA?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 Assam Rifles soldiers killed in militant ambush in Manipur's Ukhrul, several injured",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYmFndDJycW1jZlJ2MERtaUxYX0xtNnhDMEVhUG5vYUc5a0dMclU0bGRqcDJTWTdJLWNKcjVSWV92dXFGM0VLM0lnVWsyT3VYV0c3bG5YdXM3aVdIak9ITWNxMTFuZmp4bTZwYklGTHJ5LU9JZ2x5aUNkX0YwcVI2SVZ1azhfWkE5RC16elVPUU83RGV1N2prV0NZMEZUVi1TNXNDNkZ0TXozOXdwZ0s2WE9kZ3ByaDNvelkzTm9qR1lBc2VHa2pCdWY5aHZYTWdTMnFLQk1VQmpaVTRSV1psbExLMC1lOXZlaUFtMGJhU0HSAfYBQVVfeXFMTkFPOFVhYWxyMVE2bURNVUpGZFB0Z3YzUENRX1pWcEpMRGxoWjVxMFVZOGVsZWhSNlEzWFZ0QzIxX3EtcjZGbWZlTlhmcVJfWnU2aTRlcnQ3SmY3Qk4ybWZvVnRHQUhOeHdsRjMzbnMtMzJZX2VlMjZVdFZaNTctcDVkZENaUUtwREQ3NjlMRzd2OFpFWnJxWW92OGR6OVZINUM1Xy1VUmQ1dHA1N29paUJ3ZW9yanpycmZLU25hQVpjUHNiUTVkcmJFZXNNU1EtMThRbXVjMGVwRjUzZDh1OWRYOEVFeG5WTGRkTVdwYTU3enFXeHVn?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'Unimaginable loss': Rittman Police Department identifies officer killed in Wayne County shooting as Sgt. Scott Ries",
+   "publisher": "WKYC",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPT1N2dWYtVUZjV0dHZk1RZzVwdWk2N2tFLXNSUmpFN1EwYWlZNlZnUVZWczhMN0p6TGVkaFhXdG90VzRWaGFPd2h0REtpYi1HZE9RUkEwaWFJblhYWE0zLWNDaXpwVlh2VDVxM0xvOWhUV2tDeUl6U2gxQ1JIbWdITHZuOXU2SWJCYkhVTFNmY2Q2Ym5ON3FaT1ItS01QSEh0cEVOSnNETjdPVkNaY244aGl5OE1IcmZ0bXNITURBU3NSaXpGSWFPNmlLVjQ1ZU4zVVlMRW5vejlTdkRON3JXZW5CUjBZMVB6bHBLdEhKYmozbUtnQ1VVNU1YN1dSX2l3UkE?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Rittman police officer killed, 2 officers injured, K9 hurt in Wayne County shooting",
+   "publisher": "WKYC",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQTFSVkF5b05qTlFJd0drTHhGYXdLOTRfUWRwa3VhaDNOVWRnUFdac1ROYU5kTjFQSUtxMGlpSUxrTElnVGIybVlpQ1MydXB5OEY1dm1GYmtKZTNvZGo3bjNpUzd6eGd5TEIyWE40NGpWUGRCWjZ3MWx4NWdFUUFoYXJuR0Y5ZUZUWTd5cDNaRWtMYW01SjhoS1RKdTU0Q2V1V3E3V3BxNDNPVHFQX3pMWVYwUmYyellXSGM5eG44UFBFUUZrX2FzS3FUb25EUEZwUFNobWdhaXU1OEh0aXcwNHBmcVBERkc2T1NZN2hDaXluZG4wQl9ldklNTHJiTDd4S3RZdw?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "TTP Attack on Quetta’s Hanna Urak Repelled as Security Forces, Tribes Fight Back; 4 Civilians Martyred, Operation Continues",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjVPTkdnd1JIb1ZwdXNLaFhYTnd1ZWlxdHdIV09mMGx2NjgydjV4WUN0N29qZWVhRkp5Nmh6WlJoMUZTRUVGclpLS1ZMNGtaWXRpRTN2ejFuelB2ZWpqenE0U0RfZ1ZsUnVORTM0OGVxY1lYMzdlcEFpVW1kMS1ZckUxR3lOR1dUdWNhZ3RUenZrRzRtWHFr0gGXAUFVX3lxTE1uNU9OR2d3UkhvVnB1c0toWFhOd3VlaXF0d0hXT2YwbHY2ODJ2NXhZQ3Q3b2plZWFGSnk2aHpaUmgxRlNFRUZyWktLVkw0a1pZdGlFM3Z6MW56UHZlamp6cTRTRF9nVmxSdU5FMzQ4ZXFjWVgzN2VwQWlVbWQxLVlyRTFHeU5HV1R1Y2FndFR6dmtHNG1YcWs?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Suspect identified in Rittman shooting that left 3 dead, including 1 Rittman police officer; 4 officials also injured",
+   "publisher": "WKYC",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOSGJ5ZWpySGstbUd6U2pMUW9NSDRwcmF5SHBjdlJUX0pmVmlWTU56dUFUTFlodFFDVnN0c2lhQ3dsQkxlOGVVYXJNT0NpVkZfemhMQkxjWG1LNFNBejlGNjR6a3huWXdhZS1yTGZqLWNZMzkzZ2k3cnlvM2M3eDVhVldYNm5pMEJNNVAwcGNMcThCNktSU0UtUVFlVjhyMXNmMEVoTWFXWFNHaVI2aklVdk5rem1BQXdPc3lHVUFKUjdLVXB0T2VNSDJHZHYzRWd6U3VkYm52dms3cENIWUVqdDNmeUdqdm95SFpvTFhPY0JuTUY5X19sRFFDUzdsMXVrdXpGdEpWa0lpSEZfbUlNQ1kzY0I5NXc?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Sharon Hill police killed his cousin. Now he is Delaware County’s new reform-minded sheriff",
+   "publisher": "Inquirer.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOemV0bUJOR3BfM1JWMUtPQ0hMTEZHMnM0RzdBQ0laRGs2b2xjQ3I0aENrN2NBUmY1cUt6cERoLVd4VWhIT1JCelkxd1hmaEg2YW1TNU1rMG5MZHJsYkpQSFpYYkl0dlNXQ3VSYU5XNHhYOWp6ZzR5X0lkQmhhdWN3eC03dFEwVWJLUGE1TWJjV3ZfbF91OFA4N2xFVQ?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Ohio police sergeant fatally shot responding to 911 gunshots call, suspect and 2 others also dead",
+   "publisher": "AP",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0w0QkhBOFdxalR0d0tXbG14Y3ptcndZZzB5RVhTUTBUX3BEOXZ5aFN5OEJMZ2lPV3l6VTZjN0UzUVhGWWxlYlNUcmF0R1dFR3l3Njh0QTZTUHNuam9JMzIySldCQkllczZjMGVqOFRnczI5YzJEalN6ZWRabkhJcjJRaXJBWm1WbXBId0JLNmZ1bU9ZNF8tdHJYNzVIWWJ2VVE?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police: Officer killed in Ohio shooting; 4 dead, 4 deputies hurt",
+   "publisher": "KBTX News 3",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQVJIbnNYZkZEWmhHQmQ0ZWtfQlYyUjlaNmVkUXVhNHZoN0w0WGxOdGhsbXBjU1h0MVJVLTRCSWF0a0VNZUxpejRCeXNzLWRySE1MS2ExdjBjTHVkR05QSGpiQkJLUzJYQ185WkFoTjBFYXFBdHR6X200VjZqVHA4a1F3aVFYX2duakw4RE1lMnBOQWotWlBOQ1k1UU5PX1NtY25TQ9IBuAFBVV95cUxOeENONmNtMkdGYUJkQnJaQmRhaXowcDBpSURWNU9NY2xzVUZtSG9zMVdneTZkRlpiLVo0RV9yMmJpR2h0Qk5BRHpiU1NkR0NySXVYd1RGd2hPdGhLdVktUWJxNTlwOURBLWNGX3pWMFF6VE9mNjR2djRRUEF4NnFscFZzOFBSbVFHMGtPVW93MUdkYnBQVHBqbXVtTXprX25EMmRkTUNZcTQyd2xhbnRaRnFZNG1fS3c5?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Tampa honors the city’s only female police officer killed in the line of duty",
+   "publisher": "Tampa Bay Times",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV2l1SzZpcUM3NlFJNHdWVjF6Nk1qeDViNk1ORU5ZVHRxclE2NFhUNkNIMmNmMk05UDREanhCNTRKYWZ0akMxSGY3aGMtalpIYkQ0MFN2Y0ZRVjFJZGd2dEhERG5rM3RKdjY0R3k3OGRsbVQ3c2JmLTJCVG5QSjRLOFEtNWlPbktySVhvd0VUanBJRGdNN0dqMDZFeFAwVHF4d1FVVXN1TkVMcUlY?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police arrest suspect who shot dead Pakistan Air Force officer in Islamabad",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXdoOHpZLW43NVlqTzBhODFaTktVeGNJd0N6bzctX0FvaDVienN3alhLN19YWlhMTjVhMlJIX1R2UFJ6eTh4QUFKZVNwODJHbFNZWTBPbXV3Y3IxdjRtN0FvcHIwWEk1TDFkcHpoZTQyLUVWaDN6WlgzamhxVllvNXNuaTR0c2MzY1E0cFZfWE01aGxTZFVlNTNYdnBpakNGV0tISkx3Z3ZzRzdDdFVYYkEweDR0cGc?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "‘Absolute tragedy’: Northeast Ohio police departments react to Rittman officer’s line-of-duty death",
+   "publisher": "FOX 8 News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDA4WG9jZlN6cDhPTEhyb29NRnN5RWdoVXh2T29LNHlwdGRpM2lJejBFQk1QOE0xTkRjRFdLZ2R0TWIxem50dnhMVmRoNVJSTGI4M2RXUVl0TkFmNUVUejAxbE1pcmVpeWJPVTZIYmktYmFWYldfelRwUDRQeEdyeWJvWVVEdE1wdEk3VDN4dXJmVzhLaEVFaHdXWG9jSjM5RTdaelpWZXV6cF9aWlo5NnI4MG1LeHlCUWfSAb8BQVVfeXFMUHJCR3QtNWwxRDRoZ0o4d0NuR3pIeU9kMG1XYkdpTW40R2kyV2JCMk1sM1V2Q1ZMMXd3SjRhblVSWFo4dkNmdFJtQ2ZOamJWbC1scWVnaWZUOFJBclI5WG9VWUVaMzNKNGxNeThNX0lTcGxSUXVibG9VUWdtOUZVSGZuaWVNWkhsQzJwR3JvU2RxRk9ZMHBsZE5RX3dfMUdlUU9GQ2V2blM3LU1xeHZvU3NGeGdndnhUcUI4YTZ5Vnc?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "'Unimaginable loss.' Rittman mourns veteran police officer killed in line of duty | Update",
+   "publisher": "Canton Repository",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeXdRZlZ6bVBHbnJfTVJrelQtcHZQVVpNQmpKaHVwSFhQWV9hQ2RhSTA4ZzVsMUFyazlPQWdIaV9jOVJBMUdNSEVvRDFzTjhUeVFpN0FDUklacUlvSWpWMk42TzF4YXFyMVBXeHM1TzlId2dkNHRhSG5Kd0MxTHdiTzBCd2FyT3U0a1hKTlJWZWFVRVRIYXRSVVNEYkFOYzByZFpSTVlBWS13dTIzZW9kTUgzUS03Uk1iOEE?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "PM Sharif orders inquiry into Pakistan Air Force officer’s killing in Islamabad",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM2hoZkNNYTlfVU1PRE1xMEMtRVJoaHBtdU9PMmFIT2FhczY5dW9id3BlLWNfU2F3OFJ6dW55X0NKQzRpNnFnajRWRVpaYnBIckJ2VTl2Z3I2Y2xzbGFxSWZXVWxmV1F0bEI1TmlTTWpTRlJVVEtsTFo2bnQyeFFrelNsdThRQUxiNXh5NVFndkFjUTQtTVdCcldCSFFVZkZoQWdsa2w1ZW5kaFhPcFRxT3JmcXowYmNjRktr?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Times Now": "icons/times-now.png"
+ }
+}

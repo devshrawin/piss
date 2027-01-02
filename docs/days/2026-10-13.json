@@ -1,0 +1,137 @@
+{
+ "date": "2026-10-13",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-20021eafb9",
+   "title": "Video | Pakistan Army Training Aircraft Crashes In Balochistan, Both Pilots Killed Near Quetta",
+   "publisher": "NDTV",
+   "url": "https://www.ndtv.com/video/pakistan-army-training-aircraft-crashes-in-balochistan-both-pilots-killed-near-quetta-1173380",
+   "via_google": false,
+   "published": "2026-10-13T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-27a2b54c06",
+   "title": "2 Pakistan army pilots killed as training aircraft crashes near Balochistan's Quetta",
+   "publisher": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/2-pakistan-army-pilots-killed-as-training-aircraft-crashes-near-balochistans-quetta/articleshow/134906708.cms",
+   "via_google": false,
+   "published": "2026-10-13T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-4ed6556cbf",
+   "title": "Two Pakistani army pilots killed in helicopter crash in Quetta",
+   "publisher": "تلویزیون سفیر",
+   "url": "https://safir.af/en/2026/10/13/two-pakistani-army-pilots-killed-in-helicopter-crash-in-quetta/",
+   "via_google": false,
+   "published": "2026-10-13T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ed6457023a",
+   "title": "2 officers martyred in army plane crash",
+   "publisher": "The News Pakistan",
+   "url": "https://www.thenews.pk/print/1442701-2-officers-martyred-in-army-plane-crash",
+   "via_google": false,
+   "published": "2026-10-13T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": 2,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Eric Lewis, suspect charged with killing Philadelphia police officer, worked for Water Department",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb1BUNHBPYXNERURIV2lQTEpJYUo0UmE4M1g5RTExWGgySFlRYmNySDFuLXBkYVk1RnZvN3lqSkVFdHhSdTR3cG81ME45UU9pMmd1YjRLM1FvbUhDT210ZzkzenBQTEFQdzFJR3ltcGxKSlQ4UnNMbGF0TTEyeTFjdzZGOWdWcThMbVE?oc=5",
+   "published": "2026-10-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "PA shooting today: Shane Seiber ID'd as Philadelphia police officer shot and killed; another wounded, Eric Lewis charged",
+   "publisher": "ABC7 New York",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2FhNHJLdlh2WmxiaUdkR18wcm4wbXB2QVRZdmFPeHFUSlF1M0xzbUdDTlFvaGVpc1ZQTndWVXN6VXF0ZE9mc0VSZ2R5aTFHTUVEclNVXy11WC1NMWJSWjUyQm9rZ1FMNUFONW1JNy1XbmpMOVVDemdHcmZPWm85TF81SjhFSDR5eWJ30gGQAUFVX3lxTE1CZUowZHVfbmRZdlQtZG0zcTVLRkttTHdnYm5RWUxjd1RNN1VvYmpYWDNkQy0xd01XYThTcUZXS3BMRzJWV3NPZzVmbGFYSmpEMkEwRWZoSVBIbmJTRFMxWXoyRzlUUkpNaEZyc094UU5NclE3R3lGbjFjaWJqTlQ3TW41SEhWeVg1TjMwdTVVRg?oc=5",
+   "published": "2026-10-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Man shot & killed by police after shooting woman, EPD says",
+   "publisher": "14 News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObklxSEUyR1pyUGY4dTQ4LTRSbHVfOFNudG0xLW9HYlFWZDZVSDFuYlNiNHhCUWRBQ1A5ZDBocEVSWFZDdmpuamRjTFozRDBjNjRxWG5vc0Jtc2dfRTl1TVB5eXM1WVVzMXJnSF82S0l1dk4tV1B4b2l0N3oyQXVTQlZ4UEwxRVZ4OC1QZA?oc=5",
+   "published": "2026-10-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "2 retired cops, daughter found dead in California home, murder-suicide suspected",
+   "publisher": "KTLA",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGdQUmVUejFiRlkwS3VXWmJ1aWFpMTlJNGpWb0M3ejZrNHRwSnNLOXJfVWZZMnhrS3N3MUNsVFBJQnU1Ym5EMjF3N0RHcGMxZk1WemRuUWdnYWRxaXZyTlEwb3FlN2NkdVJLS1A5eTdwTDJ5R1JfUHZ1dnNocXQ5ampvazZMOGU3OG80TkRB0gGTAUFVX3lxTFBCMDJ2X3prcXdZNVBMRWxYZ3YwclNnVDB6Mm9NdGQ2QjUzd1JnNnhWWFhSVklQT2wxM3RWbWk5ZkdaWmZ4R1VxME1hWVRPSzVoS3NOZW4xQ3dCQ1ZqbG5lZ0lEcDRJLWd0WTdIRXdIR0lHNTFvckxMNFl3bUxxSnV2cWdhVkJnWWZxeUNxX1EzN0ZwMA?oc=5",
+   "published": "2026-10-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Friend of woman allegedly killed by Massachusetts police officer: \"It was complete, 100% exploitation\"",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHhkZFMxX3NCNnhhMWg1WFdhN0NKaEpNUHo2NkQxaVlJQUNJeGtJZ05hVkRxa0tHa0FyMU9QOEIxcV9YOU1MMklRaVhJZjctV2xDS2Q0anBpVTJUTVNER3NiYWRnUlpJVExSLUlleS1icnpHSDAwaW1vOENrLU5GRzE2U01aTFNNblV3dXFRUE0wd0hk?oc=5",
+   "published": "2026-10-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Retired San Francisco deputy police chief and daughter shot dead by husband, investigators say",
+   "publisher": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObWl2Y3Jwd09UUzFEOXpaZnlTQ0ZmV0pMaXlBVzh5eWN1Y1kyeW5fQVlpb0ZsLVJVdllacDNaNXFxSEtQNUI0X0RoSWhVNl9DNHpsVUxOdGFkMDRENnVOTTN3NkdDa0tDa1lmemZkQ000NE5iSWdIbEtGMGhDVHFLVHptQVFwOWxocmV2TEdIRG5wWEw4ajJkRVNSVHhKT0lVekVF?oc=5",
+   "published": "2026-10-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Mann Announces Ex-Gratia Of Rs 1 Crore For Family Of Cop Killed In Line Of Duty",
+   "publisher": "Daily Excelsior",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1hVNUphMVc2OHVBVXNobTUySzlBZk1fQXBfZWFTQ0s5dDdOMFFfQnlMLURpQng1T1dIT1FCVVpvb1BrQWxvbEZoUjRYYTFwM01ibTR3SlZyUU9Fa1ZlWHRYUlV4dS1Tb0ZPY0dxMGs4cGFHUEVCZHAwTjJrMk14VW9DaGhTOGpSdGFqTUFPZzh2X2JZNlF1R2NfQ2Z0UlZnOXNrTGFpSTJ6amtTc1d4atIBtAFBVV95cUxOWHBSdTN3YkJwQmRwVGpydnNDYlJ4UXhuZDZSRzVOdkhzNzNDWmgzT2R4RDBEdkdKUEdHaUY0U0xlU0JiOW04SmthcXFDa1R5ZTZ3ck1GUDVlZnhsc2dyWE8xQ0YwQnNpT0JlZGpqb2pKTlZ6b2NVeDFYYjlVYWJWWUFGSk5mS1UzMHRiS3RLWTdSME82aV9GcEw1aks1dkJra0NnYnl4c1ZIQWVncnVYeVMzeXI?oc=5",
+   "published": "2026-10-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Decorated San Francisco police officer and her daughter killed by her husband in suspected murder-suicide",
+   "publisher": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV2drNk1xLXQ1WmhpS2JPM1luQmpMWk1KTU5qTjR5Y2g2UUNmb05NZl8tcUFaXzRmN0xEeVNLR2NYdkw0SkdqTExyRFdVMXh0ZVlBOUJsYllKMTdCYXhnSzFjUEM1VXU5TjdST1paOFc2RWc4Zmo3Nk1QaGtQWnZxOVlQc190aEtpa0JTT0M1Q2llcG1YTl9jZFE4OVRCQ2hZNmltemN6RlcyUHUyRHNodTA1bFpkTmdTakE?oc=5",
+   "published": "2026-10-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Jhota killing: Punjab CM Mann calls meeting of SSPs, SDMs and DSPs amid rising attacks on cops",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOTNYT0R5Y05Yd2xPYm1aMHlYZ1JKTTBYNGg0TGJpSDdUQlUyYnpKdDg0SE42SWU2SmFNbXVXaGJJWDIyNFhDM3lwX0xpSjZTa2hBckV6NklTTHlVYnZ6czZ4M3RjcU9MbW81WmcwNEM0TElCYXpkaTUwRlEzT1loT0dxSTJXeXRMME1TanQ3bGI5Y0dpQlVRTTFxWWNUeWNQTUtndzBmcDl4andwZTRwWk9ZdXRsUWdvdklGRlRGempyaTZxV2g2R0lBMHp6Sk3SAdMBQVVfeXFMUGdVeHBpXzRqLVRqRTZiU1hMcjFYNHBONUhXNmluek5RU3V6dmFoUi1qTzZlZlEzblRCNkNHcjFKRU55eXN6SmtqME1RVlYybktITHFRYzBPd0dHalVWem13bnNhcmVRQ25BSEdHc0JTSmxmakpSOFFoYUtOemJKQXhucjY1VnJQbUhXTUxxTEppZmh3M2RaeVVRVmlkRndwbE5SZUpoTUFhLUFPdV9HYXZUNTdHZnlCTkZDa2RqYXpOWGw2Q2VxZDFLQy1TMmhUS3FnVQ?oc=5",
+   "published": "2026-10-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Daily Excelsior": "icons/daily-excelsior.png",
+  "NDTV": "icons/ndtv.png",
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "The Tribune": "icons/the-tribune.png"
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "date": "2026-07-23",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-376f168c94",
+   "title": "Balochistan Session Judge Kakar, bodyguard martyred in Mastung Highway Attack",
+   "publisher": "Daily Pakistan",
+   "url": "https://en.dailypakistan.com.pk/23-Jul-2026/balochistan-session-judge-kakar-bodyguard-martyred-in-mastung-highway-attack",
+   "via_google": false,
+   "published": "2026-07-23T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: A death is mentioned but the victim's force cannot be read.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-68974a1163",
+   "title": "Jammu & Kashmir: Authorities demolish houses of Pakistan-sponsored LeT terrorists after a cop was shot dead in Anantnag",
+   "publisher": "OpIndia",
+   "url": "https://www.opindia.com/news-updates/jammu-kashmir-authorities-demolish-houses-of-pakistan-sponsored-let-terrorists-after-a-cop-was-shot-dead-in-anantnag/",
+   "via_google": false,
+   "published": "2026-07-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: No location, and the figure does not single out one incident.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Terrorist kill J&K cop in Anantnag market, first strike since Pahalgam attack",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSnR1U0VGdG52UlViY2U2NlBsWWV2Wl8wRUNxSDZnVVJLTGNaWHc5V2JMdldpMGQ1THVHMmxUcThUTHhqVmJCYWdZMkFtRTJEejAwdHlKZmI1MmIwTEpFRS16SjJaRDVVRjE1eEd3dy1LbV9nTW50THVmZ2twQWNzR0JQZ3hIenVQOG5JUVBKRDVweFVoYXJfZHdFb1NSOUVueTJtSFMyUzd2a3J5Njdhc292UDVxc2FzRXBwQXdncnJEX2Q4bVBQemRsSklaSzlkZVhLbnctMFo3LXfSAeABQVVfeXFMUFRjNjhtLUdOV0t6ZmphZXNWNHpqTDQyZ1B1cGt1NW9uSmV2QWl1M0haVGdMY1AwcTBCaU9XSndfVVFjV2g2UFowbGZWS0dHbUI0ZlZmTDVCai1jaExkVU5DdGducW0wNkJ3WEU2M1lZajVKSDdJREhlMS0zLXNWY1dFTS1aZmFJc2JBSWpuaE9YczhCSXp3dW1wNUppdjVMNl9fak54RWhPbkdweG5xb0g3VDJaRkNMaWtFMWluUWpMOFdUS2NxSE5Fa1NXYWVlQU1VTTU1UmVzeE9PcEkxT2U?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "High Security Alert In Kashmir After Cop On Amarnath Yatra Duty Killed In Terror Attack",
+   "publisher": "ETV Bharat",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGtYRjd1YlhoRmtFdnRraUhOR3NqQWVmQjAxUHl6U1p1Nkhob3RJWXVIZkZhbllIY3VHYm4yMFE3R19jVVN4dWdHbDFtMi11UG5ZbXJidzhfbUIzZVppRDBWNURvZlU1aFZNUklyN3ZCU1FvZE5FNnVud3hMYzk1djl5OGJEUVlRS3dielZqM1UxUGZMSmVRb1R0ZGFSNG8wY3l4cHRzdTBDNHZhR2h0RG5nTlQ4ZF9MNF9iM0huczhfM1E1NW5NQ0NZbHRjNEI5R3RGY2xGejhfa0ItMVNF0gHkAUFVX3lxTE1GNFZ4N2ZncWs5Ri1vWldtNEo3dXNSM0YtRVNsSWV2SDE4aDJBbjM4eXc0YW1CNDNzYlhsYXpYQWRLNmtJMktvTmFlMzlPZWNUR2MyM3FXc3VaUDlielMweEJPTTRNSmk1dERhTlZ1OTBEVGh5ZnlWWldORWphQl9KOHl0ZEUxVzQ1OUk2VmVDc1ZpU1V0dG1YbF9VeVd5RUVPVlJoQkYwNnVLNmZaallORk5mQW5XOFpGRnZLaEpMTjA2dVpPYmVnbFlRTE0tYzB3bEFuN3hkaXlwcXBTbEpURGlqVw?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Over 2500 detained in Kashmir after policeman killed in suspected militant attack, two houses demolished",
+   "publisher": "Maktoob",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcThuZE5iS21fTFZXWE9UeFpkZlJyZVlqZWZBQWhjS0hPTGhfa1dJcFBWX0FLZDlQYVFIZWZhcXY0WW1KWjlTaU5rU0hnaVBTSkhaRW1mMExObXlSc0pnZWZETXJGdVVRZHk3akRxbzRmckhsODV3aTdINEc2TjNTckRrQ1Rpbm1FeVRIeEIwUmxETWhaU1Jrc2VEYkJESHY1V1VPMkVOOE5HSjFDZDFxWElRSi1TWmc1QjNZOUpyeE5wYXVvS0lyV1d2N2Z2TWNSRVJ6Y2l3aG5XcWFzSG5KQXln?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop killed in Anantnag terror attack: Over 2,000 detained across Jammu and Kashmir",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaG43dllXVnJGaG1YcUZOdWVjTFlZc2pJMlhlcTdCdlM5V0VrdWlKUkJSSG4xQWQ0MzNIM2I2LXM0WG1WeDl2NExCVWlBeGROSXQ0WURud2p0NDZQbnJ0RTMyRl9wR25PZmw0dFEweE45emxGUDNPczJNdk4xV3lzQVpYQlRmYzJMdVZQWWRldnNXUm1XU09mQ0dtV1lDRW1NemZwd1cyZ1g5cXVacHF0RHZrR2VvT0czM1RadDExend4am43NVNYUzQtNlF0NFhqLXE4ejRGVUxVQ1B0dGRYcndMelc0ZEdCbjhLU9IB8gFBVV95cUxNeE96dFNnTGVDOHJHQ2R2bEVsaFBGaGFPWHBIWW5YMkJPT3RIVGsyUFNucjE1OUNpRDFkaHZRV3lsRGRKZHlsT1NGUnJhUFIxOTNDbWwxQjV1VWdxdXZFZTZlZlZTSWppSTV3Z2dhUzRsQ1hCQUoxLWM0VGZZZkhhVnR6Q0VSZmdnd296QkVmakstdVJzZVROZzktQWRWTFdXdktzR3JGSlNxYjJ3aVFvZWc3WVdkUlFRakZPazUtMWhlbWlpcXhTSWFoN2pVeFZDU2M4eVlTcjJzcEpLMWdPb1h5cjNPTGNTLThXRzZyUFVHUQ?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Army Says 10 TTP Militants Killed in Balochistan Operation",
+   "publisher": "thekabultribune.com",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SbXU5Y01URTcxSzdMeF8xRkhJRndWMVA3NDdpR1RWblVLZnlleVBYdk5Oem5ZUTQwRW8telNxRllEMmsyd2NaWHVEYlBjcG8?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Man shot and killed by police in Madison, Wisconsin, sparking protests",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zb0xtSGtPTHlaWElSdVpDMDZHOVhBT21ZRkllUGs3Ui1vQUh1LXRsdVhFS1ZsY3dUNkM4eGtONk1PTmZuWEVsNmhiWmQtMEpPeUhFR2RHamdBaEM0RDJzelphQWs3akN1a3Q1YVAtMEU?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Thailand: 5 soldiers killed in attack on security checkpoint",
+   "publisher": "DW",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxcUt0SHpxYV9vNnY1NUlRd3NuY2tjN2tYUk5Zb2xJWlVublFfV2R1TS1VdG9qUHBoLVZZWDhnRzV5M0cwVUtCRFF4RHhoeFB6emJXZHdrdTRNdzRHOU5vbjVGS1o3WkdHaGs5blVFd2Y1bVhwTVI3ay1n0gF6QVVfeXFMTVZIbE5mdVJJMkFwaDRlR01tMUQ2amhyNnVDTmZoaHhaTlZFUlJ2alMxTGthVGt1RGpoXzhHUXJsVHRJdFlLNm54M3lFQ2dmR1ZMeDVDUkJ2cm1pYU1OcmdPNVJrODg0X1laM201LS00SDJWMEtiSEwwOHc?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "J-K: Mortal remains of Head Constable Ashiq Hussain Qureshi, killed in Anantnag terror attack, brought to native village",
+   "publisher": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYnZ3UkxSVzZ3R0NUZ2FMVkF3Ty03aHB2Qjg3TWptTmpybUtpbHRFWVAwTEdRblJhOEpNNUNNS19hYjRoYjJIMk1iVERNN042bGxqT1NTRmZ2WlZrSFFMVEtmTXdaRG1BUDZVQTNORXhvWG5PYkNNZEJOVDVaalRMZ1JWLXpVNXJ3NjhoRi1SRVphajAwOVd5Z0FkWHNOTlYydEdRWWpGY3J5Snc4VjNFckZ1bU9GdE9RT0xRdGg5a1dacEJ2SW5jNWhyOGo2OHVpWXMwYmZDcXNUdEZNbS1iek44a3VpbXdUSHdfVnJQS2xIc1Z3X3JBM2FXaFM0dEZSVlhGQ0FGYkwwNjYyVU1N?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Friends, family and neighbors mourn Madison man killed by police",
+   "publisher": "WPR",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaXBsNU9NS2w5Q3p3YnVjMndINDFkNUg0RkZBWkNOcnhPLTJYT2ZrcWRpWWhpUHhBbGtLNUVSRTRhVF9yS3pNWkNTeTJPY1RwUmhleXExc2FFTS1OTlhPazk2Y2JTSlhVT1VGUVNTQ1RiRlI4enBrb1ZzR2Mzd2F0Rl83V2RwdW05bU1uTm4zTDE?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "5 Thai soldiers killed in attacks on security checkpoint",
+   "publisher": "Pajhwok Afghan News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR0lLYS1HOXB5NjZmSjBsUXhjRWZOQTZhNUlFVU5zMkF2Y0JRZmdlVktZZG56Y2d0UmVOeHc0Z3duenFaa1hBZHp0THYwMGFKTlRZTnJITWhqNllLbmhGQUJyTzhaQmlVNDNncDN3SGo4SFU4U0NoS2lUd0FsVDRMRXl1X3VGSUxfNERWNTcyYm01UQ?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "J&K policeman killed in militant attack while on Amarnath Yatra duty -",
+   "publisher": "Millat Times",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1FKX0NLbjlmcTloLXRCeThzbnRZdzdEMFMyV1cwTTF3dlBBS1ZLZ0tWalFPZHlkQjlLLVA1cmJ4NEJEZ3lYT1d0TFFmQk15Rm1pU2RQT3VNdV90UmRPQld2Rm9HYTNubjVqV1gtcTB5d1A3VERNNTJGZ1J0d0ZBMmh2SXNaWXpOVHlkbW5mWUxGMmpRSTE4?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five soldiers killed in bomb attack in Thailand's restive south",
+   "publisher": "ucanews.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUVSdjVJcDYzVE1XMm5GVzVJWUd4Qkc2czVfektsNGFBUGZiTFdEXzBZc0F5MGJ4dFhrLVl3emlUWmR1TjMzM193Q0FWYlBMek9ueElYTV9tSTlmcmd6Vi0yUkZtVmpHdUZ6RXFEWHdybnY3Y0taaUZTV0hscGJOblhkdjB0Nm56aWtBNmlnWTJ4WllscGh3Nk1GUE9RMzjSAZ4BQVVfeXFMTnhoNzFHZmRiNmVuSS1FWmpGblg5Y2ZDU0FWcDZFa21jTUhXQmJ0b25xY1JhMnFHbDhlV01objJQcnJ6Z3p4cWwyam1IT2lHWi01ZDdpYW9VRlQyOVIxVTRac3hWTDlFczdWai1ORDBfcHBDT244alppSWZ3cHZkV0hxRmFadUxMR284WEVRUUxzSlBtRWxWTGppMXM4Rmc?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Hundreds Attend Funeral of J&K Police Official Killed in Anantnag Terror Attack",
+   "publisher": "The Quint",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZjlSTjh4bnRMS3FlaDBpOFFHTDQ4b3FUa3NFVEJKTE5ibDVTcl9UXzRneWFxanRacFRuU1EzdjByczl4ckpvdlg0WW1rcUJLc1UwUnRvUHYyQk94eDV0ekNzRHdoNUxXcmZwMm5wbEF5bjhuTGJzelRoRnRuRE81RWgyN185OUY5V2w1U0dUQTZmc1ZLZHR1VkwxWjRlRkZN0gGuAUFVX3lxTE90RTVSNXRVVjJrc0p0MFR5SkZmNi03TjFtaG5Sa3ZueUV4T0ZtbktqUUNzRlh1LVVsTWdTOV9PUXM2cWtHLWQtd1lCeUh6dnFPRTBPdVJHMkhjdXpvZmZsV2pweEdkY1dmNXk3RUVtel9NcVJQVnVJV3NWSDhJZUt3TkU5VTJfV2JLVHNFV3dpMFJwYUdFdnBYR0ZqLUFlMm9nRFVCVk5hY3JYVWtJUQ?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Five soldiers killed in southern Thailand checkpoint attack",
+   "publisher": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2VrNzF5UjlnY0ZFTHVDQnFLQUVYZUVQcUlPekl6cmRwWTdIcWpIZmczQzlYSVJaZlJZN1RnYWliWmNWZU9fMVU4Zi16d25JYzg1UlZjSmNpeE9vX2tIdkExQTFEdjM5YUF3ZWQxSzhuLXJoNWc4V2E5M3RpQmxvLW9NLVVvbnpNZlFkTU1JR2NDLThqSFI1cVVNek10d0tvNlHSAacBQVVfeXFMTXgxa3piMFJmbjJlTG9lUEo4d19Qd0ZOOEZCQ19NODhOWHF5ejJMVVBsYUdwLWplMVhjWnM5dDZlc3FVV2I3MExjaGlvTWhrQjFYdGdVbjR2bFdpVV94RWJmWTR3cWlLUGxrMUI2Umo3RlVKcC1BQm80RjFMbFJHYVJpT1l6U3o5Y0sxY3ByMi1pcWg2RGZpalhlUDQxWEhkRkJWVFI3V0E?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Six More Terrorists Killed in Mastung as Security Forces Intensify Intelligence-Based Operations Across Balochistan",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEFheWJMd041RWlBTWVvejVnS3A5b2ZzMUFmYWViYUdrWGZRVURrWDlZMzRRWnhhR2hCeklkd2pqMzBycThqbFFaNk1QOEZnSlpxeEJGcEtHWGF5YVZLczkyejlQQ2pTMzJLbVNRRHhmczZ5cHJHZ25pdUdTLXprSlZJbmp4WlFMTVJtMjlpS05ha1lQX0YyLTB5TXozLWZNZkHSAaIBQVVfeXFMTmRBYXliTHdONUVpQU1lb3o1Z0twOW9mczFBZmFlYmFHa1hmUVVEa1g5WTM0UVp4YUdoQnpJZHdqajMwcnE4amxRWjZNUDhGZ0pacXhCRnBLR1hheWFWS3M5Mno5UENqUzMyS21TUUR4ZnM2eXByR2duaXVHUy16a0pWSW5qeFpRTE1SbTI5aUtOYWtZUF9GMi0weU16My1mTWZB?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Bridgeport cop killed in Danbury motorcycle crash was 'an abundance of talent'",
+   "publisher": "News-Times",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNejhSMTdUam40VFFnQjZqWEhDUkd4d0hPeS1CdUQzNkg5emZVNG5zQmRZdVUweXp3OVdIb3Z5ODZVSm5VVXRIREFVWUV4Y1FGRlpJSUhJSHM0VGVNaE9iMS1qT0JPblVZVHZrRXRsb1lvRkFhc01pRV9rZTFQbXNMV3MtdnpHTWdhYTdXU0RSeko2VEtUZ0ItczJmS3dlLUFpWThCUQ?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Cop martyred in Anantnag terror attack, over 2500 suspected OGWs detained",
+   "publisher": "Daily Excelsior",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjRibWlUQlNwRy1iY1JpN0pPcTVxbzJTZzdhMThtajNKRnVwa09tZnAtTTF0NmV2bWxpMUJ1cUlhZXNyUnh4d2I2WHBlQUZXVUJFWVhoQW56ZVg1Wk5LNl82M3RWQVlmUU10SUJiWFVCWWpsTm91eDJqb0w0azB4UC1mWHZGV0gxR0hQbE9lZ2tabkdrcDlMQ2FxRDJlT3J0YUFGOTdUWdIBqwFBVV95cUxNM3JtSXFRbmlmQ3RJSWlwc3VSNkhfUXZmcWtJOGZIMHROT0pCZlNyZm9EMmVUd3hOT0xTOVRKMFZBN2F2aTVGZWN3YVhtZ3Bra1RqNzVWclZMbXhhRmtBZDQ0NDFnVW5kdXVLTVZyWGJXRGdqUVBPT2NabGROeFhkYkNSeVYwaW5ERWl2LThkVjkxSFB1ZWFpNlN0XzlOTlcxSlROd3lKLTQ1alU?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Karachi police kill suspect in alleged encounter over six-year-old girl's murder",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbS1IQ3lnYkJBcGFwQjZuV2d0c29Vek5nVVVnaEtVdGUzbVZYenM4QUFVd29DSEYyT3gteUJnRUlWZjZ1YmJqY0hsWjh1VHAwdFVYbjB4M2dWTkpqNlg2d3o0b1d3T2tmUjVWc0Z6Y0FmazVwdE9Jd1FxSVpMSE12cm1tajFRMHN2SGduR0ZKVGJUVDVGV2Y0dTUwaUNFa21rWUlHN2FNYXFob0RxM3lvVkxjXzJ6aU3SAb8BQVVfeXFMTlRKQm9wdkZLVmo0OUFJek5vbGE5czc3UF84czA2UjR0N0VabHVpWVFfcWtXUVZ6MXZmdlB3ZExfbVdQWjNLbFI5c0o1NnlvanZPV3o3NDBnVkgzZHVUdXlydGxwMDdGZDA5V2RLQmtSV0hqbFk1WVFsLVBGbkpnMk83bnlrMVdveS1tT3F3LUVGQllwY3Z4bWtTbzF1dF9CV3NwYmYtSjFWd005VUdGQl9GaFoxYkxTYjhPajBXMk0?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Forces Kill Six Indian Backed Terrorists In Balochistan Counterterrorism Operation",
+   "publisher": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOTdYZlRMYkRobUtNbDVGeUJ1dFhIQkhfSzU1VVZhRW8xMVE4a0VCNEZRZVFnSmliaDY4NjlYemlkdEc4cHh0ekxEc1NMbENMYXA2TEpKV2RvSXpCMFpOU3B4Tjd0WWxXRTdaOXVYSlVTdW45bXQzcXQxdVV0Wkg1Y0t2NXVuWi0zdGJQR1JNOElyOVkzM3VEX3BOVHpHaUR5Ny1DTU5meDBJbEpsRHE0WVdrRzI0S2x4eXc?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Three suspects arrested in Dr Akash murder case killed in firing by their accomplices: police",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcmlHV0xLaXZpTXVPczZ3OHdWLUlfa2Vkc004N3pkM3k3YWR0MF9JcnR5anVCS0hoWkdNN3NneFRQWll2Y3pweWUtbERCQU1MT0hHM0N3d0RrME9YSHEtMnhnbFdvUG9pcV8xRHNtMUlnUmR2ZUFoMmR3MGpieW9MXzNXb2xSS09Ua1Q1dVdmcHRSeG83alZ4ejhxVFFYS1ZIMU9vSExiZHVja3NsNVdUeC1SaU9rZ3d6NExmald5Z2x5VTNFdm5SRNIB0AFBVV95cUxQYnZJaURfZXZnOHl4Q2tmTGE5ci04Uk1jRUJnODFYX3VkcnIwaUpQRlRWUHhXM1hUTWNWY3hsdWs4VW95ZHdsdWN5YkdINXpoS0o1elhtV0Fkb0FCQm51cGtNc043VkJ4Zkc2c3IwQXFPX0F1M1hIUGJfaW12S0phYW5zVkY2dUdRV0xoZjVpeUxESUNJamx4RU1VUFFPUFFKcFFWMEExVk9xVXdfMWNWSkt1aXlUM3o1VG9JRWNWTndkelhLSHExcTRtMjNaeEtl?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Gunmen kill judge, security guard in southwestern Pakistan amid curfew in same district’s area",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdjdSNUZQbm9aOHlfdEFFOUluUGw2ZjAwYTdYSkRjTnFMODJFMVZMRmtvTFNmMEswY3ZHZFppNVdwdW9sUlFpUnpTMFhwdUFwVHdRR0ZNYXQ5SXRWMzFfa3lmVm1xMThaU3c0am51OG5qWmRrdnM3VFhnZUpVYmNFRUFNMGZ0SkdPaGdEZldNZlI3b0tyX2I3bzJNOUFqak1Sdzdtc3RPTXlUZF9kMGZsc1hRdUxoZjEyU3lZd3phenZoLURTSVEwMHlyMlhPQQ?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "ANI News": "icons/ani-news.png",
+  "Al Jazeera": "icons/al-jazeera.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "DW": "icons/dw.png",
+  "Daily Excelsior": "icons/daily-excelsior.png",
+  "Daily Pakistan": "icons/daily-pakistan.png",
+  "ETV Bharat": "icons/etv-bharat.png",
+  "OpIndia": "icons/opindia.png",
+  "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png"
+ }
+}

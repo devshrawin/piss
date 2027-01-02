@@ -1,0 +1,86 @@
+{
+ "date": "2026-07-03",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20260703-bf89"
+ ],
+ "articles": [
+  {
+   "id": "r-36957e16fa",
+   "title": "2 cops martyred as police patrol comes under attack in KP's Mohmand",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2012651",
+   "via_google": false,
+   "published": "2026-07-03T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 3 Jul 2026 in Mohmand; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260703-bf89",
+     "date": "2026-07-03"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-7a04cee729",
+   "title": "Two policemen killed in gun attack in Pakistan’s northwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/two-policemen-killed-in-gun-attack-in-pakistans-northwest-2649519",
+   "via_google": false,
+   "published": "2026-07-03T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Used for the count: reports 2 deaths, matching the incident on 3 Jul 2026 in Mohmand; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260703-bf89",
+     "date": "2026-07-03"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-d2a23d605b",
+   "title": "BLA claims 30 Pakistani soldiers killed in camp attack: Explosives-laden vehicle rammed into base; Pakistan..",
+   "publisher": "Bhaskar English",
+   "url": "https://www.bhaskarenglish.in/international/news/bla-claims-explosives-vehicle-attack-pakistan-coast-guards-camp-jiwani-gwadar-138361320.html",
+   "via_google": false,
+   "published": "2026-07-03T07:00:00Z",
+   "kind": "claim",
+   "toll": 30,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "ON CAM: U.S. Military Veteran SHOT DEAD In Florida; Video Sends Shockwaves Across U.S.",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSmsxSklsdDBrem9RcUxVMHh5OTlqNWVSaG42djc5S19xdUNTMUFWZFJDbVMxZW8yMGJFUU9NMXpXc00yN043SVRLejlIRTNYUkRQSFphZ3pYZVQ3ZEVMcEk1MlpuS1dpdzQtRkprV3VpdEpNTm9lV0U5REJLd0w0SWFJcWRYTFo3MG1lNGdNdHJHa09MdjNwLVo2T2dqVmNJcGhjYjFGd1NNZlRnbi1jci03VTZoNlZVSHZpWi1Ta2lsTHhHSHJ2TFdvZFBwUy1tU0h3Z1BUX29ueWJFNjRHWE1acm1FNlVyMmxLTk96alZ5OG9xdUNB0gH8AUFVX3lxTE1pUmlXZEJrQW8zeGJ5bHMtMXEtU2xsbWlEZnl0eFRFTDdveE14Ulprb09MQ1dCazlhSW0xMzU0ODJWSnlVQlloTzhYR3BFQjQzb1JiVkFyVDVnMkp3X0pNUUZEZHpPV2VMX3RqeUIwUVhFZVppYmdHZG5ENTJMWHBqVW1ydXhILUtIQm92VEtwV094RTgwVDN1RVBCY204aFhadGVzYmUzRFo4a1hteF9KOV9KUVRNMktpZnJpUGZuRldkX3lJQkxlZFU2eEh1WHltdmtnS1pGVUJjLU1odkF6cDltWHBzaE40WVV1T2JzYnEwcWd1R0ZoT3FacQ?oc=5",
+   "published": "2026-07-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260703-bf89": {
+   "title": "Two policemen killed in gun attack in Pakistan’s northwest",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/two-policemen-killed-in-gun-attack-in-pakistans-northwest-2649519",
+   "via_google": false,
+   "published": "2026-07-03T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Bhaskar English": "icons/bhaskar-english.png",
+  "Dawn": "icons/dawn.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

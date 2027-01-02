@@ -1,0 +1,245 @@
+{
+ "date": "2026-11-26",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261126-6770"
+ ],
+ "articles": [
+  {
+   "id": "r-4ed7b3e223",
+   "title": "Police Sub-Inspector Kamran Mehsud Killed in Dera Ismail Khan Firing",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/police-man-martyred-in-terrorist-firing-in-de-2298714.html",
+   "via_google": false,
+   "published": "2026-11-26T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 26 Nov 2026 in Dera Ismail Khan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261126-6770",
+     "date": "2026-11-26"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-7f93ec1a47",
+   "title": "Police SHO gunned down in DI Khan",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/11/26/sho-gunned-down-in-di-khan",
+   "via_google": false,
+   "published": "2026-11-26T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 26 Nov 2026 in Dera Ismail Khan; it was matched later, when more articles were available.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261126-6770",
+     "date": "2026-11-26"
+    }
+   ],
+   "rule": "late_match"
+  },
+  {
+   "id": "r-8dbb05cd72",
+   "title": "SHO martyred in firing incident in Dera Ismail Khan",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2642428/sho-martyred-in-firing-incident-in-dera-ismail-khan",
+   "via_google": false,
+   "published": "2026-11-26T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 26 Nov 2026 in Dera Ismail Khan; it was matched later, when more articles were available.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261126-6770",
+     "date": "2026-11-26"
+    }
+   ],
+   "rule": "late_match"
+  },
+  {
+   "id": "r-cdf6c7ac21",
+   "title": "SHO martyred, two injured in Dera Ismail Khan firing",
+   "publisher": "Minute Mirror",
+   "url": "https://minutemirror.com.pk/sho-martyred-two-injured-in-dera-ismail-khan-firing-665827/",
+   "via_google": false,
+   "published": "2026-11-26T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 26 Nov 2026 in Dera Ismail Khan; it was matched later, when more articles were available.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261126-6770",
+     "date": "2026-11-26"
+    }
+   ],
+   "rule": "late_match"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Security forces kill 12 India-sponsored terrorists in multiple IBOs in Balochistan: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96anVqWlF5c3BYVkdObUwycmtVMFF1a0hMNmJMaHpNczg1b2ZLNG1udXVHQWVYQ0xJeU11Z29JaE1jQm9vQUtZRQ?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Days after D-Company gangster killed in UP encounter, cops target his aide in Delhi",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMUhNSG1yYnhjdldvR292ZXpSV2UzMjJVMTdNUDVYaEtNczItSW5nV0Q5blZva0ItYlQ5TjdIcnBJRzVxTl9zekMyLUpPd2dtOENBY1FRRGFFbHhtcGNtRlY1VHRxaG5TTjIzU3FVT2pMdXJzaktsYTZGZTJVVHUxY3pfdGNkeWxkT3NOWmxNdUE4aEloNE1MNjRQX2sycnR2WlJKR0hJZkJEQmc4ZzZTNUNJWE56MTNlRjFEeHl1NnJsRTBjclNtanFuMmpJVnFPVnFIVW03VUNPRUNjRlFRWE00LWswcDdQMTBLaThIZldCTXU4Ni1ESUNiYjLSAYICQVVfeXFMTkdJTVNUTTlSLUZiTVM1X3JDUmdVX25QSEZQaFgyYlhfVXZOMW1IbjBvbE1wVDZUM1JRMUFkZEJidjc3Nmk4ZDhVWFJLQTF6Q2JWMXAtbnVOX1JiQ1BjOXBBSmtiYU9nV0IzNFpJRWRGY0t5a3l2LWx5dTREUlZ6QjB4eXlSNWhHQmtMV0JleDJ3MzZBcXlBYURfTXByNnh2SHhOTGVPYXpqUlBRVVZZQTVnQW5jNzJ4MWRRU0NmLVFTa0IxV2NqOWJPeXpZQWF1aEIyOWswU3dYa2F0eHpEVHUzWER2N3B6VU1zYUYwY0VCeVBwZnhiZElCNkZZZnIwYVNn?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "12 terrorists killed in security forces’ IBOs in Balochistan: ISPR",
+   "publisher": "ARY News",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZFYyazNQMmY4VFd0WEhZVHZqeWdyNlV0TUNWVVVYT0FIdTBoc3ZsQ3VJd2VaVllXVkRmVnFna21GOXBEOGM2dDZSdVoyUkptd2E4ZTVZQkJPZmVlLUVtM0wtc01weWF0Z2cycHdaZDJKWmNQcktJV2daOENrZ053d0U0UnE5d0h1Sk1Z?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Forces Kill 12 Indian-Backed Terrorists In Balochistan",
+   "publisher": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDBpNDhvX0RTYlhLenRfWFdENENMX19rVXpFaXRicHhUT2VoYVE1Rjd5Y183TmZkTXJ6NXFYS1pUeXJQeDZ4bnhXb2U2NWwyS0NyTGktcUhQNGczQVhOMUdlLXM0LXNJOFF5dERKQVFBcnRqR0l0TGtnUEw3elhTbDIwbTNxOXNvTkRRdUNieXRyYlA4?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "D.I. Khan firing kills Sarwekai police station SHO, injures two",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbklwajNxQWV6aVk1VVhOYTlnT2h2U2s0OVMxSldjTGJKUk4tenNiaEZjYTdCNVRkcmlBYWkyQktISWljOHFVZjBqQnh2OGdwTm1BOExYY1M3UXBtZXp3SDZkZTJPMkpyd3l6QlIzR1d2NzdnZ0Z4S2NwRUdPQkYtUDA2MlJmWjVZYnozdkFBVEtjMnpMM2J6Sg?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Hanif Abbasi praises forces after 12 terrorists killed in Balochistan operation",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSEJZSk1hS2xCaDVITFhDSjk2cVlSVVdReGJpLWVNX3B6eUJpck9yVEFJSmN5T0VBeGZqWUgyVjZOeWJxUFgtbWExMWVqSGl5bVBCSW9IS3d6T3N5X1dlSXhaVGFFajVYc0dXVDgwdFJlOGZmWlJFblMxQ1Axb0Rja2tzM0lBTXJVOWdaVWZQd0ZMZEZmTGxEU0JMSQ?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two Suspects Killed, Four Arrested After Six Police Encounters in Rawalpindi",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN0dIcHVXWnhpTE5tdG9tSGhvVTdvY19qUXZpR0lOMVcwcUhrUUFhSmFaVEgxb0dmLWRicTJkUkRSVFh0clVHZ3U3dVFDeHZiOHpDS0JON0RqSE01SjV1eHJ6Nktocktsb0RvZkw4eUtpQjh0ZWRmampHUkxaRS1qWnNidTItTVVqc1EtSnJ0T2lnY1NHNFlfcVRMQQ?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Army Says 12 Militants Killed in Balochistan Operations",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOC1lR1NtQVhPcS05WTRSZUlhenRJMHE5QVRuYmgwNGhTVk50cTF0ZHd4dVpncXJtYVdxNzJCdnpack81N1JWdkZvSzRqXzkydHlRank0ZmVKNVR3d3FVY2xPM0R3TjBOX1lhellOWjFYLTJOa0x1RjFLcWQ2S2g2N3lHREpEXzQtWmFibDR5U2xUR01JNm5zVEpEQXU?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Security Forces Kill 12 Terrorists in Balochistan Operations",
+   "publisher": "Bold News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWtqV01MQlMyTGZDRm5YdjMydmNlMTFfa1JFRV95TExqal9BbXRyc2hOZlNkR3g2YkRhbXdDS01DbVJvZ2lPWWs3M2trOE5zOGJrWXA0eHl0X0RfVkl3cmR4MEJndjZnX0Zvbm9JTVc2NkliQnNnUHF1ZkxfTDdjOEtmRTlTODh2aGdhLTl5M3ZyWXB4SGcxckQzcVNVdw?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Taliban Fighter Killed in Clashes With Pakistani Forces in Khyber Pakhtunkhwa",
+   "publisher": "8AM Media",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFU0bmx0V2xRUWxsUEtzWmNVXzBoSW1zNndhM3FtMGpVelNNVk5mc1ZHd2hkSllCaUZtV2YwWFdjQ2prU3dRbkdfWlJrRDNhS05LSm9aTThQSkhsVVNOTXdkcmx1R0lPa2xUV1E2NEVyMnpnQjVIdHdWcm4tT2FPM0htelNMODNuZ0gzWFdFZ1JFeGxnQzNEV2tRcGIzTmN0WGc?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 12 India-backed terrorists in Balochistan operations: ISPR",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNckpBQTgwRFduSkJsYXA5c0VoMGd1MkVvei1RY2xESG94cmlJM0gzTGlzVk05dUpzbzR4MHl6ZUNyOGY3RE5UeTNZYWRWcHc3Vnl2Rm9KSGZkLVo5YWlqa1R4MXFIcDNxeTZ1WV9WTm11MXFrY0F4SHM1MmJJUXpqMUVJbjc5cXVXWDB6UzFHaHJuMjNsdFl5WWN5S0VJcWhzeGZmM0lXZk45bW5rbUJNSA?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "18 Years of 26/11 Mumbai Terror Attacks: Complete List of Police Martyrs, Unsung Heroes, and How India’s Security Has Changed Since 2008",
+   "publisher": "Jagran Josh",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelg0WFVLNEpxbnkzaE9WM0JYaVp1c0l4cTd4Mm9QZHJrZ1Zla0JjdjVubHRPT1I1bHFwYmdKckg1R2lsd1NKRERzdTRMRmcwRmVDRVIyNXVDcWxqWVRmTVIxS3ZQRllrZ2tHU2ZsMmdxSDIwWEt2TXhJdDh0dldpUnNHVVRPZkpKc0lRX09SVFhobFBUWFVVaVNKNjYwNm5TT29IdjVjTjN6ZVkwRF84UkpBZjdYbnPSAb4BQVVfeXFMTmxxUXlvVGt6b1JYQ01TcEI0WFVDeURqdjRpRUFqeHJIMGgyZ3ZnRkY0N3VQV1VPU2VucmlGX2I5WTVOVmtCTUhQTGVRMUlyZ25sV242OFpJVGJFS3dGYlV5RjgyQ1Bia011ODFGS0MyWEo0ODVoYU13VnBfUmIyb09IN1dMUU1TWWFWbkJyLUJuU3h4X0pRaUN4V1VzeUZxMVNvVl9FeTA3TVRlVlpMUllZZUtscXBfZXl2aUpkQQ?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Yemeni army reports 767 operations against Houthi forces, claims 117 killed",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNHRtZkEtdi1nX1d1UGI2MGFfbS1UMDRmdkJxWk9FOEFIanFNX1YwTDdBYk05Z2VkakFXN2xXYTBTanJiM2F6NEV1Rk11Wm11elVOeXNtSlozenREZi16bnl0RlR3VnZhNzVxTkdpeWZRaVMtSkYyTHNnbDROM3Q5VHN0aDlOQ3BPaTZQNHhMVjdfc1A2NnF4ZVVES1hBdk0wdFFNZEozc1BkWHhGbzE2YXZkdk5uLUd1UkE?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 12 terrorists in multiple operations across Balochistan: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORDhUdmJ1ek96N0JFQy1aMW5ES19RX05lODlUcUFLVkkwaUo2eG50Skkwb0N0TVFTTjBlOUExWTNnRUtpVTNwNWdyS05wTVctblpzVHJ1eGN5bmJoYTRpekZtcF8xODVpdU9JWFo1SzliNTViTEpIdG8wMENqVWxqb2VJTVhlWTNoMUYwSmpIdTI0bUZQMHFZanFWV0huT1lvRzlaT0hOa0JkeE9HN2Z6dXFtNEpNTmJTQ2c?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "12 Terrorists Killed By Security Forces In Pakistan’s Balochistan",
+   "publisher": "ETV Bharat",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOVd6RWhPakRLdFo4bHpEaDRYVVpPeGJESFROeHpEV292MUl6WHd6R2EyT3Z6ckVSZ2x2MExGOWpDWjh0SFVqWEhub2NUcHNUc2taY0F4UkVESzBmLXl4MDB5dk5zTlZVTkZsVHVEREt0MDYzYXFIN04yZWtFWHNna3Y3S2Fwc1NGSml3SFhETzBzTWhHTTh5cE9NckREaGd2ZzF2czRyeGpwNmItVVQ1ZnlNbnRPVkdLaUHSAb8BQVVfeXFMTmpibWJXUTJ1SVJ6ZmluWWNJYXlOZ2VlX3QyZFdjeFA0bks2R3UxWGlJNE1XOEtDNDdVclJMMTFmcE4yZHI0OTBGYjl4WmNLSlhVV1R3VzZhcjhmZ3NoRTFRQU1xLUZuZEtaQ1FpZmZqZlRKSlpfcUpvWm9ldWVFZU9feU01eGhiUjRsdnJqVGdZSXprTGx3anNpdzVvbndhcWtic0JyZDExY3hPWjJRZ2RpY0YwUFVxUEpaUzJYNnc?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "One person killed in shooting at Teaneck High School football game in New Jersey; video shows massive police presence | Hindustan Times",
+   "publisher": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQY1dJckxtOTZrVmFXOTlTWmJMYXRkZmhQOE1OM0YzWWRKekpObGRCNVFJQVVmSjQyenQwOGREeklGWVVkdDY4NDk1amJMWHU4UFZPbDhYcGR2Ny1HeVlTZ0JIREZ3WUxTRlc4NkdOdmJZb1d4ckV3dGNNSG1nWFdaTnNLQk5NcjNTWjhUV2JVX0xEcTRXUngzQ2NGX015Q3N0RWs5cDlWanR5ZXVjVDY4dXpYVEpVMVk5QkxzY0lrSkNzSTYwaVpLVmZHUWJkTElnSU14MENnUUZvNXdDd1VVOE8yS0w1OU5NNVhsZk8wQi1UYmRqOEZDZVpnRW8zUGpyc1dKMmJWYjhSRjdzWWpvdEhxamdpb05wQ0ViZzdBR3hGTnV4V2VvWjJmdHJzaEpPNjFQaTVMYmNPQmFWZEHSAcMCQVVfeXFMUEJ3YjJYN195TTR6S1l5V1ZTSDkwNzMxQ2FmQm9YSERDZGN2LVd2a3g0M2ItNWE0N0ZCSF9IaDVQcGVwbnIwQnlvRjdmN2d1MnBFVnhzUEFtZFhrX1RFYW40ajhmMHhBdFNjWVU3NTJ1SC04Zk4xTC1FRVlubU1mcWt6Wl83U1BGSmZhc2d1eksxYUp4b2xYTXVLWUh2RkVDZnpzQjRHaFBETEZQSVBIOE9fY2N0cmhWWmhGQUk3YTcyeFBPZkNrUk1WcVY4LWg2UE1kakpYTzRLMTBuUjQyQjJuWHNnZ2dxcWlYR3hKTWxKcV83UDlSM25xUmlNcGFnWGhIRkNLb2VWZmxRMFJVd0txRm9CVXJ3Qjcwa3R5U1RSUzZVbjMwbmFBcXAyaVZrN2tKVGY0Sno2RjIzajV4NmFKOE0?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police: Man killed in Overlook shooting",
+   "publisher": "The Elkhart Truth",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQODAyU3VQb3BFSHVpS1dscERIYVpjNFkwbUF1djNNZjcydmFlT3lJcGNGbnlVVUozZkZyS0o0N3U1TldUbXVvTHJMVVRqRWh4VkZzVmJVMGgxNzFuOUVPck1PMF92QV9VeklDbERsZGd0a0oyY1QtNERmQ3BJY2EtRm01VnNYNm45aE9qVEQtUENrR29weGFqaFdwZlB3MjBuWlhXLWZQWng2Y1pWQVRqd2dON19OdFd0Nk04d1B4MA?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Balochistan: Security Forces Kill 12 Terrorists in Intelligence-Based Operations Across Four Districts – ISPR",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdnZWZThnbFVKOF9RcTllWF81eDZyRXFlU010em1XWDNCSlhCb0o1NW5kcE5Nc0JQRXJaQl80dkZJU0ZZdWlYaVpvdVJOdXdrZ1VRTUstYUxfQnNJdDM1UFpyQUJqYzhLcHNwRG11LWhRR255bmxCbDA5MHZYUWV6c1RSRTV0TFFtdVV1STkxYUZMRGdPdW1mOUo0dzRSbW9FR3JnVzZnMTBPVkhHN2ZBdFNmVHQyR3pmdGl4eFdQSkRLWGfSAcMBQVVfeXFMTXZ2VmU4Z2xVSjhfUXE5ZVhfNXg2ckVxZVNNdHptV1gzQkpYQm9KNTVuZHBOTXNCUEVyWkJfNHZGSVNGWXVpWGlab3VSTnV3a2dVUU1LLWFMX0JzSXQzNVBackFCamM4S3BzcERtdS1oUUdueW5sQmwwOTB2WFFlenNUUkU1dExRbXVVdUk5MWFGTERnT3VtZjlKNHc0Um1vRUdyZ1c2ZzEwT1ZIRzdmQXRTZlR0Mkd6ZnRpeHhXUEpES1hn?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Yemeni army reports 654 operations against Houthi forces, claims 109 killed or wounded",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQekhjSDdDYUxhUk9oOVI0MWxxQy1LQnhBYl9NNGZSXzltMzdzbXB1S3pva1BKVDdyZE5nZXZNOGRoWk9zWF9rWk5MaVpQeXkwaVdNU1VocUcwbVo5QmZyZ1k0ZlVFRG10UVFleWpZa281bGxqVm5MWDR0V1dFTHBBdmxUd0gtZnZUdF8teGZZbFRNNHlmYVp3YXRaVG1OZGUyRHJoVlNUazlXZllLNjYwV25HejZiTjgySEo1em90MDBWdUE5MEFybQ?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20261126-6770": {
+   "title": "SHO martyred in DI Khan firing; 12 terrorists killed in Balochistan",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1587623/sho-martyred-in-di-khan-firing-12-terrorists-killed-in-balochistan/",
+   "via_google": false,
+   "published": "2026-11-27T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "ARY News": "icons/ary-news.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Daily Times": "icons/daily-times.png",
+  "Dawn": "icons/dawn.png",
+  "ETV Bharat": "icons/etv-bharat.png",
+  "Geo News": "icons/geo-news.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "India Today": "icons/india-today.png",
+  "Minute Mirror": "icons/minute-mirror.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
+}

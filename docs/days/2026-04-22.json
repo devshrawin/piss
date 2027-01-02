@@ -1,0 +1,20 @@
+{
+ "date": "2026-04-22",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Girl shot dead in Buxar village, police begin probe",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMnhoOERaMkkwVnhHbDExN1lXNjRiZXg0b1cxVURnSE5pTHRDbzBFOG9ldW5xaXBIMzVzY3NsdkVUUmxZWEgtemlaNVVzVDd1LXRsejlENmV6S1pqOFZjQTVZSVBhcmc5bG50dzVLMjhvUWtqaEtQZmJTQ010UnMzczZRRmN2TU1TRFg5Vk9NNXhFbGpFVWpYalVCSmZPZVkzQkFrUjJGS2pRdm9kTUF1RDF4Q19jVzNSRU9nNlZsZGXSAcYBQVVfeXFMTUt3cjU0aUxNd2hsNzlOYUxRekdHb2VBc0kxQXFHVndpOGtxUi04d0FzZmYxM0pLV3NFNng4TnpEN0lsR1pPMktZeEVHNEFGQVlQS0pCRjdxZFVNMEFVSUs4QmNGeXA3N2FiTWtDRnFoY0l5R2ZwcUdyUWxsTGVETVZudlZzZTRpckQyUVVpblZlaFNONk82ajcwaGctdFE0Q1JOcE9LdUY2bEsxbDE2UEFaSE5zbTNCdzVyRDJweE1LOG8ydWxn?oc=5",
+   "published": "2026-04-22T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

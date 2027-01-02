@@ -1,0 +1,30 @@
+{
+"id":"inc-20260526-5c79",
+"date":"2026-05-26",
+"date_basis":"published",
+"district":null,
+"province":"Punjab",
+"branch":"police",
+"toll":3,
+"low":3,
+"high":3,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":3,"sources":1,"publishers":["ThePrint"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-05-26T07:00:00Z","from":null,"to":3,"report_id":"r-4fbaf38fa9","why":"ThePrint reported 3"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-4fbaf38fa9","title":"3 cops killed in 3 months: Punjab Police probing Pakistan ties to outfit they say ‘may not exist’","publisher":"ThePrint","url":"https://theprint.in/india/3-cops-killed-in-3-months-punjab-police-probing-pakistan-ties-to-outfit-they-say-may-not-exist/2941298/","via_google":false,"published":"2026-05-26T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"ThePrint":"icons/theprint.png"
+}
+}

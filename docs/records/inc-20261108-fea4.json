@@ -1,0 +1,36 @@
+{
+"id":"inc-20261108-fea4",
+"date":"2026-11-08",
+"date_basis":"published",
+"district":"Shangla",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":5,
+"basis":"1 death: the highest figure carried by 5 separately worded articles.",
+"figures":[
+{"toll":1,"sources":5,"publishers":["ARY News","Arab News","Dawn","Rediff.com","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-11-08T08:00:00Z","from":null,"to":1,"report_id":"r-6aaae9a786","why":"Rediff.com reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-c578d847be","title":"Policeman martyred in Shangla blast","publisher":"Dawn","url":"https://www.dawn.com/news/2043352","via_google":false,"published":"2026-11-10T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-afe5a65ce1","title":"Constable martyred in Shangla blast","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2639404/constable-martyred-in-shangla-blast","via_google":false,"published":"2026-11-09T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
+{"id":"r-aaf97b4b85","title":"Policeman martyred as motorcycle bomb explodes in Shangla","publisher":"ARY News","url":"https://arynews.tv/policeman-martyred-as-motorcycle-bomb-explodes-in-shangla","via_google":false,"published":"2026-11-08T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"seed"},
+{"id":"r-7a1daba378","title":"Policeman killed in militant attack in Pakistan's restive northwest","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/policeman-killed-in-militant-attack-in-pakistans-restive-northwest-3006435","via_google":false,"published":"2026-11-08T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"province"},
+{"id":"r-6aaae9a786","title":"Remote-Controlled Bomb Kills Police Officer In Pakistan's Khyber Pakhtunkhwa","publisher":"Rediff.com","url":"https://www.rediff.com/news/report/police-officer-killed-in-explosion-in-northwest-pakistan/20261108.htm","via_google":false,"published":"2026-11-08T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":4,"rule":"province"}
+],
+"publishers":{
+"ARY News":"icons/ary-news.png",
+"Arab News":"icons/arab-news.png",
+"Dawn":"icons/dawn.png",
+"Rediff.com":"icons/rediff-com.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

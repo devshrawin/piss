@@ -1,0 +1,101 @@
+{
+ "date": "2026-03-04",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260304-55f6"
+ ],
+ "articles": [
+  {
+   "id": "r-32767b05ba",
+   "title": "Policeman martyred in attack on Tank police station",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1978104",
+   "via_google": false,
+   "published": "2026-03-04T08:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 4 Mar 2026 in Tank; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260304-55f6",
+     "date": "2026-03-04"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-44be0d7f5a",
+   "title": "Dozens of Pakistani soldiers killed or wounded, 7 posts captured in Afghan Forces' “Rad Al-Zulm” operation",
+   "publisher": "امید رادیو",
+   "url": "https://omidradio.com/en/2026/03/04/dozens-of-pakistani-soldiers-killed-or-wounded-7-posts-captured-in-afghan-forces-rad-al-zulm-operation/",
+   "via_google": false,
+   "published": "2026-03-04T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Figure mixes killed and wounded.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Dramatic bodycam footage shows moment NJ police kill knife-wielding maniac who murdered family",
+   "publisher": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ3hqNmlMblpUZElkaDNOMHFfU3JFX3VKN2RwN0dvN2FWMG9IUy1uVXE1Rll1X2xRZkVVc2pFMG5CamlVbWFxZjc5Y1JGNWg2VVJEX0NOUHN1T3NWT1B0VTZPMnZ2YTZUSEd1MV9ueVdXWVpzLU9JYkwxVVpYeUlDZ2ZYNUc0WF9CdlUxSnlid2U2RkVJdEtWdktFbUE1ZU1rM05fZWFHcnZpRUtZU3FCdEFwdTBVQzZ6SnFXOE9keEhoVWpJY0tJUFVmTVNwNHJDaG9HbQ?oc=5",
+   "published": "2026-03-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "‘Dishonoring the fallen’: Megyn Kelly trolled after saying US troops ‘died for Iran or Israel’",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTDVhSjg3bERPWVRvUXdHVUtzNFlKclNvSWhaQkNnZjdfcXZvVjJPZUtLUFpxSGdsWTNCZHYyUHMyNkItV3JBVXRCQXJMNGRIMFM2M29PVlUtN1VlZkEwZmFtMm81N0ZSelRoMF92SDJpajhXbDZkaFlDbHFGMURpQWtDbUl3Z0FIMzZ4M25sZEVJX2VaWGtTX001N2tOZW5PZ29UaG9qdHdjZnI1Wmk5YjdJNFVySEIwdHB1R3NLaGFXRERIVXdWUFpNRllzUjVXYTBBRTdFbWdEUFRWNWV3UzAxMVFqczBBNzBHQThJVVEtUdIB9wFBVV95cUxON0ZZRGZpQ1QzengxcnNIcnpuOEhSNndDUU1WamZOaDdxamZNWUlSdmttc284bmZwV0JPa2YwalZFeU1mM2dic0wtSm4tN1d3ZW1mTkt2ampZUU5YRThkcmdyVjI2OEhNdTA2MUFtWDBoLVh3LUFFTDZpXzNhdmNuNVN5Q0J1bnBGZG9Ma3Y0ODBlbDhMdlB5UkJaU3dpSmdiRmc3U1FCa0FyNmp4Sm9TbFJqV2h5RUw4QVhWbFZ5R2JmMndqdlFFc0ZSajBnVHdtUkxtWldHRlZMT3h0ZFp5dWRmWm5aU2RoR0s2V1VxOHVsV0tYOUQ0?oc=5",
+   "published": "2026-03-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani and Afghan troops clash, UN says 42 Afghan civilians killed",
+   "publisher": "PressReader",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNTFfMUxELTQzNWVadGwyeDBLSzJRdFZSbmpkNXJ3ay1MbzNXaUg3aEVReTF1andDZlpsbWNqYV8zbnVabkNUZjZ0SkhTeTdWX25rVjRaeU9HMm5zV0tVbkRQUEJ5X3MtNzlsekRBUHB6V2o3WTY2WVMwMHJmMXFyWV9BTldINUU4cTM5bDJZRQ?oc=5",
+   "published": "2026-03-04T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Commentary: Covering a police officer killed in the line of duty",
+   "publisher": "Indiana Capital Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSnI2U0twWWw0YUZncExfVmh6d3F2QkhJWTA2TnFmY083NTVYTXZ6RGxUZHlUdTYwSjF4anJKVEJaTnRRdzk2UU5RZU5xdXNmNkh4VEE5WlFBV1lxLU02c0xGbmZQZTlVTzF1QnFJMzd0WTcyV3MwekJIR1pRemI5LTU3eVhzbjNUekc0Q2x0TWVSMGt1RmZvMmFhclBmc2NaN1E?oc=5",
+   "published": "2026-03-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Trump defends war with Iran as conflict widens, military names first service members who were killed",
+   "publisher": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORU9wTEJpYXFNemt0d2wzUEhudnZBVXRGMGpHeUxRT1c2QWd2NjA2ZU1GR0VTZndFbi1heURJLXpHLVViOWJEdVVTY2NoT0t0LXI1NkZ2azVOMmNZaElWNXhldFdsR0pvMDk1SGI0MlRHRmxDdHNOcXZ4bElmVFF2RGd5OWFSMldacVdYekpvTHJsUlhzVFUtQ0RTTF9yYlVEdEZEUXFUaGRDRjZEUTVn?oc=5",
+   "published": "2026-03-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Officials: Man killed by police after shots fired inside Wilmington, Del. home",
+   "publisher": "NBC10 Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS3FoREhnc2N4ZElld3BEMnZSNFlJNnV5eWlua2xyYlg0dExtQUw5b2dfYWJESGZsQnNTUGQ2OENCajdTellwSlhiQ2JGZUV5dEJxYVl6OXpLV1M5d2VvenZCaWV0ektXdUJKR3RfNTBDUnp3N3ZLSDFFUkVuZUxRRHZkaDFXU0tRcnVqVWVGbTlTMkFXUzlWc1RUVGRyeTBxWTd1cVdIZWYwS0tTYUVmYVBJOE5TQWR5eVB3anJ5TlJpOWs4UkHSAc4BQVVfeXFMUEVIa0FhVUVSSzU5c3dRM09JTjE4bUZNNnlHeVBPT2ltYkFpVkE4WFVvcVBqU2R6UUtBREtiVktUVWdaSVZCVVZjNEJYM2tWN2R4LVhZMjhXcmNRRlNuRHlNdWZ2RllWaHdqTFd3N3BTV2kwSE5qR0hQSnRTVDRQaHZ6QUxzMWpPRExMX1RQekQyVmNYdjFrSk1wU2xESnZzeXNPY2ptVlUteDBHMmRFTDJTUFF0VHZIeWxnbGtYeko5eTRjT2hlemk3X3RwOGc?oc=5",
+   "published": "2026-03-04T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260304-55f6": {
+   "title": "Policeman martyred in attack on Tank police station",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1978104",
+   "via_google": false,
+   "published": "2026-03-04T08:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "امید رادیو": "icons/omidradio-com.png"
+ }
+}

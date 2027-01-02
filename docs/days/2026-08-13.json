@@ -1,0 +1,144 @@
+{
+ "date": "2026-08-13",
+ "counted": 3,
+ "incident_ids": [
+  "inc-20260813-5f2a"
+ ],
+ "articles": [
+  {
+   "id": "r-0112232ab0",
+   "title": "Two police personnel martyred in firing in Lahore’s Badami Bagh",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2623737/two-police-personnel-martyred-in-firing-in-lahores-badami-bagh",
+   "via_google": false,
+   "published": "2026-08-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Superseded: The Express Tribune later reported 3 instead of 2 for the incident on 13 Aug 2026 in Lahore.",
+   "outcome": "superseded",
+   "incidents": [
+    {
+     "id": "inc-20260813-5f2a",
+     "date": "2026-08-13"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-1aaf5d4090",
+   "title": "3 policemen martyred, 2 injured in targeted Lahore attacks",
+   "publisher": "SAMAA TV",
+   "url": "https://www.samaa.tv/2087355165-two-policemen-martyred-in-lahore-badami-bagh-firing",
+   "via_google": false,
+   "published": "2026-08-13T07:00:00Z",
+   "kind": "incident",
+   "toll": 3,
+   "why": "Used for the count: reports 3 deaths, matching the incident on 13 Aug 2026 in Lahore; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260813-5f2a",
+     "date": "2026-08-13"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-6c631023cb",
+   "title": "Pakistan launches airstrikes in Balochistan after BLA claims 32 soldiers killed in attacks",
+   "publisher": "CNBC TV18",
+   "url": "https://www.cnbctv18.com/world/pakistan-launches-airstrikes-in-balochistan-after-bla-claims-32-soldiers-killed-in-attacks-19968792.htm",
+   "via_google": false,
+   "published": "2026-08-13T07:00:00Z",
+   "kind": "claim",
+   "toll": 32,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-b220fc5c4c",
+   "title": "Pakistan conducts air strikes in Balochistan after BLA claims killing 32 soldiers in latest attacks",
+   "publisher": "Firstpost",
+   "url": "https://www.firstpost.com/world/pakistan-conducts-air-strikes-in-balochistan-after-bla-claims-killing-38-soldiers-in-latest-attacks-14037842.html",
+   "via_google": false,
+   "published": "2026-08-13T07:00:00Z",
+   "kind": "claim",
+   "toll": 32,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-08-14T07:00:00Z",
+   "incident_id": "inc-20260813-5f2a",
+   "type": "revised",
+   "text": "Count revised from 2 to 3: Pakistan Today reported 3."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Man arrested, another sought after Toronto police officer shot during stolen e-bike call",
+   "publisher": "Toronto Star",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVlR1SmVYbXZnZGZ0b2RHOGpsUWlnSUFvOWtmbWxHdWxpN1V6NG03c3JDVGh1SE82UXNEdjB6T2w5RnEyWUxLZzBiX0swekFpOHFzTldtbG5vX0dGZ0UySjJMbzNyY2V6aEY3aVpMbWxBZjhQNWx4WUx3VjVTdUs5OGVDWXN5QzJtOHk2M1E3T0liMndybjF6ajVaODBBekFRUjg5aS1IT3VmNXdYR3BvNzhkYWM0M1c2Z1czSk9XdmUzNTZ5dG9IN1FxRmdFNG1VX3ctcTlBTXJuZkF5YkExUVFSd0lVNE14TVF0U0xOR2c?oc=5",
+   "published": "2026-08-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two U.S. soldiers killed in Apache helicopter crash in Texas",
+   "publisher": "سانا",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FVXZ2c1IwT2M1VWdkVWpodUQzMzllRUxuU0diMWwwVkR6LW56eUQwWXg2ZTJ4QjJuR0Y1T3ExdDRiZlBKM1lGOFlLTzgydWVpbXJF?oc=5",
+   "published": "2026-08-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Police officer didn’t fire on civilian killed in June shooting, say Radio-Canada sources",
+   "publisher": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JbFNRN1RhZ3ZKcGRaTS1DMkVhRWFaakplLVdMYjYtMC1nb3AzVlZheVQ5LW91ZDV2bWZJX25FWngzb0U2cV90eHpfeHZDVGtfSlNDRktNV3VZUQ?oc=5",
+   "published": "2026-08-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Two US Army soldiers killed in Texas helicopter crash",
+   "publisher": "Khaleej Times",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOei1kQjZNZDhBdjAtNzFSdkRIRmxZcHI4eHJfbzNMdDdZV3BnVVBsejNhZXkxMzZ3OXZwN0drb2xOVzdNajMzX2JFaE9lQ19uWVZHZUVjY3NmeFc5Y1J4dkFMbWFLTjFncGg2U2hSckoyN3liRVU4Z0kzQVIwdTBkTDFyajhaY09sd3JqdlpELW1FMk9N0gGcAUFVX3lxTE5CRHNRdlg3UWkzdVk5UUVnd2RKR25hQXpZZmE2RWIzQWJZa0V4TlpDa0s5THRpNlREZEpjZE1WMW1zQmZObExpeDBMa0FFbXFCcWw0cVhxa1ZuMHBnQWktcWhHeDY5WjFEVlRRMW4yUXh0LVNXaEJBQXdxS3lRbGt0YVhqWUM2RHk5X0FLUUtOMWtXbGJHMThaM0hYRQ?oc=5",
+   "published": "2026-08-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Wanted terrorist commander with Rs6m bounty killed in Bannu IBO: K-P police",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWV6amYxQ2xUdDUtT0owX19vR2UzdG5Vd1hqZTBfMWJOdFlxWkE1NFg1eVBaMlVFUU5KTUtwa0xYYkdnV1l5ZnAwb1cxZEhqYl9NeGkwN3F3dGMzdlNTTmdQeVJFTWl1SkxWUmItcUp0TlRqWUgwQ05TN2E4aE9LNXFOUTlYdkRrcDhZaUxuM3JEWFJneVlOcUhkSm5BRktjNDJuRlZJSXVHRmpEWlI2bNIBuAFBVV95cUxQRDVCbnh2T3lCT0poclpfbTlTU2ZyQS1uaWlCNVUxcGpBODBZbDgyZG9FQlExcmo3UDZzRy00UG1Ic0hWcUcwM0RlbHVTeDZSaWo3ZEdYUkd5U1d2UzFDbTRtODU4bmZKMDI4aG56ZTFMcHJtM3NSNUhTNWZ0VjlsWUVMXzdRNHBaWFU2ZzlHY21KM0xuU3loY242Tjh4QUJSSGJZaXBqQjUxdUp0U2MxSGxpUm1NbDVx?oc=5",
+   "published": "2026-08-13T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "LOOK: ‘He wanted to be a policeman’: Family remembers slain cop killed in Reiger Park",
+   "publisher": "IOL",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT0lxWndlcHZJcGw4dFJxRHRmci1Ga0d1Mi1yMkNNTTV0UFBWUi1JSkxnMHVNVGtDZ0JWbmVScjdGMDNFWEQwLUZUSlZRUGlwRjdrRTZaajNJY09lOTFLcXQ2RVhVTDduNFpaTVdpWkswR3VycXJETHNidEJ1R3JIUmRrdjR0R3NLaGxKMUhUN0RES3ktLTlWZ0txdUlNQkRmTkpSZzhlaUk1M082TkVYNlZ4NGNlZ0U5WFJ1NE9hcXYyVVZJVW5CQ2JxNjlaUQ?oc=5",
+   "published": "2026-08-13T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260813-5f2a": {
+   "title": "Three Punjab policemen martyred, two injured in targeted attacks",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2022696",
+   "via_google": false,
+   "published": "2026-08-14T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "Firstpost": "icons/firstpost.png",
+  "Khaleej Times": "icons/khaleej-times.png",
+  "SAMAA TV": "icons/samaa-tv.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "Toronto Star": "icons/toronto-star.png"
+ }
+}

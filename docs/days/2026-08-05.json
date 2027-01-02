@@ -1,0 +1,82 @@
+{
+ "date": "2026-08-05",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-e3889fd56e",
+   "title": "Baloch Separatists claim to have killed 10 Pakistani paramilitary troops",
+   "publisher": "امید رادیو",
+   "url": "https://omidradio.com/en/2026/08/05/baloch-separatists-claim-to-have-killed-10-pakistani-paramilitary-troops/",
+   "via_google": false,
+   "published": "2026-08-05T07:00:00Z",
+   "kind": "claim",
+   "toll": 10,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Witness in Amritpal Singh case shot at near Morinda; Punjab Police say road rage triggered incident",
+   "publisher": "The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMXl5OVhnUEVVVXQ1XzkwV0xaNHBudk9yRm1Xd3ZzSTF6SVBqOGJ2NGhjQ0l6VlQtdDVVZlE3ZVNnNjVOa3l2NXdxamVEY0VKTFBiWkhZVHF1bHlKWjVCQWYzaFJVZk5ydHlMLWU2VVZHSkM1Q2w1WWpudjlzc2UxZDczamtVaV91NHphOWpsR0p0ZVk1cUZGdmJwYVI1S3pyVnBTV2pvbWY1ZnVOWWE1UjBiMG9IdHp5MU5QUUFONjlHRV9vUlRYazRMZmlhNHI1NXo1WEdlNNIB2wFBVV95cUxOTUpNYVJvbXpfV3YyUUQ3Tk93WkF4aEJpVGNmaWJvbGd2b1dIdHdzeVoxNWxKTnlGUHpnU2U2MUtETW0zMWdfdDQ1Q05BTHlKamxjc21sbWhWWjJJMjFFYXhzUEF6MFJ1NzFRNTBLdWkzaGJzanF4cmtoc1VvdWNaNHpUR2R0c3Q0YXZVczZFamtHV3NyVVlUSXVnNkVpUDBkcTRPbVp5QmsyaWN0ZFFPRFpvZEZJVDM5MTJxMXRla0tzVWJQbklrdjdTdEJWdW5nVkdPcldCZmVVVFE?oc=5",
+   "published": "2026-08-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistani Army turned Balochistan's Nushki into 'open-air prison', killed 9 civilians: Rights body",
+   "publisher": "The Hans India",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVHJpZEJNQ2QyN0oyWlk3c0FoeFdkajJfSXdSM2xRUGxYOUpSdDJQZ2JkWGxFTy1fd3pVMnpuellHY2JXTU1sYWU4amNXckJnN0pmbVlZSE5FUmRoeG5YR0dhQ05PNDVnaHY0VDJMNUJPeVptZ2l0UWNLOWpTLVoxZHJIMTZoM1NBbFZVVjBEYXdZdlJjQ21OUXBoZ1BESHYtLTA5OExKTUlOUVBaQTEzYXNvaDhNNXNDcHNvWDg1MU5ISERTWk9NU2NsaERVV2dxNmdxRlNyVnZBLXFlUzZZMXB4VdIB6AFBVV95cUxNeGNDN2RXd05HeE9BWnBCMk00U005V1FnUzJZQ0VIUkp3R01ya1BkOWM5VU1MbFh0QjUxZjFOVGdoT01RMlFwcU9aR2pMc05xNGw4T2V6UVNMUWhDTnBSRy1XMGlLMEgzY3hzWi1vLXJ1VkxwdGZYWVJ1Nmpla25rZGpVcTNjVkQtYUFDZ1g2aTlqbzZCZDdKcnRYZDM3YlU5dXRPNUdLa1pBNkhzQlRiTnRaOVR0QkoybGJ1Nm1Ub2R6NEZfMVVhZ2JtN29VVWNsMHdHYVFwREg1TFJCMG5HektlWHJLbHR3?oc=5",
+   "published": "2026-08-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Two young women suspected of petty theft die in Lahore police custody",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZUU13UWJ6Zk1MU1V5T2x2VmtkMHRKdEd0T2xVOVNnVUFTYlVfVno1LW1CVkNFeThMRzZLdnQwWmJYWkp0Mjcxbw?oc=5",
+   "published": "2026-08-05T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "How Khalistani terror pushed Punjab Police to brutal retaliation after over 1800 personnel were killed",
+   "publisher": "OpIndia",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUkhVbFpwNk9VR3hxMjdFdTdTcFFHWUpsak9vcFRBWm5mTERTdGp3bTRDU0t5SnMxRHNtTEdrdU55dXJlM1lzQ2ZuZUptZ1NfdVBpMjM4bjNtNlkyVUZhMk1QN29YNThpLXAxM18tb3NDZXFOOFR1dGZRXzJWVWgyZ0hR?oc=5",
+   "published": "2026-08-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Las Vegas police officer killed in shooting was ambushed, sheriff says",
+   "publisher": "KSNV",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLTFnNVU1LU5DUXZ1d1NQemNhZmVwX3Vidk5iWDRXZDFZYXptbzNMcE9YSkxwRDZkejdVTVVfSE1nLUN6VzY2RFoyckhSeGN1MTBjc2Rwc0tUaHAzZWJadzI5bm1mazJFMU4zZTlHNy1PZ05pQWJlenpTa3BVNHRkUEc3blJFWmdwV0lTclB0aDRWbUhHZG8tMmRiWDJXbVdVZUE?oc=5",
+   "published": "2026-08-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Las Vegas police sheriff shares legacy of officer who was shot, killed by man waving gun",
+   "publisher": "FOX5 Vegas",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdVRkZHJPM1Vna2ZSQ0kxbTA0blZUb0ppUFJfeWJ3WFNoWXFWMnEzSGZ2TlU0T1lpNndVOE54bHpfeHk2cENNQURma1VhT1ZhR1RnY184eXhCYU5DcF80Sk53VnpHajQ3YjJiN1hudzM5MXVDNkRRN0JHck1CTTVYWlh3em9FT3JvRlUwZkVXX2FScTUzbFdPRVRrYW0tXzYzWW1jY1Y1QUNocWQ3T0JFV21xQWVhakY4M2NXc1QtbExGbldTeXJjc212Zw?oc=5",
+   "published": "2026-08-05T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Inspector General of Police Khyber Pakhtunkhwa Zulfiqar Hameed addresses a ceremony held to observe Police Martyrs' Day, paying tribute to the sacrifices of police personnel in the line of duty. APP/SYR/TZD/SSH",
+   "publisher": "Associated Press of Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOelZVdGw2RDA3TzU2VUMwYjZySjFta2RLN051QnNNMDhNM0ZNZDRsYzdqM3JHM1k3bUoyWEc0dkczN0lKQlZhbHpxZTc1cjMyNjlfbVlnSFV0RnhaWG5fVG9yVkZCWE5iVFh0THRMblRabDItS1VZVTI0UW5ibmhLeVBmQjNNSzB3cXJ4bFQybndyaEQ3enNmd3JYRlByalk0Z3dJTEN4NUFMY0NkdEhWLWdSZzNlckIyRUlpYXU2LXZBVmR0SDA0M3BweUJyRGo5V2xTQlJnWktwZ3htVWRhV2dneU5STklldG9lOTFpbXRMMzZVYnFTNU9CbG9GalVLcTFJam10ZVJ6VW9oVWsxZ005cEN2NzVadHdYSnVTZE8wcHNNSDhkREstY2FHT2tCZFdDeVZMakpjNUtZTGFQUDNRUVBPdDc4Zk05OGJjUDIzbTc4?oc=5",
+   "published": "2026-08-05T14:04:51Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Associated Press of Pakistan": "icons/associated-press-of-pakistan.png",
+  "Dawn": "icons/dawn.png",
+  "OpIndia": "icons/opindia.png",
+  "The Hans India": "icons/the-hans-india.png",
+  "The Tribune": "icons/the-tribune.png",
+  "امید رادیو": "icons/omidradio-com.png"
+ }
+}

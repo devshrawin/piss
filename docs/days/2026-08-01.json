@@ -1,0 +1,176 @@
+{
+ "date": "2026-08-01",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260801-972a"
+ ],
+ "articles": [
+  {
+   "id": "r-327e672a4b",
+   "title": "Army officer martyred, 5 terrorists eliminated in K-P's Razmak IBO: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2621531/army-officer-martyred-5-terrorists-eliminated-in-k-ps-razmak-ibo-ispr",
+   "via_google": false,
+   "published": "2026-08-01T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 1 Aug 2026 in North Waziristan; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260801-972a",
+     "date": "2026-08-01"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-4b77b42fd0",
+   "title": "Pakistan Army Major, cleric killed in Khyber Pakhtunkhwa; July deadliest month as 112 security personnel killed",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/08/01/373039/world/pakistan-army-major-cleric-killed-in-khyber-pakhtunkhwa-july-deadliest-month-as-112-security-personnel-killed/",
+   "via_google": false,
+   "published": "2026-08-01T07:00:00Z",
+   "kind": "recap",
+   "toll": 112,
+   "why": "Not counted: historical, periodic or statistical round-up.",
+   "outcome": "ignored",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-77447d49eb",
+   "title": "Major Hafiz Ihsan Elahi martyred leading anti-terror operation in Waziristan: ISPR",
+   "publisher": "Islamabad Post",
+   "url": "https://islamabadpost.com.pk/major-hafiz-ihsan-elahi-martyred-leading-anti-terror-operation-in-waziristan-ispr/",
+   "via_google": false,
+   "published": "2026-08-01T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 1 Aug 2026 in North Waziristan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260801-972a",
+     "date": "2026-08-01"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-a231ff5893",
+   "title": "Former British Army soldier Nirmal Purja confirmed dead in Pakistan avalanche",
+   "publisher": "ITVX",
+   "url": "https://www.itv.com/news/2026-08-01/former-british-army-soldier-nirmal-purja-confirmed-dead-in-pakistan-avalanche",
+   "via_google": false,
+   "published": "2026-08-01T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-ae6aadb6e5",
+   "title": "Army major martyred in North Waziristan IBO: ISPR",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2019936",
+   "via_google": false,
+   "published": "2026-08-01T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 1 Aug 2026 in North Waziristan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260801-972a",
+     "date": "2026-08-01"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-df24ebb55a",
+   "title": "Pak Army Major Hafiz Ehsan Elahi martyred in North Waziristan Operation: ISPR",
+   "publisher": "Pakistan Observer",
+   "url": "https://pakobserver.net/pak-army-major-hafiz-ehsan-elahi-martyred-in-north-waziristan-operation-ispr/",
+   "via_google": false,
+   "published": "2026-08-01T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 1 Aug 2026 in North Waziristan; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260801-972a",
+     "date": "2026-08-01"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Mehbooba Mufti claims security lapse behind Kulgam terror attack that killed 2 migrant labourers",
+   "publisher": "Deccan Herald",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQjEwMUFTRXdWaExYR0pQZWVJLTZXd1BsSVRWU1RjY0YwNUI5dTBxZXVSWTB0aW54aWEzd1laTEhXZjE5dGtqLXlSLW9ObUEtWHNmWktoQVVaLW9XcG1GcEJFbWpQQlV0TVpUZWV6WVpZb3VPRW83MlR2R0FKVm9ENFoxS25PY2txc1R3YXlXT2dCb0xzdjZ5emNDdFpyU2R2bjNPZGR5THZqT0lpbHpkWDUyQncxR2VhQTlEaEV1bHpKUlU1M3lXalJHWW5UMmhyM0s4WFcwcldUNVozSFk4aklFQ04tcGVxX21xTVRB?oc=5",
+   "published": "2026-08-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "NYC Mayor Zohran Mamdani denied chance to speak at funeral of soldier killed in Iranian attack: Report",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNVZMYTA1NzNHQzEyUG91QkRVMmdkejNJVHZRWkJxWHZjWXZ1T1p4S1NTX1FyUjJhVE9hdmtrUXJlSnB1dDh2X0xSRFhmeWlHRmNjV2tUd1dQZWNnQjd5cjRfSG1wTUpqeDZHRjdtYnRVQjYtc1hmVXo0bWUxTllfWnpyNHNOcS1xYi1jRHlBcTZvNmQ2U0p3WVdPQV9XNE1hRTZjOVZxZEl3ZE9GQkQzZjJXcEtuWmoxVjd5bW52eFU0RF81SVpLanhrN002bGpuak9VTi1hQW5kbnJjN3VzMEFTRGlOdkFKdmlWQlNBRXJKZTNEX1ZhaGQzUkJBb1FvbUHSAYcCQVVfeXFMTnRTYS0xbVBFRlNSMmtNV1E5WWJJWW9PcnkxaEQ4d0lGVm9zcThzTmZiV0hfaENscFA0YlJESEdXODh0MnZETWhfUERBbUotdE43emdtMkxZRzJobG9HYmhiVl8zcldQeTE0bVlHYjdIbVNBVFBMekFwWmROTGdGU0R1MHp2aEtLMDJwNlZhTk9Hc1dxcXFQeUlKN0NrREhYS2dmNC0zdzFlSWhkcUxvZTZ5dXNDQmlWTkpYWGlFYmQzMnBYWGJUc0szS3JqNUtQbGZRbFIzeVdyVy00Zk80SVU4R2w3eWM5dVJ1M1FUaXNFQllVQ1Y2Q0Y5cEpqMG1sQVB5YTdpUEk?oc=5",
+   "published": "2026-08-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan army says 12 militants killed in operations in western provinces",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUEF5bGpFT25iN1NVYkp3RDA0c2Uxc3VYVjBWTVZveDFzNjBYb0N5QkZJaUtNRG5GTmhuNndxWFVfZGdaazhJUEstNU1mZ2U2eC14YWVXdFQ2VFBUVXIzMFhZNy1rdFdGZGI3R1BBZkxfWGtFdDU2OEg4am1iWnNoYmFlRklSVEFNeFl0dDZla2lXd0RvVURTMnJMb3ZuVzNLQ2pmUGRoZk4zVndCTFhvRVljcm4?oc=5",
+   "published": "2026-08-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan military rejects UN report alleging civilian deaths Afghanistan strikes",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVMzM1M0c2ttbEtxR3lsS2NRUkdadjRzSDdhWEZkU01kVWtuNHBXRTlSYTR6THJ2Tnl5MFo0NHhNRnhteVI4cFpXQXE5SXFVSVREQ3RsQmVVR3pBM3RDMGdKRVg3VEZIQmJuRG02cHlRVE9uUWJTdnMySHVub0Nsc282RmtuVXhMaTViRFFBd1Q3VWpFREUwQXJ4eVg0MXBtb0lqaTVPb2xrd3ktZzJla0llTmZENFVCOTdTNWhR?oc=5",
+   "published": "2026-08-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "J-K LG hands over appointment letter to son of police constable killed in Anantnag",
+   "publisher": "Greater Kashmir",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdlFvVG1yZGhTLUFIVkJDU29vWk1sZ2lqVG5NdHNqamx0alFXTmxUN0l0Q1BEY2dQTmw0ZGQyUENMZnJJZzJkaUR1TlA0NU02Y0NVbzlCenp6cHRVa1JtM20yc3VWWXE3Q1hOWnI5Z3RoLXNfMWk5Mk5mZGcxMEc2bF9MbUI3bWFma0FiUDhTNEY3SFl3SWtieHBXT1FURXJOUzNyNXFLSTRHU2NpRUpzZENSNnJxYmJNMnVTbWxaZzlWQTdNNzg1WG5n0gHPAUFVX3lxTE1YSkp6YnBmaXNlOEFFakJvNlpfczVTYnNLS2piV3ZUWkJsUHVUVGVvVGphU3c5aEVYbmJKX3kzNkt4TV9Gd2VLUC1xWWNXNllEYzBGUjZPdWlUV3d6OTViQnRjelNEMkRrZTl2ZnlfblFfNDdQWW1QaGpjS2tNMmZiQ0tILUc1RGZWejlzMHh1SnFHbHBiUm9qR20zUjJiUVlFUXpkRGxBNy1rSnI3WjN6UGV3YWg3b0dHTDNXVDRIQkF4X050V2JLSkRMY0lYaw?oc=5",
+   "published": "2026-08-01T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan violence intensifies in July as militant, security force deaths hit multi-year highs",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeUhpNXhnYUlDdUdtYU10aW0xTXVpMU5uTkVvVVlJNGtQRXJiUzZmZ3Vnc09kNWJyT2RrTUlZalhFWnE0UFVwYjFZU25SSGdkbnVOemtkcnNhSkNhdU83U3dPTldTanl5S0hPdGtoNzFXODZNaWpvVnBleGItR0NqT0gyZlhpVGg5ZTc3c1kyOUFWdjVaQWVWQWJHWUM1S2NjSVVaT0d4a0tnUGdNNmZjV2U0Q3NXa0MxZWNaRHNFeURiaUhHUmkyUEUxT1VRQQ?oc=5",
+   "published": "2026-08-01T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260801-972a": {
+   "title": "Pak Army Major Hafiz Ehsan Elahi martyred in North Waziristan Operation: ISPR",
+   "publisher": "Pakistan Observer",
+   "url": "https://pakobserver.net/pak-army-major-hafiz-ehsan-elahi-martyred-in-north-waziristan-operation-ispr/",
+   "via_google": false,
+   "published": "2026-08-01T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dawn": "icons/dawn.png",
+  "Islamabad Post": "icons/islamabad-post.png",
+  "Organiser": "icons/organiser.png",
+  "Pakistan Observer": "icons/pakistan-observer.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

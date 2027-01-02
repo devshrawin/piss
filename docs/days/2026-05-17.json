@@ -1,0 +1,28 @@
+{
+ "date": "2026-05-17",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Video: Murder-accused pulls out knife, attacks Punjab cop in escape bid, shot dead",
+   "publisher": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNFROTE45bTVvMnlIbzJxVkRrVmZkTEw3Qk9iVS1DZF9Sb1FWekpac1FOaVFXSnJMbG9zWGN5T0pENjREakU3cEZKT3ZkNDQ3T2pSNVI2OFVMdmpNcXowYUVpbWktTjZsUUZLaW1qaU11VTZpY2pPRnNSNWUyU2NTNEtORlMzNGFYcVIyM3hnSDE4T19fYk9oWVhMQ1R0MmF3SlBDdzQ0N08waUpibHp2R0lPTWZMdXYxT1RlTDBjT3BXYmgxcXJHZmdxb2RSeXgxd1kyRHFYUTNYZlAzQnpCblhUMNIB6AFBVV95cUxQeGMzZF8ydktCSllBQU5qTVRrbTlHbEVORzIwQ1JuRzZiWGFWME4zbHVnNlR6dEZ4V2hxbXU5N2xYc0hMWjJxbC1OaWlVNDJHa3VhMzZTWnpzMmlvZU1iQmJMRnljVS12anJ4Nlg3TkdfUzAwWjU0NURqcEZCUlZLREJNQTFWbzhFS2VqQTJ6S012OXUyeGZZZExwWWFMNkR4MklYZFpyWnRWdHI4Nkw5VmRta3NJd1pjV1YxRFJQV001YVpFYXlVdGZjRnBaVUFlb2F6ZUNjSFFKNTh5NnZxWVZJV2RFLTRa?oc=5",
+   "published": "2026-05-17T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Woman cop, poet killed in Balochistan attacks",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43dzlpNnF5VXJZR3JqSks0V3BKQXZWOUhMS0RHZHVRVER4aFZqV0FkbzZiT3JIWjFFZVpmRlhuLW5hUjllSUdxVA?oc=5",
+   "published": "2026-05-17T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "India Today": "icons/india-today.png"
+ }
+}

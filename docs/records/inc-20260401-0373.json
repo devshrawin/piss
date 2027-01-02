@@ -1,0 +1,30 @@
+{
+"id":"inc-20260401-0373",
+"date":"2026-04-01",
+"date_basis":"published",
+"district":"Lahore",
+"province":"Punjab",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Dunya News"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-04-01T07:00:00Z","from":null,"to":1,"report_id":"r-2af5c497a5","why":"Dunya News reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-2af5c497a5","title":"Cop martyred, two robbers killed in Lahore encounter","publisher":"Dunya News","url":"https://dunyanews.tv/en/Crime/943483-cop-martyred-two-robbers-killed-in-lahore-encounter","via_google":false,"published":"2026-04-01T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Dunya News":"icons/dunya-news.png"
+}
+}

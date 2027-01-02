@@ -1,0 +1,30 @@
+{
+"id":"inc-20260218-9144",
+"date":"2026-02-18",
+"date_basis":"published",
+"district":"Dera Ismail Khan",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"pending",
+"independent_sources":1,
+"basis":"Awaiting a second separately worded article or a report from a major outlet.",
+"figures":[
+{"toll":1,"sources":1,"publishers":["Dunya News"]}
+],
+"flags":[
+"single_source"
+],
+"history":[
+{"at":"2026-02-18T08:00:00Z","from":null,"to":1,"report_id":"r-9eea597310","why":"Dunya News reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-9eea597310","title":"Cop martyred as police foil heavy gun attack in DI Khan","publisher":"Dunya News","url":"https://dunyanews.tv/en/Pakistan/936062-cop-martyred-as-police-foil-heavy-gun-attack-in-di-khan","via_google":false,"published":"2026-02-18T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
+],
+"publishers":{
+"Dunya News":"icons/dunya-news.png"
+}
+}

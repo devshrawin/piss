@@ -1,0 +1,124 @@
+{
+ "date": "2026-09-03",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-31791e101a",
+   "title": "Captain from Sialkot martyred during Ziarat recovery operation",
+   "publisher": "Minute Mirror",
+   "url": "https://minutemirror.com.pk/captain-from-sialkot-martyred-during-ziarat-recovery-operation-623658/",
+   "via_google": false,
+   "published": "2026-09-03T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: A smaller figure than a recent incident in the same area; possibly a separate event.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-6c7da47530",
+   "title": "Sub-Inspector Adnan Ghayoor embraces martyrdom after being s",
+   "publisher": "Pakistan Today",
+   "url": "https://www.pakistantoday.com.pk/2026/09/03/ccd-cop-martyred-in-rawalpindi-shootout-with-most-wanted-offender",
+   "via_google": false,
+   "published": "2026-09-03T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 31 Aug 2026 in Karak; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260831-1532",
+     "date": "2026-08-31"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
+   "id": "r-ab3bdaf6a8",
+   "title": "Fighter pilot Abhinandan who crashed in Pakistan and shot down F-16 quits Indian Air Force, joins private airline | India News",
+   "publisher": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/fighter-pilot-abhinandan-varthaman-who-crashed-in-pakistan-shot-down-f-16-quits-iaf-joins-private-airline-101788396217857.html",
+   "via_google": false,
+   "published": "2026-09-03T07:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Death may not be in the line of duty.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-adbd24ac23",
+   "title": "BLA Claims Attack On Pakistan Forces’ Convoy Near Mastung, Six Personnel Killed | Exclusive",
+   "publisher": "News18",
+   "url": "https://www.news18.com/world/bla-claims-attack-on-pakistan-forces-convoy-near-mastung-six-personnel-killed-exclusive-ws-l-10308448.html",
+   "via_google": false,
+   "published": "2026-09-03T07:00:00Z",
+   "kind": "claim",
+   "toll": 6,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Security forces kill 15 terrorists trying to cross into Pakistan through Afghan border: ISPR",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FSWZyc2hMZnhGNjhzRDRWX0I2M3FoLWJIZmRJTmFSSlhZVDIzem01WnJIQjlWRnpmcjhsLWFlX2YyY3dVRDlucg?oc=5",
+   "published": "2026-09-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Says Security Forces Kill 15 Militants Near Afghan Border",
+   "publisher": "thekabultribune.com",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0ZTk2VmhENkFRaEhTUTBucGJfRUttUjVwTVFNQkE2VkFweDMwc0pka3dKLTNiczJJYmQ2eTdZTER2NnN6Zm14QnVpLUZ2OHc?oc=5",
+   "published": "2026-09-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan Army Says 15 Militants Killed While Attempting to Enter Pakistan From Afghanistan",
+   "publisher": "8AM Media",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYVdQZnhnNXhZMXZpeHhmZWJrSllCQjAxWHZHcVZ6bnVDWmZQX0c1RU8yeFBKcEljNlJHVmxqWnJtNUhZcmVaV2Z0YVQxRzhrSTJMRzlfR1Y5VkhLcF9HRkM0UWd1RjV3eDF6dXI2UmIwX3c2bzM5anZzUDFKa09sYnJ6NEJvYVlHYURCUmVudXU1SUdaWVRpaTEzemZKbjlFT09hY3hrTDg4UnMyeDZVUU9yTQ?oc=5",
+   "published": "2026-09-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Funeral arrangements announced for Warm Springs police officer killed on duty",
+   "publisher": "Atlanta News First",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUnVZcWs3MW9MTTNyNzNxbTJFc1ZPNVFaVzR1NW9RT0hvQTczNUU4NG9XZ2J1V05Ed3FQRjFSN3JHbkphYlpsbElqd0d2am1LRlo1NFI2Y2hRTi1YckU4RmlnOTBMYUhOanRDbUUxVXBUd01zTjMzTlBhZkxHclM4UzhiXzRlZGFHb2VwZk5EdzlNWkYwVmM2MkxTZWRfSkIyY0I0cEFYZjFneUxVV1ljdU1yMmlpZ9IBygFBVV95cUxPYnJWYU1pNEtpdHNNejVXNkpaSi1UMGRSQUY1U21QM2xWSDJjdTZOR2dPaWY2OU1rcmhqVU1NdTUtb1l2M0Z4NmxVZXFBTGtXanJhM3ZSQ01zaTNtQmxfOUY2Vk1BU3QzMFFJUGt5MHJNOVNKOXV5X2ZfN3RjdDI5T2UtdDFGUWNBOEhPWnc5eVdxeDNKQzhGQnY4WWQ1VXVoNExodGNFYk9mdmlEX09BVlJKcXdVT19wS0p2SjQwY0VFdHJpWnNpNHl3?oc=5",
+   "published": "2026-09-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Assam: Two police personnel shot dead by colleague",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDhTZ0czMmJJbmVFWDI3cW5SVlljZU45cUl1Y1J3WEN1RDM2WG8yaERQMDJfVzBJUTFPdGZyRXVTamlrU002dHl5SHJwOXhCM21XZmRVUzYwSi1naWpoRklNT2dwQ21fV0NReTY4Z3dyUDNHTTBlUUNiMWVZZ0xDQmRYakEycWxZSzJZT3paQXVKLWhWMFJMcnVSWmlQSG5RN05zREt4UXNtaWJhNjN0YkxqX2FGN25l0gG-AUFVX3lxTE5ScTQ2TXpJb0ZFUXBWbXpfQS1wMUY1UU1tbHB0T0VmbDhfamNNRXVCX0xzc2JGU21KcWJHZ3kzYlJJQ3F1TzdsSzlIamFLQWRpX0ZZdFlYeVBzbTNOT1VzZWpsaWZfYW14Q3YzUzVfa25STVNFMHpUaHowMUJJY0dfQ3pPOUZZTG9xU2VfczF1enBUVDZPb3NxbE9zY0x6THFOZGU5YUxZcVROZHN6TUc1SHVDMXVPMW04STVhbGc?oc=5",
+   "published": "2026-09-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "15 militants trying to infiltrate through Afghanistan border killed: Pakistan army",
+   "publisher": "Anadolu",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd2xyVkRINWlDSkhOY3phelh2cktfTHFTaFoyY1A2Nm9KRmR2aHpGOG92YjN0aGE1blR2Vm9XV3QyTjBtMlFpcFpmSXVrbTM1OEttSnR3ekQwLXhvVVRSUnpBQ0x4SDR6UENqNzdYRXE5OW1wbnVyZ1BuekJzQVJDWTB4UUZsUjd6US1EMG9xdWhsMzJ2NHVwTkt3ZW9NNUxRY0E4cmw5Zmw2cFFKLXFnUml0ZDNtWmtIUDY0N2l0clJ5MC14eGc?oc=5",
+   "published": "2026-09-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Anadolu": "icons/anadolu.png",
+  "Dawn": "icons/dawn.png",
+  "Hindustan Times": "icons/hindustan-times.png",
+  "Minute Mirror": "icons/minute-mirror.png",
+  "News18": "icons/news18.png",
+  "Pakistan Today": "icons/pakistan-today.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png"
+ }
+}

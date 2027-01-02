@@ -1,0 +1,75 @@
+{
+ "date": "2026-05-03",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260503-56f1"
+ ],
+ "articles": [
+  {
+   "id": "r-fb07e27ee4",
+   "title": "Policeman gunned down near his home in KP's Lakki Marwat",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1997202",
+   "via_google": false,
+   "published": "2026-05-03T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 3 May 2026 in Lakki Marwat; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260503-56f1",
+     "date": "2026-05-03"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Four security personnel killed in IED blast during demining operation in Chhattisgarh",
+   "publisher": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYWxIeER0bXNEVktPRS0yOGMwN21XTG5hMTNZMlFSdjlTVVhOaEVGOFNURXJMU0dVdUNYU1VvRlBZblVMOHdhSURHdFEwZ1o2alJ4UFNYYlBTV3EzbkRXRVlubktuT2RnSHB6QkdTT1lCbmcyeExzdm8zVkR3N1p6NWh5RlBzbExSd0p1b0lOdXFtZlVVNkNYU0dCZWIxNmJEaTZSYU9lWDQ3Vlk5RkdmbDE0eE9zSUtidlJNQXNWcGJNYnhtY0NFLTVaMEhhSVB6elhVMUQ3YUt3cm1BSWVBeVZn0gHvAUFVX3lxTFBjc3dYYW9pZ1Uta0lObnAtRDBVNEttSU5RSnZXa29BQll1ZlMwZlFiSTMxV2dMOVZDVnBSQXVaX0MzWG5EeG5NbVBObzVlSTR5V1RyU0R0NlJuaXpVbzU2N0ZabmFIYTJDWVp6QVVfMWhtUlFtRlh1UGN0VV9ZX3hWclpQM3NhRTZQOU0wMjZ4NWxIMnhtUEpfaXZqV3FsdmxCai1qb3VncDNlLU10LS1mLWRXS2YxTzF6SWowNmJaU1d1TGRJM0RYaE1WcDdTYkdNVkY4dDhJQlljSjhxOEZMTWpISUU4eDBaVGt0aFJz?oc=5",
+   "published": "2026-05-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Wanted terrorist killed in CTD operation in DI Khan",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUzVwcFRuY1FOMHoxNVh1aTZUSzkyYXJqSDdEQmpZOW11RzZsc3NrbnhZVFVnUHU1elowZFZlNGRUdUEyRkM1dXpnVFp4WlVyTi1tblVueWVaZEg5bk0wOThDWU1UV2VJUTJfOXdmNjc2TTZya3RCRFhWNm9PQi1oc2hsQVdjQUpTYUxXcElYblZOZ9IBmgFBVV95cUxQMWVUN19GUG9la0FLMzRyRW0zTDFhLUo3RExTQXpiVVpJN0ZiQlRHNU9wZ1VQMXF3ci1kV0hrRTVkNHI3ME5tNDJzTjA5c0xpQ0hnakRuRmtIY0d6aEo1amFDU0lTT3YwczRJTGxEU3ZhTEJEUXRfNFVWQWhjT1N1eGowSUJGYW1XdWRrRkgtRWdfOXlSMWsxbmF3?oc=5",
+   "published": "2026-05-03T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "NCB Officers Suspended After Custody Death Of BSF Constable",
+   "publisher": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQk9pcTE4OXB4UHg0Z0U5YnFZWV9xRXBBLW9Eb3VqYVVUdXotZnlLQmMyNHNhWGVORnFSb2F6ejM3WHAwVi1PYmR3ZlFVV2RPSHdoMTMzZXY5cTh4RDl1ZnNOUXRvSzllTHJXMVZMc0dtcTFYNzBlMmcwSG5vVjEtNGQ3OTJPSk0xWHM4ZDI2amhsQzd6UzN4QUN6Tl_SAZ8BQVVfeXFMUDIxN2RHaXRmZDdGRmUxbEhfSmdmSU1UNW5YTmloZEVCSjBRVlBJMDh1MzdyWnoyYzNlMEVfMzRaa085T1pkcWQyMHdsMExmTXhjNlUwT2tYYVVmV1JzNkJKRWl6RHJzbVRpZm9MbEVVV2EtQmZZQ3BvU2d0OGdlbFRIbTYtc0lZX05rYUFfRkk1b2p4ZGQ4V0dRY0JLWUZz?oc=5",
+   "published": "2026-05-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "A 16-Year-Old Was Stabbed to Death in Trilokpuri, Family Alleges Police Negligence -",
+   "publisher": "Millat Times",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcG1pVjJva3VYNkpiS3lrMFgwMHFJTnVqOU5PYXRLc1hvQTJFVFBjd1N4dnFYUm5HWlJsSGtEVl9ZVk1GdEViSkhITldhSHRaclkzVzh2emtnZFpsVm5lenp5Y2ktUkdmaFltczQwSkxuY1BUem84MWYwLUZEUDFzSzg5T1RtTEI1MEJyLUdKUk4tOVgwSDZ0Wi1kejVYNjJXLVhsby1BMnUtQQ?oc=5",
+   "published": "2026-05-03T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {
+  "inc-20260503-56f1": {
+   "title": "Cop shot dead in Lakki Marwat; social activist killed in Bajaur",
+   "publisher": "Daily Times",
+   "url": "https://dailytimes.com.pk/1488068/cop-shot-dead-in-lakki-marwat-social-activist-killed-in-bajaur/",
+   "via_google": false,
+   "published": "2026-05-04T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Daily Times": "icons/daily-times.png",
+  "Dawn": "icons/dawn.png",
+  "Rediff.com": "icons/rediff-com.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The New Indian Express": "icons/the-new-indian-express.png"
+ }
+}

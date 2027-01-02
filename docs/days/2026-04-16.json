@@ -1,0 +1,27 @@
+{
+ "date": "2026-04-16",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "CTD kills two terrorists on Peshawar outskirts",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lcEJGNE1XM1NDWXRzMC1YcUt3V1VDSE84SGNoa0JOSFVVNTRReXVWaWQ1MUxuTE5ZdWtCZ2l5TnRTdkxFakd0Rg?oc=5",
+   "published": "2026-04-16T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Illinois State Police shooting: Jalen Carpenter shot, killed in struggle with ISP troopers in Woodlawn on Chicago's South Side",
+   "publisher": "ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObkFnOVU1amJHVFVodGxpa3RWeGZacXNYS0dUUFFYODBXOVBnajduMThaWDd1VEZSQ0xELWsyTWM5MnZVQlFYNHlCbGRsdDFyOWJHU3dNdXJQeml4VmVhN1l5cWFRSklWdDFhR1duRTVrSTlZRnh5aGJDeWltc2txUjY3TTFUaEFsX1FfcUhWdjdVTFJWVEk0Ykw0Z3VET25NN1lGMzEtZHpodURNcUJ5VER30gG3AUFVX3lxTFBVSnhSeVkxN1hiYjJwWVlEdHlRWmtKYU1XWnFkVTZMMlNPRFg5SHQ3aUw1enVhZEhtd0xwNkZjTUxfVzRBNXhVbTBkb1dJcEdESkgxbjY5TV9jX2VRWmJXVXdhLVJ4NXNydXNqU0JzNEhMTXVLRmhaRzhjeHpGem91aV9UanF2WkwyQnd5dWk0am9wTXlUM3hWNkF2WXNIZ0tRQTNhVEIzYk9pR1RvdWN2ZTNKX2xoQQ?oc=5",
+   "published": "2026-04-16T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Dawn": "icons/dawn.png"
+ }
+}

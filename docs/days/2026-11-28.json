@@ -1,0 +1,132 @@
+{
+ "date": "2026-11-28",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-047233ee4d",
+   "title": "Six Killed in Pakistan’s Balochistan, Including Four Former Military Personnel; BLA Claims Responsibility",
+   "publisher": "Hindusthan Samachar English",
+   "url": "https://english.hindusthansamachar.in/Encyc/2026/11/28/BALOCHISTAN-FORMER-MILITARY-PE.php",
+   "via_google": false,
+   "published": "2026-11-28T08:00:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-742fcdc750",
+   "title": "Balochistan: Four Pakistani soldiers killed in Kech district, seven injured as Army bombs civilian areas",
+   "publisher": "Organiser",
+   "url": "https://organiser.org/2026/11/28/429460/world/balochistan-four-pakistani-soldiers-killed-in-kech-district-seven-injured-as-army-bombs-civilian-areas/",
+   "via_google": false,
+   "published": "2026-11-28T08:00:00Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Used for the count: reports 4 deaths, matching the incident on 27 Nov 2026 in Kech; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261127-d6e4",
+     "date": "2026-11-27"
+    }
+   ],
+   "rule": "province"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Eight killed in Peruvian military helicopter crash",
+   "publisher": "Sharjah24",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVV1a21rYVpzcXZvd1p0bnpEcV9HR1owRHNtbnN0b1BfMHV1NzltZjU5bExzVGNyUjM0TEo5MUVvdTZieWZST1FUWW5NRk5sekE1NWdFYWlTd0JTSkJES3Q0bTFWMFpHbFN0aXVIUlFUQThhOS1ySzJlRTVjLThJNXBNcUlhOFRfT1huaWN3OGo0WElQSGp5bG1n?oc=5",
+   "published": "2026-11-28T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Suspect dies, accomplice injured after police encounter in Sargodha",
+   "publisher": "UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeS0zYm5aaE5RbE1oY2taNmtsS25VWXJYOWFzaXBHbS1GS0hHbkQzWWRfbUFQS3JKMHBUT1RFRWM5ZC1CX3I0OTBDakVoaFlTVzF4endfaGVMWU5IY0EtTXZYUDlpVWUwRms4NkRMR3RxUTJwUXNaOXJrN0tvZ0xxRlc4bUJUbUl2alB6Z0dIOEFHclBWSXpWRmQxVQ?oc=5",
+   "published": "2026-11-28T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "534 terrorists killed in Khyber Pakhtunkhwa in 10 months, says CTD",
+   "publisher": "Minute Mirror",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMEhEY25NVGx3ODMtWjdQVTB2WGx1RVM5TWd0QTZNTTJMOUJDaWFUOW5zbVdJLXIzcTVoeTlwRnlNRTRCOXhOMF80d3YtbTVoVFpiQjNRcnBCMGdIZkFjYWdIQmJVM3J4NEo4U1FWd0VLU3B4ZXBiTWw0ekpHc0szVmJZZ1JGcU9yUFdiUWx6Y0FSM1daQUF1WkpmV0tzQXVYanpz?oc=5",
+   "published": "2026-11-28T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Three terrorists killed in joint CTD and police operation in Hangu",
+   "publisher": "Dunya News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdTBpaEoyWkFrZXRic2JHbHhady13WjMtMC1lck1KdVl5V212cXAzX0ZsdXdDZEJFb3JmR2hKLTNzajc0NWw5dWNkTGRxUVJjc3NBalJmZVQwcTNDQWExT1ZLek8yQVQ5bXNtTlJtYkhXTGFlaUY0R3JGaG16VVRxLXptMmNkc1NNUGRwTElQTms2bkRJR0ZHRUFsVjBfb2pIbVdUR3NvZElSQdIBVkFVX3lxTE10WUlncG9PRi1QOTZvREZMWDVyMzdrbU8xem1mTGlRTzlkenBycHhCcXBDZE0yVG83MWRydFdiRkJGZlNFcnJ1VnNLa2NOcFU0VVpDNXFB?oc=5",
+   "published": "2026-11-28T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Thirteen soldiers killed in southwest Niger in attack claimed by Daesh",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTFMwWVMzeTRMNnJHeFBZNk4xd2hCa1Rlcy1COFBKWVJ1TF83Wk1yNGhEZnNsX2N5dEpUVFpYMnhGWVVHOTBfTU9RSWV5aWNIZWotSXZ0d2pZTzYyc2I1VUlKal9pUjl0Z3UxNUJXV2pqVlkzQWQyZHpWLUxsWjJEamROQmFzU2RCYmNULWRXV0t4ZFl1Q3ZHSTZHQUVMZ0lLQ1NrazZORVJxalQ1?oc=5",
+   "published": "2026-11-28T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Six Terrorists Killed in Kech Operations as Security Forces Destroy Eight Hideouts",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjFfZGlvblduQS1ramVVcFVDb2pGaFFKNVgxVlo5X1VfdFAzV0tDWnFJYzMwbnkzLTMzMld2LWdTekIweU9VSno0LUJZLTRzQW0yNWZkT3hOZGRfRE56alR5eG1tLWdsd1MyaUxmanpQMjJaRUtuQnc0T3RrcVdNaW9IeUhaT215dEhfR2pPOVUwN1QxY0xoRTlyWlY5dkNvNW9Da1BWSHdhZHZTR2o2UzVB0gGyAUFVX3lxTFBWMV9kaW9uV25BLWtqZVVwVUNvakZoUUo1WDFWWjlfVV90UDNXS0NacUljMzBueTMtMzMyV3YtZ1N6QjB5T1VKejQtQlktNHNBbTI1ZmRPeE5kZF9ETnpqVHl4bW0tZ2x3UzJpTGZqelAyMlpFS25CdzRPdGtxV01pb0h5SFpPbXl0SF9Hak85VTA3VDFjTGhFOXJaVjl2Q281b0NrUFZId2FkdlNHajZTNUE?oc=5",
+   "published": "2026-11-28T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Six Private Security Guards Martyred After BLA Abduction from Company Site in Chagai",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTVWTm9NUjB0ODhWaGxWbXRMMko0NjN2QmxlckpfUl91ZExIWnlBV2h6dzVrRE1YS3lkR3BzM01SZEJTeHdWazZFejJGaG9Nc1JTWXYtejZRQW9DSkR0N0FPQjJKaWQ4bnlLSUszMnpVMFRJZzk5Yi00ZS1KOFUyTFNMRGVvUnBxSmh2b01qaGVtWDVacUdBSzlPN25FVVZhVmswek1HQ0Y5clN3bS1rbG01M0zSAbQBQVVfeXFMTWE1Vk5vTVIwdDg4VmhsVm10TDJKNDYzdkJsZXJKX1JfdWRMSFp5QVdoenc1a0RNWEt5ZEdwczNNUmRCU3h3Vms2RXoyRmhvTXNSU1l2LXo2UUFvQ0pEdDdBT0IySmlkOG55S0lLMzJ6VTBUSWc5OWItNGUtSjhVMkxTTERlb1JwcUpodm9NamhlbVg1WnFHQUs5TzduRVVWYVZrMHpNR0NGOXJTd20ta2xtNTNM?oc=5",
+   "published": "2026-11-28T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Israeli army acknowledges Gaza strike that killed two MSF workers",
+   "publisher": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWxZUnBJdGF4ZnJCVXdZWXdTQnFGNEZiY0NEUFM5WjQxLVZTTzJQVzc0MkpNbXVTQUp6a0hvbkZOZko3VkI4UGRrb0JuQU16Y1ZjSFVRUnFkdzFGZE9CVjlfQUw0M3FNM1FiZHo0TUlxVzRPcWYySHhEZ2txRGJVMERjMTZ2V25sSVdjSnNrUXNkblR2VmVtX1RkVnVTNkVFR0J2NHMxbDQ2eS1tVjVRTThzcUpRRnZG?oc=5",
+   "published": "2026-11-28T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Yemeni army reports 779 operations against Houthis, claims 87 fighters killed",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLXhWSlQ1LUozYjg3cmRQRTFfUnQ5bmwtWVZ4Wl9vZzJUUTJIeGhsSHR6S0tFX0V5dTcxX1RfRDNnN1ZLY3J3cXhCbnVqS2tOcS1nQVRQYmdaaEdpaHU1b182SFBLTE9hUDRLeXNMLUJoZVROdkZJSVRaUGpUd09mbWZTU3hfT3F1WWZYaFM0VHk1d3AyU2FjclQwa240bHFDMzFKMGxMVDlvUlNOMm8yNXFBaUIwbGFnNVFKbQ?oc=5",
+   "published": "2026-11-28T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Myanmar military airstrike on village school kills at least 30 people, opposition says",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3EteUZfXzVReE9YaHR3LWtvNThXWFF3bHRMakxHWXZkVV9POFBaRThGbG5EX29ZaTJ6SFl1b3hvVlhwV2VBaUlyQW51VUg5d29vM1ZMLXpxZ1Z0bWhlVzJMbTE5ZFRRM0oxNXFnVkVfME52ZHhXWktBVS1QQmh2MmhNeTBHc0JJUlEwbENmMkpqdkZaLXJQU1VEZlY0NDRqM3IzVURQQ1lJSUk1d1BtX2lSUldPNkluWGdfb1Y2WdIBxwFBVV95cUxPWXRpUDdld0RULUdYazZQTGl0aTNhNEE3Sl9rOWJiWDlWeV9YMzhtcVhqWTBnSmlFellLQ1pPXzNIemRXNEJ5QkR6aWdXbEdQQklONTNjMHJENloxeFRxbzRkblNOOGtDaWxjS1ZiUTdjWE9IWGdncUxSZVNTc0ItVFpKYzhsQUNzT2I5N3daOFd1TTk5Sl92Q1NUbjZOMDZHanE5b1o3al96a0hZeW4tOWtKQWdVSXB3T3l1bmJDSWtxNDFBTXNN?oc=5",
+   "published": "2026-11-28T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Renewed Violence in Deir Ezzor: Two Internal Security Officers Killed in Armed Attack",
+   "publisher": "وردنا",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSWZuZVB4UkQySjg1TTZYUlQ1ajVTMmVZd2tRUXprZnZQYnQ0Q0U0cEMxa1hXVFlkRHd3X3dPbFFKb1NacWZwZXJQc1p6dlVEUlhDaEN6RTdZWElLVDVtcElFVkRlNVBuYTBxcnNvcFlLYXlRR3IxQXRuLW5yUnFQRmotd2YzUXpfekdiYkNvdnBmSzRDM1RSelVfQl9RRjZQQmh3WS1lRG9rTVVmNDF0Z3VBWEVIeFhlU3dMRTJCUzFuUQ?oc=5",
+   "published": "2026-11-28T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dunya News": "icons/dunya-news.png",
+  "Hindusthan Samachar English": "icons/hindusthan-samachar-english.png",
+  "Minute Mirror": "icons/minute-mirror.png",
+  "Organiser": "icons/organiser.png",
+  "Sharjah24": "icons/sharjah24.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "UrduPoint": "icons/urdupoint.png"
+ }
+}

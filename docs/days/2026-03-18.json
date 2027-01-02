@@ -1,0 +1,36 @@
+{
+ "date": "2026-03-18",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "4-year-old lured with chocolate, raped and killed by neighbour in Ghaziabad; accused injured in police en",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd2ZKY1ljTXVxaEhqU2pLVHlON1ZZV3BMdmIwT0podXBmdEFCS3dXVnhvdW5NWjhRNXFUQlZmX1Y3c044MVZYbGRtcTNvYkRtazlqeXNnU0pYYlpqSHNCMFNWY1B6WXJTUWtXWll2OTVOY1UtUDhybTY2eGM3Sk40VVRULTh4Xy1iSnNZLTdJRkxWVkgweENJd1FnanZURkdVNG9QTGpoa2VXWjJHejR4R2puZnJ3aWtHcVhSb1FmRG95S3h4WHJMcE5fcjlPWWlDbG1EN3kycHRFOEFIcVHSAeMBQVVfeXFMUDlyRFF1V1FzQy1KVlFMTV80MGVPajhpQl85QU1JbkozaUgyUjlUcFBaeUV2ZU1QajgxTEgzcEJiTDFtNjlVa0lFejJiZ2YtMjJmZmFzelNMTnR3NWVpMUdZT3VQY2o3cm4yQnlFV2xoa2hET0dJSld5R0k1MWRtNjc2RElzYVVwSDdHdWgySjFMaldWQ0FjekZlTEpLQU9TTDVROGNnQzFEa0ZHUWJ2TzZvWkZIUHA1Z0hsdWh3clZJT3RZcmRHdmFmWkg5VV9rcnhVQ2JHQ2t1S2lFSW9telk3Q3c?oc=5",
+   "published": "2026-03-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Nigeria: 80 militants killed, army says",
+   "publisher": "DW",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWFBalphN1dGRGRnX1hidlplbTlFNlcyVGVBVXNkMGFkOXplaW4wc3c0R21sOTNPaFo0R0lkdzVSdG1rWng5QmdiR0tSMmxid0JXSnZhTUxra0dZdnhtZnpxTldPTWJhZWE3N0g1dVNIOUdQZFBmUmNyeHBhVG54bndHSzJWWW50bW55UURJX1JFOFd4WkNmdHRFTnJvUS1y0gGgAUFVX3lxTE1SVTRqeVhqRGhEd3laSHFJazZLczdJOTRmLTdqX0pWQ3hBXzdmMWlUVFhZS0NBczByWjJKTC1YM2tUbFN4bDJjbWI2Q2JBZ1pSZUhvVHU3RHRHaEtZQ2Rob3pvclVDQlhZVmpwSGpOZ1VLM1BDMW9ESTFaQlNFc2ZvNEtJSTd6YlhXWkVhU2V6cXd0UzB5OTdXdzM3al8zQS0?oc=5",
+   "published": "2026-03-18T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan Army foils infiltration attempt, kills militants in North Waziristan",
+   "publisher": "Dunya News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZGxMcmVEeGl3SlJlTzJaQnZKcGhPTzQ3RmUtUDJ5Uk84Q20yLTlaU3Jub21oZjlVamhtemc5Zm82N0ZpNVdMazJnNVdJY2lJc3VwLVhQMmJhLXNrMjdPODU0RWZnclM1c2pteWJGeUdxdFZ4OFgwcm9wMFlvdFZLVXlXeHJJQUVBbVVlY1FTNjFVT29pSkREaW9EVGZSQlBQT3h4b3BnQkVXand4WFHSAVZBVV95cUxOb1dsRGVVUk8yRnd2S3dZQno1a2RJVEotLXNkT0JwZlM4d1BuUl84bkRidVdkSDRnRzVLcHprcEptYlpUU3ZCQXdMTnZNYkRNbThrbk9xZw?oc=5",
+   "published": "2026-03-18T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "DW": "icons/dw.png",
+  "Dunya News": "icons/dunya-news.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

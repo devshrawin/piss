@@ -1,0 +1,196 @@
+{
+ "date": "2026-10-10",
+ "counted": 2,
+ "incident_ids": [
+  "inc-20261010-5c24",
+  "inc-20261010-9a85"
+ ],
+ "articles": [
+  {
+   "id": "r-378a47728c",
+   "title": "Policeman martyred, body of another found in Khyber",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2035986",
+   "via_google": false,
+   "published": "2026-10-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 10 Oct 2026 in Khyber; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261010-9a85",
+     "date": "2026-10-10"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-9f8fe0a4a7",
+   "title": "One soldier martyred, 12 terrorists killed as security forces foil infiltration attempt in Kurram: ISPR",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2634214/one-soldier-martyred-12-terrorists-killed-as-security-forces-foil-infiltration-attempt-in-kurram",
+   "via_google": false,
+   "published": "2026-10-10T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 10 Oct 2026 in Kurram; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261010-5c24",
+     "date": "2026-10-10"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Philly cop killed, another hospitalized in shooting ambush from city water department employee: report",
+   "publisher": "The Post Millennial",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNnp6NXhlZURNZktZbWJja3VnSkhpNTN0Z21lTXJkMWxwTC1pdEM4b2RHOExXWkZpNXNFX2pwWDduektKVFlySFgyeVBIeWRNbFhFc2p4QjlfaEdnXzZPLXFYRWdHRThxNE52OC00TlhjV01QckxmUG9RMmtWN3pFWjV0Ujk3NUpLeXVReU1mWm0taHJXSjNsQ01LaHBteDd2N0VwWmZjZ0ZRMWlTVHlfWTlNam1pczhJdnZWemZIcklOeF9wZV80VHBRZFlPNkJN?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "DA: Family of 18-year-old killed by Newnan police officer reviews body camera video",
+   "publisher": "WSB-TV",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVDZhckN0LUZQOUtQbEszdURQT0tiTVkteEFNSmpjWC1BREJFM004UUZVZEFXNzFNRjNlNElvcjRkVXFPeDg5ZkQ5SERDUWRYMTFraEdwYWY1elNqOGdUUU55WDJ3VUtuVHlHc291RkhVdzR6d19vRHdEcjhfUWFfYWpVWFlkMWY1STQyUWVKblB4OE5GNmQxbkxlbTNXQ1lJZEFMRUdTUHpjbEdUTDIwQUdnZFpPckt1RkdldUtjaVhiQWozakN1b3V3SVBtT0R1bHZ1WjhkQVF5cGZwdVdySjU5eXl4aHc2dkHSAf4BQVVfeXFMT0NuZjhLRTg2eVJESlpONGN6cnljLWdfb0ttb0U5bUJnMmJmbktXaGdPY0dqd2JLSWJ0UWxUbnNxa0ZEeHFoVUYzX2hPQUU3YVMxa1l1SDVNQXdQRnd2dEJWWXlKc1hzdDF5b2hZbmpndXFDWC1ZdzZIRlQ0M29Za2UzTmptRi1FRnREVWMzVl8zZlRIWExLZGNicjN4ZUI1WmswTW94UU1nX0hZcFN3Y25SdU9PLTBxS19ucHFOcS1yOVNpMmhmT0ZBU2xBcE9HYnlkZXNKa1hValczRk9SOFFEbDNrb2l1amZxZEhGWVVtQTZFRDdXUVlhSWVDM2c?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "10 terrorists killed during CTD operation in Barkhan, says Balochistan govt",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xQnZzbXo0RmtCS0VTXzFwc0o0eWJZQzVFUmFBUVVkajV5MjlyQUJDbEJMUFlXRnVGcVhHOWJ4djdYWUhDMDg1VQ?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "US raises military death toll in Iran war to 21",
+   "publisher": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzRWdkRUl6VWd2RjNacnZaNE9RSFZWanRXRlk2QWtNdFkwODE5ZFpnczJIQ0NSY0FGQUp5Q0c5NXdwV0xKVDFwM0dvazRPZEZRNmc?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Philadelphia police officer killed, another injured responding to overnight call of an armed man, suspect in custody",
+   "publisher": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wNnNUampTd2RuMXhXOUdOVy11UXJyT3NkLVZJTFF1Tl9hdU1iWnI0ZlJQQW5BN1BDWVBkcmVqd3VoQ2JpbTBheEdGdXNmWk8wN2pvakJtM1NIRXF5UEFrdmpPbEQ5ay1KYTNFRktn?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "10 terrorists killed in CTD operation in Barkhan, Balochistan",
+   "publisher": "ARY News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeU9wTTlfUEd0bzc3RTB5aHdwbEFMcnpIU0JFejNYRmpKQV9XOURCcDQ1dnBtd3h4ZUh2bjNQcG10TTg5Si15V3gwZXd1dHM3VEdwcHlBbzhjVm4wcWJzRWJDb1BIenpxVUpmOGVuanU5elJvWm5GdTBxOC1qUlV4QVFVaEloQQ?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Philadelphia police officer killed, another injured after responding to reports of man with a gun",
+   "publisher": "AP",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSEJZV3hGTGdXeE5WX3pJR3V0TVhkdURWWDNNTVdKbTN6UkVWenhMODFIb3NEMGhnelphWlRHZnlGYy1FUXhFZFlrSVZTNnpvSjRVRERmNFk1TnlmcWZVM3lleDRESkdmSVZlSkdCM094RmdkV2hUYTJhMEVYcXZoc2wtSjA0OHN4UmFvVDRUZDQ?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Rapist who killed police officer at World Cup fan zone gets one year in prison",
+   "publisher": "The Mirror",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS0Q2cTJHUDg3dkFfdWFPSDhtRG85cmdfaks4SGN0U2xBVkN1SWQ4bGUyLWk5YTBRRlplSl9vQ3h0ek9paVZiOHhSRnVrRHpSeU1CblRWV3VySkFoU2xDZ0JxVFFhb2NHS3RvaEJHVFJFaXc5SVA3ZllUbEEzR21Qc0RaMkdrZy10NFBjMmxhUUluQdIBlwFBVV95cUxOS2MtUGk4Vzlxb2V5bDRJeWtwczk5RTJuZ3psb294VnNjcTdPaXVSQjVnbWV2M1R4YTFRZDlJTFE1X09Ka3llZU9uUWhaam9pQ09WSGhTdzJYTWdMbFNvTExFcmxKZi1HcGJMRHZWcFhwMmk5S3FjcThQMlVFYmRMbGNBamlnZjZnWkR5V1JLTmNUZ0Q3NFNr?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Erie shooting last night: Erie, PA shooting leaves 9 dead including suspect, police say",
+   "publisher": "6abc Philadelphia",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFRiUnItd3F0MFFMUUR3alpaOWVCOGlLNldQek9NZnpkLUlXaFIyUzhNUVg0cDdRUHZCOElUYmpZMVllYjVKXzJLdnRSQ3dYRC1INXJueVhKdlpMaGVGMV9rbjNuRWFfOFhxclo0cjFtR0QyRG1hY2VSYzFYVXVPX1pGejJKR1pvX1NBSGZLX0tLWXPSAZgBQVVfeXFMT3E0RjVocWV1NGpHM1BPSVdYVXE4T1UycENnVjNiSTR6V1V5a1B5a09ibkw0Y0h0OUhtc09tbmJfYll3NDdiMTNEcHkzYkNsTnZfam9hR0hFQ0Z1ZjFiRS13bGowb1JoelhWMnFMdjlhUDdMOE10Wjc4OWpsazJmUEppcm0weWdfSFhBd1NOcERpd3hzU2VONjg?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "CTD kills 10 terrorists in intelligence-based operation in Balochistan",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDc4N0VmSTZjd0lRamRPODRKeWdETkFvV3hhNDNBaTIzclpnZ1puei1SUUUtMjFXRWs1ZXFtZFd0TnVHX0U2S3FjcnR1UWRXaXU0cHEtM1pCSnhBekRVOHlOOW9XdFlDTjlmME04X3lONmc4OUhXSjQ1MUxSeExaN0pyejBiUDVhVGo3OUFiMWlWZTFNWjlRc1hpSDZiZw?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "10 terrorists killed in CTD operation in Balochistan’s Barkhan",
+   "publisher": "Daily Ausaf",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdDZXN1lZU05FMkZyeFJJRExjZGRvNlpKZTVlVkdaaXg0M0loT2VjaXktUVpKS0hRY1RjMVEzdFM3b1cxZnZBMGRMVUUyVC1FWmtac1MyOFEwOEJlT01WSnJORkljWV9VU0xDMEVUaTNINE5JTnNrMXV2bk02ZkltNUdkMEVQWVZ2dFVQWlhMdl9zSkVYNEpMREVQcm9jZ9IBowFBVV95cUxNdU5NcFRWQ2JTRlFSRUVuUlhkdERGZ3dpM1QzcnAyakdHWHQ3ZFItaF9FanpKRjhiT0FhUlMxaGR6Y2NUbk1uenZSanFnRmRoOUFLbGFlMnB6TW1vRTZCVDRMclFYZnZ2eU9ldjJySzJhOXRMdHZHNnZqYnA3S3hmbVctVTAzSkVqLVBZZ0I1SXI4dUljbjVGOFNIY0gtYW5HelZv?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security Forces Kill Six Terrorists in Mastung Operation, Security Sources",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWVo2dWwtVFB3SXJsZW4wTW1hSGR2TnV0SThLTW1PQWJGZnAwZjlYdktFRlNnUm9FN28xZWEzTTYxdExrME1KNnBORWxFRVBkVXFWVEVPbnlfQXdxcFVkMldxdGdIMjJmUEM2VUFlcHV6Ty1lTFdRTl9VYXZYR2ViVWtiRUI4azNGblEzWDloajlONlBJNEU2bWVGWE41Z1RjU0kweHln0gGmAUFVX3lxTFBZWjZ1bC1UUHdJcmxlbjBNbWFIZHZOdXRJOEtNbU9BYkZmcDBmOVh2S0VGU2dSb0U3bzFlYTNNNjF0TGswTUo2cE5FbEVFUGRVcVZURU9ueV9Bd3FwVWQyV3F0Z0gyMmZQQzZVQWVwdXpPLWVMV1FOX1VhdlhHZWJVa2JFQjhrM0ZuUTNYOWhqOU42UEk0RTZtZUZYTjVnVGNTSTB4eWc?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Wanted terrorist commander killed in Bannu Police Peace Committee operation",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONUhYYkNEaXNyQmFKdUxUOHlOdjlVYlhpdGRZOWx2US1YQVJhYUpqeGpxSnkyU3VWZkNya2wyNTNkb2d3Q0VyaTJHbUh1LURnbXZMejF5SmlHeGIwLTBSVTZjU19VVERfSkdQNjJBRUFYWEFxZnppb2wxazR6b0FsQnFETjlFMEdnR1JyTTBqWW40SldiSlNfci1fbG5aOHZsQUZOd2R3NGpiMkpuOHd2MzN30gG6AUFVX3lxTE5nSjFUbkNtazdqaENjQnkxSEVLUzZhdVZuNHA4Z2NOei1wdG5QbWtsOHBUNTNIdTA1N3Q1aEEyYVBJYnkzOUFBVUVnNjR1YWJEVWstT0pxT1pUWTg0anlVTWxmUUpPUWJoZUNEdU9fbjh3VnVHSXRDalB2Z1ZLdVNlSnZVN0JYVnE5YlBwdkZhTkpBNE9wR21iTGRaMFMwQ2FydUtNVjN0TG5JekhPd3NhWFR4Tm1zTDdNUQ?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan counterterrorism police kill 10 suspected militants in Balochistan",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSkhQamxET1hCdUcxUVRSU2JrcDBQSExkdXlDdTJUT3h2UDBOVG5feGpQNmFyaTNpcElhaExVYm9oS0RyS2FRX0VHN2tHQ0dYNmRpM1ZOTmdmb3pRSG95di1uMTFsd1dDVll5N1JwMHRLNGotamU1eldlZ0F2TnlDQjhsSmVZa1p5eDV0WkpwOVV2blZrV0VoVkhYZVN2R1JmQjE1eGxtVVZ3ZTVfTUtQckF1NEZEWDQ?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "1 Pa. police officer killed, 1 in critical condition after ambush shooting",
+   "publisher": "PennLive.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOajhORTZ4THQyTkNlVkJ2ZzhSN3dMQlpEWDY5OXQtbTE2SWFHeU9mVmNMZGctZFVxRTBhV2M4dGZXdlA1ZVBTdGNZa0REUnBKU3cycElIUUw0ZmlJS1FzTHNJa0d0Q2lnZHEzQlZhUUpnYXhEcnIzNkI2QnVBbnJyZHhIWXhpVVFWMy0ySHdIZHJDdl9DdEtLX3lVQzZHRVZHMjNpRDFtLWFfZEtDUzlLTWNQc0xJMVU?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Philadelphia police officer killed, partner shot 12 times in ambush; suspect found hiding in tree",
+   "publisher": "Fox News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONjZNV0pnSmlrWDBSR2xVT0FkWUU1R3N2aW9vWERKYWduQVRIbDJuR2h4ai1XVU1FdmdWMU1veEJVWGQ0a2JhOGotakxJTzg0YkpnaURBU1ZDOFhDNUlSdTJhUmhFN0hVMnE4QXlsNU9XZUtwYWFORnc5M3NaRU1pdVZRVVZaM3hmNmdER0p0aXMtODM2T1o5azk4eE43NnRQLURxSDdFX0tyVlRScnNKc2o5RTNRMThIbEHSAb8BQVVfeXFMUGY5TTVfMnQzUVlGTFl2dlhiQjNpeVZzU0FyaTF2T29sS0RVS1FYcUxFSUQzTV9hODFZdXQ5bjJfbS1fRzFweU8xLVNhVlZ4dmo5ZG1HYWxoYXpTdENqUHU5TVIwTlBOaVhJUmxucUJ1S0RrTF8yU1I0REp4RWdsMTdKYk9sSkJicFBaOGwxRkdiR0VaeTRvVWtpOUxRRS1hb3F0RlZwZW9xb0tLQ3MyOHRmQVNzM0g4SVlzSGlNOUE?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "ECP director Shamshad Khan Mehsud shot dead in Tank Attack; Police launch search operation",
+   "publisher": "Minute Mirror",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNckQ1cV8yWjU5Vjh5OUJ1ektaeDBDZGJER0VRZ0VCSS1RUjhqdXRKTk5OUUo5b0FjcXRXMk1TQ1M0aVBZSWdKUmhlZ1NCWGZpaElOVVRyVTVHaU42TEFrT1BXT3c3Um9HdTFyb2ZocGZNdEk3a09wWklDRmpfckRIWTEyT2l4Z3pFUnJwajVxNk55LTVKeVd6bmRNMWtmSzBGZWI1clgwNzh5WFIyWTdHTnAwcldqUXNoM0RRRDdoakZZM2c?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20261010-5c24": {
+   "title": "Pakistan Says 12 Militants, Soldier Killed in Border Clashes With Afghan Taliban",
+   "publisher": "thekabultribune.com",
+   "url": "https://thekabultribune.com/en/0011497",
+   "via_google": false,
+   "published": "2026-10-11T07:00:00Z"
+  },
+  "inc-20261010-9a85": {
+   "title": "Policeman martyred, body of another found in Khyber",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2035986",
+   "via_google": false,
+   "published": "2026-10-10T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "ARY News": "icons/ary-news.png",
+  "Arab News": "icons/arab-news.png",
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Daily Ausaf": "icons/daily-ausaf.png",
+  "Dawn": "icons/dawn.png",
+  "Minute Mirror": "icons/minute-mirror.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "thekabultribune.com": "icons/thekabultribune-com.png"
+ }
+}

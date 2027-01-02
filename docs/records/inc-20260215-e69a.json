@@ -1,0 +1,32 @@
+{
+"id":"inc-20260215-e69a",
+"date":"2026-02-15",
+"date_basis":"published",
+"district":"Bajaur",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"1 death: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":1,"sources":3,"publishers":["Amu TV","Dawn","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-02-15T08:00:00Z","from":null,"to":1,"report_id":"r-4682998050","why":"Amu TV reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-a471d115a5","title":"Additional SHO martyred in attack on Bajaur police station","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2592734/additional-sho-martyred-in-attack-on-bajaur-police-station","via_google":false,"published":"2026-02-15T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-64bd21486c","title":"Additional SHO martyred as terrorists attack police station in KP’s Bajaur: officials","publisher":"Dawn","url":"https://www.dawn.com/news/1973387","via_google":false,"published":"2026-02-15T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"},
+{"id":"r-4682998050","title":"Pakistani police officer killed in TTP attack in KP","publisher":"Amu TV","url":"https://amu.tv/226397/","via_google":false,"published":"2026-02-15T08:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"}
+],
+"publishers":{
+"Amu TV":"icons/amu-tv.png",
+"Dawn":"icons/dawn.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

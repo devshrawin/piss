@@ -1,0 +1,135 @@
+{
+ "date": "2026-02-01",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [
+  {
+   "id": "r-148fdf571a",
+   "title": "Pakistan military says 92 militants, 15 troops killed in coordinated Balochistan attacks",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-military-says-92-militants-15-troops-killed-in-coordinated-balochistan-attacks-2631312",
+   "via_google": false,
+   "published": "2026-02-01T08:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Used for the count: reports 15 deaths, matching the incident on 31 Jan 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260131-1bad",
+     "date": "2026-01-31"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-73916271cb",
+   "title": "Coordinated attacks in Balochistan kill 15 Pakistani soldiers and 18 civilians",
+   "publisher": "Ariana News",
+   "url": "https://www.ariananews.af/coordinated-attacks-in-balochistan-kill-15-pakistani-soldiers-and-18-civilians/",
+   "via_google": false,
+   "published": "2026-02-01T08:00:00Z",
+   "kind": "incident",
+   "toll": 15,
+   "why": "Used for the count: reports 15 deaths, matching the incident on 31 Jan 2026 in Balochistan; same province and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260131-1bad",
+     "date": "2026-01-31"
+    }
+   ],
+   "rule": "province"
+  },
+  {
+   "id": "r-91e1e23961",
+   "title": "Over 80 Pakistani Troops Killed, 18 Taken Hostage In Attack By Baloch Rebels",
+   "publisher": "NDTV",
+   "url": "https://www.ndtv.com/world-news/over-80-pakistani-troops-killed-18-taken-hostage-in-attack-by-baloch-rebels-baloch-liberation-army-operation-herof-phase-ii-10922476",
+   "via_google": false,
+   "published": "2026-02-01T08:00:00Z",
+   "kind": "claim",
+   "toll": 80,
+   "why": "Not counted: figure attributed to a militant group or foreign government.",
+   "outcome": "claim",
+   "incidents": [],
+   "rule": null
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "Telangana govt announces Rs 1 crore ex-gratia, job for brother of martyred excise constable Sowmya",
+   "publisher": "NewsMeter",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYUxFR3lFaFpZdUJMdlFHSVdsc1dSQ3VTcUNJMlFCdnpGaVI4T1YxTzhwZWdaTXFpcUU1bVhVQTdBWV9RQTBMS0FqWnlsaVpkVUlBdDg0X3dBSXJjS0xBekhTaklTTVlIX3loSk1Fa2ZFaThMQWhwbzRMS1FRMFhZTXJteG83XzZoSjM1QTJTWWxiSkFCRkZTYzRuTHpvNDZuMFpWMTcyd0U0aEJ4TkhzTHphb0pYTWl6LTRDV0dpTnpmTnoxUHlXOWZjVWo0Ny1O?oc=5",
+   "published": "2026-02-01T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan forces kill 145 militants in two-day battle after wave of attacks",
+   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcGFNdFhCeHJJUE5hMjRVeDh3OElDSFMyUGVEQ1Nkd0tNMDVaQmhkaXVBVVIxRGJQMjFaMzdXNzFKUXFicFZvMFNFelhiaklTOG02eHpWWkMydDlQdXpmXzg0cnMxY0tLTHcxQWNKRkdEdWU3eDczbnNncjg4Q1F3Q29oVUtpVzFPQUU2RktiUWZQbDRWX1d2NW5VS2FzUHd2TGNMZlFTcS1EeWJUNGFTM1ZsRl9IQVJ3OGNmTEJaaEZLU0VYVklZZWhjQW1Fek1L?oc=5",
+   "published": "2026-02-01T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan forces kill 145 separatist militants in 40-hour battle",
+   "publisher": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuMEFvYnU5aVdIVHFzZWhYSHJ2TVhBNGh0VEFBQVl2MEVjaFFuZU83WmtVOEN2bU9oc3ZXYXVYMmcxbFJzMmFiMWlpSGkwbU1LUnN5NkVCSnNoc1AzQUJicGZySHNvOE5YZXBUS2tXNjR6bFpMazJ1dEZmQzM?oc=5",
+   "published": "2026-02-01T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan: What is Baloch Liberation Army? What fuelled Balochistan attacks that killed nearly 200",
+   "publisher": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXZfTV84Skw0WUl4LWhUbkVNZ1RNa3ktM0ZydmREVkw3eFVlYWpIUk13aTE2Q1AzbGh2YlpwVmxmcE1rX2poVXRyWW8yNjBydGRTaEs0TDlYcngyR3ljMWlYQjJuWGZra2x2a1lBTUdETkszOFBqSExwc09DaElBenQ0Xy0wN2ctQ256VmZ5dGZNS3ZXOHdtdmloZGZTMU1SaUc0cjB0czktSm5nUlhVcmh1WdIBugFBVV95cUxOSEtFd2Q1MTk3QkpsRFlYOXFkZERvS1FlQlIxclJHUHNCN0ViZ0xTTFFRdG9kZmg4d1dTM1F1VklwRWNnSUJZYjQ1SGVmSThheUE5TTZlZU9xM0o5UlNaMWdRUzBGc0xMUzlzX2lXMmtOZFk1N2tNckpzcjlNOGt5Rk5XRk84a0JRS01WQUlpbFRudnptVVNiNVBkcTdlM3hrTW5DVU4xeEE1ODhEUVQ5V2JIMDNUZm1YQnc?oc=5",
+   "published": "2026-02-01T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Gwinnett County police officer killed, another hurt in shooting at Stone Mountain hotel",
+   "publisher": "Atlanta News First",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLTVhdlkzcl9RNDRvM3k4TUczMzhNUTJaYXk1dmR0TExRbnctT1pYQXdHSWpQeWw5aEJVSjF5ejBOX0JLR2xkZm5fM21SOTZjY2RKd19RU1JhdmNUMVZjeDJ1RHNSRjZnRU5Za3NKVmJnVEtBcXFYT2FNdVpNZ2R1cDJrTzVTZ3JBQ1JhOFFTSW12MlhCQ21Rci1VNTdBOGJfTHVlb2YyU3BqMzJNbXdBYlVWblp2QzhjeXJN?oc=5",
+   "published": "2026-02-01T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "BLA launches Op Herof 2.0, 12 security personnel dead",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRVB5ZXNHWFRXblU5dkJ6OVB5NFJlUjVFdlZrMjlVQzUwaDhyUE91UWhfYTV2SDJsYmpJSXdNdkhrWDRsRTZSVl9zUUFwYk5WWkhoSUxKaFVsT3JucjNjLUp2NVNFVkNFNGFMNXNOZU9mZm1xZVNRal91ZG1CYTlvR3FERVJ4VWdEYm9FWFBBVFNRdjRLZWV6Y0FNNW5XTWVkRkl5OEJ6MHRFUTAxT1Qzd3RlVEVFaHRkbG8xTNIBwgFBVV95cUxOeFROem1aOUJrTzZ2LWZSYnh4WVMyZ1VPVmNpY3p6ckltdkdEdlRJZGtVN2NKMC05d2ZNMkZDWmV6MUh0UE1FbEVYTTZ5dl9DX1ZQdloyNk9LWnhHVEFWZzktcTJQT29WWlJ1cXRqbDZKR3hsVzNmVHM4MUdsdXdTdVRZMVFMNTJCZVBIa20zQUxNSWFWWmgtN29HWmptdE0xZ1Z4RE4zUmRfdTFxN0pwdVVUMkxfZE15UEp6LWJrMGtBZw?oc=5",
+   "published": "2026-02-01T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Telangana: Rs 1 Crore Relief Announced For Kin Of Excise Constable Killed By Ganja Smugglers",
+   "publisher": "Ommcom News",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWJFVkhHbVVYUnp6X0FhSlBBUGl6ZTVlWS0yMG9lVkFRRlY1MElGNW5IcExKcnUweUVNR3p0cUdYc2J0WFItX0lMcHpXaXRQbVVncTZLbWNKU1Vpb2UtNzI4QlJOa3hfMmljaGs3ak5uOVNYR0ZCbUVpd2JzeFZnLVVobDBZbXdQcWRMVUd0UGJSYl9SYVAyTkpoSjJkaVRhVWhNb1BfZWdqOTdsTHFkTVNZSU9hSkc4MGJNbFk5NFhpQ2xT?oc=5",
+   "published": "2026-02-01T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Pakistan forces kill 145 militants after attacks in Balochistan",
+   "publisher": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczdXcHNzWUl6bUtFbFlEZ3NEU29Cc1BlNVJPWUlKV0drNzB1Z0xoT1VoWFNRdDRZcG5kZjFiNkNpejIxTmIzTGNKN2RQbktHanhnT2xVR182S2VQQkNjbjhibmw4b21VUjhjdVhQUm9wVnJ2MkZIa0tCM0N6cWFsdnBvbzBaRDdoYTFqWDE4M0VhZWZXaXRMM3NqbEV1ZVJsMUdCMXh1RWwxbnkzM1gwTkRGR3IxS1JJQ18zMFVveGZqeXFWQVHSAcwBQVVfeXFMUHpYV2RQUEdfbm1DbE95LVV1dGNKcnVBNjFGVExSTHFqYkNTYjVScVBQemtwRFNpMVBrUWV2NktsX1NWMGxJR1BremlDYlNfTndMNGJXZ3UtcVBRTVhUaEtqb0hvSTdsNDM2bDFQWkdMZUxIak0zT21xbGZfNGNYT0JXZV8tNjM5VnJJcTVvTFozeU45YWp5OUd6M251Umtua0J5UWFDYU1fRVFlQURGNW10VGtxT29EcWlGYmFnbTJGa0h1NENSVnBwdzNK?oc=5",
+   "published": "2026-02-01T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "‘Main maar raha hoon teri behen ko’: Pregnant Delhi Police SWAT commando killed by husband with dumbbell;",
+   "publisher": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQaEIxTzAxNzU1eENkVkxaNDcyVXpuN0pjbm9HbG9GcjUybWQtOG9xcjBrbHJWUVl3VEMwbnd6S1VCZGVSaFJvWVY2dGtLOWJUNHQ1dEotS3FhVi1VcURscWdTWWF6bTlOUG9FemFSSTl1aE5TM0ZodEc1SVdicjBiN2p2dlJLQUQ0eS1jRmZOOXp3OFFmUHYwN1kzQU5wS2prUnlSNHR6bmZhZWM2Rk9aYTBYMkpLYTVvd24zeFAtVkVuVVZ0Zk5jdWNlaEhYM0JGRnpScm4yd3FZOTNpYmhQRDFNekg4blZtandfTWMwRllidnVqaFpLb0FvSVRnRGZSN0dPVEhCMDZoeFh2dENjeXIzSVpHY2VDQU5YN2hTdXBpRDNPbjNHSnN1emRqZjhkUXlNV1dlV2Rxc1BlQU5lS0c1MXZ2UdIBywJBVV95cUxNQ1czZlV3eXVjdkJoRmhNdUlVUDBmRTlVRV9vYlhINUQ0LUduZ3ltVTVPcFlxOXZyTkpMZ0JQc3NOaG5EemRHSTNBck1La01LVjJfazNQdHVfOF9sTzRfRlE1cWFFSU9QTlAxRGFKOWdBX25qZVZ5N09odjRQdUpiOVpHd19xTV8wQVFOQXo2Rk05ZmZQTmVuMGZfUzJHYktwbExWR0h4WkVnb3hSRUNoN3Rfb00yd2hBOWVxaTdCUHlyeU9aZDRGaFE5WWxaZHdvQ0xfRTJTaVNlb3dOSUhmUkhkMnNjSUlQRkpsWi1WeUlUNm1RUmg4TXZiUXVDbFVRalhUdjMyRHRKUzREaExndXFDcnZCQ1JwTjBFUnZVUEFpbDdnN0NRTEhQQjdybVBDc0JWbWJjYW4xTmZhVXVyTDhBVVFJZUtIN3FV?oc=5",
+   "published": "2026-02-01T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Ariana News": "icons/ariana-news.png",
+  "NDTV": "icons/ndtv.png",
+  "Ommcom News": "icons/ommcom-news.png",
+  "Reuters": "icons/reuters.png",
+  "The Hindu": "icons/the-hindu.png",
+  "The Times of India": "icons/the-times-of-india.png"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "date": "2026-10-08",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20261008-88c5"
+ ],
+ "articles": [
+  {
+   "id": "r-0018633d5b",
+   "title": "2 Police Officers Martyred in Terrorist Attack in Karak’s Banda Daud Shah",
+   "publisher": "Balochistan Pulse",
+   "url": "https://balochistanpulse.com/2-police-officers-martyred-in-terrorist-attack-in-karaks-banda-daud-shah/",
+   "via_google": false,
+   "published": "2026-10-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 2,
+   "why": "Supports the incident on 8 Oct 2026 in Karak, but it reports 2 where the count is 1; it is the article that opened the incident.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261008-88c5",
+     "date": "2026-10-08"
+    }
+   ],
+   "rule": "seed"
+  },
+  {
+   "id": "r-15d67d1ade",
+   "title": "Police officer, gunman martyred in Karak firing",
+   "publisher": "SAMAA TV",
+   "url": "https://www.samaa.tv/2087358144-police-officer-gunman-martyred-in-karak-firing",
+   "via_google": false,
+   "published": "2026-10-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 8 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261008-88c5",
+     "date": "2026-10-08"
+    }
+   ],
+   "rule": "district"
+  },
+  {
+   "id": "r-54cc1633a6",
+   "title": "SHO, gunman martyred in armed attack on police in K-P's Karak",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2633657/sho-gunman-martyred-in-armed-attack-on-police-in-k-ps-karak",
+   "via_google": false,
+   "published": "2026-10-08T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 8 Oct 2026 in Karak; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261008-88c5",
+     "date": "2026-10-08"
+    }
+   ],
+   "rule": "district"
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-10-08T07:00:00Z",
+   "incident_id": "inc-20261008-88c5",
+   "type": "revised",
+   "text": "Count revised from 2 to 1: The Express Tribune reported 1."
+  }
+ ],
+ "discarded": [
+  {
+   "title": "Iranian police officer killed in attack on patrol in Sistan and Baluchestan",
+   "publisher": "Rudaw",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01OXZaUV9zQWtfdUpOamJjanhpTlBMdENPZkk5VkEzbGdkREZ6OXZ4NUEtYWZHVU1FcktWY3lFcmtQbjR5NDhhMVZZWkhONWJoUlprSkFkX0JRRXFvNEpWOU03dw?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "WATCH: Bodycam footage shows Portland police shooting that left suspect, K-9 officer dead",
+   "publisher": "KATU",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRWtadlFVUWNJSHZfeGpEOHBUNzhjWFhhY1NEc3J5Y1Q1WURXRkdWNHdSME1NN0NqTTdDVE9nS0IyUm5SV3pCVW5ST2dNS2RBeFB4ZHcyWS16R1B5d1lnNmhpWU1uUDl2TXVFX1BVSWNxaDl2bkVZUEZPOTBiTDQyRWdYSUY0Mzgxa0lqNlZYdzhVYVRQdFRhUjFjQmNHSUhhVHRMREFEX01vTUhSeXR2UFFjdFMwNXBJTmtIdTV4ZzlnR3BYTWg3WnpWM3ltblZjZnZxTGpfZXF5eU1Ba2Mxa2hUYWxEeEZHMm1xUUo1ZnpCdUJ0ZS1jbmduOUdRLUo1YjN3?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "‘Terrorists’ attack Iranian police patrol, killing one",
+   "publisher": "شفق نيوز",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQWIzZ2h1UVpZSHB2UU1TdmFtSlZrTW85cFpmNWE5dWJWQWtyQzBYdHRXVlY1ZmYwRUZ3eWZpLW43cTlOcWxDdWlYNjVWRFp4WGdIU29MSUR5dTgwQ3hzN1l1VmdOMTUxNU5xZUEtZU9xblVvZmVnWlF5SEd3OW05VTZEbmVVUQ?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Terrorist killed as police repel attack in SE Iran",
+   "publisher": "Mehr News Agency",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNDB2MmtLVFoxZU9URDFLN0lGLVMwSTFCQ3d4WUZKYmotLUwwYUUtZ1NJRV9ETVVCWE5yVG1LVjhCR3A4MjJiS0J0bjlPcjk3NzVYUFVheWVicUxCU0dyRHRjdDF3X29GOXQxYUJXeVlkSnNiQ0YzTnZRb2hKYmk1TlpnallTSHh4SjQ1YUM1TQ?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security Forces Killed 9 Terrorists, Including 4 Key Commanders, in North Waziristan Operation",
+   "publisher": "Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTNDby1keWdTQm84Sk5UODBvc01CTkJTOFA3YWJQVGZtRndBQjNGSUF6UGNjZ0p2Y2ZaUS1zSU42YmFoZmNsbWNSYURCNkdRTVNUejdISTZfODBBWWNHSjZ6LTFNVWwzcF9JbGJxZFRHVF9BUlhwVFFTckRwRXlFaUJVb2c1bmhFdmdmVEFCYkPSAZABQVVfeXFMTTEzQ28tZHlnU0JvOEpOVDgwb3NNQk5CUzhQN2FiUFRmbUZ3QUIzRklBelBjY2dKdmNmWlEtc0lONmJhaGZjbG1jUmFEQjZHUU1TVHo3SEk2XzgwQVljR0o2ei0xTVVsM3BfSWxicWRUR1RfQVJYcFRRU3JEcEV5RWlCVW9nNW5oRXZnZlRBQmJD?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill nine terrorists in North Waziristan IBO: sources",
+   "publisher": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRGNHUUIydHIxTnU2TFRpVW9EWHIwb3dqbjhXMEljSGIxOXhZM0NjNDloQ2RQQlgwX0VlcmtkNEI2RFRPNDAwdndibVduazI1YWxVdVVUQmlDSVJiUGhYQ19xcWVNcm00Tk9NTlNwbVllMDd6NjdZR1VhaWRnVlBMdWtSTWlSWXlkU2ptb1hjQmwyUWVjR1hfUEZ4ZzFOd0k?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Pakistan forces conduct targeted operation, kill 9 terrorists in Khyber Pakhtunkhwa",
+   "publisher": "Latest news from Azerbaijan",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGpFdG5LR2RiUkp5ZUloZjNiR3FzRUtoa1otU0RBeDAwOUZXM1lfNFJ4akZ0NHJHQzlfcWIxcWM1Z01OZ05qQzFoTDlIckx5cTl5MnZYWVJwaWEtWjdPanp1Tk5BdUFJbVNaX0dDSzgxOER6MUtwT2o0bVMzN1p2ZzExTXlxWE9ueXFwN2ZLQkg4Y0h5Vndnb24wX2pkWW1qQ0tSUmJB?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Former Afghan Soldier Dies After Being Beaten by Iranian Border Guards, Sources Say",
+   "publisher": "KabulNow",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONE84cHAxTS10T3o5QlV3b2tsb3M3dS16VkpwS2RzZUJ0Rm5EN3ZpQWhGYzFtX0h4WE5TaWpYektUWHFyZ2NzMHRoTFhYRDVITUp1OUVUeHRZeDJzeXQwZlZHZjVrMGFPdDZ1NENkTV92ZUp2R0tzUkV0c2JWb1pGSGhUVUtTTDdXR0M2Vi13eGxTcGdnSy16VVlkVk9fRF9kYnNkODBENzVNODA?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Family of teen killed by Longueuil police to learn name of officer who fired fatal shot",
+   "publisher": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOWNVSjVnT2RfeG9qQ2xiMjN3WU42eWxTR1JWSl8zLWk2VUdWdEhRVWszdktFbU5KS2lNay1jNFlzTGxxSjdCOUltc2NSVWotWktwSFM0SVRwWG5MMzAtZjN1OFR1Y0Z2OXM0RGh2LXJUeXNUa2lublRqZ3lmUEVvM0tXakF0WFF0eUxQRm9pTHBfM0ZoYWJrMWh6UWVpcGpUV3AwTGZTTTdaeWtXb0E?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Four key commanders among nine terrorists killed in North Waziristan: security sources",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWDVpUjA0TEVld1g2RWpkbEZDTXRYQ0FmdjJjeEU1eV9FbFc5Mkk0YlJicFp4bDMtb19WN0dmLURVN2RGcVFheEExd2JMZ2MxMzBsalp4NUZMVktpVzFqa3ZWaGZiN0pMTXlCdGx0N2N5SmVsaEpaZlFKVHViMjZWc2VtU3dBRVdTTjVFc3k5NXBQVUFxNWpOcnI2VHVhWlNIbXR5YUhQM3NDLTJETGdPU3ZMNGtzUQ?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20261008-88c5": {
+   "title": "Cops including SHO martyred in Karak attack",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2035750",
+   "via_google": false,
+   "published": "2026-10-09T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Dawn": "icons/dawn.png",
+  "Geo News": "icons/geo-news.png",
+  "KabulNow": "icons/kabulnow.png",
+  "Latest news from Azerbaijan": "icons/latest-news-from-azerbaijan.png",
+  "Mehr News Agency": "icons/mehr-news-agency.png",
+  "SAMAA TV": "icons/samaa-tv.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "date": "2026-01-10",
+ "counted": 0,
+ "incident_ids": [],
+ "articles": [],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "23-year-old pedestrian dead after car crash involving on-duty Mooresville police officer",
+   "publisher": "WTHR",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVXNiQU00Qm52RzZaN1pCUmQwNi15cGF1ak4xbGFXNFhsMkNDbjY1MV9BWWczMkx3Z1FIdHdXd3ZaSnlBZzNEOTJEMUVxZXRTNERDR1ZqOENxanBTVHB0TG1xR0tfdHNSMlROYW9UZUVPUGpFZm1LQjV0bGlObmdhRnNZbkZLeTVSRnd6OXRmQ2ZlRi1GYXNzMGRCQmltQWxsMWFGbTFMYTFsdkxjd2d0bjdnRm5mR2ZHZngyQUIxckNxTDdnbWtNNXZDQ1BPMnZ4VFQtUTl5d09PdHZnSF90VWp2Q1hOX0Z1UGRyaHhBNzJ4QQ?oc=5",
+   "published": "2026-01-10T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
+   "title": "Security forces kill 11 Indian-sponsored terrorists in KP operations",
+   "publisher": "Dunya News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdXo4VFZ3RlBJdWVCSUlQa045RVdQZUF3eDNGODdRMGJCZVZ0bm9tT3hUNXN5SzRicXBGT3FSR2plOGd2MmVILTJkTVNwVF9tZXRBLTNEbWNEZmY1T0x1OFZTeVd3NWd3R3BvS2s1d2UtZnhWUUxJa29jbEpPRVFLSUNyWWlkREFFbXB1M1VJVURoN1ZzMGIyLV9UMGFZWks5UGlMQ1BScTY1emfSAVZBVV95cUxOcFdhOEk0bzRDejVtelVPZUZkWV81VjF2dHd5NGxfYko2dGQ0a3BrbXFCLWlncXpPQjVWX3h4V1gxWVRqQmNET1pabFFWUFp1Tkk0YlJ3dw?oc=5",
+   "published": "2026-01-10T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Security forces kill 11 militants in separate operations in Pakistan’s northwest",
+   "publisher": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjR0b29ocGV3b1ZUM2sxQUR0YWRvY1I5MHhfNmNZcXBXQlBBbmhIQTlLRExLbUo4dm5IV0hQandEMnpJd0ZWdnk4bWJjcXhkcF9uYmtFZ0x4aWRyREJxSWprUHFyalhYSFFzZ0RMaDB5SXI2Yk9RbmYxcjlzcFZwUU5lVTNXa2wtY2RtX3dBQlFGR1pjcWRqNUI0b1JVYjJBV1FnVWxhQVYzdC11UFpSemdXdU1ZZjktVU5ZVg?oc=5",
+   "published": "2026-01-10T08:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {},
+ "publishers": {
+  "Arab News": "icons/arab-news.png",
+  "Dunya News": "icons/dunya-news.png"
+ }
+}

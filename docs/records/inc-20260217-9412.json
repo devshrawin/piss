@@ -1,0 +1,30 @@
+{
+"id":"inc-20260217-9412",
+"date":"2026-02-17",
+"date_basis":"published",
+"district":"Shangla",
+"province":"Khyber Pakhtunkhwa",
+"branch":"police",
+"toll":3,
+"low":3,
+"high":3,
+"status":"confirmed",
+"independent_sources":2,
+"basis":"3 deaths: the highest figure carried by 2 separately worded articles.",
+"figures":[
+{"toll":3,"sources":2,"publishers":["Dawn","The Express Tribune"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-02-17T08:00:00Z","from":null,"to":3,"report_id":"r-8abdcfc6e6","why":"Dawn reported 3"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-ab218557bb","title":"Three terrorists killed, three police personnel martyred in CTD operation in Shangla","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2593030/three-terrorist-killed-three-police-personnel-martyred-in-ctd-operation-in-shangla","via_google":false,"published":"2026-02-17T08:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-8abdcfc6e6","title":"Three cops martyred in Shangla operation","publisher":"Dawn","url":"https://www.dawn.com/news/1973809","via_google":false,"published":"2026-02-17T08:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
+],
+"publishers":{
+"Dawn":"icons/dawn.png",
+"The Express Tribune":"icons/the-express-tribune.png"
+}
+}

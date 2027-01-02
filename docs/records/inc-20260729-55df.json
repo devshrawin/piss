@@ -1,0 +1,32 @@
+{
+"id":"inc-20260729-55df",
+"date":"2026-07-29",
+"date_basis":"published",
+"district":"Barkhan",
+"province":"Balochistan",
+"branch":"police",
+"toll":1,
+"low":1,
+"high":1,
+"status":"confirmed",
+"independent_sources":3,
+"basis":"1 death: the highest figure carried by 3 separately worded articles.",
+"figures":[
+{"toll":1,"sources":3,"publishers":["Arab News","Balochistan Pulse","Dawn"]}
+],
+"flags":[],
+"history":[
+{"at":"2026-07-29T07:00:00Z","from":null,"to":1,"report_id":"r-1f09caa8d3","why":"Dawn reported 1"}
+],
+"overrides":[],
+"reports":[
+{"id":"r-a20cb0758c","title":"DSP Mureed Bugti Martyred in BLA Terror Attack in Barkhan","publisher":"Balochistan Pulse","url":"https://balochistanpulse.com/dsp-mureed-bugti-martyred-bla-terror-attack-barkhan/","via_google":false,"published":"2026-07-29T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"},
+{"id":"r-3f8873411e","title":"Senior police officer among two killed, six laborers abducted in restive southwest Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/senior-police-officer-among-two-killed-six-laborers-abducted-in-restive-southwest-pakistan-2652658","via_google":false,"published":"2026-07-29T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"},
+{"id":"r-1f09caa8d3","title":"DSP martyred in Barkhan; workers abducted in Kech, Khuzdar","publisher":"Dawn","url":"https://www.dawn.com/news/2019127","via_google":false,"published":"2026-07-29T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"province"}
+],
+"publishers":{
+"Arab News":"icons/arab-news.png",
+"Balochistan Pulse":"icons/balochistan-pulse.png",
+"Dawn":"icons/dawn.png"
+}
+}

@@ -1,0 +1,65 @@
+{
+ "date": "2026-05-23",
+ "counted": 1,
+ "incident_ids": [
+  "inc-20260523-fcb6"
+ ],
+ "articles": [
+  {
+   "id": "r-c07524d157",
+   "title": "Policeman martyred in Bara attack in KP",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2002354",
+   "via_google": false,
+   "published": "2026-05-23T07:00:00Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Used for the count: reports 1 death, matching the incident on 23 May 2026 in Khyber Pakhtunkhwa; it is the article that opened the incident.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20260523-fcb6",
+     "date": "2026-05-23"
+    }
+   ],
+   "rule": "seed"
+  }
+ ],
+ "changes": [],
+ "discarded": [
+  {
+   "title": "12 terrorists killed, one person dead in heavy fighting between police, militants in KP's Bannu",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xOWs1VEtkMVRMbGNid1U1cUlfajJEMFhSSGR2bnNIUjdtTmR0Y2UzN24xYWRCTW5uQWxTUUN2cjQ4OUx6ZXZFXw?oc=5",
+   "published": "2026-05-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Balochistan CTD kills 4 alleged terrorists in Pishin operation - Pakistan",
+   "publisher": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lSDR0ZXFYb1ctUUVIWURhSUNSZmFZeTIzYUVYS044NmFObkd2WUZNXzNoZkxackNGZXNiV1RmN3FYdnhKaUhqdg?oc=5",
+   "published": "2026-05-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  },
+  {
+   "title": "Eight terrorists killed in joint operation by CTD, police in K-P's Bannu",
+   "publisher": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS19xOVBjV2xXY0FGa1YyOEE5M0lQSFJwcllRZmJhTEo3SEJWSUo5U0tGdE1iZWowZEMtQk1kUnJMY3d2TFdOM3plOE13clVOUlFnVjU5a1N3c2h5ekpXcUxZTkpySlVHTm83VFJ5d2xyanhMWHVYVTREUVF3aFFORUtPX2M4QlVveFRtTjRRV2JGM0laR3prdGxXWl9jVmV2TEhYSzZBSFZRRTTSAbMBQVVfeXFMTTBvcVZjMVJlNE5VejBLWXpTU3JvYm5HLTVMUHpKRmNBaDBNZUwxQTdNaDMtYzFuc2N6WjYycHNyaHNES3VqaHZqb3QyWHZzZkg4NnZFYWZFU20wMDRhb2tDMmhnUFo4WEhIcFdwX3k5ZVRXanB5VGtWUEV1WVVFOTRpaG9YVTAyd19rRGZHMjhPc0pXcUE5aDBBcGdRRFA0dks5a25mTnhiY0gxQUZiajIzUjA?oc=5",
+   "published": "2026-05-23T07:00:00Z",
+   "why": "No death of a member of Pakistan's security forces could be read from the headline or opening lines."
+  }
+ ],
+ "leads": {
+  "inc-20260523-fcb6": {
+   "title": "Policeman martyred in Bara attack in KP",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/2002354",
+   "via_google": false,
+   "published": "2026-05-23T07:00:00Z"
+  }
+ },
+ "publishers": {
+  "Dawn": "icons/dawn.png",
+  "The Express Tribune": "icons/the-express-tribune.png"
+ }
+}
