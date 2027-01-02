@@ -49,12 +49,13 @@ def windows(since, until, size=WINDOW):
         day += timedelta(days=size)
 
 
-def fetch_windows(state, since, until, log=print, get=None, pause=PAUSE, window=WINDOW):
+def fetch_windows(state, since, until, log=print, get=None, pause=PAUSE, window=WINDOW, queries=None):
     """Download every query for every window into state/windows.jsonl. Returns False if it had to stop."""
     state.mkdir(parents=True, exist_ok=True)
     path = state / "windows.jsonl"
     done = {(r["query"], r["first"], r["days"]): r for r in read_jsonl(path)}
-    todo = [(q, first, days) for first, days in windows(since, until, window) for q in config()["google_queries"]]
+    todo = [(q, first, days) for first, days in windows(since, until, window)
+            for q in queries or config()["google_queries"]]
     stop, lock = threading.Event(), threading.Lock()
     failures = [0]
     get = get or (lambda url: fetch.parse_feed(fetch.get(url, tries=1)))
@@ -237,6 +238,7 @@ def main(argv=None):
     parser.add_argument("--until", type=date.fromisoformat)
     parser.add_argument("--window", type=int, default=WINDOW, help="fetch: days per search; searches for past "
                         "dates return far fewer than 100 items, so a second pass with 1 finds more")
+    parser.add_argument("--extra", action="store_true", help="fetch: run config's backfill_queries instead")
     parser.add_argument("--limit", type=int, help="links: stop after about this many lookups")
     args = parser.parse_args(argv)
     log = lambda m: print(time.strftime("%H:%M:%S"), m, flush=True)
@@ -244,7 +246,8 @@ def main(argv=None):
         parser.error("--since and --until are needed")
     if args.stage == "fetch":
         return 0 if fetch_windows(args.state, args.since, args.until, log,
-                                  window=args.window) else 1
+                                  window=args.window,
+                                  queries=config()["backfill_queries"] if args.extra else None) else 1
     if args.stage == "ingest":
         fetched, added = ingest(args.state, args.since, args.until, log)
         gaps = coverage_gaps(args.state, args.since, args.until)

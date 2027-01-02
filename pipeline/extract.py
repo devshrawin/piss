@@ -60,7 +60,7 @@ _NOUN = (r"(?:soldiers?|troops|troopers?|cops?|policem[ae]n|policewoman|policewo
          r"(?<=security )(?:personnel|officials?|m[ae]n)|(?<=forces )personnel|(?<=police )(?:officials?|officers?|"
          r"m[ae]n|personnel)|(?<=army )(?:officers?|m[ae]n|personnel|officials?)|(?<=military )(?:officers?|personnel)|"
          r"(?<=FC )(?:m[ae]n|personnel|officials?)|(?<=Levies )(?:m[ae]n|personnel|officials?)|"
-         r"(?<=Rangers )(?:m[ae]n|personnel|officials?)|(?<=Constabulary )(?:m[ae]n|personnel|officials?)|"
+         r"(?<=Rangers )(?:m[ae]n|personnel|officials?|officers?)|ranger(?= (?:killed|martyred|shot))|(?<=Constabulary )(?:m[ae]n|personnel|officials?)|"
          r"(?<=Corps )(?:m[ae]n|personnel|officials?)|(?<=ANF )(?:personnel|officials?)|(?<=narcotics )(?:personnel|officials?|officers?)|(?<=Guard )(?:personnel|officials?)|(?<=Guards )(?:personnel|officials?)|(?<=CTD )(?:personnel|officials?)|(?<=enforcement )(?:personnel|officials?)|"
          r"(?<=Pakistani )personnel|(?<=police )drivers?|levies(?:man|men)|police|personnel|rangers)")
 _MENTION = re.compile(
@@ -90,9 +90,9 @@ _PASSIVE = (r"(?:(?:were|was|are|is|have been|has been|had been|also|reportedly|
 _NONSEC_ITEM = rf"(?:{NUM}|a|an|his|another)?\s*(?:[a-z-]+\s+){{0,2}}?{_OTHER}\b"
 _CONNECT = re.compile(
     r"(?P<names>(?:\s+(?!(?i:killed|martyred|shot|dead|die[sd]?|dying|succumb(?:s|ed)?|lose[sd]?|lost|laid|among|including|attack|assault|blast|operation|injured|wounded|embraces?d?)\b)[A-Z][a-z]+){0,3})"
-    r"(?P<doing>\s+(?:woman\b|(?:guarding|escorting|protecting) (?:[\w'-]+ ){0,3}?(?:team|workers?|vaccinators?|convoy|post)))?"
+    r"(?P<doing>\s+(?:woman\b|(?:guarding|escorting|protecting|deployed with) (?:[\w'-]+ ){0,3}?(?:teams?|workers?|vaccinators?|convoy|post)))?"
     r"(?P<of>\s+of (?:the )?(?:[A-Z][\w-]*\s?){1,4})?"
-    r"(?P<incl>,?\s+including [^,.;]{1,60}?(?:,|(?=\s+(?:were |was |have been )?(?:martyred|killed|shot|dead|died|lost|embraced))))?"
+    r"(?P<incl>,?\s+(?i:including) [^,.;]{1,60}?(?:,|(?=\s+(?:were |was |have been )?(?:martyred|killed|shot|dead|died|lost|embraced))))?"
     rf"(?P<items>(?i:(?:\s*(?:,|and|&|as well as|along with)\s*{_NONSEC_ITEM},?)*))"
     r"\s*")
 _ACTIVE = re.compile(
@@ -161,17 +161,20 @@ _MEMBERS = re.compile(rf"\b({NUM}) (?:members|personnel|officers|officials|men) 
 _SONS = re.compile(rf"\b({NUM}) (?:(?:brave|valiant|gallant) )?sons of (?:the )?(?:Pak(?:istan)? )?(army|police)\b", re.I)
 _POLICE_TARGET = re.compile(r"\bpolice (?:van|vehicle|mobile|station|post|check ?post|checkpoint|patrol|convoy)\b", re.I)
 # a police site in a headline about a death toll says where, not who
-_POLICE_SITE = re.compile(r"\bpolice (?:lines?|station|headquarters|office|complex|compound|academy|post|check ?post|"
+_POLICE_SITE = re.compile(r"\bpolice (?:lines?|station|headquarters|hq|facility|office|complex|compound|academy|post|check ?post|"
                           r"checkpoint|mosque|van)\b", re.I)
 
 
 _LEADER = r"\b(DSP|SP|SHO|ASI|[Ii]nspector)"
 _REWORDINGS = [(re.compile(p, re.I), r) for p, r in (
+    # wounded first, dead later
+    (r"\b(constable|cop|policeman|soldier|sepoy) injured in [^,.;]{0,40}? succumbs\b", r"\1 succumbs"),
+    (r"\b(captain|major|sepoy|soldier|constable) from [A-Z]\w+ (?=martyred)", r"\1 "),
     # found dead after being taken
     (r"\b(?:bullet-riddled |mutilated )?bod(?:y|ies) of (?:the |an? )?(?=[^,.;]{0,30}?\b(?:abducted|kidnapped)\b)"
      r"([^,.;]{0,50}?) (?:found|recovered)\b", r"\1 killed"),
     (r"\b((?:abducted|kidnapped) [^,.;]{0,30}?) found dead\b", r"\1 killed"),
-    (r",? \b(?:kidnapped|abducted),? (?:and )?(?:later )?(?=killed|shot)", " "),
+    (r",? \b(?:kidnapped|abducted),? (?:and )?(?:later )?(?=killed|shot|martyred)", " "),
     (r" on leave\b", ""),
     # "bodyguard of a politician, a policeman, martyred"
     (r"^[^,]*guard[^,]*, (an? (?:policeman|constable|soldier)),(?= (?:martyred|killed|shot))", r"\1"),
@@ -236,7 +239,7 @@ def scan(sentence):
         # "5 killed, including 2 soldiers" / "2 soldiers among 5 killed" / "Major among 5 martyred"
         among = re.match(rf"\s+(?:[A-Z][a-z]+\s+){{0,2}}among (?:the )?(?:(?P<total>{NUM})\s+)?(?:[a-z]+\s+){{0,2}}?"
                          r"(?P<verb>killed|martyred|dead|died|injured)", after)
-        incl = re.search(r"\b(?i:killed|dead|died|martyred)\b[^.;:]{0,50}?\b(?:including|among them|among whom)\s+(?:(?:a|an|the)\s+)?$", before, re.I)
+        incl = re.search(r"\b(?i:killed|dead|died|martyred|martyrs)\b[^.;:]{0,50}?\b(?i:including|among them|among whom)\s+(?:(?:a|an|the)\s+)?$", before, re.I)
         if among and among["verb"] != "injured":
             hit = True
             if m["num"] is None and n == 1 and among["verb"] == "martyred" and among["total"]:
@@ -361,6 +364,8 @@ def places(text):
     # where the dead were buried is not where they died
     text = re.sub(r"(?i:\b(?:laid to rest|buried|funeral(?: prayers?)?(?: held| offered)?) (?:in|at)) "
                   r"(?:[A-Z][\w.]*[ -]?){1,3}", " ", text)
+    # nor is a victim's home town
+    text = re.sub(r"\b((?i:captain|major|sepoy|soldier|constable)) from [A-Z]\w+", r"\1", text)
     # officials' titles are not locations
     text = re.sub(r"\b(?:Punjab|Sindh|Balochistan|KP) (?:Rangers|Regiment)\b", " ", text)
     # foreign outlets often give only a region
@@ -693,7 +698,14 @@ def classify(title, body, published, publisher):
     # "two soldiers martyred in Bannu, cop shot dead in Karak": two places, so not one event
     two_places = len({d[0] for d in districts if re.search(rf"\bin {d[0]}\b", ctitle)}) > 1 or (
         len(districts) > 1 and len(re.findall(r",? (?:soldier|cop|policeman|constable)s? in [A-Z]", ctitle)) > 0)
-    if len(provinces) > 1 or two_places or _ROLLUP.search(ctitle) or (not head.count and _ROLLUP.search(support)):
+    several = _ROLLUP.search(ctitle) or (not head.count and _ROLLUP.search(support))
+    if (len(provinces) > 1 or two_places or several) and figure.count == 1 \
+            and len(_MENTION.findall(_reword(_numbers(ctitle)))) == 1:
+        # one death is one event: other places in the headline belong to something else, so which is unknown
+        claim["district"] = None
+        if len(provinces) > 1:
+            claim["province"] = None
+    elif len(provinces) > 1 or two_places or several:
         return out("rollup", "adds up more than one event")
     if figure.count == 0 or figure.count > 100:
         return out("ambiguous", "the figure is unusually high and needs review")

@@ -518,10 +518,12 @@ def resolve(reports, entries=()):
         batch = list(batch)
         located += [(r["date"], r["toll"]) for r in batch
                     if r.get("toll") and r["kind"] == "incident" and r.get("district")]
-        combined += [(r["date"], r["toll"]) for r in batch if r.get("toll") and r["kind"] == "rollup"]
+        combined += [(r["date"], r["toll"], r.get("province")) for r in batch
+                     if r.get("toll") and r["kind"] == "rollup"]
         # figures known to be totals of several events; the same figure without a district is that total again
-        totals = [(day, toll) for day, toll in combined
-                  if not any(toll == t and _days(day, d) <= 1 for d, t in located)]
+        # (one or two deaths are too common for a matching figure to show that it is the same total)
+        totals = [(day, toll, where) for day, toll, where in combined
+                  if toll >= 3 and not any(toll == t and _days(day, d) <= 1 for d, t in located)]
         for r in batch:
             if r["id"] in creates:
                 for o in creates[r["id"]]:
@@ -544,7 +546,8 @@ def resolve(reports, entries=()):
             elif r["kind"] == "incident" and a_period_total(r):
                 flag(r, "unmatched", "the same figure is reported elsewhere as a total of several days")
             elif r["kind"] == "rollup" or (r["kind"] == "incident" and not r.get("district") and any(
-                    r["toll"] == toll and _days(r["date"], day) <= 1 for day, toll in totals)):
+                    r["toll"] == toll and _days(r["date"], day) <= 1
+                    and (not r.get("province") or not where or r["province"] == where) for day, toll, where in totals)):
                 rollups.append(r)
             elif r["kind"] == "incident" and not place(r):
                 waiting.append(r)

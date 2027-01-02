@@ -41,6 +41,24 @@ google_queries:
   - 'policeman guarding polio team Pakistan'
   - 'suicide attack soldiers killed Pakistan'
 
+# extra searches for a backfill only: past windows return thin results, so narrower searches find what is missed
+backfill_queries:
+  - 'cop martyred'
+  - '"constable shot dead" Pakistan'
+  - 'police martyred Bannu OR "Lakki Marwat" OR Karak'
+  - 'police martyred "Dera Ismail Khan" OR Tank'
+  - 'constable shot dead Peshawar OR Kohat OR Hangu'
+  - 'soldiers martyred "North Waziristan" OR "South Waziristan"'
+  - 'soldiers martyred Kech OR Panjgur OR Gwadar'
+  - 'police killed Quetta OR Mastung OR Kalat OR Khuzdar'
+  - 'Levies OR policeman shot dead Balochistan'
+  - 'policeman martyred Bajaur OR Mohmand OR Swat'
+  - 'captain martyred operation ISPR'
+  - '"FC personnel" OR "Frontier Constabulary" martyred'
+  - 'CTD official martyred'
+  - 'policeman shot dead Karachi'
+  - 'police constable martyred dacoits Punjab OR Sindh'
+
 tier1:
   [Reuters, AP, AFP, BBC, Al Jazeera, Dawn, The Express Tribune, Geo News, The News International,
    Arab News, Anadolu, DW, The New York Times, Washington Post, Business Recorder, The Nation, Radio Free Europe]

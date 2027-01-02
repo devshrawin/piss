@@ -103,7 +103,7 @@ Sindh:
 Punjab:
   aliases: [Punjab]
   districts:
-    Lahore: []
+    Lahore: [Badami Bagh]
     Rawalpindi: [Taxila, Gujar Khan, Mandra, Wah Cantt]
     Faisalabad: [Jaranwala]
     Multan: [Shujabad, Jalalpur Pirwala]

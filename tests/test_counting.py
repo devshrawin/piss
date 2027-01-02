@@ -455,3 +455,25 @@ def test_a_figure_given_elsewhere_as_a_total_of_several_days_is_not_an_event():
     again = report(2, 38, district=None, publisher="Anadolu", day=11)
     found, review = resolve([week, again])
     assert not found and "several days" in review[0]["why"]
+
+
+@pytest.mark.parametrize("title,toll", [
+    ("Two policemen deployed with polio teams martyred in KP's Bajaur", 2),
+    ("11 Policemen, Including DSP, Killed in Kohat Ambush; 18 Militants Eliminated", 11),
+    ("Constable Kidnapped and Martyred by Armed Men in Bannu", 1),
+    ("Rangers Officer Martyred, four JAAC members killed in Rawalakot Attack", 1),
+    ("Ranger killed in Azad Kashmir road-clearing operation", 1),
+    ("Constable injured in attack on checkpost succumbs to wounds in Charsadda", 1),
+    ("Captain from Sialkot martyred during Ziarat recovery operation", 1),
+    ("Terrorist attack on joint police checkpost in KP's Tank martyrs 15, including 14 security personnel: ISPR", 14),
+])
+def test_more_deaths_once_missed(title, toll):
+    claim = read(title)
+    assert (claim["kind"], claim["toll"]) == ("incident", toll)
+
+
+def test_a_small_combined_total_does_not_swallow_other_reports_of_the_same_figure():
+    total_ = report(1, 1, district=None, province="Sindh", kind="rollup")
+    other = report(2, 1, district=None, publisher="BBC", province="Balochistan", title="Army major martyred")
+    (only,) = incidents([total_, other])
+    assert only["province"] == "Balochistan"
