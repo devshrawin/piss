@@ -79,7 +79,7 @@ _FOREIGN = re.compile(r"\b(Afghan|Indian|(?<!Pakistani )Taliban|Israeli|Iranian|
 # words that may follow "X killed" when X is the victim (otherwise X is the one doing the killing)
 _AFTER = (r"(?:in|as|during|at|when|after|by|while|and|on|near|outside|inside|along|following|responding|defending|"
           r"fighting|confronting|battling|combating|tackling|chasing|amid|last|this|yesterday|today|overnight|from|with|here|there|due|over|near|whilst|close|across|"
-          r"protecting|guarding|of|to|are|were|was|is|monday|tuesday|wednesday|thursday|friday|saturday|sunday|DATE)")
+          r"protecting|guarding|leading|foiling|repelling|thwarting|resisting|of|to|are|were|was|is|monday|tuesday|wednesday|thursday|friday|saturday|sunday|DATE)")
 _PASSIVE = (r"(?:(?:were|was|are|is|have been|has been|had been|also|reportedly|been|got|later)\s+){0,3}"
             r"(?:(?:martyred|killed|shot dead|shot and killed|gunned down|slain)"
             rf"(?!\s+(?!{_AFTER}\b|{NUM}\s+(?:others?\s+)?(?:injured|wounded|hurt)\b)(?i:[a-z0-9]))"
@@ -181,8 +181,19 @@ _REWORDINGS = [(re.compile(p, re.I), r) for p, r in (
      r"\1 soldiers martyred"),
     (r"^police: (\d+) officers\b", r"\1 police officers"),
     (r"\b(\d+) officers(?= martyred)", r"\1 security officers"),
+    # "Major among two martyred", "DSP among 4 CTD, police personnel martyred"
+    (r"^(?:(?:pakistan )?(?:army )?(?:major|captain|lieutenant|colonel)(?:,| and)? ?)+ among (\d+) (?=martyred)",
+     r"\1 security personnel "),
+    (r"\b(\d+) CTD, police (?=personnel|officials)", r"\1 police "),
+    # "two martyred policemen laid to rest"
+    (r"\b(\d+) martyred (soldiers|policemen|cops|constables|troops)\b", r"\1 \2 martyred,"),
     (r"^(?:the )?martyred (?:[a-z]+ )?(constable|cop|policeman|soldier|sepoy)\b(?!')", r"\1 martyred,"),
 )]
+
+
+@lru_cache
+def _district_names():
+    return "|".join(sorted((re.escape(d) for ds in gazetteer_names().values() for d in ds), key=len, reverse=True))
 
 
 def _reword(text):
@@ -191,6 +202,9 @@ def _reword(text):
         text = rx.sub(new, text)
     text = _MEMBERS.sub(lambda m: f"{m[1]} {m[2].lower()} personnel", text)
     text = _SONS.sub(lambda m: f"{m[1]} {m[2].lower()} personnel", text)
+    # "three Lahore cops": a district between the number and the force
+    text = re.sub(rf"\b({NUM}) ({_district_names()}) (?=(?:police )?(?:cops|policemen|constables|soldiers|police)\b)",
+                  r"\1 ", text)
     if _POLICE_TARGET.search(text):  # "gunmen ambush police van, 5 officers dead"
         text = re.sub(rf"\b({NUM}) (officers?)\b", r"\1 police \2", text, flags=re.I)
     return text
@@ -244,7 +258,9 @@ def scan(sentence):
         # passive: "2 soldiers(, 5 militants) were killed"
         c = _CONNECT.match(after)
         rest = after[c.end():]
-        if c["names"] and not re.fullmatch(r"(?i)" + _RANK, m["noun"]):
+        # "police officer Malik Naz martyred": an officer of the police may be followed by their name, like a rank
+        titled = re.fullmatch(r"(?i)officer", m["noun"]) and re.search(r"(?i)\bpolice $", text[:m.start("noun")])
+        if c["names"] and not titled and not re.fullmatch(r"(?i)" + _RANK, m["noun"]):
             rest = after[c.end():] if m["noun"].lower().startswith("police") else "x " + rest
         verb = re.match(_PASSIVE, rest, re.I)
         if verb:
@@ -322,6 +338,7 @@ def _gazetteer():
             alt(a for a, _ in provinces), dict(provinces))
 
 
+@lru_cache
 def gazetteer_names():
     """{province: district names}, for checking manual corrections."""
     data = yaml.safe_load((ROOT / "gazetteer.yaml").read_text(encoding="utf-8"))
@@ -384,6 +401,7 @@ _RECAP = re.compile(
     r"\b(?:in|during|of) (?:19|20)\d\d\b|\b(?:this|last|past) (?:year|month)\b|\b(?:past|last) (?:\d+|few) "
     r"(?:days|weeks|months|years)\b|\bso far\b|\bsince (?:january|19\d\d|20\d\d)\b|\brecord (?:number|high|\d)|\bon record\b|\bannual\b|\bmonthly\b|"
     r"\banniversary\b|\bremember(?:ed|ing)?\b|\b\d+ years? (?:ago|on|after|since)\b|martyrs'? day|\btimeline\b|"
+    r"\bthis week\b|\bin (?:the )?recent (?:[\w-]+ ){0,3}?(?:attacks|clashes|operations)\b|"
     r"\ba look at\b|\byear in review\b|\bPICSS\b|\bCRSS\b|\bPIPS\b|think[- ]?tank|\bterror(?:ism)? (?:cases|incidents)\b|"
     r"\bin \d+ (?:attacks|incidents|operations)\b|\b20\d\d (?:saw|was|in review)\b|deadliest (?:year|month)", re.I)
 # "third attack this month" and "after a mine attack this month" place one event in a series; they are not round-ups
@@ -433,7 +451,7 @@ _BY_STATE = _does_the_killing(_STATE.replace(r"(?:(?:Afghan |(?<!Pakistani ))Tal
 _OFFICIAL = re.compile(
     r"\b(?:ISPR|police|officials?|DPO|army|military|Pakistan|security (?:officials?|sources))\b[^.;:]{0,25}?"
     r"\b(?:says?|said|confirm\w*)\b|[,:;|-]\s*(?:police|officials?|ISPR|army|military)\s*$|^(?:ISPR|police|officials?)\s*:|"
-    r"\baccording to (?:the )?(?:police|officials?|ISPR|army|military)", re.I)
+    r"\baccording to (?:the )?(?:police|officials?|ISPR|army|military)|\b(?:DG ISPR|Tarar|Information Minister)\b", re.I)
 _DENIAL = re.compile(
     r"\b(?:denie[sd]|deny|rejects?|rejected|refutes?|refuted|dismisse[sd]|debunks?)\b[^.;]{0,50}?"
     r"\b(?:claims?|reports?|rumou?rs?|news)\b|\b(?:claims?|reports?)\b[^.;]{0,60}?\b(?:are|is|as) (?:false|fake|baseless|"
@@ -450,23 +468,41 @@ def _adversary_figure(title, text, publisher):
     """True if the figure comes from, or rests only on, a militant group or foreign government. A group named as
     the killer is accepted only from a major outlet or with a Pakistani official source; a foreign state's action
     only with an official source. Several outlets repeating a claim never make it a report."""
-    if _CLAIM.search(title) or _CLAIM.search(text):
+    if _CLAIM.search(title) or _CLAIM.search(text) or _MINISTRY.search(title) or _THEIR_CLAIM.search(title):
         return True
     if _OFFICIAL.search(text):
         return False
     if _BY_STATE.search(title) or _ENEMY_STATE.search(title):
         return True
+    if publisher in _AFGHAN_OUTLETS and re.search(r"(?i)\bdurand\b|\bborder\b|\bAfghan forces\b", title):
+        return True
     return bool(_BY_GROUP.search(title)) and publisher not in [*config()["tier1"], "Associated Press of Pakistan"]
+
+
+# an Afghan ministry is the source: Pakistan's military speaks through ISPR
+_MINISTRY = re.compile(r":\s*(?:MoD|(?:Afghan )?Defen[cs]e Ministry)\s*$")
+# "Baloch rebels unveil women's unit, claim 9 soldiers killed"
+_THEIR_CLAIM = re.compile(r"\bBaloch\b[^.;]{0,80}?\bclaims? (?:over |at least |more than )?\d+\b", re.I)
+_AFGHAN_OUTLETS = {"Ariana News", "TOLOnews", "Tolo News", "Bakhtar News Agency", "Pajhwok Afghan News", "Amu TV",
+                   "Afghanistan International", "KabulNow", "Hasht-e Subh Daily", "Khaama Press"}
+_ANY_GROUP = re.compile(rf"\b(?:{_NAMED}|Baloch (?:group|militants?|separatists?|rebels?|fighters|insurgents)|"
+                        r"Afghan Taliban)\b", re.I)
+LARGE = 15  # a toll this high next to a militant group's name needs a Pakistani or major source
+
+
+def _large_and_unsourced(title, text, count, publisher):
+    return (count >= LARGE and bool(_ANY_GROUP.search(title)) and not _OFFICIAL.search(text)
+            and publisher not in [*config()["tier1"], *config()["domestic_publishers"]])
 
 
 _ROLLUP = re.compile(r"\b(?:two|three|four|five|multiple|several|\d+) (?:\w+ )?(?:provinces|operations|clashes|attacks|"
                      r"incidents|encounters)\b|\bacross (?:\w+ )?districts\b|"
-                     r"\bin (?:two|three|different|separate) districts\b|\bseparate (?:\w+ )?(?:attacks|clashes|incidents|operations|encounters|ambushes)\b",
+                     r"\bin (?:two|three|different|separate) districts\b|\bsep[ae]rate (?:\w+ )?(?:attacks|clashes|incidents|operations|encounters|ambushes)\b",
                      re.I)
 _NOT_DUTY = re.compile(r"\b(?:road (?:accident|mishap|crash)|traffic accident|car crash|collision|overturn|heart attack|"
                        r"cardiac|suicide(?! (?:bomb|attack|blast|bomber|vest|car))|kills? (?:him|her)self|drown|electrocut|"
                        r"colleague|accidental(?:ly)?|misfir|goes off|domestic|family (?:dispute|feud)|personal (?:enmity|dispute)|old enmity|"
-                       r"avalanche|landslide|helicopter crash|plane crash|ravine|gorge|plunge[sd]?\b|(?:falls?|fell) into|air crash|"
+                       r"avalanche|landslide|(?:helicopter|chopper|aircraft|plane|jet) crash|crash(?:es|ed) (?:in|into|near|during)|ravine|gorge|plunge[sd]?\b|(?:falls?|fell) into|air crash|"
                        r"crushed(?: to death)? (?:by|under)|run over|shoots? (?:\w+ )?colleagues?|"
                        r"hit by (?:an? )?(?:\w+ )?(?:truck|car|vehicle|train|dumper|trailer|bus)\b)", re.I)
 _RETIRED = re.compile(r"\b(?:retired|former|ex[- ])\s*(?:(?:army|police|FC|levies) )?(?:service ?m[ae]n|soldier|officer|official|"
@@ -614,7 +650,8 @@ def classify(title, body, published, publisher):
     if unread == "claim" or _adversary_figure(ctitle, f"{ctitle}. {clean(support)}" if head.count == 0 else ctitle,
                                               publisher) \
             or (head.count and publisher not in config()["tier1"] and not _OFFICIAL.search(text)
-                and _CLAIM.search(clean(support))):
+                and _CLAIM.search(clean(support))) \
+            or (figure and _large_and_unsourced(ctitle, text, figure.count, publisher)):
         return out("claim", "figure attributed to a militant group or foreign government")
     if unread:
         return out("ambiguous", "death may not be in the line of duty" if _NOT_DUTY.search(ctitle)
@@ -624,6 +661,8 @@ def classify(title, body, published, publisher):
         return out("ambiguous", "refers to an earlier killing")
     if _RECAP.search(_SERIES.sub(" ", ctitle)) or (not head.count and _RECAP.search(_SERIES.sub(" ", support))):
         return out("recap", "historical, periodic or statistical round-up")
+    if re.search(rf"\b{NUM} (?:soldiers|troops|policemen|security personnel) and civilians\b", _numbers(ctitle), re.I):
+        return out("ambiguous", "figure mixes security personnel and civilians")
     if re.search(r"killed (?:or|and) (?:injured|wounded)|casualties", ctitle, re.I) and not head.count:
         return out("ambiguous", "figure mixes killed and wounded")
     if _RETIRED.search(text):

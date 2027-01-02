@@ -1,4 +1,4 @@
-tracking_start: 2026-12-01
+tracking_start: 2026-01-01
 lookback_days: 4            # at least; a longer gap since the last good update is covered too
 min_items: 100              # fewer items than this from all sources together means the update failed
 repo: devshrawin/piss

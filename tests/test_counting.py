@@ -355,3 +355,66 @@ def test_one_name_per_outlet_and_spreadsheet_guard():
 def test_private_addresses_are_not_fetched():
     with pytest.raises(ValueError):
         fetch.get("http://127.0.0.1/feed")
+
+
+# ---------------------------------------------------------------- two single deaths in one district
+
+@pytest.mark.parametrize("first,second,count,reviewed", [
+    # different victims
+    ("Constable Basit martyred in Bannu attack", "Constable Rahimullah martyred in Bannu attack", 2, 0),
+    # the same victim under two spellings
+    ("Constable Muhammad Saifullah martyred in Bannu", "Constable Saif Ullah martyred in Bannu", 1, 0),
+    # different posts, no names: a person decides
+    ("Policeman martyred in attack on Mazanga police station in Bannu",
+     "Policeman martyred in attack on Fateh Khel checkpost in Bannu", 1, 1),
+    # different ranks, and a soldier against a policeman
+    ("Constable martyred in Bannu shooting", "ASI martyred in Bannu shooting", 1, 1),
+    ("Policeman martyred in Bannu", "Soldier martyred in Bannu", 1, 1),
+    # nothing tells them apart: the same death reported twice
+    ("Policeman martyred in Bannu attack", "Policeman shot dead by militants in Bannu", 1, 0),
+])
+def test_two_single_deaths_in_a_district_are_not_silently_merged(first, second, count, reviewed):
+    branch = lambda t: "military" if t.startswith("Soldier") else "police"
+    found, review = resolve([report(1, 1, title=first, branch=branch(first)),
+                             report(2, 1, title=second, branch=branch(second), publisher="BBC", day=11)])
+    assert len(found) == count
+    assert sum(x["type"] == "unmatched" for x in review) == reviewed
+
+
+# ---------------------------------------------------------------- headlines misread in the 2026 backfill
+
+@pytest.mark.parametrize("title,publisher,kind,toll", [
+    ("'15 outposts captured, 40 Pak soldiers killed': Afghan Taliban launches big offensive",
+     "The Times of India", "claim", None),
+    ("Baloch rebels kill over 80 Pak troops, Afghan shells blast Pak border in Munir nightmare", "WION", "claim", None),
+    ("Over 80 Pakistani Troops Killed, 18 Taken Hostage In Attack By Baloch Rebels", "NDTV", "claim", None),
+    ("Baloch rebels unveil women combat unit, claim 9 Pak soldiers killed in attacks", "India Today", "claim", None),
+    ("45 Pakistani soldiers killed in Balochistan in 4th attack this month; BLA claims responsibility",
+     "ThePrint", "claim", None),
+    ("14 Pakistani soldiers killed after military post falls along Durand line: MoD", "Ariana News", "claim", None),
+    ("Six Pakistani soldiers killed in clashes with Afghan forces in Kandahar", "Ariana News", "claim", None),
+    ("Pakistan says 42 security personnel killed in Balochistan attacks this week", "Reuters", "recap", None),
+    ("38 security personnel martyred, 54 terrorists neutralised in recent Balochistan attacks: DG ISPR",
+     "Dawn", "recap", None),
+    ("22 military personnel killed in Pakistan Army Mi-17 chopper crash in Balochistan", "India Today",
+     "ambiguous", None),
+    ("Pilot, naval officer killed in Pakistan military aircraft crash", "Pajhwok Afghan News", "ambiguous", None),
+    ("Pakistan bomb blast on army train in Quetta kills at least 24 soldiers and civilians",
+     "The Economic Times", "ambiguous", None),
+    ("Pakistan Army Major among two Martyred in Balochistan Drone Attack: ISPR", "Daily Pakistan", "incident", 2),
+    ("Three Lahore cops embrace martyrdom in separate criminal firing incidents", "Pakistan Today", "incident", 3),
+    ("DSP among 4 CTD, police personnel martyred in Karak attack", "The Express Tribune", "incident", 4),
+    ("Two martyred policemen laid to rest with full state honours in DI Khan",
+     "Associated Press of Pakistan", "incident", 2),
+    ("Balochistan's First Female Police Officer Malik Naz Martyred Fighting Terrorists in Khuzdar",
+     "The Balochistan Post", "incident", 1),
+    ("Major Hafiz Ihsan Elahi martyred leading anti-terror operation in Waziristan: ISPR", "Islamabad Post",
+     "incident", 1),
+    ("44 Afghan Taliban operatives killed, 2 Pakistan security personnel martyred during ongoing border clashes: "
+     "Attaullah Tarar", "Dawn", "incident", 2),
+])
+def test_backfill_headlines(title, publisher, kind, toll):
+    claim = classify(title, "", "2026-08-10T08:00:00Z", publisher)
+    assert claim["kind"] == kind, claim
+    if toll:
+        assert claim["toll"] == toll

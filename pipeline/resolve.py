@@ -5,6 +5,7 @@ result does not depend on how often updates run, and a later day cannot rearrang
 import re
 from collections import Counter, defaultdict
 from datetime import date
+from difflib import SequenceMatcher
 from functools import lru_cache
 from itertools import groupby
 
@@ -82,6 +83,37 @@ def _same_dead(r, inc):
     if mine and theirs:
         return bool(mine & theirs)
     return bool(_names(_POST, [r]) & _names(_POST, inc.reports))
+
+
+_RANKS = re.compile(r"\b(constable|head constable|sepoy|asi|sho|dsp|inspector|sub-inspector|major|captain|naik|"
+                    r"havildar|subedar|lieutenant|colonel)\b", re.I)
+
+
+def _same_name(a, b):
+    a, b = (re.sub(r"^(?:muhammad|mohammad)", "", x.replace(" ", "")) or x for x in (a, b))
+    return a.startswith(b) or b.startswith(a) or SequenceMatcher(None, a, b).ratio() >= 0.7
+
+
+def _other_death(r, inc):
+    """Is a single death next to another single death a second person? "different" when both name victims and no
+    name agrees; "unsure" when rank, post or force differ, or the wording says another one; else None."""
+    mine, theirs = _names(_NAMED, [r]), _names(_NAMED, inc.reports)
+    if mine and theirs:
+        return None if any(_same_name(a, b) for a in mine for b in theirs) else "different"
+    posts, other_posts = _names(_POST, [r]), _names(_POST, inc.reports)
+    if posts and other_posts and not any(_same_name(a, b) for a in posts for b in other_posts):
+        return "unsure"
+    ranks = {x.lower() for x in _RANKS.findall(r["title"])}
+    held = {x.lower() for i in inc.reports for x in _RANKS.findall(i["title"])}
+    if ranks and held and not ranks & held:
+        return "unsure"
+    # police and Frontier Corps or Constabulary are often confused; a soldier and a policeman much less so
+    if {r.get("branch"), inc.branch} == {"police", "military"}:
+        return "unsure"
+    if re.search(r"(?i)\b(?:another|second) (?:police(?:man)? )?(?:cop|policeman|constable|soldier|official|ASI)\b",
+                 r["title"]) and r["date"] > inc.date:
+        return "unsure"
+    return None
 
 
 def _latest_per_publisher(reports):
@@ -301,6 +333,15 @@ def match(r, incidents):
             same.append(i)
         if not same and toll == 1:
             same = [i for i in here if i.top == 1 and 0 < n - i.first <= 7 and _same_dead(r, i)]
+        if toll == 1 and same and all(i.top == 1 for i in same):
+            # two single deaths in one district are easily two people
+            verdicts = {i.id: _other_death(r, i) for i in same}
+            fits = [i for i in same if not verdicts[i.id]]
+            if not fits:
+                if all(v == "different" for v in verdicts.values()):
+                    return ("new", None)
+                return ("review", "another single death in this district; possibly a different person")
+            same = fits
         if same:
             best = _closest(r, same)
             return (_attach(r, best, "district") if best
@@ -461,6 +502,8 @@ def resolve(reports, entries=()):
                     flag(r, "unmatched", "assigned by correction but it has no figure")
             elif r["kind"] in ("claim", "ambiguous"):
                 flag(r, r["kind"], r["why"])
+            elif r.get("date_doubt") and not r.get("corrected"):
+                flag(r, "ambiguous", r["date_doubt"])
             elif r["kind"] == "rollup" or (r["kind"] == "incident" and not r.get("district") and any(
                     r["toll"] == toll and _days(r["date"], day) <= 1 for day, toll in totals)):
                 rollups.append(r)

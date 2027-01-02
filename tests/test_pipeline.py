@@ -132,7 +132,7 @@ def test_google_and_direct_copy_are_one_article():
 def project(tmp_path, monkeypatch):
     shutil.copytree(common.ROOT / "data", tmp_path / "data")
     (tmp_path / "data/overrides.yaml").write_text("[]\n")
-    for name in ("reports.jsonl", "runs.jsonl", "publishers.json", "discarded.jsonl"):
+    for name in ("reports.jsonl", "runs.jsonl", "publishers.json", "discarded.jsonl", "ids.json", "id_aliases.json"):
         (tmp_path / "data" / name).unlink(missing_ok=True)
     monkeypatch.setattr(cli, "ROOT", tmp_path)
     return tmp_path
