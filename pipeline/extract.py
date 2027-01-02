@@ -546,6 +546,13 @@ _VICTIM = (r"(?:(?:police )?(?:constables?|cops?|policem[ae]n|police (?:official
 _EARLIER = re.compile(rf"\b(?:suspects?|accused|killers?|murderers?|wanted|involved)\b(?:[^.;:,]{{0,30}}?\b(?:in|of|for))?"
                       rf"(?: (?:the )?(?:{NUM}|a|an)\b)?(?: the)?\s+{_VICTIM}(?:'s|s')?(?: (?:killing|murder)\b)?", re.I)
 
+# "militant, who had martyred Army colonel, killed": the militant died now, the colonel earlier
+_KILLER_KILLED = re.compile(
+    r"\b(?:militants?|terrorists?|khar?[ij]+|khwarij|suspects?|accused|attackers?|gunm[ae]n|assailants?|commanders?)\b,?"
+    r" (?:who|that) (?:had |have |has )?(?:earlier |recently |allegedly )?"
+    r"(?:martyred|killed|murdered|shot dead|gunned down)\b[^;:,]*?,? "
+    r"(?:is |was |were |are |been )?(?:killed|neutrali[sz]ed|eliminated|arrested|held|shot dead|dead|taken out)\b", re.I)
+
 
 def _refers_back(title):
     """True if the only force death in the headline is an earlier one it refers to."""
@@ -553,7 +560,7 @@ def _refers_back(title):
     refs = [m for m in _EARLIER.finditer(text) if re.search(r"(?:killing|murder)$", m[0], re.I)
             or re.search(r"\b(?:killers?|murderers?) of\b|\b(?:killing|murder)(?: of)? (?:the |a |an )?(?:\d+ )?" + _VICTIM,
                          text[:m.end()], re.I)]
-    if _WANTED.search(text):
+    if _WANTED.search(text) or _KILLER_KILLED.search(text):
         return True
     if not refs:
         return False

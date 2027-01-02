@@ -5,7 +5,7 @@
 "last":"2027-01-02"
 },
 "discard_log_since":"2026-01-02",
-"generated_at":"2027-01-02T16:04:01Z",
+"generated_at":"2027-01-02T16:21:23Z",
 "last_sweep_at":"2027-01-02T16:04:01Z",
 "tracking_start":"2026-01-01",
 "complete_from":"2026-12-01",
@@ -413,7 +413,7 @@
 "recap":28,
 "opinion":9,
 "claim":165,
-"ambiguous":223
+"ambiguous":224
 },
 "runs":[
 {"at":"2027-01-01T14:18:09Z","failed_sources":[],"fetched":3835,"new_reports":397,"ok":true},
@@ -433,10 +433,10 @@
 "2027"
 ],
 "review_counts":{
-"ambiguous":223,
+"ambiguous":224,
 "claim":165,
 "disputed":16,
-"unmatched":139
+"unmatched":138
 },
 "publishers":{
 "BOL News":"icons/bol-news.png",

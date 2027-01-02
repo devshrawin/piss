@@ -1,11 +1,12 @@
 name: Update data
 
-# GitHub's scheduler is best-effort and drops ticks. So this wakes every three
-# hours and does nothing unless the last good update is at least 11 hours old:
+# GitHub's scheduler is best-effort and drops many ticks (six of the
+# first eight here). So this wakes every 30 minutes, off the busy full hour,
+# and does nothing unless the last good update is at least 11 hours old:
 # in effect one update every 12 hours that survives dropped ticks.
 on:
   schedule:
-    - cron: "23 */3 * * *"
+    - cron: "13,43 * * * *"
   workflow_dispatch:
     inputs:
       since:
@@ -67,7 +68,7 @@ jobs:
           import json, sys
           from datetime import datetime, timedelta, timezone
           with open("data/runs.jsonl", encoding="utf-8") as f:
-              good = [r for r in map(json.loads, filter(str.strip, f)) if r.get("ok")]
+              good = [r for r in map(json.loads, filter(str.strip, f)) if r.get("ok") and not r.get("backfill")]
           at = datetime.fromisoformat(good[-1]["at"].replace("Z", "+00:00"))
           sys.exit(0 if datetime.now(timezone.utc) - at < timedelta(minutes=int(sys.argv[1])) else 1)
           PY

@@ -171,6 +171,8 @@ def test_headlines_the_discard_log_showed_as_misread(title, kind, toll, branch):
     "Two suspects in constable's killing killed in alleged police encounter in Vehari",
     "Suspect in killing of two policemen arrested in Peshawar",
     "Police kill killers of constable in Bannu encounter",
+    "Militant, who had martyred Army colonel, killed in South Waziristan action",
+    "Terrorist who killed two policemen arrested in Tank",
 ])
 def test_an_earlier_killing_mentioned_in_passing_counts_nothing(title):
     claim = classify(title, "", "2026-12-31T08:00:00Z", "UrduPoint")

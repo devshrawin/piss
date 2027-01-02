@@ -132,8 +132,8 @@ The site is plain HTML, CSS and JavaScript with no build step, no CDN, no third-
 
 ## Operation
 
-- The workflow wakes every 3 hours and does nothing unless the last good update is at least 11 hours old, so a missed schedule is caught by the next.
-- The site warns when the last update failed or is more than 26 hours old.
+- The workflow wakes every 30 minutes and does nothing unless the last good update is at least 11 hours old, so a missed schedule is caught by the next.
+- The site warns when the last update failed or is more than 15 hours old.
 - A failing scheduled update opens one GitHub issue, which closes after the next successful update. A schedule that stops firing altogether opens nothing; only the site's warning shows it.
 - GitHub disables schedules in public repositories after 60 days without activity. Re-enable the workflow in the Actions tab if that happens.
 

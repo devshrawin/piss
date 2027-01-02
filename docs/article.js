@@ -1,5 +1,5 @@
 // The one way an article is shown, wherever it is listed.
-import { el, state, str, fmt, plural, formatTime, safeUrl, pageUrl } from './util.js?v=f92d620f';
+import { el, state, str, fmt, plural, formatTime, safeUrl, pageUrl } from './util.js?v=85d311e7';
 
 export const FIRST = 5;
 export const RULES = {

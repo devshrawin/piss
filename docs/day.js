@@ -2,9 +2,9 @@
 import {
   $, el, state, list, str, num, has, fmt, label, plural, plain, place, formatDate, formatTime, pktDate, hashLink, dayLink,
   addIcons, issueLink, reportButton, reportNote, BRANCHES,
-} from './util.js?v=f92d620f';
-import { article, firstFew, copyButton, figureText, RULES } from './article.js?v=f92d620f';
-import { statusTag, filterBy } from './incidents.js?v=f92d620f';
+} from './util.js?v=85d311e7';
+import { article, firstFew, copyButton, figureText, RULES } from './article.js?v=85d311e7';
+import { statusTag, filterBy } from './incidents.js?v=85d311e7';
 
 const OUTCOMES = [
   ['counted', 'Used for the count', 'Attached to a corroborated incident and reports the figure used.'],

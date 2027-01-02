@@ -1,5 +1,5 @@
 // The counter and chart shown in other sites' iframes. ?theme=light|dark|auto, size=small|medium|large, days=30|90|all.
-const STALE_HOURS = 26;
+const STALE_HOURS = 15;
 const params = new URLSearchParams(location.search);
 const choice = (name, values) => (values.includes(params.get(name)) ? params.get(name) : values[0]);
 document.documentElement.dataset.theme = choice('theme', ['auto', 'light', 'dark']);

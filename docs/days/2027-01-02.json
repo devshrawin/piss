@@ -24,9 +24,9 @@
    "url": "https://www.24newshd.tv/02-Jan-2027/militant-martyred-army-colonel-killed-south-waziristan-action",
    "via_google": false,
    "published": "2027-01-02T09:40:00Z",
-   "kind": "incident",
-   "toll": 1,
-   "why": "Held for review, not counted: A smaller figure than a recent incident in the same area; possibly a separate event.",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Refers to an earlier killing.",
    "outcome": "held",
    "incidents": [],
    "rule": null
