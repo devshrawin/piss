@@ -444,7 +444,7 @@ def passage(problem, value, text):
     deaths = re.compile(r"\b(?:kill\w*|martyr\w*|dead|died|deaths?|slain)\b", re.I)
     found = []
     for sentence in sentences(clean(text)[:20_000]):
-        score = 2 * any(re.search(rf"\b{re.escape(t)}\b", sentence, re.I) for t in terms) + bool(deaths.search(sentence))
+        score = 2 * any(re.search(rf"(?<![\w,.]){re.escape(t)}(?![\w]|,\d)", sentence, re.I) for t in terms) + bool(deaths.search(sentence))
         if problem != "place" and scan(sentence).count:  # it states a toll of security personnel
             score += 2
         if score:
