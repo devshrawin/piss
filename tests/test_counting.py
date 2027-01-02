@@ -418,3 +418,28 @@ def test_backfill_headlines(title, publisher, kind, toll):
     assert claim["kind"] == kind, claim
     if toll:
         assert claim["toll"] == toll
+
+
+def test_a_province_only_version_of_a_large_event_is_not_counted_twice():
+    found = incidents([report(1, 6, district="Tank"), report(2, 6, district="Tank", publisher="Geo News"),
+                       report(3, 7, district=None, publisher="Reuters"),
+                       report(4, 7, district=None, publisher="BBC", title="7 police killed in KP blast")])
+    assert [(i["district"], i["toll"]) for i in found] == [("Tank", 7)]
+
+
+def test_a_police_site_in_a_rising_toll_is_not_the_dead():
+    claim = read("Death toll from Kohat Police Lines blast rises to 22, over 100 injured")
+    assert claim is None or claim["toll"] is None
+
+
+@pytest.mark.parametrize("title,publisher,kind", [
+    ("BLF Women's Unit Claims 9 Pakistani Personnel Killed in Balochistan", "Mathrubhumi", "claim"),
+    ("Balochistan: 10 Pakistani Military Personnel and two BLA fighters Killed in Chagai Clash", "Balochwarna", "claim"),
+    ("Widespread Clashes in Pakistan, 255 Killed Including 22 Soldiers", "Bd24live", "recap"),
+])
+def test_more_backfill_headlines(title, publisher, kind):
+    assert read(title, publisher)["kind"] == kind
+
+
+def test_the_government_is_not_a_district():
+    assert read("270 Taliban, 12 Pak soldiers killed as Islamabad declares open war on Kabul", "Reuters")["district"] is None

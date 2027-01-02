@@ -407,6 +407,31 @@ def _absorb_totals(incidents):
             del incidents[total.id]
 
 
+def _absorb_vague(incidents):
+    """One large event is often reported with the district by some outlets and with the province only by others,
+    with figures that differ a little; the two must not both be counted. An incident without a district joins the
+    one it evidently repeats: same province and force, dates a day apart (two for an equal figure when one side
+    states none), and a figure within a third. Only tolls of five or more, as small ones are common."""
+    def twin(v, i):
+        gap = max(i.first - v.last, v.first - i.last, 0)
+        days = 2 if i.toll == v.toll and "published" in (i.date_basis, v.date_basis) else 1
+        return (i.id != v.id and i.province == v.province and not i.closed and not v.closed and gap <= days
+                and abs(i.toll - v.toll) <= max(1, round(max(i.toll, v.toll) / 3))
+                and (i.district or i.toll > v.toll or (i.toll == v.toll and i.id < v.id))
+                and ("unspecified" in (i.branch, v.branch) or (i.branch == "police") == (v.branch == "police"))
+                and (i.date_basis != "stated" or i.date <= v.published))
+
+    for v in sorted(incidents.values(), key=lambda i: i.id):
+        if v.district or not v.province or v.toll < 5:
+            continue
+        found = [i for i in incidents.values() if i.toll >= 5 and twin(v, i)]
+        if found:
+            best = min(found, key=lambda i: (abs(i.toll - v.toll), abs(i.first - v.first), i.id))
+            for r in v.reports:
+                best.add(r, r["rule"] if r["rule"] != "seed" else "province")
+            del incidents[v.id]
+
+
 def _hold_duplicates(result):
     """The same figure, day and province under two district names is probably one event. If one version rests on
     a single source and the other on several, the weaker one is held until a person decides."""
@@ -547,6 +572,7 @@ def resolve(reports, entries=()):
         else:
             flag(r, "unmatched", "combined figure that does not add up to the listed incidents")
     _absorb_totals(incidents)
+    _absorb_vague(incidents)
 
     def find(o, ident="id", members="reports"):
         return corrections.find(o[ident], o.get(members), incidents, merged)

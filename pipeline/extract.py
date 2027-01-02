@@ -160,6 +160,9 @@ _MEMBERS = re.compile(rf"\b({NUM}) (?:members|personnel|officers|officials|men) 
                       r"levies|rangers|FC)\b", re.I)
 _SONS = re.compile(rf"\b({NUM}) (?:(?:brave|valiant|gallant) )?sons of (?:the )?(?:Pak(?:istan)? )?(army|police)\b", re.I)
 _POLICE_TARGET = re.compile(r"\bpolice (?:van|vehicle|mobile|station|post|check ?post|checkpoint|patrol|convoy)\b", re.I)
+# a police site in a headline about a death toll says where, not who
+_POLICE_SITE = re.compile(r"\bpolice (?:lines?|station|headquarters|office|complex|compound|academy|post|check ?post|"
+                          r"checkpoint|mosque|van)\b", re.I)
 
 
 _LEADER = r"\b(DSP|SP|SHO|ASI|[Ii]nspector)"
@@ -293,7 +296,7 @@ def scan(sentence):
         consumed = m.end() + (c.end("incl") if c["incl"] else 0)
     rises = _RISES.search(text)
     if rises and not re.search(r"bringing|taking", text[max(0, rises.start() - 40):rises.start()], re.I):
-        security = _MENTION.search(rises["mid"]) or re.search(
+        security = _MENTION.search(_POLICE_SITE.sub(" ", rises["mid"])) or re.search(
             r"(?:soldiers?'?|troops'?|martyred|security (?:personnel|forces)'?|police(?:men)?'?)[ -](?:death )?$",
             text[:rises.start()], re.I) or re.match(r"\s+(?:soldiers|policemen|cops|troops|constables|security)\b",
                                                   text[rises.end():], re.I)
@@ -350,6 +353,9 @@ def places(text):
     d_re, d_map, p_re, p_map = _gazetteer()
     text = clean(text)
     text = re.sub(r"Khyber[- ]Pakhtunkhwa", "KP", text)
+    # "as Islamabad declares war" names the government, not where anyone died
+    text = re.sub(r"\bIslamabad(?:'s)?(?= (?:declares?|says?|said|vows?|warns?|accuses?|rejects?|claims?|blames?|summons|"
+                  r"launches|tells|urges|denies)\b)", " ", text)
     # "... days after the Reko Diq attack" locates an earlier event, not this one
     text = re.sub(r"(?i)\b(?:days?|weeks?|hours) after [^,.;:]*", " ", text)
     # where the dead were buried is not where they died
@@ -472,6 +478,8 @@ def _adversary_figure(title, text, publisher):
         return True
     if _OFFICIAL.search(text):
         return False
+    if publisher in _SEPARATIST_OUTLETS:
+        return True
     if _BY_STATE.search(title) or _ENEMY_STATE.search(title):
         return True
     if publisher in _AFGHAN_OUTLETS and re.search(r"(?i)\bdurand\b|\bborder\b|\bAfghan forces\b", title):
@@ -482,7 +490,9 @@ def _adversary_figure(title, text, publisher):
 # an Afghan ministry is the source: Pakistan's military speaks through ISPR
 _MINISTRY = re.compile(r":\s*(?:MoD|(?:Afghan )?Defen[cs]e Ministry)\s*$")
 # "Baloch rebels unveil women's unit, claim 9 soldiers killed"
-_THEIR_CLAIM = re.compile(r"\bBaloch\b[^.;]{0,80}?\bclaims? (?:over |at least |more than )?\d+\b", re.I)
+_THEIR_CLAIM = re.compile(r"\b(?:Baloch|BLA|BLF|BRG|BRAS|UBA|TTP)\b[^.;]{0,80}?\bclaim(?:s|ed)?\b(?! responsibility)"
+                          r"[^.;]{0,30}?\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)\b", re.I)
+_SEPARATIST_OUTLETS = {"Balochwarna", "Balochwarna News"}
 _AFGHAN_OUTLETS = {"Ariana News", "TOLOnews", "Tolo News", "Bakhtar News Agency", "Pajhwok Afghan News", "Amu TV",
                    "Afghanistan International", "KabulNow", "Hasht-e Subh Daily", "Khaama Press"}
 _ANY_GROUP = re.compile(rf"\b(?:{_NAMED}|Baloch (?:group|militants?|separatists?|rebels?|fighters|insurgents)|"
@@ -659,6 +669,9 @@ def classify(title, body, published, publisher):
     if earlier:
         claim["toll"] = None
         return out("ambiguous", "refers to an earlier killing")
+    if re.search(r"\b(?:1[5-9]\d|[2-9]\d\d) (?:[\w-]+ ){0,2}?(?:terrorists|militants|insurgents|fighters|people|killed|dead)\b",
+                 _numbers(ctitle), re.I):
+        return out("recap", "a running total of a long operation or campaign, not one event")
     if _RECAP.search(_SERIES.sub(" ", ctitle)) or (not head.count and _RECAP.search(_SERIES.sub(" ", support))):
         return out("recap", "historical, periodic or statistical round-up")
     if re.search(rf"\b{NUM} (?:soldiers|troops|policemen|security personnel) and civilians\b", _numbers(ctitle), re.I):
