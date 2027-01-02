@@ -144,9 +144,11 @@
  },
  "publishers": {
   "Aaj English TV": "icons/aaj-english-tv.png",
+  "Asia News Network": "icons/asia-news-network.png",
   "Dawn": "icons/dawn.png",
   "Pakistan Today": "icons/pakistan-today.png",
   "The Times of India": "icons/the-times-of-india.png",
+  "WE News English": "icons/we-news-english.png",
   "thekabultribune.com": "icons/thekabultribune-com.png"
  }
 }

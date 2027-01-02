@@ -126,6 +126,7 @@
   }
  },
  "publishers": {
+  "8AM Media": "icons/8am-media.png",
   "Indiablooms": "icons/indiablooms.png",
   "NDTV": "icons/ndtv.png",
   "Nacionale": "icons/nacionale.png",

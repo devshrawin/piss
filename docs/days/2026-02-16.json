@@ -87,7 +87,9 @@
  "leads": {},
  "publishers": {
   "Dawn": "icons/dawn.png",
+  "Euronews.com": "icons/euronews-com.png",
   "Firstpost": "icons/firstpost.png",
-  "Gulf News": "icons/gulf-news.png"
+  "Gulf News": "icons/gulf-news.png",
+  "The Independent": "icons/the-independent.png"
  }
 }

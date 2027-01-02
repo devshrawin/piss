@@ -24,5 +24,7 @@
 "reports":[
 {"id":"r-aff21c14ad","title":"‘Mistaken identify’: SHO shot dead in newly-owned car by police official in Pakistan’s Shikarpur","publisher":"The Statesman","url":"https://www.thestatesman.com/india/mistaken-identify-sho-shot-dead-in-newly-owned-car-by-police-official-in-pakistans-shikarpur-1503590563.html","via_google":false,"published":"2026-05-06T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
 ],
-"publishers":{}
+"publishers":{
+"The Statesman":"icons/the-statesman.png"
+}
 }

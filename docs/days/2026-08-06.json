@@ -144,12 +144,15 @@
  "publishers": {
   "Al Jazeera": "icons/al-jazeera.png",
   "Anadolu": "icons/anadolu.png",
+  "BBC": "icons/bbc.png",
   "Balochistan Pulse": "icons/balochistan-pulse.png",
   "Business Recorder": "icons/business-recorder.png",
   "DW": "icons/dw.png",
   "Dawn": "icons/dawn.png",
   "Pakistan Today": "icons/pakistan-today.png",
   "The Express Tribune": "icons/the-express-tribune.png",
+  "The Independent": "icons/the-independent.png",
+  "The Indian Express": "icons/the-indian-express.png",
   "Toronto Star": "icons/toronto-star.png"
  }
 }

@@ -57,6 +57,8 @@
  ],
  "leads": {},
  "publishers": {
+  "CTV News": "icons/ctv-news.png",
+  "Sky News": "icons/sky-news.png",
   "The Times of India": "icons/the-times-of-india.png",
   "امید رادیو": "icons/omidradio-com.png"
  }

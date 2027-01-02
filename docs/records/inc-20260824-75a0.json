@@ -26,6 +26,7 @@
 {"id":"r-30a32da695","title":"Two security personnel killed in terrorist attack in Pakistan","publisher":"The Siasat Daily","url":"https://www.siasat.com/two-security-personnel-killed-in-terrorist-attack-in-pakistan-3529601/","via_google":false,"published":"2026-08-24T07:00:00Z","toll":2,"kind":"rollup","funeral":false,"syndicated":false,"group":null,"rule":"combined_total"}
 ],
 "publishers":{
-"Dawn":"icons/dawn.png"
+"Dawn":"icons/dawn.png",
+"The Siasat Daily":"icons/the-siasat-daily.png"
 }
 }

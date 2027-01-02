@@ -43,6 +43,9 @@
  ],
  "leads": {},
  "publishers": {
+  "BBC": "icons/bbc.png",
+  "FDD's Long War Journal": "icons/fdd-s-long-war-journal.png",
+  "Sky News": "icons/sky-news.png",
   "The Times of India": "icons/the-times-of-india.png"
  }
 }

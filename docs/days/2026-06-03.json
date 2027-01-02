@@ -50,7 +50,9 @@
  ],
  "leads": {},
  "publishers": {
+  "Asia News Network": "icons/asia-news-network.png",
   "Hindustan Times": "icons/hindustan-times.png",
+  "Qatar news agency": "icons/qatar-news-agency.png",
   "The Hindu": "icons/the-hindu.png"
  }
 }

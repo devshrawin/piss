@@ -320,19 +320,25 @@
   }
  },
  "publishers": {
+  "8AM Media": "icons/8am-media.png",
   "Dunya News": "icons/dunya-news.png",
   "Gulf News": "icons/gulf-news.png",
   "Hindustan Times": "icons/hindustan-times.png",
+  "India TV News": "icons/india-tv-news.png",
   "India Today": "icons/india-today.png",
   "NDTV": "icons/ndtv.png",
   "News18": "icons/news18.png",
   "Organiser": "icons/organiser.png",
   "Rediff.com": "icons/rediff-com.png",
   "The Express Tribune": "icons/the-express-tribune.png",
+  "The Indian Express": "icons/the-indian-express.png",
   "The Nation": "icons/the-nation.png",
   "The Times of India": "icons/the-times-of-india.png",
   "UrduPoint": "icons/urdupoint.png",
+  "WE News English": "icons/we-news-english.png",
   "Yahoo": "icons/yahoo.png",
+  "https://quettavoice.com/": "icons/https-quettavoice-com.png",
+  "سانا": "icons/sana-sy.png",
   "وكالة سبأ": "icons/saba-ye.png"
  }
 }

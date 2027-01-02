@@ -64,6 +64,7 @@
  "leads": {},
  "publishers": {
   "Anadolu": "icons/anadolu.png",
+  "BBC": "icons/bbc.png",
   "Khaama Press": "icons/khaama-press.png"
  }
 }

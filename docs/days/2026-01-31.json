@@ -200,8 +200,13 @@
  "publishers": {
   "Arab News": "icons/arab-news.png",
   "Ariana News": "icons/ariana-news.png",
+  "Facebook": "icons/facebook.png",
   "Geo News": "icons/geo-news.png",
+  "New York Post": "icons/new-york-post.png",
+  "Swarajya": "icons/swarajya.png",
   "TRT World": "icons/trt-world.png",
-  "The Times of India": "icons/the-times-of-india.png"
+  "The Independent": "icons/the-independent.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "Voicepk.net": "icons/voicepk-net.png"
  }
 }

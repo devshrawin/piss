@@ -44,6 +44,7 @@
  "leads": {},
  "publishers": {
   "Dawn": "icons/dawn.png",
+  "New York Post": "icons/new-york-post.png",
   "Reuters": "icons/reuters.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The New Indian Express": "icons/the-new-indian-express.png"

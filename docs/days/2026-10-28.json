@@ -207,6 +207,7 @@
  },
  "publishers": {
   "Ariana News": "icons/ariana-news.png",
+  "Combating Terrorism Center at West Point": "icons/combating-terrorism-center-at-west-point.png",
   "Dawn": "icons/dawn.png",
   "Geo News": "icons/geo-news.png",
   "India Today": "icons/india-today.png",
@@ -215,6 +216,8 @@
   "Pakistan Today": "icons/pakistan-today.png",
   "The Economic Times": "icons/the-economic-times.png",
   "The Express Tribune": "icons/the-express-tribune.png",
+  "The Siasat Daily": "icons/the-siasat-daily.png",
+  "theopenpress.in": "icons/theopenpress-in.png",
   "امید رادیو": "icons/omidradio-com.png",
   "خبرگزاری صدای افغان(آوا)": "icons/avapress-com.png"
  }

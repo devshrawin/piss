@@ -8,3 +8,4 @@
 {"at": "2027-01-01T18:45:37Z", "failed_sources": [], "fetched": 849, "new_reports": 1, "ok": true}
 {"at": "2027-01-02T04:59:31Z", "backfill": true, "failed_sources": [], "fetched": 14403, "new_reports": 1014, "ok": true, "since": "2026-01-01", "until": "2026-11-30"}
 {"at": "2027-01-01T21:01:53Z", "failed_sources": ["Khaama Press: https://www.khaama.com/feed/ (ValueError)"], "fetched": 833, "new_reports": 4, "ok": true}
+{"at": "2027-01-02T16:04:01Z", "failed_sources": [], "fetched": 894, "new_reports": 16, "ok": true}

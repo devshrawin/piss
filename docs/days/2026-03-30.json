@@ -58,6 +58,7 @@
  "leads": {},
  "publishers": {
   "Anadolu": "icons/anadolu.png",
+  "BBC": "icons/bbc.png",
   "News18": "icons/news18.png"
  }
 }

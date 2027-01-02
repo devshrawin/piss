@@ -128,6 +128,7 @@
  ],
  "leads": {},
  "publishers": {
+  "8AM Media": "icons/8am-media.png",
   "ANI News": "icons/ani-news.png",
   "Arab News": "icons/arab-news.png",
   "Dawn": "icons/dawn.png",
@@ -135,6 +136,7 @@
   "Organiser": "icons/organiser.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "Toronto Star": "icons/toronto-star.png",
-  "UrduPoint": "icons/urdupoint.png"
+  "UrduPoint": "icons/urdupoint.png",
+  "theopenpress.in": "icons/theopenpress-in.png"
  }
 }

@@ -223,16 +223,19 @@
   }
  },
  "publishers": {
+  "Arise News": "icons/arise-news.png",
   "Balochistan Pulse": "icons/balochistan-pulse.png",
   "Daily Times": "icons/daily-times.png",
   "Dawn": "icons/dawn.png",
   "Geo News": "icons/geo-news.png",
+  "Magzter": "icons/magzter.png",
   "Rediff.com": "icons/rediff-com.png",
   "South China Morning Post": "icons/south-china-morning-post.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The Times of India": "icons/the-times-of-india.png",
   "Tribal News Network": "icons/tribal-news-network.png",
   "UrduPoint": "icons/urdupoint.png",
-  "thekabultribune.com": "icons/thekabultribune-com.png"
+  "thekabultribune.com": "icons/thekabultribune-com.png",
+  "theopenpress.in": "icons/theopenpress-in.png"
  }
 }

@@ -35,5 +35,7 @@
   }
  ],
  "leads": {},
- "publishers": {}
+ "publishers": {
+  "New York Post": "icons/new-york-post.png"
+ }
 }

@@ -183,6 +183,9 @@
  ],
  "leads": {},
  "publishers": {
+  "8AM Media": "icons/8am-media.png",
+  "Daily Sabah": "icons/daily-sabah.png",
+  "France 24": "icons/france-24.png",
   "Hindustan Times": "icons/hindustan-times.png",
   "News18": "icons/news18.png",
   "Republic World": "icons/republic-world.png",
@@ -190,6 +193,7 @@
   "The Times of India": "icons/the-times-of-india.png",
   "The Tribune": "icons/the-tribune.png",
   "Toronto Star": "icons/toronto-star.png",
-  "UrduPoint": "icons/urdupoint.png"
+  "UrduPoint": "icons/urdupoint.png",
+  "WE News English": "icons/we-news-english.png"
  }
 }

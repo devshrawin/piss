@@ -45,13 +45,16 @@
 {"id":"r-0f3c21ee21","title":"Pakistan: 9 cops killed in major terrorist attack on police post in Balochistan","publisher":"The Statesman","url":"https://www.thestatesman.com/world/pakistan-9-cops-killed-in-major-terrorist-attack-on-police-post-in-balochistan-1503613885.html","via_google":false,"published":"2026-07-07T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":20,"rule":"province"}
 ],
 "publishers":{
+"AP":"icons/ap.png",
 "Al Jazeera":"icons/al-jazeera.png",
 "Anadolu":"icons/anadolu.png",
 "Arab News":"icons/arab-news.png",
 "Arab Times Kuwait News":"icons/arab-times-kuwait-news.png",
+"BBC":"icons/bbc.png",
 "Balochistan Pulse":"icons/balochistan-pulse.png",
 "Dawn":"icons/dawn.png",
 "Firstpost":"icons/firstpost.png",
+"GNN | Latest News":"icons/gnn-latest-news.png",
 "Geo News":"icons/geo-news.png",
 "Gulf News":"icons/gulf-news.png",
 "Hindustan Times":"icons/hindustan-times.png",
@@ -59,7 +62,11 @@
 "Pajhwok Afghan News":"icons/pajhwok-afghan-news.png",
 "The Express Tribune":"icons/the-express-tribune.png",
 "The Hindu":"icons/the-hindu.png",
+"The Peninsula Qatar":"icons/the-peninsula-qatar.png",
+"The Statesman":"icons/the-statesman.png",
 "The Times of India":"icons/the-times-of-india.png",
-"Washington Post":"icons/washington-post.png"
+"Washington Post":"icons/washington-post.png",
+"www.dailyindependent.com.pk":"icons/www-dailyindependent-com-pk.png",
+"朝日新聞":"icons/asahi-com.png"
 }
 }

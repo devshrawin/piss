@@ -36,5 +36,7 @@
    "published": "2026-05-15T07:00:00Z"
   }
  },
- "publishers": {}
+ "publishers": {
+  "سانا": "icons/sana-sy.png"
+ }
 }

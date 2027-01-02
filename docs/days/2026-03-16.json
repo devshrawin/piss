@@ -43,6 +43,7 @@
  ],
  "leads": {},
  "publishers": {
+  "Facebook": "icons/facebook.png",
   "Yahoo": "icons/yahoo.png"
  }
 }

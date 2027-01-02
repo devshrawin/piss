@@ -24,5 +24,7 @@
 "reports":[
 {"id":"r-ff5ff8a924","title":"Bolan Terror Attack: Balochistan Police Constable Martyred in Armed Assault on Dosa Cross Checkpost","publisher":"https://quettavoice.com/","url":"https://quettavoice.com/2026/08/07/bolan-terror-attack-balochistan-police-constable-martyred-in-armed-assault-on-dosa-cross-checkpost/","via_google":false,"published":"2026-08-07T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
 ],
-"publishers":{}
+"publishers":{
+"https://quettavoice.com/":"icons/https-quettavoice-com.png"
+}
 }

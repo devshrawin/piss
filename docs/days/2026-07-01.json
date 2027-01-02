@@ -57,6 +57,7 @@
  ],
  "leads": {},
  "publishers": {
+  "AP": "icons/ap.png",
   "Balochistan Pulse": "icons/balochistan-pulse.png",
   "Dawn": "icons/dawn.png",
   "The Times of India": "icons/the-times-of-india.png",

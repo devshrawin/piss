@@ -130,7 +130,11 @@
  },
  "publishers": {
   "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "Livemint": "icons/livemint.png",
+  "New York Post": "icons/new-york-post.png",
   "The Express Tribune": "icons/the-express-tribune.png",
-  "The Times of India": "icons/the-times-of-india.png"
+  "The Times of India": "icons/the-times-of-india.png",
+  "TheWire.in": "icons/thewire-in.png",
+  "www.dailyindependent.com.pk": "icons/www-dailyindependent-com-pk.png"
  }
 }

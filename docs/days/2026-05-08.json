@@ -79,6 +79,7 @@
  ],
  "leads": {},
  "publishers": {
+  "Asia News Network": "icons/asia-news-network.png",
   "Dawn": "icons/dawn.png",
   "The Times of India": "icons/the-times-of-india.png"
  }

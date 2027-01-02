@@ -94,7 +94,10 @@
   }
  },
  "publishers": {
+  "BBC": "icons/bbc.png",
+  "CBC": "icons/cbc.png",
   "Dawn": "icons/dawn.png",
-  "Global News": "icons/global-news.png"
+  "Global News": "icons/global-news.png",
+  "New York Post": "icons/new-york-post.png"
  }
 }

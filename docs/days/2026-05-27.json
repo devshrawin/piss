@@ -44,6 +44,8 @@
  "leads": {},
  "publishers": {
   "Dunya News": "icons/dunya-news.png",
-  "Ommcom News": "icons/ommcom-news.png"
+  "Ommcom News": "icons/ommcom-news.png",
+  "Radio Free Europe": "icons/radio-free-europe.png",
+  "The Indian Express": "icons/the-indian-express.png"
  }
 }

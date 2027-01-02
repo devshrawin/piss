@@ -126,10 +126,12 @@
  "publishers": {
   "Arab News": "icons/arab-news.png",
   "Ariana News": "icons/ariana-news.png",
+  "CBC": "icons/cbc.png",
   "NDTV": "icons/ndtv.png",
   "Ommcom News": "icons/ommcom-news.png",
   "Reuters": "icons/reuters.png",
   "The Hindu": "icons/the-hindu.png",
+  "The Indian Express": "icons/the-indian-express.png",
   "The Times of India": "icons/the-times-of-india.png"
  }
 }

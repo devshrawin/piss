@@ -159,6 +159,9 @@
  "publishers": {
   "Dawn": "icons/dawn.png",
   "Organiser": "icons/organiser.png",
-  "The Express Tribune": "icons/the-express-tribune.png"
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Hitavada": "icons/the-hitavada.png",
+  "The Siasat Daily": "icons/the-siasat-daily.png",
+  "تلویزیون سفیر": "icons/safir-af.png"
  }
 }

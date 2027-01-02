@@ -129,9 +129,12 @@
  "leads": {},
  "publishers": {
   "Daily Excelsior": "icons/daily-excelsior.png",
+  "NBC News": "icons/nbc-news.png",
   "NDTV": "icons/ndtv.png",
+  "The Independent": "icons/the-independent.png",
   "The News Pakistan": "icons/the-news-pakistan.png",
   "The Times of India": "icons/the-times-of-india.png",
-  "The Tribune": "icons/the-tribune.png"
+  "The Tribune": "icons/the-tribune.png",
+  "تلویزیون سفیر": "icons/safir-af.png"
  }
 }

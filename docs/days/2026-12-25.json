@@ -94,6 +94,8 @@
  "leads": {},
  "publishers": {
   "24 News HD": "icons/24-news-hd.png",
+  "AP": "icons/ap.png",
+  "Facebook": "icons/facebook.png",
   "Hindustan Times": "icons/hindustan-times.png",
   "News18": "icons/news18.png",
   "NewsBreak: Local News & Alerts": "icons/newsbreak-local-news-alerts.png",

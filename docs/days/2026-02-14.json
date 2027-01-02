@@ -38,6 +38,7 @@
  "publishers": {
   "ANI News": "icons/ani-news.png",
   "Cityairnews": "icons/cityairnews.png",
-  "Dawn": "icons/dawn.png"
+  "Dawn": "icons/dawn.png",
+  "Telegraph India": "icons/telegraph-india.png"
  }
 }

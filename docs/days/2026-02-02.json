@@ -122,10 +122,13 @@
  "publishers": {
   "Al Jazeera": "icons/al-jazeera.png",
   "Hindustan Times": "icons/hindustan-times.png",
+  "India TV News": "icons/india-tv-news.png",
   "India Today": "icons/india-today.png",
   "NDTV": "icons/ndtv.png",
+  "New York Post": "icons/new-york-post.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The Hindu": "icons/the-hindu.png",
+  "The Indian Express": "icons/the-indian-express.png",
   "The Times of India": "icons/the-times-of-india.png"
  }
 }

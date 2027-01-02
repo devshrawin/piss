@@ -310,15 +310,19 @@
   }
  },
  "publishers": {
+  "AP": "icons/ap.png",
   "Anadolu": "icons/anadolu.png",
   "Arab News": "icons/arab-news.png",
   "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "CP24": "icons/cp24.png",
+  "CTV News": "icons/ctv-news.png",
   "Dawn": "icons/dawn.png",
   "Geo News": "icons/geo-news.png",
   "Khaama Press": "icons/khaama-press.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The Times of India": "icons/the-times-of-india.png",
   "The Tribune": "icons/the-tribune.png",
-  "Washington Post": "icons/washington-post.png"
+  "Washington Post": "icons/washington-post.png",
+  "https://quettavoice.com/": "icons/https-quettavoice-com.png"
  }
 }

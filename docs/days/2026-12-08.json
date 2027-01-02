@@ -543,7 +543,9 @@
   "Afghanistan International": "icons/afghanistan-international.png",
   "Aik News": "icons/aik-news.png",
   "Al Jazeera": "icons/al-jazeera.png",
+  "Arise News": "icons/arise-news.png",
   "Business Recorder": "icons/business-recorder.png",
+  "CNBC TV18": "icons/cnbc-tv18.png",
   "Daily Ausaf": "icons/daily-ausaf.png",
   "Daily Times": "icons/daily-times.png",
   "Dailyhunt": "icons/dailyhunt.png",
@@ -553,9 +555,11 @@
   "Geo News": "icons/geo-news.png",
   "HUM News English": "icons/hum-news-english.png",
   "Hindustan Times": "icons/hindustan-times.png",
+  "India TV News": "icons/india-tv-news.png",
   "Islamabad Post": "icons/islamabad-post.png",
   "KalingaTV": "icons/kalingatv.png",
   "Minute Mirror": "icons/minute-mirror.png",
+  "News On AIR": "icons/news-on-air.png",
   "News18": "icons/news18.png",
   "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
   "Public TV English": "icons/public-tv-english.png",
@@ -566,6 +570,8 @@
   "The Times of India": "icons/the-times-of-india.png",
   "Times Now": "icons/times-now.png",
   "UrduPoint": "icons/urdupoint.png",
+  "WE News English": "icons/we-news-english.png",
+  "theopenpress.in": "icons/theopenpress-in.png",
   "وكالة سبأ": "icons/saba-ye.png"
  }
 }

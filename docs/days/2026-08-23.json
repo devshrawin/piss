@@ -134,8 +134,10 @@
   }
  },
  "publishers": {
+  "BBC": "icons/bbc.png",
   "Dawn": "icons/dawn.png",
   "Organiser": "icons/organiser.png",
+  "The Hitavada": "icons/the-hitavada.png",
   "The Times of India": "icons/the-times-of-india.png"
  }
 }

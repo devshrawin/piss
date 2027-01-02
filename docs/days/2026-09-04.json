@@ -122,12 +122,16 @@
  "leads": {},
  "publishers": {
   "Balochistan Pulse": "icons/balochistan-pulse.png",
+  "CBC": "icons/cbc.png",
   "DNA India": "icons/dna-india.png",
   "Dawn": "icons/dawn.png",
   "Geo News": "icons/geo-news.png",
   "India Today": "icons/india-today.png",
   "Minute Mirror": "icons/minute-mirror.png",
   "NDTV": "icons/ndtv.png",
+  "New York Post": "icons/new-york-post.png",
+  "RADIO PAKISTAN": "icons/radio-pakistan.png",
+  "The Peninsula Qatar": "icons/the-peninsula-qatar.png",
   "The Times of India": "icons/the-times-of-india.png",
   "Washington Post": "icons/washington-post.png"
  }

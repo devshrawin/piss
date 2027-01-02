@@ -92,7 +92,11 @@
  ],
  "leads": {},
  "publishers": {
+  "AP": "icons/ap.png",
   "Arab News": "icons/arab-news.png",
-  "Global News": "icons/global-news.png"
+  "CBC": "icons/cbc.png",
+  "CTV News": "icons/ctv-news.png",
+  "Global News": "icons/global-news.png",
+  "New York Post": "icons/new-york-post.png"
  }
 }

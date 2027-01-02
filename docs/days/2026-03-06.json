@@ -109,6 +109,10 @@
  "publishers": {
   "Amu TV": "icons/amu-tv.png",
   "Ariana News": "icons/ariana-news.png",
-  "The Times of India": "icons/the-times-of-india.png"
+  "CBC": "icons/cbc.png",
+  "Los Angeles Times": "icons/los-angeles-times.png",
+  "The Independent": "icons/the-independent.png",
+  "The Times of India": "icons/the-times-of-india.png",
+  "TheWire.in": "icons/thewire-in.png"
  }
 }

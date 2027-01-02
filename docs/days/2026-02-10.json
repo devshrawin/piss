@@ -51,6 +51,7 @@
  ],
  "leads": {},
  "publishers": {
+  "Radio Free Europe": "icons/radio-free-europe.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The Times of India": "icons/the-times-of-india.png"
  }

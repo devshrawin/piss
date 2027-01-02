@@ -36,6 +36,7 @@
  ],
  "leads": {},
  "publishers": {
+  "Facebook": "icons/facebook.png",
   "India Today": "icons/india-today.png",
   "NDTV": "icons/ndtv.png"
  }

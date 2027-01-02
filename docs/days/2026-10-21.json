@@ -114,6 +114,7 @@
  ],
  "leads": {},
  "publishers": {
+  "AP": "icons/ap.png",
   "Arab News": "icons/arab-news.png",
   "Balochwarna News": "icons/balochwarna-news.png",
   "Dainik Jagran MP CG": "icons/dainik-jagran-mp-cg.png",

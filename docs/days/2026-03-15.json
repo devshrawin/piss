@@ -122,8 +122,11 @@
  "publishers": {
   "DW": "icons/dw.png",
   "Dawn": "icons/dawn.png",
+  "Deccan Herald": "icons/deccan-herald.png",
   "Geo News": "icons/geo-news.png",
+  "NBC News": "icons/nbc-news.png",
   "The Express Tribune": "icons/the-express-tribune.png",
-  "The New Indian Express": "icons/the-new-indian-express.png"
+  "The New Indian Express": "icons/the-new-indian-express.png",
+  "Voicepk.net": "icons/voicepk-net.png"
  }
 }

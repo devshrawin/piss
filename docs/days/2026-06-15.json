@@ -229,12 +229,17 @@
  "publishers": {
   "Al Jazeera": "icons/al-jazeera.png",
   "Arab News": "icons/arab-news.png",
+  "BBC": "icons/bbc.png",
   "Business Recorder": "icons/business-recorder.png",
   "Dawn": "icons/dawn.png",
+  "Euronews.com": "icons/euronews-com.png",
   "Gulf News": "icons/gulf-news.png",
+  "Gulf Today": "icons/gulf-today.png",
+  "Livemint": "icons/livemint.png",
   "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
   "South China Morning Post": "icons/south-china-morning-post.png",
   "The Express Tribune": "icons/the-express-tribune.png",
+  "The Jerusalem Post": "icons/the-jerusalem-post.png",
   "The Times of India": "icons/the-times-of-india.png"
  }
 }

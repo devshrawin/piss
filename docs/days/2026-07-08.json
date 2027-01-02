@@ -249,9 +249,14 @@
   }
  },
  "publishers": {
+  "ANHA": "icons/anha.png",
+  "AP": "icons/ap.png",
   "Afghanistan International": "icons/afghanistan-international.png",
   "Al Jazeera": "icons/al-jazeera.png",
   "Anadolu": "icons/anadolu.png",
+  "CBC": "icons/cbc.png",
+  "CP24": "icons/cp24.png",
+  "CTV News": "icons/ctv-news.png",
   "Dawn": "icons/dawn.png",
   "Geo News": "icons/geo-news.png",
   "Reuters": "icons/reuters.png",

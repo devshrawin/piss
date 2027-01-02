@@ -37,6 +37,7 @@
  ],
  "leads": {},
  "publishers": {
-  "OpIndia": "icons/opindia.png"
+  "OpIndia": "icons/opindia.png",
+  "The Earth News": "icons/the-earth-news.png"
  }
 }

@@ -49,5 +49,8 @@
   }
  ],
  "leads": {},
- "publishers": {}
+ "publishers": {
+  "Livemint": "icons/livemint.png",
+  "NBC News": "icons/nbc-news.png"
+ }
 }

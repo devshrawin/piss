@@ -203,6 +203,8 @@
  ],
  "leads": {},
  "publishers": {
+  "8AM Media": "icons/8am-media.png",
+  "AL.com": "icons/al-com.png",
   "Al Arabiya English": "icons/al-arabiya-english.png",
   "Anadolu": "icons/anadolu.png",
   "Arab News": "icons/arab-news.png",
@@ -213,9 +215,12 @@
   "Gulf News": "icons/gulf-news.png",
   "KabulNow": "icons/kabulnow.png",
   "News18": "icons/news18.png",
+  "Radio Free Europe": "icons/radio-free-europe.png",
   "South China Morning Post": "icons/south-china-morning-post.png",
+  "The Indian Express": "icons/the-indian-express.png",
   "The News Pakistan": "icons/the-news-pakistan.png",
   "The Times of India": "icons/the-times-of-india.png",
-  "UrduPoint": "icons/urdupoint.png"
+  "UrduPoint": "icons/urdupoint.png",
+  "vijesti.me": "icons/vijesti-me.png"
  }
 }

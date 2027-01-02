@@ -21,5 +21,7 @@
   }
  ],
  "leads": {},
- "publishers": {}
+ "publishers": {
+  "Sky News": "icons/sky-news.png"
+ }
 }

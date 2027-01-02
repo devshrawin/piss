@@ -128,6 +128,7 @@
  ],
  "leads": {},
  "publishers": {
+  "CNBC TV18": "icons/cnbc-tv18.png",
   "Dawn": "icons/dawn.png",
   "India Today": "icons/india-today.png",
   "Moneycontrol.com": "icons/moneycontrol-com.png",

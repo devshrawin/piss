@@ -220,13 +220,19 @@
   }
  },
  "publishers": {
+  "AP": "icons/ap.png",
   "Al Jazeera": "icons/al-jazeera.png",
   "Anadolu": "icons/anadolu.png",
+  "Asia News Network": "icons/asia-news-network.png",
+  "CBC": "icons/cbc.png",
+  "CP24": "icons/cp24.png",
   "Dawn": "icons/dawn.png",
+  "Facebook": "icons/facebook.png",
   "Global News": "icons/global-news.png",
   "NDTV": "icons/ndtv.png",
   "Reuters": "icons/reuters.png",
   "The Times of India": "icons/the-times-of-india.png",
-  "Toronto Star": "icons/toronto-star.png"
+  "Toronto Star": "icons/toronto-star.png",
+  "Xinhua": "icons/xinhua.png"
  }
 }

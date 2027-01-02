@@ -184,6 +184,7 @@
   }
  },
  "publishers": {
+  "AP": "icons/ap.png",
   "ARY News": "icons/ary-news.png",
   "Arab News": "icons/arab-news.png",
   "Balochistan Pulse": "icons/balochistan-pulse.png",

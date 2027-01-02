@@ -210,10 +210,14 @@
   "Al Jazeera": "icons/al-jazeera.png",
   "Arab News": "icons/arab-news.png",
   "Dawn": "icons/dawn.png",
+  "Facebook": "icons/facebook.png",
   "Geo News": "icons/geo-news.png",
   "Gulf News": "icons/gulf-news.png",
   "Organiser": "icons/organiser.png",
   "Republic World": "icons/republic-world.png",
-  "The Express Tribune": "icons/the-express-tribune.png"
+  "Telangana Today": "icons/telangana-today.png",
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Indian Express": "icons/the-indian-express.png",
+  "The Straits Times": "icons/the-straits-times.png"
  }
 }

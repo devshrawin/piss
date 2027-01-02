@@ -40,13 +40,16 @@
 {"id":"r-b196eed797","title":"Suspected militants open fire and kill 2 police officers guarding polio workers in Pakistan","publisher":"AP","url":"https://apnews.com/article/pakistan-polio-vaccination-attack-238b69b3202ec07b49be9c3979a43025","via_google":false,"published":"2026-11-02T08:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"late_match"}
 ],
 "publishers":{
+"AP":"icons/ap.png",
 "Al Arabiya English":"icons/al-arabiya-english.png",
 "Anadolu":"icons/anadolu.png",
 "Arab News":"icons/arab-news.png",
+"AsiaOne.com":"icons/asiaone-com.png",
 "Balochistan Pulse":"icons/balochistan-pulse.png",
 "Business Recorder":"icons/business-recorder.png",
 "Dawn":"icons/dawn.png",
 "Geo News":"icons/geo-news.png",
+"News of Bahrain":"icons/news-of-bahrain.png",
 "Pakistan Observer":"icons/pakistan-observer.png",
 "Pakistan Today":"icons/pakistan-today.png",
 "South China Morning Post":"icons/south-china-morning-post.png",

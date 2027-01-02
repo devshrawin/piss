@@ -51,7 +51,10 @@
  ],
  "leads": {},
  "publishers": {
+  "Facebook": "icons/facebook.png",
   "Gulf News": "icons/gulf-news.png",
+  "The Business Standard": "icons/the-business-standard.png",
+  "The Peninsula Qatar": "icons/the-peninsula-qatar.png",
   "The Times of India": "icons/the-times-of-india.png"
  }
 }

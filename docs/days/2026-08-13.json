@@ -134,11 +134,14 @@
   }
  },
  "publishers": {
+  "CBC": "icons/cbc.png",
+  "CNBC TV18": "icons/cnbc-tv18.png",
   "Dawn": "icons/dawn.png",
   "Firstpost": "icons/firstpost.png",
   "Khaleej Times": "icons/khaleej-times.png",
   "SAMAA TV": "icons/samaa-tv.png",
   "The Express Tribune": "icons/the-express-tribune.png",
-  "Toronto Star": "icons/toronto-star.png"
+  "Toronto Star": "icons/toronto-star.png",
+  "سانا": "icons/sana-sy.png"
  }
 }

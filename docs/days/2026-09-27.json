@@ -135,11 +135,13 @@
  "publishers": {
   "ABNA English": "icons/abna-english.png",
   "Dawn": "icons/dawn.png",
+  "Facebook": "icons/facebook.png",
   "Geo News": "icons/geo-news.png",
   "India Today": "icons/india-today.png",
   "KabulNow": "icons/kabulnow.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The New Indian Express": "icons/the-new-indian-express.png",
+  "The Statesman": "icons/the-statesman.png",
   "The Times of India": "icons/the-times-of-india.png"
  }
 }

@@ -184,13 +184,17 @@
  },
  "publishers": {
   "Arab News": "icons/arab-news.png",
+  "CBC": "icons/cbc.png",
   "Dawn": "icons/dawn.png",
+  "Deccan Herald": "icons/deccan-herald.png",
   "Dunya News": "icons/dunya-news.png",
   "Pakistan Today": "icons/pakistan-today.png",
   "SAMAA TV": "icons/samaa-tv.png",
   "South China Morning Post": "icons/south-china-morning-post.png",
   "TRT World": "icons/trt-world.png",
   "The Times of India": "icons/the-times-of-india.png",
-  "The Tribune": "icons/the-tribune.png"
+  "The Tribune": "icons/the-tribune.png",
+  "https://quettavoice.com/": "icons/https-quettavoice-com.png",
+  "www.dailyindependent.com.pk": "icons/www-dailyindependent-com-pk.png"
  }
 }

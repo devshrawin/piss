@@ -72,6 +72,7 @@
  "leads": {},
  "publishers": {
   "ANI News": "icons/ani-news.png",
+  "Facebook": "icons/facebook.png",
   "The Times of India": "icons/the-times-of-india.png"
  }
 }

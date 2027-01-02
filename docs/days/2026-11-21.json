@@ -181,8 +181,11 @@
   "Dawn": "icons/dawn.png",
   "Geo News": "icons/geo-news.png",
   "Hindustan Times": "icons/hindustan-times.png",
+  "New York Post": "icons/new-york-post.png",
   "The Express Tribune": "icons/the-express-tribune.png",
+  "The Indian Express": "icons/the-indian-express.png",
   "The Times of India": "icons/the-times-of-india.png",
-  "UrduPoint": "icons/urdupoint.png"
+  "UrduPoint": "icons/urdupoint.png",
+  "https://quettavoice.com/": "icons/https-quettavoice-com.png"
  }
 }

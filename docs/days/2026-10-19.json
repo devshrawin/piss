@@ -281,11 +281,13 @@
   "Dawn": "icons/dawn.png",
   "Dunya News": "icons/dunya-news.png",
   "Geo News": "icons/geo-news.png",
+  "NBC News": "icons/nbc-news.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The Hindu": "icons/the-hindu.png",
   "The Nation": "icons/the-nation.png",
   "The Times of India": "icons/the-times-of-india.png",
   "UrduPoint": "icons/urdupoint.png",
-  "thekabultribune.com": "icons/thekabultribune-com.png"
+  "thekabultribune.com": "icons/thekabultribune-com.png",
+  "www.theuttamhindu.com": "icons/www-theuttamhindu-com.png"
  }
 }

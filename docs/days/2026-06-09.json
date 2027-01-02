@@ -161,6 +161,7 @@
   }
  },
  "publishers": {
+  "8AM Media": "icons/8am-media.png",
   "Arab News": "icons/arab-news.png",
   "Dawn": "icons/dawn.png",
   "NDTV": "icons/ndtv.png",

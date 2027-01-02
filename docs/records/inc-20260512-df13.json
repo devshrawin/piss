@@ -24,6 +24,7 @@
 {"id":"r-983e51db75","title":"Two police officers among nine killed in blast at market in northwestern Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/two-police-officers-among-nine-killed-in-blast-at-market-in-northwestern-pakistan-2643236","via_google":false,"published":"2026-05-12T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"}
 ],
 "publishers":{
-"Arab News":"icons/arab-news.png"
+"Arab News":"icons/arab-news.png",
+"Facebook":"icons/facebook.png"
 }
 }

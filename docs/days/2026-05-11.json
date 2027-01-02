@@ -78,6 +78,7 @@
  "leads": {},
  "publishers": {
   "Dawn": "icons/dawn.png",
+  "Global Times": "icons/global-times.png",
   "India Today": "icons/india-today.png",
   "Khaama Press": "icons/khaama-press.png"
  }

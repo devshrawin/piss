@@ -36,15 +36,19 @@
 {"id":"r-28ac4954e1","title":"Two policemen guarding polio team martyred in Balochistan's Nushki","publisher":"Geo News","url":"https://www.geo.tv/latest/683150-two-policemen-guarding-polio-team-martyred-in-balochistans-nushki","via_google":false,"published":"2026-09-22T07:00:00Z","toll":2,"kind":"incident","funeral":false,"syndicated":false,"group":9,"rule":"seed"}
 ],
 "publishers":{
+"AP":"icons/ap.png",
 "Anadolu":"icons/anadolu.png",
 "Arab News":"icons/arab-news.png",
 "Balochistan Pulse":"icons/balochistan-pulse.png",
+"CP24":"icons/cp24.png",
+"CTV News":"icons/ctv-news.png",
 "Dawn":"icons/dawn.png",
 "Geo News":"icons/geo-news.png",
 "Khaama Press":"icons/khaama-press.png",
 "The Express Tribune":"icons/the-express-tribune.png",
 "The Pioneer":"icons/the-pioneer.png",
 "The Times of India":"icons/the-times-of-india.png",
-"Washington Post":"icons/washington-post.png"
+"Washington Post":"icons/washington-post.png",
+"https://quettavoice.com/":"icons/https-quettavoice-com.png"
 }
 }

@@ -66,6 +66,8 @@
  "publishers": {
   "Balochistan Pulse": "icons/balochistan-pulse.png",
   "Firstpost": "icons/firstpost.png",
-  "Geo News": "icons/geo-news.png"
+  "Geo News": "icons/geo-news.png",
+  "ITVX": "icons/itvx.png",
+  "www.dailyindependent.com.pk": "icons/www-dailyindependent-com-pk.png"
  }
 }

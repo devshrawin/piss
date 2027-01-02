@@ -78,9 +78,11 @@
  ],
  "leads": {},
  "publishers": {
+  "CBC": "icons/cbc.png",
   "Dawn": "icons/dawn.png",
   "Geo News": "icons/geo-news.png",
   "Hindustan Times": "icons/hindustan-times.png",
-  "The Express Tribune": "icons/the-express-tribune.png"
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Independent": "icons/the-independent.png"
  }
 }

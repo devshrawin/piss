@@ -271,13 +271,18 @@
   "Aaj English TV": "icons/aaj-english-tv.png",
   "Al Jazeera": "icons/al-jazeera.png",
   "Business Recorder": "icons/business-recorder.png",
+  "CP24": "icons/cp24.png",
+  "CTV News": "icons/ctv-news.png",
+  "Euronews.com": "icons/euronews-com.png",
   "Firstpost": "icons/firstpost.png",
   "Global News": "icons/global-news.png",
   "India Today": "icons/india-today.png",
   "Mehr News Agency": "icons/mehr-news-agency.png",
   "NDTV": "icons/ndtv.png",
+  "New York Post": "icons/new-york-post.png",
   "News18": "icons/news18.png",
   "Pakistan Observer": "icons/pakistan-observer.png",
-  "The Times of India": "icons/the-times-of-india.png"
+  "The Times of India": "icons/the-times-of-india.png",
+  "WE News English": "icons/we-news-english.png"
  }
 }

@@ -101,8 +101,11 @@
   }
  },
  "publishers": {
+  "BBC": "icons/bbc.png",
+  "Los Angeles Times": "icons/los-angeles-times.png",
   "The Hindu": "icons/the-hindu.png",
   "The Times of India": "icons/the-times-of-india.png",
-  "The Week": "icons/the-week.png"
+  "The Week": "icons/the-week.png",
+  "www.dailyindependent.com.pk": "icons/www-dailyindependent-com-pk.png"
  }
 }

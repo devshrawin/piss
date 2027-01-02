@@ -35,5 +35,7 @@
   }
  ],
  "leads": {},
- "publishers": {}
+ "publishers": {
+  "France 24": "icons/france-24.png"
+ }
 }

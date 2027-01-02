@@ -110,7 +110,9 @@
  "publishers": {
   "ABNA English": "icons/abna-english.png",
   "Arab News": "icons/arab-news.png",
+  "India TV News": "icons/india-tv-news.png",
   "India Today": "icons/india-today.png",
+  "New York Post": "icons/new-york-post.png",
   "The Times of India": "icons/the-times-of-india.png"
  }
 }

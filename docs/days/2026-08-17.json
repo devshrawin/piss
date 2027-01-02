@@ -57,6 +57,7 @@
  ],
  "leads": {},
  "publishers": {
+  "Deccan Herald": "icons/deccan-herald.png",
   "Geo News": "icons/geo-news.png"
  }
 }

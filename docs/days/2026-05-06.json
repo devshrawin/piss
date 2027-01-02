@@ -86,6 +86,7 @@
   }
  },
  "publishers": {
-  "Arab News": "icons/arab-news.png"
+  "Arab News": "icons/arab-news.png",
+  "The Statesman": "icons/the-statesman.png"
  }
 }

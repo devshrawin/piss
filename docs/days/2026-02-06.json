@@ -100,11 +100,13 @@
  ],
  "leads": {},
  "publishers": {
+  "Facebook": "icons/facebook.png",
   "India Today": "icons/india-today.png",
   "NDTV": "icons/ndtv.png",
   "Pakistan Today": "icons/pakistan-today.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The Hindu": "icons/the-hindu.png",
+  "The Indian Express": "icons/the-indian-express.png",
   "The Nation": "icons/the-nation.png",
   "The Times of India": "icons/the-times-of-india.png"
  }

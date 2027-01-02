@@ -302,19 +302,27 @@
  ],
  "leads": {},
  "publishers": {
+  "AP": "icons/ap.png",
   "ASHARQ AL-AWSAT English": "icons/asharq-al-awsat-english.png",
   "Afghanistan International": "icons/afghanistan-international.png",
   "Al Arabiya English": "icons/al-arabiya-english.png",
   "Al Jazeera": "icons/al-jazeera.png",
   "Anadolu": "icons/anadolu.png",
+  "BBC": "icons/bbc.png",
   "Balochistan Pulse": "icons/balochistan-pulse.png",
   "Business Recorder": "icons/business-recorder.png",
+  "Eastern Mirror": "icons/eastern-mirror.png",
   "Firstpost": "icons/firstpost.png",
   "Geo News": "icons/geo-news.png",
   "Gulf News": "icons/gulf-news.png",
+  "IANS LIVE": "icons/ians-live.png",
+  "NBC News": "icons/nbc-news.png",
   "Nacionale": "icons/nacionale.png",
+  "Ratopati": "icons/ratopati.png",
+  "The Business Standard": "icons/the-business-standard.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The Hindu": "icons/the-hindu.png",
-  "The News Pakistan": "icons/the-news-pakistan.png"
+  "The News Pakistan": "icons/the-news-pakistan.png",
+  "سانا": "icons/sana-sy.png"
  }
 }

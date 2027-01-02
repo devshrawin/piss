@@ -78,10 +78,12 @@
  ],
  "leads": {},
  "publishers": {
+  "Facebook": "icons/facebook.png",
   "Organiser": "icons/organiser.png",
   "Rediff.com": "icons/rediff-com.png",
   "Reuters": "icons/reuters.png",
   "The Express Tribune": "icons/the-express-tribune.png",
+  "The Indian Express": "icons/the-indian-express.png",
   "The Times of India": "icons/the-times-of-india.png"
  }
 }

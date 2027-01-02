@@ -163,12 +163,14 @@
  "publishers": {
   "Afghanistan International": "icons/afghanistan-international.png",
   "Al Jazeera": "icons/al-jazeera.png",
+  "Asia News Network": "icons/asia-news-network.png",
   "Dawn": "icons/dawn.png",
   "ETV Bharat": "icons/etv-bharat.png",
   "Firstpost": "icons/firstpost.png",
   "Gulf News": "icons/gulf-news.png",
   "Reuters": "icons/reuters.png",
   "The Express Tribune": "icons/the-express-tribune.png",
+  "The Indian Express": "icons/the-indian-express.png",
   "The News Pakistan": "icons/the-news-pakistan.png",
   "The Tribune": "icons/the-tribune.png"
  }

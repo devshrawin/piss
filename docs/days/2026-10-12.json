@@ -379,15 +379,21 @@
   "Dawn": "icons/dawn.png",
   "Geo News": "icons/geo-news.png",
   "KalingaTV": "icons/kalingatv.png",
+  "Los Angeles Times": "icons/los-angeles-times.png",
   "NDTV": "icons/ndtv.png",
+  "New York Post": "icons/new-york-post.png",
+  "News Arena India": "icons/news-arena-india.png",
   "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
   "Pakistan Today": "icons/pakistan-today.png",
   "SAMAA TV": "icons/samaa-tv.png",
+  "Telegraph India": "icons/telegraph-india.png",
   "The Express Tribune": "icons/the-express-tribune.png",
+  "The Indian Express": "icons/the-indian-express.png",
   "The Pioneer": "icons/the-pioneer.png",
   "The Times of India": "icons/the-times-of-india.png",
   "The Tribune": "icons/the-tribune.png",
   "ThePrint": "icons/theprint.png",
-  "UrduPoint": "icons/urdupoint.png"
+  "UrduPoint": "icons/urdupoint.png",
+  "https://quettavoice.com/": "icons/https-quettavoice-com.png"
  }
 }

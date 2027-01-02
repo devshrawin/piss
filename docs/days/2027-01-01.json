@@ -294,6 +294,20 @@
    "rule": "figure_only"
   },
   {
+   "id": "r-31e4d1faac",
+   "title": "Pakistan, 23 soldiers and 45 militiamen killed in two provinces",
+   "publisher": "Notizie.it",
+   "url": "https://www.notizie.it/en/Pakistan%3A-23-soldiers-and-45-militants-killed-in-two-provinces/",
+   "via_google": false,
+   "published": "2026-12-31T21:17:00Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
    "id": "r-8ffeb7943d",
    "title": "At least 18 soldiers killed in attack in Pakistan",
    "publisher": "Blue Mountains Gazette",
@@ -705,6 +719,29 @@
    "via_google": false,
    "published": "2027-01-01T02:05:08Z",
    "kind": "rollup",
+   "toll": 23,
+   "why": "A combined total of 23, linked to the incident on 31 Dec 2026 in Nushki and the incident on 31 Dec 2026 in South Waziristan; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20261231-669c",
+     "date": "2026-12-31"
+    },
+    {
+     "id": "inc-20261231-e793",
+     "date": "2026-12-31"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
+   "id": "r-91b54b7abd",
+   "title": "Pakistan clashes kill 23 troops, 45 militants",
+   "publisher": "Daily Observer",
+   "url": "https://observerbd.com/news/617680",
+   "via_google": false,
+   "published": "2027-01-01T02:08:08Z",
+   "kind": "incident",
    "toll": 23,
    "why": "A combined total of 23, linked to the incident on 31 Dec 2026 in Nushki and the incident on 31 Dec 2026 in South Waziristan; it adds no deaths of its own.",
    "outcome": "combined",
@@ -1324,6 +1361,29 @@
    "rule": "province"
   },
   {
+   "id": "r-90480cf2d7",
+   "title": "68, including 23 soldiers, killed in Pakistan operations, clashes",
+   "publisher": "CityNewsDhaka",
+   "url": "https://www.citynewsdhaka.com/en/international/news/4787",
+   "via_google": false,
+   "published": "2027-01-01T08:07:32Z",
+   "kind": "rollup",
+   "toll": 23,
+   "why": "A combined total of 23, linked to the incident on 31 Dec 2026 in Nushki and the incident on 31 Dec 2026 in South Waziristan; it adds no deaths of its own.",
+   "outcome": "combined",
+   "incidents": [
+    {
+     "id": "inc-20261231-669c",
+     "date": "2026-12-31"
+    },
+    {
+     "id": "inc-20261231-e793",
+     "date": "2026-12-31"
+    }
+   ],
+   "rule": "combined_total"
+  },
+  {
    "id": "r-ce30e263d7",
    "title": "Pakistan says 45 fighters, 23 soldiers killed in clashes across Balochistan and Khyber Pakhtunkhwa",
    "publisher": "MyIndMakers",
@@ -1468,6 +1528,20 @@
    "rule": "combined_total"
   },
   {
+   "id": "r-9943c8bba9",
+   "title": "Unidentified gunmen kill paramilitary officer in northwest Pakistan",
+   "publisher": "The Week",
+   "url": "https://www.theweek.in/wire-updates/international/2027/01/01/unidentified-gunmen-kill-paramilitary-officer-in-northwest-pakistan.html",
+   "via_google": false,
+   "published": "2027-01-01T11:30:08Z",
+   "kind": "incident",
+   "toll": 1,
+   "why": "Held for review, not counted: A smaller figure than a recent incident in the same area; possibly a separate event.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
    "id": "r-47b9850a86",
    "title": "Pakistan military says 18 soldiers killed in attack near Afghan border",
    "publisher": "PressTV",
@@ -1485,6 +1559,25 @@
     }
    ],
    "rule": "figure_only"
+  },
+  {
+   "id": "r-9b2f9b4f4f",
+   "title": "Aleem Khan pays tribute to 18 soldiers killed in Noshki operation",
+   "publisher": "UrduPoint",
+   "url": "https://www.urdupoint.com/en/pakistan/aleem-khan-pays-tribute-to-18-soldiers-martyr-2324875.html",
+   "via_google": false,
+   "published": "2027-01-01T12:56:01Z",
+   "kind": "incident",
+   "toll": 18,
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261231-669c",
+     "date": "2026-12-31"
+    }
+   ],
+   "rule": "district"
   },
   {
    "id": "r-251069129d",
@@ -1538,6 +1631,20 @@
    "kind": "ambiguous",
    "toll": null,
    "why": "Held for review, not counted: Deaths reported near security forces, but the victims are not identified.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
+   "id": "r-c2768bb593",
+   "title": "Dhaka Unrest, Russian War, Jaishankar’s West Asia Tour, Pakistani Soldiers Killed: Watch MEA Full PC",
+   "publisher": "ANI News",
+   "url": "https://www.aninews.in/videos/national/dhaka-unrest-russian-war-jaishankars-west-asia-tour-pakistani-soldiers-killed-watch-mea-full-pc/",
+   "via_google": false,
+   "published": "2027-01-01T17:03:17Z",
+   "kind": "ambiguous",
+   "toll": null,
+   "why": "Held for review, not counted: Number of security personnel killed is not stated.",
    "outcome": "held",
    "incidents": [],
    "rule": null
@@ -1673,6 +1780,7 @@
  "leads": {},
  "publishers": {
   "ABP Live English": "icons/abp-live-english.png",
+  "ANI News": "icons/ani-news.png",
   "Al Arabiya English": "icons/al-arabiya-english.png",
   "Al Jazeera": "icons/al-jazeera.png",
   "Antigua News": "icons/antigua-news.png",
@@ -1680,10 +1788,12 @@
   "Banglanews24": "icons/banglanews24.png",
   "Bhaskar English": "icons/bhaskar-english.png",
   "Blue Mountains Gazette": "icons/blue-mountains-gazette.png",
+  "CityNewsDhaka": "icons/citynewsdhaka.png",
   "DNP India": "icons/dnp-india.png",
   "DW": "icons/dw.png",
   "Daijiworld": "icons/daijiworld.png",
   "Daily Finland": "icons/daily-finland.png",
+  "Daily Observer": "icons/daily-observer.png",
   "Dailyhunt": "icons/dailyhunt.png",
   "Dawn": "icons/dawn.png",
   "ETV Bharat": "icons/etv-bharat.png",
@@ -1704,10 +1814,12 @@
   "New Age BD": "icons/new-age-bd.png",
   "News18": "icons/news18.png",
   "NewsCord": "icons/newscord.png",
+  "Notizie.it": "icons/notizie-it.png",
   "Organiser": "icons/organiser.png",
   "Pakistan Observer": "icons/pakistan-observer.png",
   "PressTV": "icons/presstv.png",
   "Public TV English": "icons/public-tv-english.png",
+  "RT International": "icons/rt-international.png",
   "Rediff.com": "icons/rediff-com.png",
   "Republic World": "icons/republic-world.png",
   "Revolution Radio": "icons/revolution-radio.png",

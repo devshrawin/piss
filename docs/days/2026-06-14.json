@@ -100,6 +100,9 @@
  "leads": {},
  "publishers": {
   "Aaj English TV": "icons/aaj-english-tv.png",
-  "Firstpost": "icons/firstpost.png"
+  "CBC": "icons/cbc.png",
+  "Firstpost": "icons/firstpost.png",
+  "The Independent": "icons/the-independent.png",
+  "The Statesman": "icons/the-statesman.png"
  }
 }

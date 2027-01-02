@@ -1393,6 +1393,25 @@
    "rule": "district"
   },
   {
+   "id": "r-a5d33ba244",
+   "title": "Security forces kill 23 terrorists in Noshki, surrounding areas; 18 soldiers martyred",
+   "publisher": "GNN | Latest News",
+   "url": "https://gnnhd.tv/news/57367/security-forces-kill-23-terrorists-in-noshki-surrounding-areas-18-soldiers-martyred",
+   "via_google": false,
+   "published": "2026-12-31T17:04:12Z",
+   "kind": "incident",
+   "toll": 18,
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; same district and matching dates.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261231-669c",
+     "date": "2026-12-31"
+    }
+   ],
+   "rule": "district"
+  },
+  {
    "id": "r-ddc40d109c",
    "title": "Five Pakistani soldiers and 22 militants killed during security operations in Khyber Pakhtunkhwa province",
    "publisher": "وكالة سبأ",
@@ -1477,6 +1496,25 @@
    "rule": "combined_total"
   },
   {
+   "id": "r-1aca29b316",
+   "title": "Pakistan Military Says 18 Soldiers Killed in Clashes with Militants in Southwest",
+   "publisher": "ASHARQ AL-AWSAT English",
+   "url": "https://english.aawsat.com/world/5358796-pakistan-military-says-18-soldiers-killed-clashes-militants-southwest",
+   "via_google": false,
+   "published": "2026-12-31T17:34:13Z",
+   "kind": "incident",
+   "toll": 18,
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261231-669c",
+     "date": "2026-12-31"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
    "id": "r-1dd7198d3c",
    "title": "18 Pakistani soldiers, 23 militants killed in Balochistan fighting near Afghan border",
    "publisher": "Türkiye Today",
@@ -1540,6 +1578,25 @@
     }
    ],
    "rule": "combined_total"
+  },
+  {
+   "id": "r-65e31721ab",
+   "title": "Militants target Pakistani troops in flashpoint southwest province and leave 18 soldiers dead",
+   "publisher": "AP",
+   "url": "https://apnews.com/article/pakistan-militant-killings-military-raids-afghanistan-taliban-7db8ef6b3c3f0719b93ab6a0ef6d59f8",
+   "via_google": false,
+   "published": "2026-12-31T17:44:00Z",
+   "kind": "incident",
+   "toll": 18,
+   "why": "Used for the count: reports 18 deaths, matching the incident on 31 Dec 2026 in Nushki; no location is given, but the figure and date point to this incident only.",
+   "outcome": "counted",
+   "incidents": [
+    {
+     "id": "inc-20261231-669c",
+     "date": "2026-12-31"
+    }
+   ],
+   "rule": "figure_only"
   },
   {
    "id": "r-22a8f0be5d",
@@ -1916,6 +1973,13 @@
    "why": "The article does not appear to be about Pakistan."
   },
   {
+   "title": "Man, 24, dies two days after stuck by truck while fleeing police",
+   "publisher": "News Room Guyana",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmQyQjUyTFRnTUJ0RE5GdGs3X2xQbVBEd0h6N195cWxOOEctamJzWkVULURnQ3VyNk9oOWt3aVBqTXpWY29NR2xRbUtuNE5wZVlQcUVBZl9CMGtZVU5aREJjZjF1bzhFcENTOF9WWGJycWNmSDJfSGIyMTN1alhmb1hyVjhTZy1yV1NiOGJ0X1JZYzFFMXdEeDF3?oc=5",
+   "published": "2026-12-31T08:00:00Z",
+   "why": "The article does not appear to be about Pakistan."
+  },
+  {
    "title": "Security forces kill 22 FAK terrorists including wanted ringleader",
    "publisher": "Pakistan Connect",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cc3J1b3oxSVh6WnFWaTF4X2hqUjRMUk9yd25CZ0ZqblFKTDA4bE5tQkItN2RvZ3czWVpDalBuOTBvc3hWYnhtYTBidjJxbTFWZ3N2d3BsX2lvSVhQOE5RNTlRbFlPa1l3MFQ1R1ZVMUo0eFhaanBGTGJ3?oc=5",
@@ -2033,6 +2097,7 @@
  "publishers": {
   "24 News HD": "icons/24-news-hd.png",
   "ANI News": "icons/ani-news.png",
+  "AP": "icons/ap.png",
   "ARY News": "icons/ary-news.png",
   "ASHARQ AL-AWSAT English": "icons/asharq-al-awsat-english.png",
   "Aaj English TV": "icons/aaj-english-tv.png",
@@ -2058,6 +2123,7 @@
   "Egyptian Gazette": "icons/egyptian-gazette.png",
   "Fana News": "icons/fana-news.png",
   "Free Malaysia Today": "icons/free-malaysia-today.png",
+  "GNN | Latest News": "icons/gnn-latest-news.png",
   "Geo News": "icons/geo-news.png",
   "Greenwich Time": "icons/greenwich-time.png",
   "HUM News English": "icons/hum-news-english.png",

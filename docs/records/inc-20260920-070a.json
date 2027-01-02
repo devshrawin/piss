@@ -23,7 +23,7 @@
 ],
 "overrides":[],
 "reports":[
-{"id":"r-bf1744c4b0","title":"Pakistan: Two Army officers among six soldiers killed in Hangu district of Khyber Pakhtunkhwa in TTP attack","publisher":"Organiser","url":"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNWR3R0k0Q0tMbkszRkFWSGFxanFOTXctbmktV1BmOEJndkF0M3NZb0NOaWRmNng1dGtsdUg0QnhkUmk2WlBvUTFQb2E4c0FIWkUyM1I4QWE0ZnA1WUV5MWtmRzhXZTh6V3hxa0JoQkRYdDhmTG9fRjI4TWRLV3RoRDVXMHl5N1dGWmFqanBZbjFpc21tOGpJWTNISmxidUQzSUVHNHBmSmM5cHUtcWM5NFBSRUVqNXBDSXdFYjhhdm1NY2dER2RVaktNNEFKU1pYYk1laEtvSW9JTTdTM3J1UDNuTDBLcGM50gHuAUFVX3lxTE1TSEJWOUhqUDNoalpTSTl2ZTVtaEVZc3A0cVhvMUh3NTZCeGJmdHk3SWV5d3VDWGJSVWVINXJ3RS1QZXhyRFVDUHlEVWdackFyT281Q0ptM1AzR3hCRkdnaXJnY1ZOZDBUUTEzZk5CSjIza2RkSzFkRUhmOFBXTjdKbFVOdFJoTTFoaWMzbU56bzh0Wkw2eHBnekZieFI3WWJiWTEwNFFtcUVFX213dmxaVVJ4cFdiZWpKM2dTaTNXZ3VKcVVwcWFpNUdqQUh1TkVVcGFGbk85emNieWhsRy1GLWFQN29fV1Q2cjNHT1E?oc=5","via_google":true,"published":"2026-09-21T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
+{"id":"r-bf1744c4b0","title":"Pakistan: Two Army officers among six soldiers killed in Hangu district of Khyber Pakhtunkhwa in TTP attack","publisher":"Organiser","url":"https://organiser.org/2026/09/21/381887/world/pakistan-two-army-officers-among-six-soldiers-killed-in-hangu-district-of-khyber-pakhtunkhwa-in-ttp-attack/","via_google":false,"published":"2026-09-21T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"district"},
 {"id":"r-5a48bec1b6","title":"2 officers among 6 servicemen martyred in Hangu ambush","publisher":"The Express Tribune","url":"https://tribune.com.pk/story/2630464/2-officers-among-6-servicemen-martyred-in-hangu-ambush","via_google":false,"published":"2026-09-21T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"district"},
 {"id":"r-4b5077f6ff","title":"Hangu Security Forces Operation Kills 8 Militants, 6 Soldiers Martyred","publisher":"Khyber News","url":"https://khybernews.tv/hangu-security-forces-operation-kills-8-militants-6-soldiers-martyred/","via_google":false,"published":"2026-09-21T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":2,"rule":"district"},
 {"id":"r-3583ed4031","title":"Six Pakistani soldiers killed amid escalating violence","publisher":"A News","url":"https://www.anews.com.tr/world/2026/09/20/six-pakistani-soldiers-killed-amid-escalating-violence","via_google":false,"published":"2026-09-21T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":3,"rule":"figure_only"},
@@ -39,15 +39,18 @@
 {"id":"r-0b59a4e73b","title":"Two officers among six soldiers martyred in exchange of fire in Hangu","publisher":"Geo News","url":"https://www.geo.tv/latest/682915-two-officers-among-six-soldiers-martyred-in-exchange-of-fire-in-hangu","via_google":false,"published":"2026-09-20T07:00:00Z","toll":6,"kind":"incident","funeral":false,"syndicated":false,"group":10,"rule":"seed"}
 ],
 "publishers":{
+"A News":"icons/a-news.png",
 "ARY News":"icons/ary-news.png",
 "Arab News":"icons/arab-news.png",
 "Business Recorder":"icons/business-recorder.png",
 "Daily Independent":"icons/daily-independent.png",
 "Geo News":"icons/geo-news.png",
+"Khyber News":"icons/khyber-news.png",
 "Minute Mirror":"icons/minute-mirror.png",
 "Organiser":"icons/organiser.png",
 "The Express Tribune":"icons/the-express-tribune.png",
 "The Nation":"icons/the-nation.png",
-"The News Pakistan":"icons/the-news-pakistan.png"
+"The News Pakistan":"icons/the-news-pakistan.png",
+"WE News English":"icons/we-news-english.png"
 }
 }

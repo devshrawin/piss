@@ -54,6 +54,20 @@
    "rule": null
   },
   {
+   "id": "r-9e5276f60e",
+   "title": "Five policemen, six militants killed in separate incidents in Pakistan’s western provinces",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/five-policemen-six-militants-killed-in-separate-incidents-in-pakistans-western-provinces-3011469",
+   "via_google": false,
+   "published": "2026-12-30T08:55:02Z",
+   "kind": "rollup",
+   "toll": 5,
+   "why": "Held for review, not counted: Combined figure that does not add up to the listed incidents.",
+   "outcome": "held",
+   "incidents": [],
+   "rule": null
+  },
+  {
    "id": "r-88a43136c2",
    "title": "Two Police Officers Killed in Attack on Polio Security Team in Khyber-Pakhtunkhwa's Mohmand District",
    "publisher": "thekabultribune.com",
@@ -780,6 +794,25 @@
    "rule": "district"
   },
   {
+   "id": "r-45ba4ddab8",
+   "title": "Four police officers killed in militant attack in Pakistan",
+   "publisher": "1News.az",
+   "url": "https://1news.az/en/news/20261230171505975-Four-police-officers-killed-in-militant-attack-in-Pakistan",
+   "via_google": false,
+   "published": "2026-12-30T15:58:25Z",
+   "kind": "incident",
+   "toll": 4,
+   "why": "Supports the incident on 30 Dec 2026 in Dera Ismail Khan, but it reports 4 where the count is 6; no location is given, but the figure and date point to this incident only.",
+   "outcome": "supports",
+   "incidents": [
+    {
+     "id": "inc-20261230-e40f",
+     "date": "2026-12-30"
+    }
+   ],
+   "rule": "figure_only"
+  },
+  {
    "id": "r-ed03e58ff3",
    "title": "Five Pakistani Police Officers Killed in Gun Attack in Khyber Pakhtunkhwa",
    "publisher": "KabulNow",
@@ -996,10 +1029,12 @@
   }
  },
  "publishers": {
+  "1News.az": "icons/1news-az.png",
   "ARY News": "icons/ary-news.png",
   "Abb Takk News": "icons/abb-takk-news.png",
   "Amu TV": "icons/amu-tv.png",
   "Anadolu": "icons/anadolu.png",
+  "Arab News": "icons/arab-news.png",
   "BOL News": "icons/bol-news.png",
   "Balochistan Pulse": "icons/balochistan-pulse.png",
   "Business Recorder": "icons/business-recorder.png",
@@ -1031,6 +1066,7 @@
   "Times of Islamabad": "icons/times-of-islamabad.png",
   "Tribal News Network": "icons/tribal-news-network.png",
   "UrduPoint": "icons/urdupoint.png",
+  "WE News English": "icons/we-news-english.png",
   "sabahnews.net": "icons/sabahnews-net.png",
   "thekabultribune.com": "icons/thekabultribune-com.png",
   "দৈনিক প্রতিদিনের কাগজ": "icons/pkagoj-com.png"

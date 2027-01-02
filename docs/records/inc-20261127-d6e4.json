@@ -24,6 +24,7 @@
 {"id":"r-5a53a7c7e2","title":"Four Pakistani soldiers killed, seven injured in attack on military convoy in Balochistan","publisher":"IANS LIVE","url":"https://ianslive.in/four-pakistani-soldiers-killed-seven-injured-in-attack-on-military-convoy-in-balochistan--20261127172841","via_google":false,"published":"2026-11-27T08:00:00Z","toll":4,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
 ],
 "publishers":{
+"IANS LIVE":"icons/ians-live.png",
 "Organiser":"icons/organiser.png"
 }
 }

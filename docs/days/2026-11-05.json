@@ -339,19 +339,25 @@
  "leads": {},
  "publishers": {
   "ABP Live English": "icons/abp-live-english.png",
+  "AP": "icons/ap.png",
   "Aaj English TV": "icons/aaj-english-tv.png",
   "Al Jazeera": "icons/al-jazeera.png",
   "Anadolu": "icons/anadolu.png",
   "Arab News": "icons/arab-news.png",
   "Balochistan Pulse": "icons/balochistan-pulse.png",
   "Bhaskar English": "icons/bhaskar-english.png",
+  "Eastern Mirror": "icons/eastern-mirror.png",
   "India Today": "icons/india-today.png",
   "Organiser": "icons/organiser.png",
   "Reuters": "icons/reuters.png",
+  "Telangana Today": "icons/telangana-today.png",
+  "The Assam Tribune": "icons/the-assam-tribune.png",
+  "The New Arab": "icons/the-new-arab.png",
   "The Times of India": "icons/the-times-of-india.png",
   "Times Now": "icons/times-now.png",
   "UrduPoint": "icons/urdupoint.png",
   "WION": "icons/wion.png",
-  "Yahoo": "icons/yahoo.png"
+  "Yahoo": "icons/yahoo.png",
+  "theopenpress.in": "icons/theopenpress-in.png"
  }
 }

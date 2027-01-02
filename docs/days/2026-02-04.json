@@ -94,6 +94,7 @@
   }
  },
  "publishers": {
+  "Bd24live": "icons/bd24live.png",
   "Dawn": "icons/dawn.png",
   "Hindustan Times": "icons/hindustan-times.png",
   "The Hindu": "icons/the-hindu.png",

@@ -93,6 +93,7 @@
  ],
  "leads": {},
  "publishers": {
+  "A News": "icons/a-news.png",
   "Anadolu": "icons/anadolu.png",
   "Arab News": "icons/arab-news.png",
   "Daily Ausaf": "icons/daily-ausaf.png",

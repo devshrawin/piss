@@ -57,7 +57,9 @@
  ],
  "leads": {},
  "publishers": {
+  "BBC": "icons/bbc.png",
   "Hindustan Times": "icons/hindustan-times.png",
+  "The Indian Express": "icons/the-indian-express.png",
   "The Times of India": "icons/the-times-of-india.png"
  }
 }

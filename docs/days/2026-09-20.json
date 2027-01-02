@@ -325,8 +325,8 @@
   "inc-20260920-070a": {
    "title": "Pakistan: Two Army officers among six soldiers killed in Hangu district of Khyber Pakhtunkhwa in TTP attack",
    "publisher": "Organiser",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNWR3R0k0Q0tMbkszRkFWSGFxanFOTXctbmktV1BmOEJndkF0M3NZb0NOaWRmNng1dGtsdUg0QnhkUmk2WlBvUTFQb2E4c0FIWkUyM1I4QWE0ZnA1WUV5MWtmRzhXZTh6V3hxa0JoQkRYdDhmTG9fRjI4TWRLV3RoRDVXMHl5N1dGWmFqanBZbjFpc21tOGpJWTNISmxidUQzSUVHNHBmSmM5cHUtcWM5NFBSRUVqNXBDSXdFYjhhdm1NY2dER2RVaktNNEFKU1pYYk1laEtvSW9JTTdTM3J1UDNuTDBLcGM50gHuAUFVX3lxTE1TSEJWOUhqUDNoalpTSTl2ZTVtaEVZc3A0cVhvMUh3NTZCeGJmdHk3SWV5d3VDWGJSVWVINXJ3RS1QZXhyRFVDUHlEVWdackFyT281Q0ptM1AzR3hCRkdnaXJnY1ZOZDBUUTEzZk5CSjIza2RkSzFkRUhmOFBXTjdKbFVOdFJoTTFoaWMzbU56bzh0Wkw2eHBnekZieFI3WWJiWTEwNFFtcUVFX213dmxaVVJ4cFdiZWpKM2dTaTNXZ3VKcVVwcWFpNUdqQUh1TkVVcGFGbk85emNieWhsRy1GLWFQN29fV1Q2cjNHT1E?oc=5",
-   "via_google": true,
+   "url": "https://organiser.org/2026/09/21/381887/world/pakistan-two-army-officers-among-six-soldiers-killed-in-hangu-district-of-khyber-pakhtunkhwa-in-ttp-attack/",
+   "via_google": false,
    "published": "2026-09-21T07:00:00Z"
   },
   "inc-20260920-7692": {
@@ -338,11 +338,13 @@
   }
  },
  "publishers": {
+  "8AM Media": "icons/8am-media.png",
   "ARY News": "icons/ary-news.png",
   "Arab News": "icons/arab-news.png",
   "Associated Press of Pakistan": "icons/associated-press-of-pakistan.png",
   "Business Recorder": "icons/business-recorder.png",
   "Dawn": "icons/dawn.png",
+  "Facebook": "icons/facebook.png",
   "Geo News": "icons/geo-news.png",
   "Hindustan Times": "icons/hindustan-times.png",
   "News18": "icons/news18.png",
@@ -351,8 +353,12 @@
   "The Express Tribune": "icons/the-express-tribune.png",
   "The Hindu": "icons/the-hindu.png",
   "The Nation": "icons/the-nation.png",
+  "The New Arab": "icons/the-new-arab.png",
   "The News Pakistan": "icons/the-news-pakistan.png",
+  "The Shillong Times": "icons/the-shillong-times.png",
   "The Week": "icons/the-week.png",
-  "Washington Post": "icons/washington-post.png"
+  "WE News English": "icons/we-news-english.png",
+  "Washington Post": "icons/washington-post.png",
+  "Мілітарний": "icons/militarnyi-com.png"
  }
 }

@@ -290,16 +290,20 @@
   "ANI News": "icons/ani-news.png",
   "Arab News": "icons/arab-news.png",
   "Business Recorder": "icons/business-recorder.png",
+  "Daily Voice Of Asia": "icons/daily-voice-of-asia.png",
   "Dailyhunt": "icons/dailyhunt.png",
   "Dawn": "icons/dawn.png",
+  "Deccan Herald": "icons/deccan-herald.png",
   "Latest news from Azerbaijan": "icons/latest-news-from-azerbaijan.png",
   "NST Online": "icons/nst-online.png",
   "Pakistan Today": "icons/pakistan-today.png",
   "The Defense Post": "icons/the-defense-post.png",
   "The Economic Times": "icons/the-economic-times.png",
   "The Express Tribune": "icons/the-express-tribune.png",
+  "The National | Your Number One Daily!": "icons/the-national-your-number-one-daily.png",
   "The Times of India": "icons/the-times-of-india.png",
   "Tribal News Network": "icons/tribal-news-network.png",
-  "UrduPoint": "icons/urdupoint.png"
+  "UrduPoint": "icons/urdupoint.png",
+  "WE News English": "icons/we-news-english.png"
  }
 }

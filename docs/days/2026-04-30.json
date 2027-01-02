@@ -56,5 +56,7 @@
   }
  ],
  "leads": {},
- "publishers": {}
+ "publishers": {
+  "Arise News": "icons/arise-news.png"
+ }
 }

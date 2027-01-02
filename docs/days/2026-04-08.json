@@ -29,6 +29,7 @@
  ],
  "leads": {},
  "publishers": {
-  "Hindustan Times": "icons/hindustan-times.png"
+  "Hindustan Times": "icons/hindustan-times.png",
+  "Los Angeles Times": "icons/los-angeles-times.png"
  }
 }

@@ -100,7 +100,11 @@
  "leads": {},
  "publishers": {
   "Afghanistan International": "icons/afghanistan-international.png",
+  "BBC": "icons/bbc.png",
+  "CBC": "icons/cbc.png",
+  "CTV News": "icons/ctv-news.png",
   "Hindustan Times": "icons/hindustan-times.png",
+  "NBC News": "icons/nbc-news.png",
   "ThePrint": "icons/theprint.png"
  }
 }

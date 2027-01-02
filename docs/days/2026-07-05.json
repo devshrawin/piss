@@ -235,6 +235,7 @@
   }
  },
  "publishers": {
+  "ANHA": "icons/anha.png",
   "Arab News": "icons/arab-news.png",
   "Daily Pakistan": "icons/daily-pakistan.png",
   "Dawn": "icons/dawn.png",
@@ -246,6 +247,7 @@
   "Pakistan Today": "icons/pakistan-today.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The Times of India": "icons/the-times-of-india.png",
+  "WE News English": "icons/we-news-english.png",
   "sabahnews.net": "icons/sabahnews-net.png"
  }
 }

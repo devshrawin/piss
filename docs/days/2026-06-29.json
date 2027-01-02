@@ -98,6 +98,8 @@
  "publishers": {
   "Al Jazeera": "icons/al-jazeera.png",
   "Borneo Bulletin": "icons/borneo-bulletin.png",
-  "Dawn": "icons/dawn.png"
+  "Daily Maverick": "icons/daily-maverick.png",
+  "Dawn": "icons/dawn.png",
+  "Facebook": "icons/facebook.png"
  }
 }

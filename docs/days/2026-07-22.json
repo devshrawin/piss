@@ -234,18 +234,28 @@
  "publishers": {
   "Arab News": "icons/arab-news.png",
   "Daily Excelsior": "icons/daily-excelsior.png",
+  "Deccan Herald": "icons/deccan-herald.png",
   "ETV Bharat": "icons/etv-bharat.png",
   "Firstpost": "icons/firstpost.png",
   "Geo News": "icons/geo-news.png",
+  "Greater Kashmir": "icons/greater-kashmir.png",
   "Hindustan Times": "icons/hindustan-times.png",
   "India Today": "icons/india-today.png",
+  "Livemint": "icons/livemint.png",
   "NDTV": "icons/ndtv.png",
+  "News On AIR": "icons/news-on-air.png",
   "News18": "icons/news18.png",
+  "Ratopati": "icons/ratopati.png",
   "Reuters": "icons/reuters.png",
+  "Scroll.in": "icons/scroll-in.png",
+  "Telangana Today": "icons/telangana-today.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The Hindu": "icons/the-hindu.png",
+  "The Indian Express": "icons/the-indian-express.png",
   "The New Indian Express": "icons/the-new-indian-express.png",
+  "The Statesman": "icons/the-statesman.png",
   "The Times of India": "icons/the-times-of-india.png",
-  "The Week": "icons/the-week.png"
+  "The Week": "icons/the-week.png",
+  "TheWire.in": "icons/thewire-in.png"
  }
 }

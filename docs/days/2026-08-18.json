@@ -95,8 +95,10 @@
  "publishers": {
   "ANI News": "icons/ani-news.png",
   "Dawn": "icons/dawn.png",
+  "FDD's Long War Journal": "icons/fdd-s-long-war-journal.png",
   "Fana News": "icons/fana-news.png",
   "Geo News": "icons/geo-news.png",
-  "The Express Tribune": "icons/the-express-tribune.png"
+  "The Express Tribune": "icons/the-express-tribune.png",
+  "The Indian Express": "icons/the-indian-express.png"
  }
 }

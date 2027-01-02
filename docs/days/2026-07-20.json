@@ -78,6 +78,8 @@
  ],
  "leads": {},
  "publishers": {
+  "Eurasia Review": "icons/eurasia-review.png",
+  "Facebook": "icons/facebook.png",
   "News18": "icons/news18.png",
   "The Times of India": "icons/the-times-of-india.png",
   "ThePrint": "icons/theprint.png"

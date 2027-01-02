@@ -324,17 +324,24 @@
   "Anadolu": "icons/anadolu.png",
   "Dawn": "icons/dawn.png",
   "ETV Bharat": "icons/etv-bharat.png",
+  "Facebook": "icons/facebook.png",
   "Firstpost": "icons/firstpost.png",
   "Geo News": "icons/geo-news.png",
   "Gulf News": "icons/gulf-news.png",
+  "Gulf Today": "icons/gulf-today.png",
   "KabulNow": "icons/kabulnow.png",
+  "Kashmir Observer": "icons/kashmir-observer.png",
   "Mathrubhumi English": "icons/mathrubhumi-english.png",
   "Pakistan Today": "icons/pakistan-today.png",
+  "Scroll.in": "icons/scroll-in.png",
+  "Sky News": "icons/sky-news.png",
   "South China Morning Post": "icons/south-china-morning-post.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The Hindu": "icons/the-hindu.png",
+  "The Independent": "icons/the-independent.png",
   "The Nation": "icons/the-nation.png",
   "The Times of India": "icons/the-times-of-india.png",
-  "UrduPoint": "icons/urdupoint.png"
+  "UrduPoint": "icons/urdupoint.png",
+  "Voicepk.net": "icons/voicepk-net.png"
  }
 }

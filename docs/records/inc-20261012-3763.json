@@ -24,6 +24,7 @@
 {"id":"r-8afdcb3eb5","title":"Constable among two killed in militant attack on police in southwestern Pakistan","publisher":"Arab News","url":"https://www.arabnews.pk/pakistan/constable-among-two-killed-in-militant-attack-on-police-in-southwestern-pakistan-3003943","via_google":false,"published":"2026-10-12T07:00:00Z","toll":1,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"province"}
 ],
 "publishers":{
-"Arab News":"icons/arab-news.png"
+"Arab News":"icons/arab-news.png",
+"https://quettavoice.com/":"icons/https-quettavoice-com.png"
 }
 }

@@ -57,6 +57,8 @@
  ],
  "leads": {},
  "publishers": {
-  "ETV Bharat": "icons/etv-bharat.png"
+  "BBC": "icons/bbc.png",
+  "ETV Bharat": "icons/etv-bharat.png",
+  "France 24": "icons/france-24.png"
  }
 }

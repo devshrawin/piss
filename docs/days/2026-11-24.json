@@ -201,15 +201,20 @@
   "24 News HD": "icons/24-news-hd.png",
   "ARY News": "icons/ary-news.png",
   "Al Jazeera": "icons/al-jazeera.png",
+  "Eurasia Review": "icons/eurasia-review.png",
   "Gulf News": "icons/gulf-news.png",
   "Minute Mirror": "icons/minute-mirror.png",
+  "NBC News": "icons/nbc-news.png",
   "News18": "icons/news18.png",
   "Organiser": "icons/organiser.png",
   "OrissaPOST": "icons/orissapost.png",
   "Reuters": "icons/reuters.png",
+  "Telangana Today": "icons/telangana-today.png",
   "The Express Tribune": "icons/the-express-tribune.png",
+  "The Siasat Daily": "icons/the-siasat-daily.png",
   "The Times of India": "icons/the-times-of-india.png",
   "Tribal News Network": "icons/tribal-news-network.png",
-  "UrduPoint": "icons/urdupoint.png"
+  "UrduPoint": "icons/urdupoint.png",
+  "theopenpress.in": "icons/theopenpress-in.png"
  }
 }

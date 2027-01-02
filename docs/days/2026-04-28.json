@@ -36,6 +36,7 @@
  ],
  "leads": {},
  "publishers": {
+  "Radio Free Europe": "icons/radio-free-europe.png",
   "The Economic Times": "icons/the-economic-times.png"
  }
 }

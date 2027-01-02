@@ -237,8 +237,11 @@
  "publishers": {
   "Anadolu": "icons/anadolu.png",
   "Arab News": "icons/arab-news.png",
+  "CTV News": "icons/ctv-news.png",
   "Dawn": "icons/dawn.png",
+  "Facebook": "icons/facebook.png",
   "Geo News": "icons/geo-news.png",
+  "Qatar news agency": "icons/qatar-news-agency.png",
   "Reuters": "icons/reuters.png",
   "The Express Tribune": "icons/the-express-tribune.png",
   "The Hindu": "icons/the-hindu.png",

@@ -228,6 +228,7 @@
   }
  },
  "publishers": {
+  "8AM Media": "icons/8am-media.png",
   "ARY News": "icons/ary-news.png",
   "Arab News": "icons/arab-news.png",
   "Balochistan Pulse": "icons/balochistan-pulse.png",
@@ -240,6 +241,7 @@
   "Minute Mirror": "icons/minute-mirror.png",
   "Pakistan Today": "icons/pakistan-today.png",
   "The Express Tribune": "icons/the-express-tribune.png",
-  "UrduPoint": "icons/urdupoint.png"
+  "UrduPoint": "icons/urdupoint.png",
+  "WE News English": "icons/we-news-english.png"
  }
 }

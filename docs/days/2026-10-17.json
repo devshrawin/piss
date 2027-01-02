@@ -143,6 +143,7 @@
   }
  },
  "publishers": {
+  "8AM Media": "icons/8am-media.png",
   "Arab News": "icons/arab-news.png",
   "Bhaskar English": "icons/bhaskar-english.png",
   "Daily Times": "icons/daily-times.png",

@@ -439,6 +439,7 @@
  "leads": {},
  "publishers": {
   "Dawn": "icons/dawn.png",
+  "Edition.mv": "icons/edition-mv.png",
   "Firstpost": "icons/firstpost.png",
   "Geo News": "icons/geo-news.png",
   "Gulf News": "icons/gulf-news.png",
@@ -450,7 +451,12 @@
   "Pajhwok Afghan News": "icons/pajhwok-afghan-news.png",
   "Reuters": "icons/reuters.png",
   "SUCH TV": "icons/such-tv.png",
+  "Telangana Today": "icons/telangana-today.png",
+  "The Boston Globe": "icons/the-boston-globe.png",
   "The Express Tribune": "icons/the-express-tribune.png",
+  "The Independent": "icons/the-independent.png",
+  "The Jerusalem Post": "icons/the-jerusalem-post.png",
+  "The Straits Times": "icons/the-straits-times.png",
   "The Times of India": "icons/the-times-of-india.png",
   "Washington Post": "icons/washington-post.png",
   "وكالة سبأ": "icons/saba-ye.png"

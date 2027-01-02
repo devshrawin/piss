@@ -24,5 +24,7 @@
 "reports":[
 {"id":"r-7e31e163e9","title":"9 security personnel killed, 21 injured in suicide attack in northwest Pakistan","publisher":"سانا","url":"https://sana.sy/en/international/2316866/","via_google":false,"published":"2026-05-15T07:00:00Z","toll":9,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"seed"}
 ],
-"publishers":{}
+"publishers":{
+"سانا":"icons/sana-sy.png"
+}
 }

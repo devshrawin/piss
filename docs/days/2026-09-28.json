@@ -276,12 +276,15 @@
   }
  },
  "publishers": {
+  "AP": "icons/ap.png",
   "Anadolu": "icons/anadolu.png",
   "Arab News": "icons/arab-news.png",
+  "Asia News Network": "icons/asia-news-network.png",
   "Associated Press of Pakistan": "icons/associated-press-of-pakistan.png",
   "Balochistan Pulse": "icons/balochistan-pulse.png",
   "Dawn": "icons/dawn.png",
   "Geo News": "icons/geo-news.png",
+  "Independent News Pakistan": "icons/independent-news-pakistan.png",
   "Moneycontrol.com": "icons/moneycontrol-com.png",
   "New Age BD": "icons/new-age-bd.png",
   "SUCH TV": "icons/such-tv.png",

@@ -159,7 +159,11 @@
   }
  },
  "publishers": {
+  "AP": "icons/ap.png",
   "Anadolu": "icons/anadolu.png",
+  "CTV News": "icons/ctv-news.png",
+  "Facebook": "icons/facebook.png",
+  "India TV News": "icons/india-tv-news.png",
   "India Today": "icons/india-today.png",
   "Organiser": "icons/organiser.png",
   "TRT World": "icons/trt-world.png",

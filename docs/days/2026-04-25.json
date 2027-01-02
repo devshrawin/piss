@@ -66,6 +66,7 @@
   }
  },
  "publishers": {
-  "Dawn": "icons/dawn.png"
+  "Dawn": "icons/dawn.png",
+  "The Indian Express": "icons/the-indian-express.png"
  }
 }

@@ -87,7 +87,9 @@
  "leads": {},
  "publishers": {
   "Amu TV": "icons/amu-tv.png",
+  "Facebook": "icons/facebook.png",
   "India Today": "icons/india-today.png",
+  "Los Angeles Times": "icons/los-angeles-times.png",
   "Rediff.com": "icons/rediff-com.png"
  }
 }

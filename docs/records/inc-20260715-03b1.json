@@ -33,7 +33,9 @@
 {"id":"r-0f157aeb15","title":"Twin attacks by militants kill 3 police officers, wound 20 in restive northwest Pakistan","publisher":"AP","url":"https://apnews.com/article/pakistan-twin-militant-attacks-northwest-afghanistan-b22a0c1ba54d8925ab93eaf20fa5a710","via_google":false,"published":"2026-07-15T07:00:00Z","toll":3,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"seed"}
 ],
 "publishers":{
+"AP":"icons/ap.png",
 "Arab News":"icons/arab-news.png",
+"CTV News":"icons/ctv-news.png",
 "Dawn":"icons/dawn.png",
 "Pajhwok Afghan News":"icons/pajhwok-afghan-news.png",
 "SAMAA TV":"icons/samaa-tv.png",

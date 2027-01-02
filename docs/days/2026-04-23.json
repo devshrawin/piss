@@ -44,6 +44,8 @@
  ],
  "leads": {},
  "publishers": {
+  "AL.com": "icons/al-com.png",
+  "AP": "icons/ap.png",
   "The Current": "icons/the-current.png"
  }
 }

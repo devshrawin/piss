@@ -127,8 +127,10 @@
   "Dawn": "icons/dawn.png",
   "Geo News": "icons/geo-news.png",
   "The Express Tribune": "icons/the-express-tribune.png",
+  "The Independent": "icons/the-independent.png",
   "The Nation": "icons/the-nation.png",
   "The Times of India": "icons/the-times-of-india.png",
-  "Washington Post": "icons/washington-post.png"
+  "Washington Post": "icons/washington-post.png",
+  "vijesti.me": "icons/vijesti-me.png"
  }
 }
