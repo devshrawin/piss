@@ -28,7 +28,7 @@ Each article is stored once in `data/reports.jsonl`, with the decision made abou
 | Kind | Meaning | Effect on the count |
 |---|---|---|
 | `incident` | States a number of security-force deaths in one event or operation | Yes |
-| `rollup` | Adds up several events ("separate attacks", two places or provinces) | Supports existing incidents, never adds deaths |
+| `rollup` | Adds up several events ("separate attacks", two places or provinces) | Supports existing incidents, never adds deaths. A headline with one security death and several places is read as an incident with no district |
 | `claim` | The figure comes from, or rests only on, a militant group or foreign government | None; shown as an attributed claim |
 | `recap` | Historical, periodic or statistical ("this year", think-tank reports, anniversaries) | None |
 | `opinion` | Opinion, editorial, explainer, fact-check, interview | None |
@@ -117,7 +117,7 @@ Google News sometimes lists an old story under a new date. Once the publisher's 
 
 ## Backfilled period
 
-Tracking starts on 1 January 2026. January to November 2026 was collected afterwards, in January 2027, from Google News searches limited to past date windows (four days, then single days for the searches that gained from it); direct feeds do not reach back. It is marked as a backfill in `data/runs.jsonl` and does not count as an update. Coverage of past dates is thinner than of current news: a search for a past window returns only part of what was published, many articles are known by headline alone, and links to publishers were looked up for the articles that incidents rest on, not for all. Monthly counts for this period are therefore more likely to be short than those collected as events happened.
+Tracking starts on 1 January 2026. January to November 2026 was collected afterwards, in January 2027, from Google News searches limited to past date windows (four days, then single days for the searches that gained from it, plus the `backfill_queries` listed in `config.yaml`, which routine updates do not run); direct feeds do not reach back. It is marked as a backfill in `data/runs.jsonl` and does not count as an update. Coverage of past dates is thinner than of current news: a search for a past window returns only part of what was published, many articles are known by headline alone, and links to publishers were looked up for the articles that incidents rest on, not for all. Monthly counts for this period are therefore more likely to be short than those collected as events happened.
 
 ## Updates
 
@@ -154,3 +154,4 @@ Fetched articles that are not stored, although the headline has both a death wor
 - A story re-dated by Google News long after the event cannot always be recognised.
 - An incident's ID can change if an earlier article about it is found later. Corrections follow it, and `data/id_aliases.json` maps each retired ID to the incident that now holds most of its articles.
 - Google News supplies headlines only for many publishers, so those articles carry less location and date detail.
+- January to November 2026 were collected after the fact and are incomplete. Their monthly counts should be read as minimums of what was reported, not as totals for the period.

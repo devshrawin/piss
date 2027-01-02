@@ -240,6 +240,11 @@ def scan(sentence):
         among = re.match(rf"\s+(?:[A-Z][a-z]+\s+){{0,2}}among (?:the )?(?:(?P<total>{NUM})\s+)?(?:[a-z]+\s+){{0,2}}?"
                          r"(?P<verb>killed|martyred|dead|died|injured)", after)
         incl = re.search(r"\b(?i:killed|dead|died|martyred|martyrs)\b[^.;:]{0,50}?\b(?i:including|among them|among whom)\s+(?:(?:a|an|the)\s+)?$", before, re.I)
+        # "2 officers among 10 security personnel killed": they are part of the 10, which is counted next
+        subset = (among and among["total"] and m["num"] and i + 1 < len(mentions)
+                  and m.end() <= mentions[i + 1].start() <= m.end() + among.start("total"))
+        if subset:
+            continue
         if among and among["verb"] != "injured":
             hit = True
             if m["num"] is None and n == 1 and among["verb"] == "martyred" and among["total"]:
@@ -412,7 +417,7 @@ _RECAP = re.compile(
     r"\b(?:in|during|of) (?:19|20)\d\d\b|\b(?:this|last|past) (?:year|month)\b|\b(?:past|last) (?:\d+|few) "
     r"(?:days|weeks|months|years)\b|\bso far\b|\bsince (?:january|19\d\d|20\d\d)\b|\brecord (?:number|high|\d)|\bon record\b|\bannual\b|\bmonthly\b|"
     r"\banniversary\b|\bremember(?:ed|ing)?\b|\b\d+ years? (?:ago|on|after|since)\b|martyrs'? day|\btimeline\b|"
-    r"\bthis week\b|\bin (?:the )?recent (?:[\w-]+ ){0,3}?(?:attacks|clashes|operations)\b|"
+    r"\bthis week\b|\bin (?:the )?recent (?:[\w-]+ ){0,3}?(?:attacks|clashes|operations|unrest|violence)\b|"
     r"\ba look at\b|\byear in review\b|\bPICSS\b|\bCRSS\b|\bPIPS\b|think[- ]?tank|\bterror(?:ism)? (?:cases|incidents)\b|"
     r"\bin \d+ (?:attacks|incidents|operations)\b|\b20\d\d (?:saw|was|in review)\b|deadliest (?:year|month)", re.I)
 # "third attack this month" and "after a mine attack this month" place one event in a series; they are not round-ups

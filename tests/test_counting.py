@@ -477,3 +477,17 @@ def test_a_small_combined_total_does_not_swallow_other_reports_of_the_same_figur
     other = report(2, 1, district=None, publisher="BBC", province="Balochistan", title="Army major martyred")
     (only,) = incidents([total_, other])
     assert only["province"] == "Balochistan"
+
+
+def test_deaths_over_a_period_of_unrest_are_a_round_up():
+    title = "AJK information secretary says 7 law enforcement personnel martyred in recent unrest"
+    assert read(title)["kind"] == "recap"
+
+
+def test_officers_among_a_security_total_are_not_added_to_it():
+    title = "Pakistan: In TTP attack, 2 Army officers among 10 security personnel killed in Ziarat area"
+    assert read(title)["toll"] == 10
+
+
+def test_ranks_named_among_a_total_are_not_added_to_it():
+    assert read("DSP, inspector among 6 policemen martyred in Kohat terrorist attack")["toll"] == 6

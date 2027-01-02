@@ -144,3 +144,79 @@
   - r-22fd7edf6f
   - r-6302821316
   - r-9676fd5f8e
+- action: set_toll
+  id: inc-20260724-da8f
+  value: 14
+  reason: Dawn, reporting the ISPR statement, gives 14 security personnel (12 soldiers
+    and 2 police) among 15 dead; the fifteenth was a civilian. https://www.dawn.com/news/2018066
+  at: '2027-01-02T04:56:59Z'
+  reports:
+  - r-30fb26a4f5
+  - r-488c46c573
+  - r-5a7a344497
+  - r-5ff54d084a
+  - r-72c2a80c2c
+  - r-a3731c5e75
+  - r-aaab9d5c7a
+  - r-c9614d45cb
+  - r-f71919d793
+  - r-fcfd4071ca
+- action: set_toll
+  id: inc-20260509-c50e
+  value: 15
+  reason: The Express Tribune, two days later, gives 15 police personnel killed in
+    the Bannu checkpost attack; 21 was an early figure. https://tribune.com.pk/story/2607461/death-toll-from-bannu-police-attack-rises-to-15
+  at: '2027-01-02T04:57:01Z'
+  reports:
+  - r-187f58b213
+  - r-198ad7f029
+  - r-1aedc5ed0c
+  - r-1d13b278eb
+  - r-27040250c7
+  - r-34043fd96d
+  - r-4cb979735a
+  - r-4d079b531a
+  - r-541c52e624
+  - r-8b1dc4bfe9
+  - r-8f69842aa0
+  - r-9574c80594
+- action: set_toll
+  id: inc-20260709-2d07
+  value: 18
+  reason: 'Dawn reports the military''s 8 July account: 9 police killed at the Ziarat
+    checkpost, 18 abducted police and 11 soldiers. The 18 here are the abducted officers.
+    https://www.dawn.com/news/2013868'
+  at: '2027-01-02T04:57:03Z'
+  reports:
+  - r-66f7672574
+  - r-e2bb8dfd89
+- action: create
+  id: r-97012aff18
+  value: 12
+  reason: Arab News reports the military spokesman stating on 27 February that 12
+    soldiers were killed in fighting along the Afghan border; no district or province
+    is given. https://www.arabnews.pk/pakistan/pakistan-military-says-12-soldiers-killed-in-border-fighting-as-kabul-calls-for-dialogue-2634685
+  at: '2027-01-02T04:57:40Z'
+- action: exclude
+  id: inc-20261115-974e
+  value: null
+  reason: 'All four soldiers The Nation names are counted elsewhere: the 14 November
+    Balochistan officer and havildar, and the two in North Waziristan from the military''s
+    14 November statement. https://www.nation.com.pk/15-Nov-2026/army-major-three-soldiers-martyred-24-terrorists-killed-security-operations'
+  at: '2027-01-02T04:57:51Z'
+  reports:
+  - r-6e9a47eec9
+  - r-9552b1e980
+  - r-d39b1d5893
+- action: set_toll
+  id: inc-20260901-ef0b
+  value: 5
+  reason: Dawn gives 5 security personnel, including two officers, among 6 dead; the
+    sixth was a Customs Department official. https://www.dawn.com/news/2026635
+  at: '2027-01-02T04:59:48Z'
+  reports:
+  - r-4b9ef35b7f
+  - r-502f8d7683
+  - r-51704009a9
+  - r-7ad732f12f
+  - r-901ac8c083
