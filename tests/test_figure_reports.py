@@ -653,3 +653,9 @@ def test_a_stored_article_whose_page_is_blocked_still_counts(project):
     source = result["sources"][0]
     assert source["status"] == "stored" and source["reading"] and source["passage"] is None
     assert "only the stored headline and excerpt" in source["note"]
+
+
+def test_the_sentence_that_states_the_toll_is_quoted_for_a_number():
+    text = ("Forces killed time evacuating over 1,000 people. Eight soldiers were killed in the ambush. "
+            "The dead were buried on Sunday.")
+    assert fr.passage("number", "1", text) == "Eight soldiers were killed in the ambush."

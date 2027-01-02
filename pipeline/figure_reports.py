@@ -435,7 +435,7 @@ def verdict(problem, value, reading, inc):
 
 def passage(problem, value, text):
     """The sentence of the page that bears most on the reported value, for a maintainer to read."""
-    from .extract import clean, sentences
+    from .extract import clean, scan, sentences
     terms = []
     if value and problem == "place":
         terms = [value.split(",")[0]]
@@ -445,6 +445,8 @@ def passage(problem, value, text):
     found = []
     for sentence in sentences(clean(text)[:20_000]):
         score = 2 * any(re.search(rf"\b{re.escape(t)}\b", sentence, re.I) for t in terms) + bool(deaths.search(sentence))
+        if problem != "place" and scan(sentence).count:  # it states a toll of security personnel
+            score += 2
         if score:
             found.append((-score, len(found), sentence))
     return min(found)[2][:280] if found else None
