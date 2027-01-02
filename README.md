@@ -6,7 +6,7 @@ PISS (Pakistan Institute of Security Studies) is an independent, automated resea
 
 The Casualty Monitor is a public record of deaths of Pakistani security personnel (military, paramilitary and police) **as reported in English-language news**, with links to the source articles. Only deaths are counted. It is not an official count, and no person checks each figure before it appears.
 
-Site: <https://devshrawin.github.io/piss/>
+Site: <https://pissmonitor.dpdns.org/>
 
 ## What it shows
 
@@ -106,7 +106,7 @@ Check the review queue on the site regularly: unclear articles, attributed claim
 2. **Settings > Pages**: **Deploy from a branch**, branch `main`, folder `/docs`.
 3. Only if your organisation restricts Actions: **Settings > Actions > General > Workflow permissions**, allow **Read and write permissions**.
 4. **Actions > Update data > Run workflow** once, to fill the data.
-5. Change the site address in `docs/index.html` and `docs/404.html`. Generated pages take it from `repo` in `config.yaml`.
+5. Change the site address in `pipeline/address.py`, `docs/index.html` and `docs/CNAME`, which a test checks against each other. Without a custom domain, delete `docs/CNAME` and its test, and put your repository's name in front of the paths in `docs/404.html`.
 
 No API keys or secrets are needed. GitHub Actions and Pages are free for public repositories.
 

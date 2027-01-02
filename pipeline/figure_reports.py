@@ -32,9 +32,10 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import quote, urljoin, urlsplit, urlunsplit
 
+from .address import SITE
+
 ROOT = Path(__file__).resolve().parent.parent
 BOT = "github-actions[bot]"
-SITE = "https://devshrawin.github.io/piss/"
 REPORT_LABEL, CHECKED, NEEDS, ACCEPTED, DECLINED = (
     "figure report", "sources checked", "needs information", "accepted", "declined")
 MARKER = "<!-- figure-report:v1 "

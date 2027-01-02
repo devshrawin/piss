@@ -659,3 +659,10 @@ def test_the_sentence_that_states_the_toll_is_quoted_for_a_number():
     text = ("Forces killed time evacuating over 1,000 people. Eight soldiers were killed in the ambush. "
             "The dead were buried on Sunday.")
     assert fr.passage("number", "1", text) == "Eight soldiers were killed in the ambush."
+
+
+@pytest.mark.parametrize("site", ["https://devshrawin.github.io/piss/", fr.SITE])
+def test_reports_sent_from_the_old_and_the_new_address_are_read(site):
+    page = f"{site}incident/inc-20261210-abcd/"
+    fields, problems = fr.parse_form(form("inc-20261210-abcd", page=page))
+    assert not problems and fields["page"] == page and fields["record"] == "inc-20261210-abcd"

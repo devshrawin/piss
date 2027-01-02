@@ -13,7 +13,7 @@ stale=0
 for f in *.html *.js; do
   new=$(strip "$f" | sed -E \
     -e "s#(from '\./[a-z-]+\.js)'#\1?v=$version'#g" \
-    -e "s#((src|href)=\"(/piss/)?[a-z-]+\.(js|css))\"#\1?v=$version\"#g")
+    -e "s#((src|href)=\"/?[a-z-]+\.(js|css))\"#\1?v=$version\"#g")
   if [[ "$new" != "$(cat "$f")" ]]; then
     if [[ "${1:-}" == "--check" ]]; then echo "docs/$f has an out-of-date asset version"; stale=1
     else printf '%s\n' "$new" > "$f"; fi

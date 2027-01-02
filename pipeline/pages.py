@@ -14,6 +14,7 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import quote, urlencode, urlsplit
 
+from .address import SITE
 from .common import pkt_date, parse_iso, write_atomic
 from .days import headline_report
 
@@ -222,9 +223,8 @@ def initials(name):
 class Site:
     def __init__(self, data, records, docs, aliases):
         self.data, self.records, self.docs, self.aliases = data, records, docs, aliases
-        owner, _, repo = data["repo"].partition("/")
         self.repo = data["repo"]
-        self.url = f"https://{owner.lower()}.github.io/{repo}/"
+        self.url = SITE
         self.incidents = sorted(data["incidents"], key=lambda i: (i["date"], i["id"]))
         self.by_id = {i["id"]: i for i in self.incidents}
         self.today = data["daily"][-1]["date"] if data["daily"] else data["tracking_start"]

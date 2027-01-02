@@ -101,7 +101,7 @@ def test_every_page_is_complete_and_escapes_remote_values(tmp_path):
 def test_links_between_pages_resolve_and_the_sitemap_lists_them(tmp_path):
     docs, data = render(tmp_path, reports_())
     sitemap = re.findall(r"<loc>(.*?)</loc>", (docs / "sitemap.xml").read_text())
-    site = "https://devshrawin.github.io/piss/"
+    site = "https://pissmonitor.dpdns.org/"
     assert site in sitemap and f"{site}reports/" in sitemap
     for i in data["incidents"]:
         assert f"{site}incident/{i['id']}/" in sitemap
@@ -148,7 +148,7 @@ def test_aliased_ids_redirect_and_a_bad_alias_file_is_tolerated(tmp_path):
         "inc-20261201-old1": current, "inc-20261201-old2": current}
     page = Page(docs / "incident/inc-20261201-old1/index.html")
     assert page.meta["refresh"] == f"0; url=../{current}/" and page.meta["robots"] == "noindex"
-    assert ("link", {"rel": "canonical", "href": f"https://devshrawin.github.io/piss/incident/{current}/"}) in page.tags
+    assert ("link", {"rel": "canonical", "href": f"https://pissmonitor.dpdns.org/incident/{current}/"}) in page.tags
     assert "inc-20261201-old1" not in (docs / "sitemap.xml").read_text()
     assert not (tmp_path / "x").exists()
     for bad in ("not json", "[1, 2]"):
@@ -185,7 +185,7 @@ def test_report_links_and_report_numbers(tmp_path):
         link = next(u for u in Page(docs / path / "index.html").links if "issues/new" in u)
         assert link == ("https://github.com/devshrawin/piss/issues/new?template=report-figure.yml"
                         f"&title=Figure%20report%3A%20{record}&record={record}"
-                        f"&page=https%3A%2F%2Fdevshrawin.github.io%2Fpiss%2F{path.replace('/', '%2F')}")
+                        f"&page=https%3A%2F%2Fpissmonitor.dpdns.org%2F{path.replace('/', '%2F')}")
 
 
 def test_names_come_from_the_scripts_and_wording_matches():
@@ -257,3 +257,12 @@ def test_incomplete_earlier_period_stays_out_of_the_headline_total(tmp_path, mon
     assert "previous week is incomplete" in text("week/2026-W51")
     rows = (docs / "incidents.csv").read_text().splitlines()
     assert sorted(r.rsplit(",", 1)[1] for r in rows[1:]) == ["complete", "incomplete period", "incomplete period"]
+
+
+def test_the_hand_written_files_carry_the_site_address():
+    from pipeline.address import SITE
+    from pipeline.common import ROOT
+    assert SITE == f"https://{(ROOT / 'docs/CNAME').read_text().strip()}/"
+    index, missing = ((ROOT / f"docs/{n}.html").read_text(encoding="utf-8") for n in ("index", "404"))
+    assert f'<link rel="canonical" href="{SITE}">' in index and f'content="{SITE}share.png"' in index
+    assert "/piss/" not in missing and ".github.io" not in index + missing
