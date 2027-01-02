@@ -144,3 +144,19 @@
   - r-22fd7edf6f
   - r-6302821316
   - r-9676fd5f8e
+- action: set_location
+  id: inc-20261212-b67d
+  value: Lasbela, Balochistan
+  reason: 'Reader report #6: place corrected from Balochistan to Lasbela, Balochistan.
+    Article checked: https://www.thedailyjagran.com/world/news/balochistan-ambush-kills-eight-pakistani-soldiers-days-after-reko-diq-mine-attack-10339688'
+  at: '2027-01-02T03:59:21Z'
+  issue: 6
+  reports:
+  - r-2212bb63d5
+  - r-31c7748613
+  - r-c61f3d2325
+  - r-da95e4ed54
+  - r-e40fb90b0f
+  - r-f5873a9ccd
+  - r-fd73808ce2
+  - r-ffa10cc37f

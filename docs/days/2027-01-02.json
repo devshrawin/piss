@@ -141,6 +141,13 @@
    "incident_id": "inc-20261229-410e",
    "type": "manual",
    "text": "Manual correction (set_location Tank, Khyber Pakhtunkhwa): Arab News places the checkpoint attack in Tank district. https://www.arabnews.pk/world/militants-kill-five-security-personnel-in-pakistans-northwest-officials-3011373."
+  },
+  {
+   "at": "2027-01-02T03:59:21Z",
+   "incident_id": "inc-20261212-b67d",
+   "type": "manual",
+   "text": "Manual correction (set_location Lasbela, Balochistan): Reader report #6: place corrected from Balochistan to Lasbela, Balochistan. Article checked: https://www.thedailyjagran.com/world/news/balochistan-ambush-kills-eight-pakistani-soldiers-days-after-reko-diq-mine-attack-10339688.",
+   "issue": 6
   }
  ],
  "discarded": [

@@ -2,7 +2,7 @@
 "id":"inc-20261212-b67d",
 "date":"2026-12-12",
 "date_basis":"published",
-"district":null,
+"district":"Lasbela",
 "province":"Balochistan",
 "branch":"military",
 "toll":8,
@@ -14,11 +14,15 @@
 "figures":[
 {"toll":8,"sources":8,"publishers":["ABNA English","CGTN","Inshorts","Mehr News Agency","The Daily Jagran","The Times of India","WION","امید رادیو"]}
 ],
-"flags":[],
+"flags":[
+"manual"
+],
 "history":[
 {"at":"2026-12-12T08:00:00Z","from":null,"to":8,"report_id":"r-e40fb90b0f","why":"The Times of India reported 8"}
 ],
-"overrides":[],
+"overrides":[
+{"action":"set_location","value":"Lasbela, Balochistan","reason":"Reader report #6: place corrected from Balochistan to Lasbela, Balochistan. Article checked: https://www.thedailyjagran.com/world/news/balochistan-ambush-kills-eight-pakistani-soldiers-days-after-reko-diq-mine-attack-10339688","at":"2027-01-02T03:59:21Z","issue":6}
+],
 "reports":[
 {"id":"r-f5873a9ccd","title":"Eight Pakistani soldiers killed in attack on military convoy in Balochistan","publisher":"ABNA English","url":"https://en.abna24.com/news/1901485/Eight-Pakistani-soldiers-killed-in-attack-on-military-convoy","via_google":false,"published":"2026-12-14T08:00:00Z","toll":8,"kind":"incident","funeral":false,"syndicated":false,"group":0,"rule":"province"},
 {"id":"r-ffa10cc37f","title":"Eight Pakistani soldiers killed in attack on their convoy","publisher":"Mehr News Agency","url":"https://en.mehrnews.com/news/250098/Eight-Pakistani-soldiers-killed-in-attack-on-their-convoy","via_google":false,"published":"2026-12-13T08:00:00Z","toll":8,"kind":"incident","funeral":false,"syndicated":false,"group":1,"rule":"figure_only"},

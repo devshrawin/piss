@@ -200,7 +200,7 @@
    "published": "2026-12-12T08:00:00Z",
    "kind": "incident",
    "toll": 8,
-   "why": "Used for the count: reports 8 deaths, matching the incident on 12 Dec 2026 in Balochistan; it is the article that opened the incident.",
+   "why": "Used for the count: reports 8 deaths, matching the incident on 12 Dec 2026 in Lasbela; it is the article that opened the incident.",
    "outcome": "counted",
    "incidents": [
     {
@@ -244,7 +244,15 @@
    "rule": null
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "at": "2027-01-02T03:59:21Z",
+   "incident_id": "inc-20261212-b67d",
+   "type": "manual",
+   "text": "Manual correction (set_location Lasbela, Balochistan): Reader report #6: place corrected from Balochistan to Lasbela, Balochistan. Article checked: https://www.thedailyjagran.com/world/news/balochistan-ambush-kills-eight-pakistani-soldiers-days-after-reko-diq-mine-attack-10339688.",
+   "issue": 6
+  }
+ ],
  "discarded": [
   {
    "title": "Taliban accused of killing 8-month pregnant policewoman, executing her in front of family - World Today News",
