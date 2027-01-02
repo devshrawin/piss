@@ -4,7 +4,7 @@ export const STATUSES = { confirmed: 'Corroborated', pending: 'Pending', exclude
 export const FLAGS = { disputed: 'Figures differ', single_source: 'Single article', manual: 'Corrected', possible_duplicate: 'Possible duplicate' };
 
 export const $ = (sel) => document.querySelector(sel);
-export const state = { data: null, repo: 'devshrawin/piss', day: '', range: 90, limit: 10, icons: {} };
+export const state = { data: null, day: '', range: 90, limit: 10, icons: {} };
 export const addIcons = (map) => { Object.assign(state.icons, map); };
 
 // All remote values reach the page through textContent / text nodes only.
@@ -90,21 +90,8 @@ export function pktDate(iso) {
 /** The address of a generated page, such as incident/<id>/ or day/YYYY-MM-DD/. */
 export const pageUrl = (path) => new URL(path, location.href).href;
 
-export const REPORT_NOTE = 'Wrong number, date, place or branch? Anyone with a free GitHub account can report it, with links to sources. Reports are public: include no personal information.';
-/** The public report form, filled in for one record: an incident id or a YYYY-MM-DD date. */
-export function reportUrl(record, path) {
-  const url = new URL(`https://github.com/${state.repo}/issues/new`);
-  url.searchParams.set('template', 'report-figure.yml');
-  url.searchParams.set('title', `Figure report: ${record}`);
-  url.searchParams.set('record', record);
-  url.searchParams.set('page', pageUrl(path));
-  return url.href;
-}
-export const reportButton = (record, path) => el('a', { class: 'button report', href: reportUrl(record, path), rel: 'noopener noreferrer', text: 'Report this figure' });
-export const reportNote = () => el('p', { class: 'muted small report-note' }, `${REPORT_NOTE} `, el('a', { href: '#report', text: 'How reports are handled' }));
 /** "Report #n" for a correction that came from a public report. */
-export const issueLink = (entry) => (Number.isInteger(entry?.issue) && entry.issue > 0
-  ? [' ', el('a', { class: 'issue', href: `https://github.com/${state.repo}/issues/${entry.issue}`, rel: 'noopener noreferrer', text: `Report #${entry.issue}` })] : null);
+export const issueLink = (entry) => (Number.isInteger(entry?.issue) && entry.issue > 0 ? ` (reader report #${entry.issue})` : null);
 
 export async function fetchJson(path, options) {
   const response = await fetch(path, { cache: 'no-cache', ...options });

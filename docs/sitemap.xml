@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://pissmonitor.dpdns.org/</loc></url>
+  <url><loc>https://pissmonitor.dpdns.org/corrections/</loc></url>
   <url><loc>https://pissmonitor.dpdns.org/day/2026-01-01/</loc></url>
   <url><loc>https://pissmonitor.dpdns.org/day/2026-01-03/</loc></url>
   <url><loc>https://pissmonitor.dpdns.org/day/2026-01-04/</loc></url>
@@ -429,6 +430,7 @@
   <url><loc>https://pissmonitor.dpdns.org/incident/inc-20261230-e40f/</loc></url>
   <url><loc>https://pissmonitor.dpdns.org/incident/inc-20261231-669c/</loc></url>
   <url><loc>https://pissmonitor.dpdns.org/incident/inc-20261231-e793/</loc></url>
+  <url><loc>https://pissmonitor.dpdns.org/methodology/</loc></url>
   <url><loc>https://pissmonitor.dpdns.org/month/2026-01/</loc></url>
   <url><loc>https://pissmonitor.dpdns.org/month/2026-02/</loc></url>
   <url><loc>https://pissmonitor.dpdns.org/month/2026-03/</loc></url>

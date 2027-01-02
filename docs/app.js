@@ -1,11 +1,11 @@
-import { $, el, state, list, str, num, has, fmt, label, plural, place, ago, formatDate, formatTime, hashLink, dayLink, hideTip, addIcons, fetchJson, STALE_HOURS, BRANCHES } from './util.js?v=85d311e7';
-import { renderCharts, renderDailyTable } from './charts.js?v=85d311e7';
-import { renderBreakdown } from './map.js?v=85d311e7';
-import { REGIONS } from './map-data.js?v=85d311e7';
-import { renderLog, openIncident, setupFilters, filterBy, statusTag } from './incidents.js?v=85d311e7';
-import { renderDesk, loadDesk } from './desk.js?v=85d311e7';
-import { article } from './article.js?v=85d311e7';
-import { openDay, closeDay, closeUnavailableDay, setupDayPicker } from './day.js?v=85d311e7';
+import { $, el, state, list, str, num, has, fmt, label, plural, place, ago, formatDate, formatTime, hashLink, dayLink, hideTip, addIcons, fetchJson, STALE_HOURS, BRANCHES } from './util.js?v=9aec3130';
+import { renderCharts, renderDailyTable } from './charts.js?v=9aec3130';
+import { renderBreakdown } from './map.js?v=9aec3130';
+import { REGIONS } from './map-data.js?v=9aec3130';
+import { renderLog, openIncident, setupFilters, filterBy, statusTag } from './incidents.js?v=9aec3130';
+import { renderDesk, loadDesk } from './desk.js?v=9aec3130';
+import { article } from './article.js?v=9aec3130';
+import { openDay, closeDay, closeUnavailableDay, setupDayPicker } from './day.js?v=9aec3130';
 
 const selectDay = (day) => {
   if (location.hash === `#day-${day}`) openDay(day);
@@ -76,13 +76,6 @@ function renderOverview(data) {
     : [el('li', { class: 'muted', text: 'No incidents recorded yet.' })]));
 }
 
-function setRepoLinks() {
-  for (const a of document.querySelectorAll('[data-repo-link]')) {
-    a.href = `https://github.com/${state.repo}${a.dataset.repoLink ? `/${a.dataset.repoLink}` : ''}`;
-    a.rel = 'noopener noreferrer';
-  }
-}
-
 function renderDownloads(data) {
   $('#downloads-years').replaceChildren(...[...list(data.years)].reverse().filter((y) => /^\d{4}$/.test(y)).flatMap((y) => [
     el('a', { class: 'button', href: `download/piss-${y}.json`, download: true, text: `Everything for ${y} (JSON)` }),
@@ -148,8 +141,6 @@ async function openFromHash() {
 function render(data) {
   state.data = data;
   addIcons(data.publishers);
-  if (/^[A-Za-z0-9-]+\/[A-Za-z0-9._-]+$/.test(str(data.repo))) state.repo = data.repo;
-  setRepoLinks();
   $('#loading').hidden = true;
   $('#content').hidden = false;
   renderStatus(data);
@@ -165,7 +156,6 @@ function render(data) {
 }
 
 async function load() {
-  setRepoLinks();
   try {
     const data = await fetchJson('data.json');
     if (!data || typeof data !== 'object' || !data.totals) throw new Error('unexpected format');

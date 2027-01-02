@@ -1,10 +1,10 @@
 // The day record: everything behind one Pakistan-time date, loaded from days/YYYY-MM-DD.json on demand.
 import {
   $, el, state, list, str, num, has, fmt, label, plural, plain, place, formatDate, formatTime, pktDate, hashLink, dayLink,
-  addIcons, issueLink, reportButton, reportNote, BRANCHES,
-} from './util.js?v=85d311e7';
-import { article, firstFew, copyButton, figureText, RULES } from './article.js?v=85d311e7';
-import { statusTag, filterBy } from './incidents.js?v=85d311e7';
+  addIcons, issueLink, BRANCHES,
+} from './util.js?v=9aec3130';
+import { article, firstFew, copyButton, figureText, RULES } from './article.js?v=9aec3130';
+import { statusTag, filterBy } from './incidents.js?v=9aec3130';
 
 const OUTCOMES = [
   ['counted', 'Used for the count', 'Attached to a corroborated incident and reports the figure used.'],
@@ -212,9 +212,7 @@ function body(date, result) {
       day ? el('button', { type: 'button', class: 'button day-csv', text: 'Download this day (CSV)', onclick: () => download(day) }) : null,
       incidents.length ? el('button', { type: 'button', class: 'button day-filter', text: 'Filter the incident list to this day', onclick: () => filterBy({ day: date }) }) : null,
       day ? el('a', { class: 'button permanent', href: `day/${date}/`, text: 'Permanent link' }) : null,
-      copyButton(`day/${date}/`, 'day'),
-      reportButton(date, `day/${date}/`)),
-    reportNote(),
+      copyButton(`day/${date}/`, 'day')),
     el('h3', { text: 'Incidents dated this day' }),
     incidents.length ? firstFew(incidents.map((i) => incidentItem(i, day?.leads?.[i.id])), 'incidents', 'recent day-incidents')
       : el('p', { class: 'muted', text: `No incident is dated ${formatDate(date)}.` }));

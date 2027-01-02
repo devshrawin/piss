@@ -23,6 +23,7 @@ on:
       - data/overrides.yaml
       - config.yaml
       - gazetteer.yaml
+      - METHODOLOGY.md
       - "pipeline/**"
 
 permissions: {}

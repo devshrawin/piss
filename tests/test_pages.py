@@ -8,6 +8,8 @@ from html.parser import HTMLParser
 import pytest
 
 from pipeline import build, cli, days, pages
+from pipeline.common import config
+from pipeline.days import public_reason
 
 from test_pipeline import article, override, project, report  # noqa: F401  (project is a fixture)
 
@@ -180,12 +182,49 @@ def test_report_links_and_report_numbers(tmp_path):
     full = json.loads((docs / f"records/{ident}.json").read_text())
     assert sorted(o.get("issue", 0) for o in full["overrides"]) == [0, 12, 34]
     text = (docs / f"incident/{ident}/index.html").read_text()
-    assert "Report #12" in text and "Report #34" in text and "Report #9" not in text
-    for path, record in ((f"incident/{ident}/", ident), (f"day/{full['date']}/", full["date"])):
-        link = next(u for u in Page(docs / path / "index.html").links if "issues/new" in u)
-        assert link == ("https://github.com/devshrawin/piss/issues/new?template=report-figure.yml"
-                        f"&title=Figure%20report%3A%20{record}&record={record}"
-                        f"&page=https%3A%2F%2Fpissmonitor.dpdns.org%2F{path.replace('/', '%2F')}")
+    assert "reader report #12" in text and "(reader report #34)" in text and "reader report #9" not in text
+    # the generated site never leads back to the repository
+    for file in docs.rglob("*"):
+        if file.is_file():
+            assert "github.com/devshrawin" not in file.read_text(errors="ignore").lower(), file
+
+
+def test_nothing_published_names_the_repository_or_its_owner():
+    owner, _, name = config()["repo"].partition("/")
+    for file in pages.SOURCE.rglob("*"):
+        if file.is_file():
+            content = file.read_bytes().lower()
+            assert owner.encode() not in content and f"/{name}/issues".encode() not in content, file
+            if file.parent == pages.SOURCE and file.suffix in (".html", ".js", ".css"):  # not headlines
+                assert b"github" not in content, file
+
+
+def test_a_reason_keeps_its_wording_without_the_repository_address():
+    repo = config()["repo"]
+    assert public_reason(f"See https://github.com/{repo}/issues/12.") == "See reader report #12."
+    assert public_reason(f"https://github.com/{repo}/issues/12#issuecomment-5 agreed") == "reader report #12 agreed"
+    assert public_reason(f"github.com/{repo}/blob/main/x.yaml") == "the project's records"
+    assert public_reason("https://github.com/other/repo/issues/9 (Dawn)") == "https://github.com/other/repo/issues/9 (Dawn)"
+    assert public_reason(None) == ""
+
+
+def test_methodology_page_carries_the_whole_document():
+    text = (pages.ROOT / "METHODOLOGY.md").read_text()
+    page = (pages.SOURCE / "methodology/index.html").read_text()
+    body = str(pages.h("div", {}, pages.markdown(text)))
+    assert body.count("<h2>") == len(re.findall(r"^## ", text, re.M)) and body.count("<h3>") == len(re.findall(r"^### ", text, re.M))
+    assert body.count("<li>") == len(re.findall(r"^(?:- |\d+\. )", text, re.M))
+    assert "**" not in page and "`" not in page and "|---" not in page
+    assert all(pages.esc(name) in page for name in config()["tier1"])
+    assert 'id="major-outlets"' in page
+
+
+def test_corrections_page_lists_each_change_once(tmp_path):
+    docs, data = render(tmp_path, reports_())
+    ident = data["incidents"][0]["id"]
+    render(tmp_path, reports_(), [override("set_toll", ident, 7), override("note", ident)])
+    page = (docs / "corrections/index.html").read_text()
+    assert "Manual corrections (2)" in page and page.count('<span class="kind">Manual</span>') == 2
 
 
 def test_names_come_from_the_scripts_and_wording_matches():
@@ -197,7 +236,6 @@ def test_names_come_from_the_scripts_and_wording_matches():
     assert [k for k, _, _ in pages.outcomes()][:2] == ["counted", "elsewhere"] and len(pages.outcomes()) == 11
     assert pages.labels("util.js", "BRANCHES")["police"] == "Police"
     assert pages.labels("incidents.js", "ACTION_NAMES")["set_toll"] == "Count set"
-    assert f"export const REPORT_NOTE = '{pages.REPORT_NOTE}';" in util
     assert pages.IDENTITY in index and pages.CAVEAT in index
 
 

@@ -12,10 +12,10 @@ from collections import Counter
 from datetime import date, timedelta
 from functools import lru_cache
 from pathlib import Path
-from urllib.parse import quote, urlencode, urlsplit
+from urllib.parse import urlsplit
 
 from .address import SITE
-from .common import pkt_date, parse_iso, write_atomic
+from .common import ROOT, config, parse_iso, pkt_date, write_atomic
 from .days import headline_report
 
 SOURCE = Path(__file__).resolve().parent.parent / "docs"  # the hand-written site files
@@ -24,13 +24,11 @@ ICON_PATH = re.compile(r"icons/[A-Za-z0-9_-][A-Za-z0-9._-]*\.(png|svg|ico|webp|j
 IDENTITY = ("An independent, automated research project. Not an official institute, and not affiliated with any "
             "government or institution.")
 CAVEAT = "Reported deaths, not an official count"
-REPORT_NOTE = ("Wrong number, date, place or branch? Anyone with a free GitHub account can report it, with links to "
-               "sources. Reports are public: include no personal information.")
 NAME = "Pakistan Security Forces Casualty Monitor"
 CSP = "default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'"
 # only files with these names, in these folders, are ever removed
 MANAGED = {"day": r"index\.html", "incident": r"index\.html", "week": r"index\.html", "month": r"index\.html",
-           "reports": r"index\.html", "embed": r"index\.html", "records": r"inc-.*\.json",
+           "reports": r"index\.html", "methodology": r"index\.html", "corrections": r"index\.html", "embed": r"index\.html", "records": r"inc-.*\.json",
            "download": r"(piss|incidents)-\d{4}\.(json|csv)"}
 
 
@@ -223,7 +221,6 @@ def initials(name):
 class Site:
     def __init__(self, data, records, docs, aliases):
         self.data, self.records, self.docs, self.aliases = data, records, docs, aliases
-        self.repo = data["repo"]
         self.url = SITE
         self.incidents = sorted(data["incidents"], key=lambda i: (i["date"], i["id"]))
         self.by_id = {i["id"]: i for i in self.incidents}
@@ -306,7 +303,7 @@ class Site:
             h("source", {"srcset": f"{up}logo-static-dark.svg", "media": "screen and (prefers-color-scheme: dark)"}),
             h("img", {"src": f"{up}logo-static.svg", "alt": "PISS", "width": 90, "height": 25})))
         nav = [("Overview", up, "home"), ("Incidents", f"{up}#incidents", "incidents"),
-               ("Reports", f"{up}reports/", "reports"), ("Methodology", f"{up}#methodology", "method")]
+               ("Reports", f"{up}reports/", "reports"), ("Methodology", f"{up}methodology/", "method")]
         trail = [("Casualty Monitor", up), *[(n, None if p is None else up + p) for n, p in crumbs]]
         head = [
             h("meta", {"charset": "utf-8"}),
@@ -383,9 +380,7 @@ class Site:
                   "before it.") if swept and day >= swept else None,
                 h("p", {"cls": "actions"},
                   h("a", {"cls": "button", "href": f"{up}#day-{day}"}, "Open in the interactive record"),
-                  h("a", {"cls": "button", "href": f"{up}days/{day}.json"}, "Data for this day (JSON)"),
-                  self.report_link(day, f"day/{day}/")),
-                self.report_note(up),
+                  h("a", {"cls": "button", "href": f"{up}days/{day}.json"}, "Data for this day (JSON)")),
                 h("h2", {}, "Incidents dated this day"),
                 h("ol", {"cls": "recent day-incidents"}, [self.incident_row(i, up) for i in incidents]) if incidents
                 else h("p", {"cls": "muted"}, f"No incident is dated {nice(day)}."),
@@ -484,23 +479,9 @@ class Site:
                          h("ul", {"cls": "sources"}, rows)))
         return out
 
-    def report_link(self, record, path):
-        """The pre-filled public report for an incident or a day. path: the page's address under the site."""
-        query = urlencode({"template": "report-figure.yml", "title": f"Figure report: {record}", "record": record,
-                           "page": self.url + path}, quote_via=quote)
-        return h("a", {"cls": "button report", "href": f"https://github.com/{quote(self.repo)}/issues/new?{query}",
-                       "rel": "noopener noreferrer"}, "Report this figure")
-
-    def report_note(self, up):
-        return h("p", {"cls": "muted small report-note"}, REPORT_NOTE, " ",
-                 h("a", {"href": f"{up}#report"}, "How reports are handled"))
-
     def issue_link(self, entry):
         n = entry.get("issue")
-        if not isinstance(n, int):
-            return None
-        return [" ", h("a", {"cls": "issue", "href": f"https://github.com/{quote(self.repo)}/issues/{n}",
-                             "rel": "noopener noreferrer"}, f"Report #{n}")]
+        return f" (reader report #{n})" if isinstance(n, int) else None
 
     def change(self, c, up):
         i = self.by_id.get(c["incident_id"])
@@ -641,9 +622,7 @@ class Site:
             h("dl", {"cls": "facts"}, [h("div", {}, h("dt", {}, k), h("dd", {}, v)) for k, v in facts]),
             h("p", {"cls": "actions"},
               h("a", {"cls": "button", "href": f"{up}#{i['id']}"}, "Open in the interactive record"),
-              h("a", {"cls": "button", "href": f"{up}records/{i['id']}.json"}, "Data for this incident (JSON)"),
-              self.report_link(i["id"], f"incident/{i['id']}/")),
-            self.report_note(up),
+              h("a", {"cls": "button", "href": f"{up}records/{i['id']}.json"}, "Data for this incident (JSON)")),
             h("h2", {}, "How the count was reached"),
             h("p", {"cls": "why"}, plain(i["basis"]) or "No explanation recorded."),
             [h("h3", {}, "Figures published"), h("ul", {"cls": "figures"}, figures)] if figures else None,
@@ -952,11 +931,90 @@ class Site:
         self.files["embed/index.html"] = page.replace(
             "</head>", f'<script type="module" src="../embed-page.js?v={version}"></script></head>')
 
+    # ----- methodology and corrections -----
+
+    def methodology(self):
+        text = (ROOT / "METHODOLOGY.md").read_text(encoding="utf-8").partition("\n")[2]  # without its title
+        body = [
+            h("p", {"cls": "kicker"}, "Methodology"), h("h1", {}, "How this record is compiled"),
+            markdown(text),
+            h("h2", {"id": "major-outlets"}, "Major outlets"),
+            h("p", {}, "One of these is enough to corroborate a figure; for any other outlet, two separately worded "
+              "articles are needed."),
+            h("ul", {"cls": "chips outlets"}, [h("li", {}, name) for name in sorted(config()["tier1"], key=str.lower)]),
+        ]
+        self.page("methodology/", "Methodology", f"The rules used to count reported deaths among Pakistan\u2019s "
+                  f"security forces. {CAVEAT}.", body, [("Methodology", None)], current="method", kind="website")
+
+    def corrections(self):
+        """Every manual correction and every revised count, newest first."""
+        found = {}
+        for r in self.records.values():
+            for c in r["changes"]:  # a change is listed on the day it was made and on the day it is about
+                # an article that opened several incidents shows its corrections under each: keep the place it names
+                manual = c["type"] == "manual"
+                key = (c["at"], "" if manual else str(c["incident_id"]), c["text"])
+                district = (self.by_id.get(c["incident_id"]) or {}).get("district")
+                if key not in found or (manual and district and f", {district}," in c["text"]):
+                    found[key] = c
+        ordered = [found[k] for k in sorted(found, reverse=True)]
+        listing = lambda kind: [self.change(c, "../") for c in ordered if (c["type"] == "manual") == kind]
+        manual, revised = listing(True), listing(False)
+        show = lambda items, none: h("ul", {"cls": "queue"}, items) if items else h("p", {"cls": "muted"}, none)
+        body = [
+            h("p", {"cls": "kicker"}, "Corrections"), h("h1", {}, "Corrections and revisions"),
+            h("p", {"cls": "standfirst"}, "Every correction made by a person, with its reason, and every count that "
+              "changed because reporting changed."),
+            h("h2", {}, f"Manual corrections ({fmt(len(manual))})"), show(manual, "No manual correction has been made."),
+            h("h2", {}, f"Revised counts ({fmt(len(revised))})"), show(revised, "No count has been revised."),
+        ]
+        self.page("corrections/", "Corrections and revisions", "Manual corrections and revised counts in the record of "
+                  f"reported deaths among Pakistan\u2019s security forces. {CAVEAT}.", body, [("Corrections", None)],
+                  kind="website")
+
     def sitemap(self):
         urls = [self.url, *sorted(self.listed)]
         return ('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + "".join(f"  <url><loc>{esc(u)}</loc></url>\n" for u in urls) + "</urlset>\n")
+
+
+def _inline(text):
+    """`code` and **bold** in a line of Markdown; everything else is plain text."""
+    out = []
+    for part in re.split(r"(`[^`]+`|\*\*.+?\*\*)", text):
+        if part.startswith("`") and part.endswith("`") and len(part) > 2:
+            out.append(h("code", {}, part[1:-1]))
+        elif part.startswith("**") and part.endswith("**") and len(part) > 4:
+            out.append(h("strong", {}, _inline(part[2:-2])))
+        elif part:
+            out.append(part)
+    return out
+
+
+def markdown(text):
+    """The Markdown that METHODOLOGY.md uses: headings, paragraphs, lists and tables."""
+    out = []
+    for block in re.split(r"\n\s*\n", text.strip()):
+        lines = block.strip().splitlines()
+        heading = re.fullmatch(r"(#{2,3}) (.+)", lines[0])
+        if heading:
+            out.append(h(f"h{len(heading[1])}", {}, _inline(heading[2])))
+            lines = lines[1:]
+        if not lines:
+            continue
+        if lines[0].startswith("|"):
+            head, _, *rows = ([c.strip() for c in line.strip().strip("|").split("|")] for line in lines)
+            out.append(h("div", {"cls": "scroll-x"}, h(
+                "table", {"cls": "text"}, h("thead", {}, h("tr", {}, [h("th", {"scope": "col"}, _inline(c)) for c in head])),
+                h("tbody", {}, [h("tr", {}, [h("td", {}, _inline(c)) for c in row]) for row in rows]))))
+        elif all(line.startswith("- ") for line in lines):
+            out.append(h("ul", {}, [h("li", {}, _inline(line[2:])) for line in lines]))
+        elif all(re.match(r"\d+\. ", line) for line in lines):
+            out.append(h("ol", {}, [h("li", {}, _inline(line.partition(". ")[2])) for line in lines]))
+        else:
+            out.append(h("p", {}, _inline(" ".join(lines))))
+    return out
 
 
 def bounds(kind, day):
@@ -1029,6 +1087,8 @@ def site(data, records, docs, aliases):
     s.days()
     s.incidents_()
     s.embeds()
+    s.methodology()
+    s.corrections()
     return {**s.files, **static_logo(docs), "sitemap.xml": s.sitemap()}
 
 

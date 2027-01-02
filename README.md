@@ -55,7 +55,7 @@ Classification uses rules, not an AI model: the same input gives the same result
 
 ## Reporting and correcting errors
 
-Readers: use **Report an error** on any incident, or open a [**Report a wrong figure**](https://github.com/devshrawin/piss/issues/new?template=report-figure.yml) issue. Give the incident ID (`inc-...`, or a date for a missing death), what is wrong, the correct value and at least one source link. Reports are public, so do not include personal information. An issue changes nothing by itself.
+The site has no report link: nothing on it names this repository or its owner, and a test keeps it so. Reports can still be made here with a [**Report a wrong figure**](https://github.com/devshrawin/piss/issues/new?template=report-figure.yml) issue. Give the incident ID (`inc-...`, or a date for a missing death), what is wrong, the correct value and at least one source link. Reports are public, so do not include personal information. An issue changes nothing by itself.
 
 What happens to a report:
 

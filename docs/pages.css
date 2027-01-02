@@ -67,3 +67,8 @@
 }
 /* the chart is scaled down on a phone, so its lettering is drawn larger */
 @media (max-width: 40rem) { .spark text { font-size: 18px; } }
+
+/* methodology */
+.page table.text td, .page table.text th { text-align: left; vertical-align: top; }
+.page table.text { margin: .5rem 0 1rem; }
+.chips.outlets li { font-size: .85rem; padding: .3rem .6rem; border: 1px solid var(--border); border-radius: 3px; background: var(--card); }

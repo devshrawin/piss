@@ -285,7 +285,6 @@ details[open] > summary .c-cue::after { transform: translateY(2px) rotate(225deg
 .record-foot code { color: var(--muted); margin-left: auto; }
 .copied:empty { display: none; }
 .record-foot .button, .day-actions .button { display: inline-flex; align-items: center; }
-.report-note { margin-bottom: 0; }
 .downloads > .downloads { display: contents; }
 .permalink { flex: 1 1 100%; font-size: .8rem; }
 

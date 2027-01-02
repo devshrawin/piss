@@ -25,9 +25,9 @@
 <link rel="preload" href="fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=85d311e7">
-<noscript><link rel="stylesheet" href="noscript.css?v=85d311e7"></noscript>
-<script type="module" src="app.js?v=85d311e7"></script>
+<link rel="stylesheet" href="styles.css?v=9aec3130">
+<noscript><link rel="stylesheet" href="noscript.css?v=9aec3130"></noscript>
+<script type="module" src="app.js?v=9aec3130"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Dataset","name":"Pakistan Security Forces Casualty Monitor","description":"Reported deaths among Pakistan’s security forces, compiled automatically from news reports, with links to the sources. An independent, automated research project. Not an official institute, and not affiliated with any government or institution. Only deaths are counted.","url":"https://pissmonitor.dpdns.org/","inLanguage":"en","isAccessibleForFree":true,"temporalCoverage":"2026-12-01/..","spatialCoverage":{"@type":"Place","name":"Pakistan"},"measurementTechnique":"Rule-based extraction from English-language news reports","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://pissmonitor.dpdns.org/incidents.csv"}]}
 </script>
@@ -207,10 +207,6 @@
       <p id="review-count" class="muted small" aria-live="polite"></p>
       <ul id="review-list" class="queue"></ul>
       <button type="button" id="review-more" class="button wide" hidden>Show more</button>
-      <div class="howto">
-        <h3>Report a wrong figure</h3>
-        <p>Use &ldquo;Report this figure&rdquo; on any incident or day record. Accepted corrections are published with a reason and a link to the report. <a href="#report">How reports are handled</a></p>
-      </div>
     </section>
 
     <section id="data" aria-labelledby="h-data">
@@ -264,7 +260,7 @@
       <ol>
         <li>Only the latest figure from each outlet is kept.</li>
         <li>Near-identical headlines with the same figure count as one separately worded article.</li>
-        <li>A figure is corroborated if two separately worded articles or one <a data-repo-link="blob/main/config.yaml">major outlet</a> carry it, and it has at least 20% of the support of the best-supported figure. Corroboration means several newsrooms carried the figure, not that they verified it independently; most repeat one official statement.</li>
+        <li>A figure is corroborated if two separately worded articles or one <a href="methodology/#major-outlets">major outlet</a> carry it, and it has at least 20% of the support of the best-supported figure. Corroboration means several newsrooms carried the figure, not that they verified it independently; most repeat one official statement.</li>
         <li>The count is the highest corroborated figure, because figures usually rise as wounded people die. Downward corrections are made by a documented override.</li>
         <li>All other published figures are kept and shown as the lowest and highest reported totals.</li>
       </ol>
@@ -272,7 +268,7 @@
     </details>
     <details>
       <summary><h3>Corrections and audit trail</h3></summary>
-      <p>Manual corrections are recorded with a reason, shown on the incident, and take precedence. The dataset is recomputed from stored articles plus corrections on every run, so a correction survives updates and can be undone. Every figure traces from total to incident to article to outlet link. Each incident carries its figure history and, for every article, the step that attached it. The repository history keeps every earlier published state.</p>
+      <p>Manual corrections are recorded with a reason, shown on the incident, and take precedence. The dataset is recomputed from stored articles plus corrections on every run, so a correction survives updates and can be undone. Every figure traces from total to incident to article to outlet link. Each incident carries its figure history and, for every article, the step that attached it.</p>
     </details>
     <details>
       <summary><h3>Known limits</h3></summary>
@@ -285,7 +281,7 @@
         <li>Many outlets are available only as headlines, which carry less location and date detail.</li>
       </ul>
     </details>
-    <p><a class="standalone" data-repo-link="blob/main/METHODOLOGY.md">Full specification in the repository</a></p>
+    <p><a class="standalone" href="methodology/">Full methodology</a> &middot; <a class="standalone" href="corrections/">All corrections and revisions</a></p>
   </section>
 
   <section id="about" class="prose" aria-labelledby="h-about">
@@ -295,12 +291,11 @@
     <p>Outlet names and icons are shown only to identify sources. They belong to their owners and imply no endorsement of this project, or of them by it.</p>
     <p>Each figure represents people who died. They are presented without commentary.</p>
     <h3 id="report">Report a wrong figure</h3>
-    <p>Anyone with a free GitHub account can report a wrong number, date, place or branch, a duplicate, a missing death or a death that should not be counted. Use &ldquo;Report this figure&rdquo; on the incident or day, or <a data-repo-link="issues/new?template=report-figure.yml">open the report form</a>, and give links to sources.</p>
-    <p>The sources are checked automatically and a person decides. Accepted corrections are published on the record with the reason and a link to the report. Reports are public, so include no personal information.</p>
+    <p>Reports from readers are paused while a form on this site is prepared.</p>
+    <p>When a report is received, its sources are checked automatically and a person decides. Accepted corrections are published on the record with the reason. <a href="corrections/">All corrections and revisions</a></p>
     <h3 id="privacy">Privacy</h3>
-    <p>This site sets no cookies, uses no analytics or trackers, and loads nothing from other websites. Your browser requests only this site&rsquo;s own files. The site is hosted on GitHub Pages, and GitHub may log those requests, including your IP address, under its own privacy statement.</p>
-    <p>Search, filters and CSV downloads of a day are handled in your browser; what you type is not sent anywhere. Following a link to an article or to GitHub opens that site, and its own privacy rules apply; links are set not to tell it which page you came from.</p>
-    <p><a class="standalone" data-repo-link="">Source code and data</a></p>
+    <p>This site sets no cookies, uses no analytics or trackers, and loads nothing from other websites. Your browser requests only this site&rsquo;s own files. The company that hosts the site may log those requests, including your IP address, under its own privacy policy.</p>
+    <p>Search, filters and CSV downloads of a day are handled in your browser; what you type is not sent anywhere. Following a link to an article opens that site, and its own privacy rules apply; links are set not to tell it which page you came from.</p>
   </section>
 </main>
 

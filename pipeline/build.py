@@ -17,7 +17,7 @@ from datetime import date, timedelta
 
 from .common import config, iso, pkt_date, read_json, write_atomic
 from . import pages
-from .days import day_records, icons_for, lead, write_days
+from .days import day_records, icons_for, lead, public_reason, write_days
 from .overrides import load
 from .resolve import resolve
 
@@ -46,7 +46,16 @@ def link_reports(incidents, entries):
                 o["issue"] = number
 
 
+def public_override(entry):
+    """A correction as published: its report number kept, the repository's address taken out of the reason."""
+    if not isinstance(entry, dict) or not isinstance(entry.get("reason"), str):
+        return entry
+    number = issue_number(entry, config()["repo"])
+    return {**entry, "reason": public_reason(entry["reason"]), **({"issue": number} if number else {})}
+
+
 def build(reports, overrides, runs, now, publishers=None, discarded=()):
+    overrides = [public_override(o) for o in overrides]  # before any text is made from them
     start = date.fromisoformat(str(config()["tracking_start"]))
     # days before this were collected afterwards and are incomplete: kept on record, apart from the headline total
     complete = max(start, date.fromisoformat(str(config().get("complete_from") or start)))
@@ -100,7 +109,6 @@ def build(reports, overrides, runs, now, publishers=None, discarded=()):
         "earlier": {"first": start.isoformat(), "last": (complete - timedelta(days=1)).isoformat(), "confirmed": early,
                     "incidents": len(older(counted)), "pending_deaths": sum(i["toll"] for i in older(of("pending"))),
                     "pending_incidents": len(older(of("pending")))} if complete > start else None,
-        "repo": config()["repo"],
         "totals": {"confirmed": total, "today": since(1), "last_7d": since(7), "last_30d": since(30),
                    "incidents": len(confirmed), "pending_deaths": sum(i["toll"] for i in pending),
                    "pending_incidents": len(pending), "low": sum(i["low"] for i in confirmed),

@@ -3,7 +3,7 @@ import json
 import re
 from datetime import date, timedelta
 
-from .common import pkt_date, write_atomic
+from .common import config, pkt_date, write_atomic
 from .links import is_google_news
 from .overrides import load
 from .resolve import sentence
@@ -73,6 +73,13 @@ def _day(value):
         return None
 
 
+def public_reason(text):
+    """A correction's reason without the address of the project's own repository, which the site never shows."""
+    own = re.escape(config()["repo"])
+    text = re.sub(rf"(?:https?://)?github\.com/{own}/issues/(\d+)\S*?(?=[.,;)]?(?:\s|$))", r"reader report #\1", str(text or ""), flags=re.I)
+    return re.sub(rf"(?:https?://)?github\.com/{own}\S*", "the project's records", text, flags=re.I)
+
+
 def _changes(incidents, overrides):
     """[(day made, day of the incident, entry)]. An entry from a public report carries its issue number."""
     out = []
@@ -92,7 +99,7 @@ def _changes(incidents, overrides):
     for o in overrides:  # a rejected report belongs to no incident
         if o["action"] == "reject_report":
             entry = {"at": str(o.get("at") or ""), "incident_id": None, "type": "manual",
-                     "text": sentence(f"manual correction: article {o['id']} was rejected: {o.get('reason')}")}
+                     "text": sentence(f"manual correction: article {o['id']} was rejected: {public_reason(o.get('reason'))}")}
             if isinstance(o.get("issue"), int) and o["issue"] > 0:
                 entry["issue"] = o["issue"]
             out.append((_day(o.get("at")), None, entry))
