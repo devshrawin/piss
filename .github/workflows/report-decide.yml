@@ -1,0 +1,102 @@
+name: Decide figure report
+
+# A maintainer adds "accepted" or "declined" to a figure report. The label adder's permission is checked
+# through the API before anything else happens.
+on:
+  issues:
+    types: [labeled]
+
+permissions: {}
+
+jobs:
+  decide:
+    if: >-
+      github.actor != 'github-actions[bot]'
+      && (github.event.label.name == 'accepted' || github.event.label.name == 'declined')
+      && contains(github.event.issue.labels.*.name, 'figure report')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+    # Shared with correct.yml and sweep.yml so only one job writes data at a time.
+    concurrency:
+      group: tracker-data
+      cancel-in-progress: false
+      queue: max
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+
+      - name: Verify the decision
+        id: verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m pipeline.figure_reports verify "$RUNNER_TEMP/decision.json"
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.verify.outputs.mode == 'apply'
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        if: steps.verify.outputs.mode == 'apply'
+        run: pip install --require-hashes -r requirements.lock
+
+      - name: Offline tests
+        if: steps.verify.outputs.mode == 'apply'
+        run: python -m pytest -q
+
+      - name: Apply correction and publish
+        id: apply
+        if: steps.verify.outputs.mode == 'apply'
+        env:
+          TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          set -euo pipefail
+
+          # The token is kept out of the environment of the code above and is used only to reach the remote.
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          unset TOKEN
+          remote() { git -c "http.https://github.com/.extraheader=$auth" "$@"; }
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for attempt in 1 2 3; do
+            python -m pipeline.figure_reports apply "$RUNNER_TEMP/decision.json" "$RUNNER_TEMP/result.json"
+            # a refused or unnecessary correction publishes nothing
+            if [[ "$(jq -r .status "$RUNNER_TEMP/result.json")" != applied ]]; then exit 0; fi
+            git add data docs
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "data: reader report #$NUMBER"
+            if remote push origin "HEAD:$BRANCH"; then
+              exit 0
+            fi
+            if [[ $attempt -lt 3 ]]; then
+              echo "::warning::Push rejected (attempt $attempt of 3); retrying from the latest $BRANCH."
+              sleep $((attempt * 10))
+              remote fetch origin "$BRANCH"
+              git reset --hard FETCH_HEAD
+              git clean -fdq data docs
+            fi
+          done
+          echo "::error::The correction could not be pushed. Add the accepted label again."
+          exit 1
+
+      - name: Comment and close
+        if: >-
+          always() && (steps.verify.outputs.mode == 'apply' || steps.verify.outputs.mode == 'decline')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APPLY_OUTCOME: ${{ steps.apply.outcome }}
+        run: python3 -m pipeline.figure_reports finish "$RUNNER_TEMP/decision.json" "$RUNNER_TEMP/result.json"
+
+      # Fails the run (and so notifies) if any earlier correction is no longer being applied.
+      - name: Check every correction still applies
+        if: steps.apply.outcome == 'success'
+        run: python -m pipeline.cli check

@@ -1,0 +1,85 @@
+name: Check figure report
+
+# Anyone can trigger this by opening an issue, so: issue text is only read from the event file by Python,
+# never put into a shell command or an expression; pages are fetched by a job that can write nothing; and the
+# job that writes sees only that job's validated result. No caching: an issue must not be able to fill a
+# cache that the publishing workflows restore.
+on:
+  issues:
+    types: [opened, edited, reopened, labeled]
+
+permissions: {}
+
+jobs:
+  gate:
+    if: >-
+      github.actor != 'github-actions[bot]'
+      && contains(github.event.issue.labels.*.name, 'figure report')
+      && github.event.issue.state == 'open'
+      && (github.event.action != 'labeled' || github.event.label.name == 'figure report')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: read
+    outputs:
+      mode: ${{ steps.gate.outputs.mode }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Decide whether to check
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m pipeline.figure_reports gate
+
+  check:
+    needs: gate
+    if: needs.gate.outputs.mode == 'check'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      result: ${{ steps.check.outputs.result }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install --require-hashes -r requirements.lock
+
+      - name: Check the report and its sources
+        id: check
+        run: python -m pipeline.figure_reports check
+
+  post:
+    needs: [gate, check]
+    if: >-
+      !cancelled() && (needs.gate.outputs.mode == 'limit'
+      || (needs.gate.outputs.mode == 'check' && needs.check.result == 'success'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    # one writer per issue, so there is only ever one comment
+    concurrency:
+      group: figure-report-post-${{ github.event.issue.number }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Post the result
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ needs.gate.outputs.mode }}
+          RESULT: ${{ needs.check.outputs.result }}
+        run: python3 -m pipeline.figure_reports post

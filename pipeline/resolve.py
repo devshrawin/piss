@@ -554,6 +554,8 @@ def resolve(reports, entries=()):
         elif action == "set_location":
             district, province = corrections.places(o["value"])
             inc.update(district=district, province=province)
+        elif action == "set_branch":
+            inc.update(branch=o["value"])
         if action != "note" and "manual" not in inc["flags"]:
             inc["flags"].append("manual")
 
@@ -596,7 +598,8 @@ def _label(branches):
 
 
 def _public(o):
-    return {k: o.get(k) for k in ("action", "value", "reason", "at")}
+    out = {k: o.get(k) for k in ("action", "value", "reason", "at")}
+    return {**out, "issue": o["issue"]} if "issue" in o else out
 
 
 def _finish(inc):

@@ -1,0 +1,81 @@
+name: Report a wrong figure
+description: A number, date, place or other detail on the site is wrong, or a death is missing.
+title: "Figure report: "
+labels: ["figure report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is **public**. Do not include personal information about yourself or anyone else.
+        An automatic check reads your source links; a maintainer then decides. Reports need published sources.
+
+  - type: input
+    id: record
+    attributes:
+      label: Incident ID or date
+      description: The incident ID from the site (inc-...). For a missing death, the date it happened (YYYY-MM-DD).
+      placeholder: inc-20261210-1a2b
+    validations:
+      required: true
+
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong
+      options:
+        - number of deaths is wrong
+        - date is wrong
+        - place is wrong
+        - service branch is wrong
+        - counted twice
+        - should not be counted
+        - a death or attack is missing
+        - something else
+    validations:
+      required: true
+
+  - type: input
+    id: correct_value
+    attributes:
+      label: Correct value
+      description: |
+        Number of deaths: 4. Date: 2026-12-10. Place: Bannu, Khyber Pakhtunkhwa.
+        Service branch: military, paramilitary, police or unspecified.
+        Counted twice: the ID of the other incident, which is kept.
+        Missing: the number of deaths, such as 2 or 2, Bannu, Khyber Pakhtunkhwa.
+        Should not be counted, or something else: leave empty.
+    validations:
+      required: false
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to published articles, one per line. Up to five are looked at. Only https links to outlets already in the dataset are opened automatically.
+      placeholder: https://www.dawn.com/news/...
+    validations:
+      required: true
+
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The page where you saw the figure (optional).
+    validations:
+      required: false
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Anything else a maintainer should know (optional).
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you submit
+      options:
+        - label: I understand this report is public, and it contains no personal information.
+          required: true

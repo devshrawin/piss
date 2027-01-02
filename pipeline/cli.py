@@ -282,6 +282,8 @@ def correct(args):
         return ident
 
     entry = {"action": action, "id": target, "value": value or None, "reason": args.reason.strip(), "at": iso(now)}
+    if args.issue is not None:  # the reader report behind this correction
+        entry["issue"] = args.issue
     same = ("action", "id", "value", "reason")
     if any(isinstance(o, dict) and all(str(o.get(k) or "") == str(entry[k] or "") for k in same) for o in existing):
         rebuild(reports, runs)
@@ -363,6 +365,7 @@ def main(argv=None):
     p.add_argument("--id", required=True)
     p.add_argument("--value")
     p.add_argument("--reason", required=True)
+    p.add_argument("--issue", type=int)
     args = parser.parse_args(argv)
     if args.command == "sweep":
         if bool(args.since) != bool(args.until):

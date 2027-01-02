@@ -38,7 +38,25 @@ Classification uses rules, not an AI model: the same input gives the same result
 
 ## Reporting and correcting errors
 
-Readers: use **Report an error** on any incident, or open an issue. Issues change nothing by themselves.
+Readers: use **Report an error** on any incident, or open a [**Report a wrong figure**](https://github.com/devshrawin/piss/issues/new?template=report-figure.yml) issue. Give the incident ID (`inc-...`, or a date for a missing death), what is wrong, the correct value and at least one source link. Reports are public, so do not include personal information. An issue changes nothing by itself.
+
+What happens to a report:
+
+1. A workflow opens up to five source links. It opens only `https` pages of outlets already in the dataset and resolves Google News links; anything else is marked to be checked by hand. It does not get round blocks or paywalls.
+2. It posts one comment with what the rules read in each source, whether that supports or contradicts the reported value or cannot tell, the current and proposed record, and the effect on the total. This is a reading aid, not a verification. The comment is updated when the issue is edited.
+3. The issue is labelled `sources checked`, or `needs information` if something is missing or no source could be read.
+4. A maintainer decides. There is no promised response time.
+
+Accounts with more than 10 open reports are not checked automatically.
+
+**Deciding a report** (write access needed):
+
+- Read the comment and the sources, then add `accepted` or `declined`.
+- To use a value other than the reported one, first comment a line `/value <value>` (for example `/value 4`), then add `accepted`. It must be in the most recent comment by a maintainer, made before the label is added.
+- `accepted` applies the correction, publishes it with a reason built from a fixed template, and closes the issue. The reporter's own words are never published on the site.
+- If the issue or the check changed around the time of labelling, or the correction is refused, the label is removed and the reason is commented. Read the check again and add the label again.
+- For a missing death, the checked articles are added to the stored articles and the usual counting rules decide whether they are counted or pending. A stored article that no incident holds is linked to the incident or opens one.
+- `declined` closes the issue. **Something else** reports have no automatic action: make any change with the form below, then add `accepted` to close.
 
 Maintainers: nothing is edited in place. The dataset is recomputed from the stored articles plus the corrections on every run, so a correction survives later updates. Each needs a reason, which is published; do not include personal information.
 
@@ -52,6 +70,7 @@ Maintainers: nothing is edited in place. The dataset is recomputed from the stor
 | `merge` | ID of the incident to merge into |
 | `set_date` | `YYYY-MM-DD`, not in the future; a date before tracking began takes the incident out of the count |
 | `set_location` | `District, Province` |
+| `set_branch` | `military`, `paramilitary`, `police` or `unspecified` |
 | `reject_report` | none; the ID is an article ID |
 | `assign_report` | an incident ID, or `new` to split it off; the ID is an article ID |
 | `set_report` | the figure the article gives; the ID is an article ID |

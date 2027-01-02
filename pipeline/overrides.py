@@ -7,10 +7,11 @@ import yaml
 
 from .common import config, iso, parse_iso, pkt_date
 
-INCIDENT_ACTIONS = ("set_toll", "exclude", "include", "merge", "set_date", "set_location", "note")
+INCIDENT_ACTIONS = ("set_toll", "exclude", "include", "merge", "set_date", "set_location", "set_branch", "note")
 REPORT_ACTIONS = ("reject_report", "assign_report", "set_report", "create")
 ACTIONS = INCIDENT_ACTIONS + REPORT_ACTIONS
 HEADER = "# Human corrections. Each entry: {action, id, value, reason, at}. See METHODOLOGY.md.\n"
+BRANCHES = ("military", "paramilitary", "police", "unspecified")
 EARLIEST = 31    # days before tracking_start that set_date may go, to take an event out of the count
 
 
@@ -83,6 +84,8 @@ def check(entry, latest):
     for key in ("reports", "target_reports"):
         if not isinstance(o.get(key, []), list):
             raise ValueError(f"{key} must be a list of article ids")
+    if "issue" in o and (type(o["issue"]) is not int or o["issue"] < 1):
+        raise ValueError("issue must be an issue number")
     if action in ("set_toll", "set_report"):
         o["value"] = _figure(value)
     elif action == "create":
@@ -108,6 +111,8 @@ def check(entry, latest):
         o["value"] = day.isoformat()
     elif action == "set_location":
         places(value)
+    elif action == "set_branch" and value not in BRANCHES:
+        raise ValueError("value must be one of " + ", ".join(BRANCHES))
     return o
 
 

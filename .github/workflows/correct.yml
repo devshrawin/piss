@@ -15,6 +15,7 @@ on:
           - merge
           - set_date
           - set_location
+          - set_branch
           - reject_report
           - assign_report
           - set_report
@@ -25,7 +26,7 @@ on:
         required: true
         type: string
       value:
-        description: 'set_toll, set_report: number. create: "N" or "N, District, Province". merge: incident ID. set_date: YYYY-MM-DD. set_location: "District, Province". assign_report: incident ID or "new".'
+        description: 'set_toll, set_report: number. create: "N" or "N, District, Province". merge: incident ID. set_date: YYYY-MM-DD. set_location: "District, Province". set_branch: military, paramilitary, police or unspecified. assign_report: incident ID or "new".'
         required: false
         type: string
       reason:
